@@ -27,9 +27,11 @@ Run everything in the studio folder (`pov-short-sample`).
 
 ## Plan (IST dates)
 
+New story? `python storyboard.py <slug> --queue YYYY-MM-DD` writes its storyboard and adds it to the queue.
+
 | Day | Check + schedule | Render |
 |---|---|---|
-| 1 Jan | RK-05, RK-06, RK-07 → publish 6, 7, 8 Jan (rendered on 31 Dec) | RK-08, RK-09 |
+| 1 Jan | RK-05, RK-06, RK-07 → publish 6, 7, 8 Jan (RK-05 rendered and frames look fine; RK-06/07 rendering on 31 Dec) | RK-08, RK-09 |
 | 2 Jan | RK-08, RK-09 → 9, 10 Jan | RK-10, RK-11 |
 | 3 Jan | RK-10, RK-11 → 11, 12 Jan | RK-12, RK-13 |
 | 4 Jan | RK-12, RK-13 → 13, 14 Jan | RK-14, RK-15 |
@@ -37,7 +39,8 @@ Run everything in the studio folder (`pov-short-sample`).
 | 6 Jan | RK-16, RK-17 → 17, 18 Jan | RK-18, RK-19 |
 | 7 Jan | RK-18, RK-19 → 19, 20 Jan | RK-20, RK-21 |
 | 8 Jan | RK-20, RK-21 → 21, 22 Jan | RK-22, RK-23 |
-| 9 Jan | RK-22, RK-23 → 23, 24 Jan | next new stories |
+| 9 Jan | RK-22, RK-23 → 23, 24 Jan | RK-24, RK-25 |
+| 10 Jan | RK-24, RK-25 → 25, 26 Jan | next new stories |
 
 Each story is scheduled at least a day before it publishes. If a day is missed, do two days' checks
 together; the publish dates stay the same.

@@ -2515,3 +2515,169 @@ HEATER = dict(slug="rk23_heater_aur_rajai", thumb=dict(scene=2, face=("mummy", "
           "electric fire", "heater fire", "family story hindi", "suspense story hindi", "moral story hindi"]))
 
 STORIES.append(HEATER)
+
+
+# --------------------------------------------------------------------------- RK-24  LPG gas leak at dawn (storyboard: storyboards/rk24_gas_ki_badboo.md)
+def rasoi(*actors, night=True, smell=1.0):
+    """kitchen with the gas smell drifting up from the stove; smell=0 for none."""
+    lay = [("bg", "kitchen-night" if night else "kitchen")]
+    if smell:
+        lay.append(("prop", "gas_smell", 1410, 500, 1.2, {"k": smell}))
+    return lay + list(actors)
+
+
+GAS = dict(slug="rk24_gas_ki_badboo", thumb=dict(scene=1, face=("papa", "shock", 1660, 600, 1.0),
+                                               text=[("GAS KI BADBOO", "white", 140), ("LIGHT JALAOGE?", RED, 140)]),
+           scenes=[
+    dict(kind="story", layers=rasoi(("actor", "mummy", 560, 600, 0.62, "worried", (1, 0.2), {"pose": "cheeks"}), smell=0.6),
+         tint=COLD, cam=(1.0, 1.05, 0.45, 0.55), chips=[("SUBAH 5 BAJE · RASOI ANDHERI", "white", "#111", 0)],
+         title=[("SUBAH 5 BAJE", "white", 110), ("AJEEB SI BADBOO...", YEL, 110)],
+         lines=[("mummy", "Mummy", "ये कैसी बदबू है? सड़े अंडे जैसी... लगता है गैस!", ["Ye kaisi BADBOO hai?", "Sade ande jaisi... lagta hai GAS!"], "mother sniffing, alarmed, half asleep")]),
+    dict(kind="story", layers=rasoi(("actor", "papa", 620, 600, 0.62, "worried", (1, 0.2), {"pose": "point", "dir": 1}),
+                                    ("actor", "mummy", 380, 600, 0.62, "shock", (1, 0.2), {"pose": "cheeks"})),
+         tint=COLD, red=True, cam=(1.04, 1.1, 0.4, 0.45), chips=[("SWITCH = CHINGAARI", RED, "white", 0)],
+         lines=[("papa", "Papa", "इतना अँधेरा है, कुछ दिख नहीं रहा। रुको, लाइट जलाता हूँ, फिर देखते हैं।", ["Itna ANDHERA hai, kuchh dikh nahi raha.", "Ruko, LIGHT jalata hoon, phir dekhte hain."], "father sleepy, reaching for the switch")]),
+    dict(kind="story", layers=rasoi(("actor", "beta", 300, 610, 0.6, "shock", (1, 0.2), {"pose": "stop"}),
+                                    ("actor", "papa", 760, 600, 0.62, "shock", (-1, 0.2)),
+                                    ("actor", "mummy", 560, 600, 0.62, "worried", (1, 0.2), {"pose": "clasp"})),
+         shake=(4, 1.0), cam=(1.0, 1.06, 0.4, 0.55),
+         lines=[("beta", "Rahul", "पापा रुको! स्विच मत छुओ! एक चिंगारी और पूरी रसोई...!", ["PAPA RUKO! SWITCH mat chhuo!", "Ek CHINGAARI aur poori rasoi...!"], "teenager shouting, urgent")]),
+    dict(kind="choice", hold=2.8, a=("LIGHT JALAO", "pehle dekh to lein"), b=("KOI SWITCH NAHI", "regulator band, khidki kholo"),
+         lines=[("narr", "", "आप क्या करते? लाइट जलाकर देखते... या कोई स्विच नहीं छूते?",
+                 ["Aap kya karte?", "LIGHT jalate... ya koi SWITCH nahi?"], ASK)]),
+    dict(kind="story", layers=rasoi(("actor", "beta", 1300, 610, 0.6, "worried", (-1, 0.2), {"pose": "point", "dir": 1}),
+                                    ("actor", "papa", 400, 600, 0.62, "worried", (-1, 0.2), {"pose": "point", "dir": -1}),
+                                    ("actor", "mummy", 700, 600, 0.62, "worried", (1, 0.2)), smell=0.5),
+         cam=(1.0, 1.05, 0.55, 0.55), chips=[("REGULATOR BAND · KHIDKI-DARWAAZE KHULE", YEL, "#111", 0)],
+         lines=[("beta", "Rahul", "रेगुलेटर बंद कर दिया। पापा, सारी खिड़कियाँ, दरवाज़े खोलो। मम्मी, गुड़िया और दादाजी को बाहर ले चलो।",
+                 ["REGULATOR band kar diya.", "Papa, saari KHIDKIYAAN kholo. Mummy, sabko BAAHAR le chalo."], "teenager, quick and steady"),
+                ("papa", "Papa", "मोबाइल की टॉर्च जला लूँ?", ["Mobile ki TORCH jala loon?"], "father, unsure")]),
+    dict(kind="story", layers=[("bg", "corridor5"),
+                               ("actor", "beta", 760, 610, 0.6, "worried", (1, 0.2), {"pose": "phone"}),
+                               ("actor", "papa", 1000, 600, 0.62, "worried", (-1, 0.2)),
+                               ("actor", "mummy", 1220, 600, 0.62, "worried", (-1, 0.2)),
+                               ("actor", "beti", 1420, 680, 0.48, "sad", (-1, 0.2))],
+         cam=(1.0, 1.05, 0.5, 0.55), chips=[("BAAHAR SE CALL · 1906 GAS EMERGENCY", "white", "#111", 0)],
+         lines=[("beta", "Rahul", "अंदर कुछ भी चालू-बंद नहीं, फ़ोन भी नहीं। बाहर आकर अब गैस इमरजेंसी उन्नीस सौ छह पर कॉल कर रहा हूँ।",
+                 ["ANDAR kuchh bhi chalu-band nahi, phone bhi nahi.", "BAAHAR aa ke ab gas emergency 1906 par call."], "teenager on phone, calm"),
+                ("mummy", "Mummy", "अच्छा हुआ लाइट नहीं जलाई...", ["Achha hua LIGHT nahi jalaayi..."], "mother, shaken, relieved")]),
+    dict(kind="choice", hold=2.8, a=("MAACHIS SE CHECK", "lau se pata chalega"), b=("SAABUN KA PAANI", "ya mechanic ka intezaar"),
+         lines=[("narr", "", "और लीक कहाँ है, ये कैसे ढूँढते? माचिस जलाकर... या साबुन के पानी से?",
+                 ["Aur LEAK kaise dhoondhte?", "MAACHIS jala ke... ya SAABUN ke paani se?"], ASK)]),
+    dict(kind="story", layers=rasoi(("actor", "dost", 1180, 610, 0.6, "happy", (-1, 0.2), {"pose": "point", "dir": 1}),
+                                    ("actor", "beta", 760, 610, 0.6, "happy", (1, 0.2)),
+                                    ("actor", "papa", 500, 600, 0.62, "happy", (1, 0.2)), night=False, smell=0),
+         cam=(1.0, 1.04, 0.5, 0.55), chips=[("GAS MECHANIC · PIPE PURANA THA", "white", "#111", 0)],
+         lines=[("dost", "Mechanic", "पाइप फट गया था, पाँच साल पुराना। साबुन के पानी से बुलबुले दिखे। माचिस से ढूँढते तो धमाका हो जाता।",
+                 ["PIPE phat gaya tha, paanch saal purana.", "SAABUN ke paani se bulbule dikhe. MAACHIS se dhoondhte to DHAMAAKA."], "gas mechanic, matter of fact"),
+                ("dost", "Mechanic", "आई एस आई मार्क वाला पाइप लगाओ, और रात को रेगुलेटर बंद करके सोओ।",
+                 ["ISI mark wala PIPE lagao,", "aur raat ko REGULATOR band karke so-o."], "mechanic, friendly")]),
+    dict(kind="story", layers=rasoi(("actor", "beti", 760, 680, 0.48, "happy", (1, 0.2), {"pose": "point", "dir": 1}),
+                                    ("actor", "mummy", 500, 600, 0.62, "happy", (1, 0.2)), smell=0),
+         cam=(1.0, 1.04, 0.45, 0.55), chips=[("AGLI RAAT · REGULATOR OFF", "white", "#111", 0)],
+         lines=[("beti", "Gudiya", "मम्मी, खाना बन गया, अब रेगुलेटर ऑफ़! पीला वाला नॉब घुमाओ!", ["Mummy, khaana ban gaya, ab REGULATOR off!", "PEELA wala knob ghumao!"], "little girl, proud"),
+                ("mummy", "Mummy", "शाबाश! अब हमारी रसोई का नया नियम।", ["SHAABASH!", "Ab hamari rasoi ka naya NIYAM."], "mother, smiling")]),
+    dict(kind="steps", steps_title="GAS LEAK: YAAD RAKHO",
+         steps=["BADBOO? KOI SWITCH NAHI", "MAACHIS, LIGHTER, AGARBATTI NAHI", "REGULATOR TURANT BAND",
+                "KHIDKI-DARWAAZE KHOLO", "SAB BAAHAR · BAAHAR SE 1906", "LEAK: SAABUN KA PAANI, MAACHIS NAHI"],
+         lines=[("narr", "", "गैस की बदबू आए, तो कोई भी स्विच चालू या बंद मत करो, माचिस, लाइटर या अगरबत्ती मत जलाओ। तुरंत रेगुलेटर बंद करो, सारे खिड़की-दरवाज़े खोलो, और सबको बाहर ले जाओ। फ़ोन भी बाहर जाकर करो, एल पी जी इमरजेंसी नंबर उन्नीस सौ छह पर। लीक ढूँढना हो तो साबुन का पानी, माचिस कभी नहीं। और रात को सोने से पहले रेगुलेटर बंद करो।",
+                 ["Badboo? Koi SWITCH nahi.", "MAACHIS, lighter, agarbatti NAHI.", "REGULATOR turant band.",
+                  "KHIDKI-darwaaze kholo.", "Sab BAAHAR, baahar se 1906.", "Leak: SAABUN ka paani, maachis NAHI."], None)]),
+    dict(kind="outro", layers=rasoi(("actor", "papa", 420, 610, 0.6, "happy", (1, 0.2), {"pose": "open"}),
+                                    ("actor", "mummy", 620, 610, 0.6, "happy", (1, 0.2)),
+                                    ("actor", "beta", 820, 620, 0.58, "happy", (1, 0.2), {"pose": "stop"}),
+                                    ("actor", "beti", 1000, 690, 0.48, "happy", (1, 0.2)), night=False, smell=0),
+         cam=(1.04, 1.0, 0.4, 0.6), outro_title=[("GHAR MEIN GAS CYLINDER?", "white", 90), ("SHARE KARO", YEL, 130)],
+         lines=[("narr", "", "आपके घर में गैस सिलेंडर है? ये वीडियो पूरे परिवार को दिखाओ, और कमेंट में बताओ।",
+                 ["Ghar mein GAS cylinder hai?", "Ye video poore PARIVAR ko dikhao, aur COMMENT karo."], None)]),
+], seo=dict(
+    title="Subah 5 Baje Gas Ki Badboo! Light Jalaoge? 😱🔥 | Raat Ki Kahaani",
+    description=("सुबह पाँच बजे रसोई में सड़े अंडे जैसी बदबू… पापा अँधेरे में लाइट का स्विच दबाने वाले थे। "
+                 "एक चिंगारी और पूरा घर… आप क्या करते?\n\n"
+                 "✅ गैस लीक हो तो:\n"
+                 "1. कोई भी स्विच चालू या बंद मत करो\n"
+                 "2. माचिस, लाइटर, अगरबत्ती, दीया मत जलाओ\n"
+                 "3. तुरंत रेगुलेटर बंद करो\n"
+                 "4. सारे खिड़की-दरवाज़े खोलो, सबको बाहर ले जाओ\n"
+                 "5. फ़ोन बाहर जाकर करो: LPG इमरजेंसी 1906\n"
+                 "6. लीक ढूँढने के लिए साबुन का पानी, माचिस कभी नहीं; ISI पाइप, रात को रेगुलेटर बंद\n\n"
+                 "🎭 कहानी और किरदार काल्पनिक हैं; सुरक्षा सलाह असली है।\n"
+                 "🌙 Raat Ki Kahaani — har kahaani mein ek sabak. Subscribe karein!\n\n"
+                 "#hindistory #animatedstory #raatkikahaani #gasleak #lpgsafety #2danimation"),
+    tags=["gas leak safety", "raat ki kahani", "hindi animated story", "lpg cylinder safety", "1906 helpline",
+          "kitchen safety hindi", "fire safety hindi", "family story hindi", "suspense story hindi", "moral story hindi"]))
+
+STORIES.append(GAS)
+
+
+# --------------------------------------------------------------------------- RK-25  "scan this QR to get paid" scam (storyboard: storyboards/rk25_qr_scan_karo_paise_lo.md)
+QR = dict(slug="rk25_qr_scan_karo_paise_lo", thumb=dict(scene=1, face=("papa", "shock", 1660, 600, 1.0),
+                                                       text=[("PAISE LENE KE LIYE", "white", 110), ("PIN DAALO?", RED, 160)]),
+          scenes=[
+    dict(kind="story", layers=ghar(("actor", "papa", 600, 600, 0.62, "happy", (1, 0.2), {"pose": "phone"}),
+                                   ("actor", "mummy", 900, 600, 0.62, "happy", (-1, 0.2), {"pose": "open"})),
+         cam=(1.0, 1.05, 0.45, 0.55), chips=[("PURAANA SOFA · ONLINE BECHNA HAI", "white", "#111", 0)],
+         title=[("DOPAHAR 2 BAJE", "white", 110), ("PEHLA GRAAHAK!", YEL, 110)],
+         lines=[("papa", "Papa", "सोफ़ा ऑनलाइन डाला और दस मिनट में ग्राहक का फ़ोन! फ़ौजी हैं, पूरे आठ हज़ार दे रहे हैं।", ["Sofa ONLINE daala, das minute mein GRAAHAK!", "FAUJI hain, poore AATH hazaar de rahe hain."], "father delighted"),
+                ("mummy", "Mummy", "बिना देखे ही? अच्छा है, जल्दी बिक जाएगा।", ["Bina DEKHE hi?", "Achha hai, jaldi bik jaayega."], "mother, pleased")]),
+    dict(kind="story", layers=call("happy"), cam=(1.0, 1.05, 0.5, 0.5), chips=[("'FAUJI' GRAAHAK · VIDEO NAHI", RED, "white", 0)],
+         lines=[("nakli", "Graahak", "सर, मैं आर्मी में हूँ, अभी बाहर नहीं आ सकता। मैंने व्हाट्सऐप पर क्यू आर कोड भेजा है, स्कैन करके अपना पिन डालिए, पैसे आपके खाते में आ जाएँगे।",
+                 ["Sir, main ARMY mein hoon, bahar nahi aa sakta.", "QR code bheja hai, SCAN karke PIN daaliye, paise aa jaayenge."], "smooth caller, polite, in a hurry")]),
+    dict(kind="story", layers=ghar(("actor", "papa", 600, 600, 0.62, "worried", (1, 0.2), {"pose": "phone"}),
+                                   ("actor", "beti", 860, 680, 0.5, "worried", (-1, 0.2), {"pose": "point", "dir": -1})),
+         cam=(1.04, 1.1, 0.4, 0.55), chips=[("SCREEN PAR: PAY ₹8000? ENTER UPI PIN".replace("₹", "RS "), YEL, "#111", 0)],
+         lines=[("beti", "Priya", "पापा, स्क्रीन पर तो लिखा है 'पे आठ हज़ार'! पैसे आने के लिए पिन क्यों?", ["Papa, screen par to likha hai 'PAY 8000'!", "Paise AANE ke liye PIN kyon?"], "teenage daughter, sharp, suspicious")]),
+    dict(kind="choice", hold=2.8, a=("PIN DAALO", "fauji hain, bharosa"), b=("CALL KAATO", "paise lene mein PIN nahi"),
+         lines=[("narr", "", "आप क्या करते? फ़ौजी पर भरोसा करके पिन डालते... या कॉल काट देते?",
+                 ["Aap kya karte?", "PIN daalte... ya CALL kaat dete?"], ASK)]),
+    dict(kind="story", layers=ghar(("actor", "beti", 760, 680, 0.5, "worried", (1, 0.2), {"pose": "stop"}),
+                                   ("actor", "papa", 1040, 600, 0.62, "sad", (-1, 0.2), {"pose": "clasp"})),
+         cam=(1.0, 1.06, 0.5, 0.55), chips=[("PIN = PAISE BHEJNA, LENA NAHI", YEL, "#111", 0)],
+         lines=[("beti", "Priya", "पापा, पैसे लेने के लिए कभी कुछ स्कैन नहीं करना पड़ता, न पिन। पिन डालो तो पैसे जाते हैं।",
+                 ["Papa, paise LENE ke liye kabhi SCAN nahi, na PIN.", "PIN daalo to paise JAATE hain."], "daughter, firm and clear"),
+                ("papa", "Papa", "मैं तो डालने ही वाला था... आठ हज़ार चले जाते।", ["Main to daalne hi wala tha...", "...AATH hazaar chale jaate."], "father, shocked, embarrassed")]),
+    dict(kind="story", layers=call("shock", {"pose": "point"}), cam=(1.0, 1.06, 0.5, 0.5), shake=(3, 0.8),
+         chips=[("DOBARA CALL · DHAMKI", RED, "white", 0)],
+         lines=[("nakli", "Graahak", "सर, मैंने पहले एक रुपया भेजकर टेस्ट किया था, अब आप पिन नहीं डालोगे तो आर्मी में शिकायत करूँगा!",
+                 ["Sir, maine pehle EK RUPAYA bhej ke test kiya tha,", "ab PIN nahi daaloge to SHIKAYAT karunga!"], "caller turning rude, pressuring")]),
+    dict(kind="choice", hold=2.8, a=("DARR KE PIN DAALO", "shikayat na ho"), b=("BLOCK + 1930", "report karo"),
+         lines=[("narr", "", "और जब वो धमकी दे? आप डरकर पिन डालते... या नंबर ब्लॉक करके रिपोर्ट करते?",
+                 ["Aur jab wo DHAMKI de?", "Darr ke PIN... ya BLOCK aur REPORT?"], ASK)]),
+    dict(kind="story", layers=ghar(("actor", "papa", 560, 600, 0.62, "happy", (1, 0.2), {"pose": "phone"}),
+                                   ("actor", "beti", 820, 680, 0.5, "happy", (-1, 0.2), {"pose": "open"}),
+                                   ("actor", "mummy", 1080, 600, 0.62, "happy", (-1, 0.2))),
+         cam=(1.0, 1.04, 0.5, 0.55), chips=[("BLOCK · REPORT · 1930 / CYBERCRIME.GOV.IN", "white", "#111", 0)],
+         lines=[("papa", "Papa", "ब्लॉक किया, और साइबरक्राइम पोर्टल पर रिपोर्ट भी। असली ग्राहक घर आकर देखेगा, फिर नक़द या मेरे खाते में भेजेगा।",
+                 ["BLOCK kiya, aur CYBERCRIME portal par report bhi.", "Asli graahak ghar aa ke DEKHEGA, phir paise BHEJEGA."], "father, confident now"),
+                ("beti", "Priya", "और कभी पैसे कट जाएँ, तो उसी वक़्त उन्नीस सौ तीस पर कॉल!", ["Aur kabhi paise KAT jaayein,", "to usi waqt 1930 par CALL!"], "daughter, proud")]),
+    dict(kind="steps", steps_title="QR SCAM: YAAD RAKHO",
+         steps=["PAISE LENE MEIN PIN NAHI", "QR SCAN = PAISE BHEJNA", "'FAUJI / SIR' KI JALDI = SHAK",
+                "GRAAHAK GHAR AAKE DEKHE", "DHAMKI? BLOCK + REPORT", "PAISE KATE? TURANT 1930"],
+         lines=[("narr", "", "पैसे लेने के लिए कभी क्यू आर स्कैन नहीं करना पड़ता, और न ही यू पी आई पिन डालना पड़ता है। पिन सिर्फ़ पैसे भेजने के लिए है। जो ख़ुद को फ़ौजी या अफ़सर बताकर जल्दी मचाए, उस पर शक करो। सामान ऑनलाइन बेचो तो ग्राहक को घर आकर देखने दो। धमकी मिले तो नंबर ब्लॉक करो और रिपोर्ट करो। और पैसे कट जाएँ, तो तुरंत उन्नीस सौ तीस पर कॉल करो।",
+                 ["Paise LENE mein PIN nahi.", "QR scan = paise BHEJNA.", "'Fauji / Sir' ki JALDI = SHAK.",
+                  "Graahak GHAR aake dekhe.", "Dhamki? BLOCK + REPORT.", "Paise kate? Turant 1930."], None)]),
+    dict(kind="outro", layers=ghar(("actor", "papa", 420, 610, 0.6, "happy", (1, 0.2), {"pose": "open"}),
+                                   ("actor", "mummy", 620, 610, 0.6, "happy", (1, 0.2)),
+                                   ("actor", "kaka", 820, 610, 0.6, "happy", (1, 0.2), {"pose": "stop"}),
+                                   ("actor", "beti", 1000, 680, 0.5, "happy", (1, 0.2))),
+         cam=(1.04, 1.0, 0.45, 0.6), outro_title=[("ONLINE SAAMAN BECHTE HO?", "white", 90), ("SHARE KARO", YEL, 130)],
+         lines=[("narr", "", "आपके घर में कोई ऑनलाइन सामान बेचता है? ये वीडियो उन्हें ज़रूर दिखाओ, और कमेंट में बताओ।",
+                 ["Ghar mein koi ONLINE saaman bechta hai?", "Ye video unhe zaroor DIKHAO, aur COMMENT karo."], None)]),
+], seo=dict(
+    title="Paise Lene Ke Liye PIN Daalo? 😨📱 QR Code Scam | Raat Ki Kahaani",
+    description=("पापा ने पुराना सोफ़ा ऑनलाइन डाला, दस मिनट में 'फ़ौजी' ग्राहक का फ़ोन: 'क्यू आर स्कैन करो, पिन डालो, पैसे आ जाएँगे।' "
+                 "स्क्रीन पर लिखा था PAY ₹8000… आप क्या करते?\n\n"
+                 "✅ QR / UPI स्कैम से बचो:\n"
+                 "1. पैसे लेने के लिए कभी QR स्कैन या UPI पिन नहीं डालना पड़ता\n"
+                 "2. पिन डालना = पैसे भेजना\n"
+                 "3. ख़ुद को फ़ौजी / अफ़सर बताकर जल्दी मचाए तो शक करो\n"
+                 "4. ऑनलाइन बेचो तो ग्राहक घर आकर सामान देखे\n"
+                 "5. धमकी मिले: ब्लॉक करो, cybercrime.gov.in पर रिपोर्ट\n"
+                 "6. पैसे कट जाएँ: तुरंत 1930\n\n"
+                 "🎭 कहानी और किरदार काल्पनिक हैं; सुरक्षा सलाह असली है।\n"
+                 "🌙 Raat Ki Kahaani — har kahaani mein ek sabak. Subscribe karein!\n\n"
+                 "#hindistory #animatedstory #raatkikahaani #upiscam #cyberfraud #2danimation"),
+    tags=["qr code scam", "raat ki kahani", "hindi animated story", "upi fraud hindi", "olx scam",
+          "fake army buyer", "1930 helpline", "cyber fraud hindi", "suspense story hindi", "moral story hindi"]))
+
+STORIES.append(QR)

@@ -681,7 +681,7 @@ _BG = {"cabin": bg_car_cabin, "road-night": bg_road_night, "village-night": bg_v
        "lift-dark": bg_lift_inside, "lift-lit": lambda: bg_lift_inside(False), "corridor7": lambda: bg_corridor("7", "702"),
        "mela": bg_mela, "mela-desk": lambda: bg_mela(True),
        "room-winter": bg_room_winter, "hospital": bg_hospital, "expressway": bg_expressway,
-       "bathroom": bg_bathroom, "flat-day": lambda: bg_flat_night(2, 0, "504", day=True),
+       "bathroom": bg_bathroom, "kitchen": lambda: bg_kitchen(), "kitchen-night": lambda: bg_kitchen(True), "flat-day": lambda: bg_flat_night(2, 0, "504", day=True),
        "rooftop": bg_rooftop, "street-day": lambda: bg_street_fire(True, burnt=False),
        "balcony-day": bg_balcony_day, "highway-dark": bg_highway_dark, "chowki": bg_chowki, "chowki-dawn": lambda: bg_chowki(True)}
 _FG = {"front-seats": fg_front_seats, "dash": fg_dash, "balcony-rail": fg_balcony_rail, "bushes": fg_bushes, "rail-near": fg_rail_near}
@@ -1008,12 +1008,52 @@ def heater(d, cx, by, s, t, on=True):
     if on:
         d.ellipse((cx - 260 * s, by - 340 * s, cx + 260 * s, by + 60 * s), fill=(255, 130, 40, 45))
 
+def bg_kitchen(night=False):
+    """Indian kitchen: tiled wall, granite platform with a two-burner stove on the right, the red LPG cylinder with its
+    regulator in the open cabinet below, a window on the left, a switchboard by the door."""
+    im = Image.new("RGB", (LW, LH), "#d8cdb4" if not night else "#3a3a4e")
+    d = ImageDraw.Draw(im)
+    tile, line = ("#e6dcc4", "#c9bc9f") if not night else ("#45455c", "#38384c")
+    for y in range(0, 600, 80):
+        for x in range(0, LW, 80):
+            d.rectangle((x, y, x + 78, y + 78), fill=tile, outline=line, width=2)
+    d.rectangle((0, 760, LW, LH), fill="#6b5a48" if not night else "#2f2a28")  # floor
+    d.rectangle((150, 120, 560, 460), fill="#9fd0f0" if not night else "#141a33", outline="#3b2a1a", width=14)  # window
+    d.line([(355, 120), (355, 460)], fill="#3b2a1a", width=10)
+    d.rectangle((1000, 560, LW, 620), fill="#3c3c44", outline="#111", width=6)  # platform top
+    d.rectangle((1000, 620, LW, 900), fill="#8a6a48" if not night else "#4a3a2a", outline="#111", width=6)  # cabinet
+    d.rectangle((1460, 650, 1800, 880), fill="#2a2018")  # open shelf, dark inside
+    d.rounded_rectangle((1550, 680, 1710, 880), 40, fill="#c8312b", outline="#111", width=6)  # LPG cylinder
+    d.rectangle((1600, 650, 1660, 690), fill="#9a9a9a", outline="#111", width=4)  # regulator
+    d.ellipse((1612, 630, 1648, 660), fill="#f0b400", outline="#111", width=3)  # regulator knob
+    d.line([(1630, 650), (1560, 600), (1480, 590)], fill="#f2a900", width=8)  # pipe to the stove
+    d.rounded_rectangle((1200, 520, 1620, 570), 10, fill="#2a2a2a", outline="#111", width=5)  # stove
+    for bx in (1300, 1520):
+        d.ellipse((bx - 60, 510, bx + 60, 540), fill="#555", outline="#111", width=4)
+    for kx in (1260, 1340, 1480, 1560):
+        d.ellipse((kx - 12, 545, kx + 12, 569), fill="#bbb", outline="#111", width=2)
+    d.rounded_rectangle((760, 300, 900, 420), 10, fill="#f4f4f4", outline="#555", width=5)  # switchboard
+    for k in range(3):
+        d.rectangle((778 + k * 40, 330, 806 + k * 40, 380), fill="#ddd", outline="#111", width=3)
+    d.text((830, 400), "BIJLI", font=E.F("ariblk.ttf", 18), fill="#333", anchor="mm")
+    return im
+
+
+def gas_smell(d, cx, cy, s, t, k=1.0):
+    """Faint pale-green wavy lines drifting up, to show a smell of gas in the air (strength k)."""
+    for i in range(6):
+        ph = (t * 0.35 + i / 6) % 1.0
+        y = cy - 260 * s * ph
+        x0 = cx + (i - 2.5) * 70 * s
+        pts = [(x0 + j * 12 * s, y + 14 * s * math.sin(j * 0.9 + t * 3 + i)) for j in range(9)]
+        d.line(pts, fill=(170, 230, 160, int(200 * k * (1 - ph))), width=max(2, int(6 * s)))
+
 
 LPROPS = {"car": car_side, "torch": torch, "gps": gps_phone, "rope": lambda d, x, y, s, t, **o: rope(d, x, y, o["x1"], o["y1"], s, t),
           "flames": flames, "truck": fire_truck, "dupatta": dupatta, "phonelight": phone_light,
           "towels": lambda d, x, y, s, t, **o: towels(d, x, y, s, t, o["x1"]),
           "glare": glare, "barrier": barrier, "stick": stick, "bottle": bottle, "peephole": peephole_ring, "balloons": balloons, "angithi": angithi, "lorry": lorry, "bucket": bucket_rod, "puppy": puppy, "kite": kite, "iron_rod": iron_rod,
-          "stool": stool, "shuttle": shuttle, "pills": pills, "earbuds": earbuds, "heater": heater}
+          "stool": stool, "shuttle": shuttle, "pills": pills, "earbuds": earbuds, "heater": heater, "gas_smell": gas_smell}
 
 
 # =========================================================================== overlays

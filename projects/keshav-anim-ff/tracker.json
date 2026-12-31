@@ -1,6 +1,6 @@
 {
  "schema": "keshav-tracker/1",
- "updated": "2026-12-31 14:59 IST",
+ "updated": "2026-12-31 15:16 IST",
  "project": {
   "name": "Safety stories",
   "skill": "safety-kahaani",
@@ -279,6 +279,28 @@
    "title": "Heater Ke Paas Rajai, Raat 2 Baje Aag! 🔥😨 Paani Daaloge?",
    "lines": 14,
    "planned": "2027-01-24T21:00:00+05:30",
+   "voice_model": "gemini-3.8-flash-lite-tts",
+   "status": "storyboard + scenes",
+   "video_id": null,
+   "next": "voices + render"
+  },
+  {
+   "n": "RK-24",
+   "slug": "rk24_gas_ki_badboo",
+   "title": "Subah 5 Baje Gas Ki Badboo! Light Jalaoge? 😱🔥",
+   "lines": 15,
+   "planned": "2027-01-25T21:00:00+05:30",
+   "voice_model": "gemini-3.8-flash-lite-tts",
+   "status": "storyboard + scenes",
+   "video_id": null,
+   "next": "voices + render"
+  },
+  {
+   "n": "RK-25",
+   "slug": "rk25_qr_scan_karo_paise_lo",
+   "title": "Paise Lene Ke Liye PIN Daalo? 😨📱 QR Code Scam",
+   "lines": 13,
+   "planned": "2027-01-26T21:00:00+05:30",
    "voice_model": "gemini-3.8-flash-lite-tts",
    "status": "storyboard + scenes",
    "video_id": null,

@@ -1,10 +1,10 @@
 # KESHAV ANIM FF — production tracker
 
-_Updated 2026-12-31 14:59 IST by `tracker.py`. Source of truth for what is made, what is left and what is scheduled._
+_Updated 2026-12-31 15:16 IST by `tracker.py`. Source of truth for what is made, what is left and what is scheduled._
 
 ## At a glance
 
-- **21:00 Raat Ki Kahaani:** 4 scheduled (up to 2027-01-05), 19 still to finish.
+- **21:00 Raat Ki Kahaani:** 4 scheduled (up to 2027-01-05), 21 still to finish.
 - **12:30 POV Safety shorts:** 16 scheduled (up to 2027-01-17).
 - **19:00 Viral 2D Comedy:** made in AnimStudio, scheduled up to 2027-02-20 (EP-53).
 - **Sound folders still empty:** alarm_bell, brakes, cough, crash, crowd, door_open, fire, glass, horn, hospital, lift_ding, lift_hum, night, office, phone_ring, river, siren, splash, traffic, wind (see `sfx/NEEDED.md`).
@@ -32,6 +32,8 @@ _Updated 2026-12-31 14:59 IST by `tracker.py`. Source of truth for what is made,
 | RK-21 | Dadaji Ko Walk Pe Chakkar: Sugar Patient Ko Meetha Doge? 😨🍬 | storyboard + scenes | voices + render | 2027-01-22 21:00 |
 | RK-22 | Kaan Mein Earphone, Saamne Truck! 😱🎧 Sadak Par Ek Galti | storyboard + scenes | voices + render | 2027-01-23 21:00 |
 | RK-23 | Heater Ke Paas Rajai, Raat 2 Baje Aag! 🔥😨 Paani Daaloge? | storyboard + scenes | voices + render | 2027-01-24 21:00 |
+| RK-24 | Subah 5 Baje Gas Ki Badboo! Light Jalaoge? 😱🔥 | storyboard + scenes | voices + render | 2027-01-25 21:00 |
+| RK-25 | Paise Lene Ke Liye PIN Daalo? 😨📱 QR Code Scam | storyboard + scenes | voices + render | 2027-01-26 21:00 |
 
 ## Raat Ki Kahaani (long, 16:9, 21:00 IST)
 
@@ -60,6 +62,8 @@ _Updated 2026-12-31 14:59 IST by `tracker.py`. Source of truth for what is made,
 | RK-21 | `rk21_dadaji_ko_chakkar` | Dadaji Ko Walk Pe Chakkar: Sugar Patient Ko Meetha Doge? 😨🍬 | 16 | gemini-3.8-flash-lite-tts | storyboard + scenes |  | 2027-01-22 21:00 |
 | RK-22 | `rk22_kaan_mein_earphone` | Kaan Mein Earphone, Saamne Truck! 😱🎧 Sadak Par Ek Galti | 15 | gemini-3.8-flash-lite-tts | storyboard + scenes |  | 2027-01-23 21:00 |
 | RK-23 | `rk23_heater_aur_rajai` | Heater Ke Paas Rajai, Raat 2 Baje Aag! 🔥😨 Paani Daaloge? | 14 | gemini-3.8-flash-lite-tts | storyboard + scenes |  | 2027-01-24 21:00 |
+| RK-24 | `rk24_gas_ki_badboo` | Subah 5 Baje Gas Ki Badboo! Light Jalaoge? 😱🔥 | 15 | gemini-3.8-flash-lite-tts | storyboard + scenes |  | 2027-01-25 21:00 |
+| RK-25 | `rk25_qr_scan_karo_paise_lo` | Paise Lene Ke Liye PIN Daalo? 😨📱 QR Code Scam | 13 | gemini-3.8-flash-lite-tts | storyboard + scenes |  | 2027-01-26 21:00 |
 
 ## POV Safety (shorts, 9:16, 12:30 IST)
 
