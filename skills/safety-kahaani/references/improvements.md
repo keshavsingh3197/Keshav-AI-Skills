@@ -18,6 +18,9 @@ and screens/packaging. Each improvement gets a line here (newest first). Look at
 | 2026-12-31 | General | Props/backgrounds: kitchen, khet-dusk, cabin-day, snake, balti, auto, dinner_table, khamba, earbuds, heater, gas_smell | New stories needed new places and objects |
 
 ## Ideas waiting for a run
+- Screens: big titles ("RAAT 1:00", the outro question) can sit on the wall clock (seen in RK-10 QA). Give titles a
+  backing plate, or keep props out of the title band (y < 260).
+- Sound: lift_ding, lift_hum, crowd, traffic, night, office, brakes, crash still empty; try again when Commons search is back.
 - Thumbnail: try a two-face split (worried face vs. the danger) and check click-through against the single face.
 - Lying-down poses look stiff (rot 70-80 on a standing figure); a proper lying pose would read better in hospital scenes.
 - Choice screen could show a small icon for each option (e.g. phone, water) for viewers who skim.

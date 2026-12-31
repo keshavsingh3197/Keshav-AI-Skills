@@ -36,7 +36,7 @@ New story? Check `python storyboard.py --topics` first (every story must be a ne
 
 | Day | Check + schedule | Render |
 |---|---|---|
-| 1 Jan | RK-05, RK-06, RK-07 → publish 6, 7, 8 Jan (re-rendered 31 Dec with the fixed choice screen and new sounds; check the new videos) | RK-08, RK-09 |
+| 1 Jan | RK-05, RK-06, RK-07 → publish 6, 7, 8 Jan (re-rendered 31 Dec; check the new videos). RK-10, RK-11 also rendered: check | RK-12 (resume), RK-08, RK-09 |
 | 2 Jan | RK-08, RK-09 → 9, 10 Jan | RK-10, RK-11 |
 | 3 Jan | RK-10, RK-11 → 11, 12 Jan | RK-12, RK-13 |
 | 4 Jan | RK-12, RK-13 → 13, 14 Jan | RK-14, RK-15 |

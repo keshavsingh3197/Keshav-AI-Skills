@@ -44,7 +44,8 @@ KINDS = {
     "cough": dict(q=["cough sound", "man coughing"], must=["cough"]),
     "phone_ring": dict(q=["telephone ringing", "phone ring"], must=["ring", "phone", "telephone"]),
     "door_open": dict(q=["door opening", "door creak"], must=["door"], avoid=["knock", "knocking"]),
-    "lift_ding": dict(q=["elevator ding", "bell ding"], must=["ding", "elevator", "lift", "chime"], avoid=["truck", "forklift"]),
+    "lift_ding": dict(q=["elevator ding", "bell ding"], must=["ding", "chime", "bell"], avoid=["truck", "forklift", "hydraulic"],
+                      maxlen=4),
     "alarm_bell": dict(q=["alarm bell", "fire alarm bell"], must=["alarm", "bell"]),
     "traffic": dict(q=["city traffic ambience", "street traffic noise"], must=["traffic", "street", "road"], bed=True,
                     avoid=["announcement", "please", "streetcar"]),
@@ -190,7 +191,7 @@ def fetch(c, kind):
         f.write(data)
     dur = duration(path)
     bed = KINDS[kind].get("bed")
-    if dur is not None and ((bed and dur < 6) or (not bed and dur > 30)):
+    if dur is not None and ((bed and dur < 6) or (not bed and dur > KINDS[kind].get("maxlen", 30))):
         os.remove(path)
         return None, f"length {dur:.1f}s does not suit a {'bed' if bed else 'one-shot'}"
     return path, f"{dur:.1f}s" if dur else "ok"

@@ -88,7 +88,13 @@ After every render or upload: run `tracker.py`, copy any changed `stories.py` / 
 
 ## Where things stand (31 Dec 2026)
 
-- RK-01..04 scheduled (2–5 Jan). RK-05..07 rendered and being re-rendered with the fixed choice screen and new sounds;
-  they still need the owner's check before scheduling for 6–8 Jan.
-- RK-08..35 written (storyboards + scenes, stills checked), queued 9 Jan – 5 Feb, waiting for voices (2 a day).
+- RK-01..04 scheduled (2–5 Jan). RK-05..07 re-rendered (fixed choice screen, new sounds); need the owner's check
+  before scheduling for 6–8 Jan.
+- RK-10, RK-11 rendered 31 Dec with this batch's improvements (doctor coat + stethoscope, cross-fades, blurred
+  backdrop behind the choice, one-line captions). Need the owner's check.
+- RK-12: voice limit ran out partway (finished lines cached); re-run `python longform.py rk12_gali_ka_pilla` first.
+- RK-08 (cough) and RK-09 (horn, siren; brakes + crash still empty) render next, then RK-13 onward.
+- Sound folders still empty: brakes, crash, crowd, lift_ding, lift_hum, night, office, traffic (Commons search was
+  busy; re-run `python fetch_sfx.py` when it is back). Audio is gitignored; `sfx/CREDITS.md` lists every source.
+- RK-08..35 written (storyboards + scenes, stills checked), queued 9 Jan – 5 Feb.
 - The skill's work is on branch `feat/safety-kahaani-skill`, open PR #3 (PR #2 is merged).
