@@ -33,8 +33,19 @@ telling each line follows) -> voice -> word timing -> plan ->
    `-Install` add Chromium (about 150 MB) with `npx playwright-core install chromium`.
 
 ## What you need for a film
-- **A voice.** Best: your own recording (one file per script line, or one file). Or ElevenLabs (Claude asks before using
-  credits). Or a free edge-tts test voice for drafts.
+- **A voice.** Pick one per film:
+  - **Gemini TTS** (natural Urdu, Hindi and English voices). Set your key once in your own terminal:
+    `setx GEMINI_API_KEY "<your key from aistudio.google.com>"` (open a new terminal after). Or route it through a
+    local AnimStudio install so the key stays in that app.
+  - Your own recording (one file per script line, or one file).
+  - ElevenLabs (Claude asks before using credits), or a free edge-tts test voice for drafts.
+- **Make Gemini your default** (optional): create `%LOCALAPPDATA%\rangmanch\voice.json` (never put a key in it):
+  ```json
+  {"engine": "gemini", "via": "api", "voice": "Orus", "model": "gemini-3.8-flash-tts"}
+  ```
+  With it, Claude offers Gemini first and others on the same skill still choose their own voice. AnimStudio users
+  write `"via": "animstudio"` plus `"animstudio_cli"` (the CLI's .csproj path) and `"animstudio_user"`.
+  `scripts\voice_gemini.py --show-config` shows what is in force.
 - **A music track** (calm, longer than the film). Music cannot ship inside a skill, so bring your own or download one
   Claude suggests (Mixkit's free licence allows it in videos). For a mythology or Indian story, the bundled CC0 tanpura
   or harmonium drone can be the music bed.
@@ -45,7 +56,7 @@ telling each line follows) -> voice -> word timing -> plan ->
 SKILL.md              the workflow and its gates (read by Claude Code; Antigravity via AGENTS.md)
 AGENTS.md             pointer for Antigravity and other agents
 references/           script_formula, plan_rules (the plan.json schema), look_rules (our numbers), caption_modes
-scripts/              setup.ps1, catalog.py (every name the engine knows), voice_edge.py, transcribe.py, make_cards.py, check_plan.py, music_pick.py,
+scripts/              setup.ps1, catalog.py (every name the engine knows), voice_gemini.py, voice_edge.py, transcribe.py, make_cards.py, check_plan.py, music_pick.py,
                       sfx_cues.py (sound pass + master), qa_score.py, package.ps1
 assets/sfx/           CC0 sound effects + CREDITS.txt + sfx_map.json (the sound kinds)
 assets/indian/        CC0 Indian instruments (drones, bansuri, sarangi, sitar, conch, bells, dhol, tabla, ghungroo) + CREDITS.txt

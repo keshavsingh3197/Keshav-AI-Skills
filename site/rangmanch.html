@@ -54,7 +54,7 @@
           </a>
         </div>
         <div class="meta-row">
-          <span>9:16 · 16:9 · both</span><span>Urdu · Hindi · English voice</span><span>No video-model credits</span><span>Windows 11 first</span>
+          <span>9:16 · 16:9 · both</span><span>Urdu · Hindi · English voice</span><span>Gemini TTS voices</span><span>No video-model credits</span><span>Windows 11 first</span>
         </div>
       </div>
 
@@ -107,8 +107,8 @@
         </article>
         <article class="card">
           <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 10a7 7 0 0 0 14 0M12 17v5"/></svg></div>
-          <h3>Voice in three languages</h3>
-          <p>Your own recording (best), ElevenLabs only after you say yes, or a free edge-tts test voice. Urdu, Hindi or English, with name respellings for tricky places.</p>
+          <h3>Gemini voices, or your own</h3>
+          <p>Natural Gemini TTS voices in Urdu, Hindi or English with a delivery note per film, set as your default once. Or your own recording, ElevenLabs after a yes, or a free test voice. Name respellings for tricky places.</p>
         </article>
         <article class="card">
           <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7V5h16v2M9 20h6M12 5v15"/></svg></div>
@@ -156,7 +156,7 @@
         <li><b>Questions</b><span>All start questions in one message: story, language, captions, voice, format, length, music, handle.</span></li>
         <li><b>Script</b><span>Hook, story, twist, lesson, CTA. About 2.1 words a second. You own the wording.</span></li>
         <li class="gate"><span class="gate-tag">Gate</span><b>Fact check</b><span>A sourced row per claim; mythology names its telling. No voice before this.</span></li>
-        <li><b>Voice</b><span>Your recording, ElevenLabs after a yes, or a free test voice.</span></li>
+        <li><b>Voice</b><span>Gemini TTS (your default if you set one), your recording, ElevenLabs after a yes, or a free test voice.</span></li>
         <li><b>Word timing</b><span>Every word timed; captions built from your script, not from the speech-to-text guess.</span></li>
         <li><b>Plan</b><span>plan.json anchored to spoken words, checked until it prints PASS.</span></li>
         <li class="gate"><span class="gate-tag">Stop</span><b>Storyboard</b><span>Contact sheet + shot list. It waits for your OK.</span></li>
@@ -260,13 +260,18 @@
             <div class="code"><pre>powershell -ExecutionPolicy Bypass -File "$HOME\.claude\skills\rangmanch\scripts\setup.ps1" -Install</pre><button class="copy" type="button">Copy</button></div>
           </div>
           <div class="install-step">
-            <h4>4 · Ask for a film</h4>
+            <h4>4 · Optional: Gemini as your default voice</h4>
+            <p>Set your key once in your own terminal (never in a file, never in chat), then open a new terminal. Add <code>%LOCALAPPDATA%\rangmanch\voice.json</code> with <code>{"engine": "gemini", "via": "api", "voice": "Orus"}</code> to make it the default; anyone else using the skill still picks their own voice.</p>
+            <div class="code"><pre>setx GEMINI_API_KEY "your-key-from-aistudio.google.com"</pre><button class="copy" type="button">Copy</button></div>
+          </div>
+          <div class="install-step">
+            <h4>5 · Ask for a film</h4>
             <p>Then answer its one message of questions.</p>
             <div class="code"><pre>make a rangmanch story about Alexander and Porus at the Jhelum</pre><button class="copy" type="button">Copy</button></div>
           </div>
         </div>
       </div>
-      <p class="callout">Whisper models are never downloaded silently: Urdu and Hindi timing uses <code>large-v3-turbo</code> (1.6 GB) and the agent asks first. ElevenLabs credits are spent only after you say yes to a character count.</p>
+      <p class="callout">Gemini requests are counted and shown before they run, and repeat runs reuse a cache, so only changed lines are voiced again. Whisper models are never downloaded silently: Urdu and Hindi timing uses <code>large-v3-turbo</code> (1.6 GB) and the agent asks first. ElevenLabs credits are spent only after you say yes to a character count.</p>
     </div>
   </section>
 
@@ -293,7 +298,7 @@
               <ul class="list yes">
                 <li>The workflow (SKILL.md, AGENTS.md)</li>
                 <li>Render engine + figure library</li>
-                <li>10 pipeline scripts</li>
+                <li>11 pipeline scripts</li>
                 <li>CC0 sound effects &amp; instruments</li>
                 <li>OFL fonts (Urdu, Hindi, English)</li>
                 <li>Example plans &amp; stills</li>
@@ -318,6 +323,7 @@
 ├─ <span class="d">scripts/</span>
 │  ├─ setup.ps1        <span class="c">READY / MISSING check</span>
 │  ├─ catalog.py       <span class="c">every name the engine knows</span>
+│  ├─ voice_gemini.py  <span class="c">Gemini TTS voice</span>
 │  ├─ voice_edge.py    <span class="c">free test voice</span>
 │  ├─ transcribe.py    <span class="c">word timing</span>
 │  ├─ make_cards.py    <span class="c">caption cards</span>

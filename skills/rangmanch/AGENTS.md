@@ -2,7 +2,7 @@
 
 This folder is one skill. Read `SKILL.md` in this folder and follow it exactly: the same steps, the same gates
 (one message of start questions, FACT CHECK before voicing, and for mythology the GRANTH CHECK that names the telling
-each line follows, ask before ElevenLabs credits or big downloads, STORYBOARD GATE before the final render).
+each line follows, ask before ElevenLabs credits, Gemini requests on a key that is not this computer's default voice, or big downloads, STORYBOARD GATE before the final render).
 Scripts, references and assets are the same for every agent.
 
 Mythology only when the user asks for it: the full backgrounds ("Premium stages"), the cast (Ramayana, the gods, Mahabharata, Durga Maa and Narasimha), darshan poses, the exile look and

@@ -112,6 +112,17 @@ if (Test-Path $venvPy) {
     Add-Row 'venv' $false "$VenvDir (not created)" 'setup.ps1 -Install'
 }
 
+# --- Gemini voice: a default route (voice.json) or a key in the environment. Presence only: no key is ever shown. ---
+$voiceCfg = if ($env:RANGMANCH_VOICE_CONFIG) { $env:RANGMANCH_VOICE_CONFIG } else { Join-Path $env:LOCALAPPDATA 'rangmanch\voice.json' }
+$hasKey = [bool]($env:GEMINI_API_KEY -or $env:GOOGLE_API_KEY)
+$route = $null
+if (Test-Path $voiceCfg) {
+    try { $vc = Get-Content $voiceCfg -Raw -Encoding UTF8 | ConvertFrom-Json; $route = $vc.via } catch { $route = 'unreadable' }
+}
+$animOk = $route -eq 'animstudio' -and $vc.animstudio_cli -and (Test-Path $vc.animstudio_cli)
+$gemDetail = if ($animOk) { "default voice via AnimStudio ($voiceCfg)" } elseif ($route) { "voice.json route '$route', GEMINI_API_KEY set: $hasKey" } elseif ($hasKey) { 'GEMINI_API_KEY set (no voice.json: Gemini is offered, not the default)' } else { 'no key, no voice.json' }
+Add-Row 'Gemini voice (optional)' ($animOk -or $hasKey) $gemDetail 'setx GEMINI_API_KEY "<key>" in your own terminal (optional; other voices work without it)'
+
 # --- whisper models already on disk (nothing is downloaded here) ---
 $hub = Join-Path $env:USERPROFILE '.cache\huggingface\hub'
 $models = @()
@@ -125,5 +136,5 @@ Add-Row 'Whisper model for Urdu/Hindi' ([bool]$hasUrdu) $(if ($models) { ($model
 $rows | Format-Table -AutoSize -Wrap | Out-String -Width 220 | Write-Host
 Write-Host "Venv python: $venvPy"
 Write-Host 'Run scripts as:  & "<venv python>" -I -X utf8 scripts\<name>.py ...'
-$missing = @($rows | Where-Object { $_.Status -eq 'MISSING' -and $_.Item -ne 'Whisper model for Urdu/Hindi' })
+$missing = @($rows | Where-Object { $_.Status -eq 'MISSING' -and $_.Item -notin @('Whisper model for Urdu/Hindi', 'Gemini voice (optional)') })
 if ($missing.Count -eq 0) { Write-Host 'ALL READY'; exit 0 } else { Write-Host ("MISSING: " + (($missing | ForEach-Object Item) -join ', ')); exit 1 }

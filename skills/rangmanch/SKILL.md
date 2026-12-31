@@ -7,7 +7,8 @@ description: >-
   English; captions in English small caps, Roman Urdu, Urdu Nastaliq, Hindi Devanagari or none. Any story: history,
   Sufi tales, folk stories, and mythology when the user asks (a respectful Ramayana, Mahabharata and gods cast with
   CC0 Indian instruments). Writes the script, fact-checks every claim (and names the scripture telling for
-  mythology), voices it (the user's own recording, ElevenLabs after a yes, or a free edge-tts test voice), times
+  mythology), voices it (Gemini TTS by default where this computer is set up for it, the user's own recording, ElevenLabs
+  after a yes, or a free edge-tts test voice), times
   every word, plans the shots, shows a storyboard and STOPS, then renders, adds real sound effects and music,
   masters to -14 LUFS and scores the final MP4. 9:16, 16:9 or both. Windows 11 first; works in Claude Code and
   Google Antigravity. Use for "make a rangmanch story about ...", "make a puppet story about ...", "paper
@@ -25,6 +26,7 @@ description: >-
 | is this computer ready? | `scripts\setup.ps1` (add `-Install` after a yes) |
 | every name the engine knows (cast, stages, actions, sounds) | `scripts\catalog.py` (`--only stages`, `--json`) |
 | is the plan valid? | `scripts\check_plan.py plan.json` (`--list` for the shot list) |
+| voice (Gemini default) | `scripts\voice_gemini.py script.txt --out voice\ --lang ur` (`--show-config`, `--count`) |
 | storyboard stills | `node engine\render.mjs plan.json --stills 1 --no-video --out out\x.mp4` |
 | final film | `node engine\render.mjs plan.json --out out\film_silent_9x16.mp4` then `scripts\sfx_cues.py` |
 | score it | `scripts\qa_score.py <film>.mp4 --plan plan.json --sound sound\loudness.json` |
@@ -41,7 +43,10 @@ Tell the user which step they are on ("Step 3 of 10: voice") and what you need f
 ## Hard rules
 1. **One message with all the start questions.** Never drip questions one by one.
 2. **No voicing before the FACT CHECK is done** for any story with real claims (history, a saint's life, a place, a date).
-3. **Never spend ElevenLabs credits without a yes in chat** (say the character count first).
+3. **Never spend ElevenLabs credits without a yes in chat** (say the character count first). Gemini TTS: say the
+   request and character count (`voice_gemini.py ... --count`) before generating; ask first when it runs on a key the
+   user has not set as this computer's default voice (no voice.json), since that may be a paid key. Never print, log
+   or write any API key; keys live only in the environment or inside AnimStudio.
 4. **STORYBOARD GATE: render stills, show them, STOP. No final render until the user says OK.**
 5. **Ask before any install or download over ~500 MB** (whisper large-v3 ~3 GB, medium ~1.5 GB).
 6. Sound is never synthesised: real recorded effects from `assets/sfx` and Indian instruments from `assets/indian` (all CC0) or the user's own files; music is a real track the user supplies (or a CC0 drone from `assets/indian`). Never code-made beeps or tones.
@@ -60,14 +65,18 @@ then run it again with `-Install`. Missing Node or ffmpeg: give the printed `win
 1. **Story:** a topic, your own script, or a voice recording you already have? (history, Sufi tale, folk story; mythology only if you want it)
 2. **Voice language:** Urdu, Hindi or English?
 3. **Captions:** English small caps, Roman Urdu, Urdu (Nastaliq), Hindi (Devanagari) or none? (`references/caption_modes.md`)
-4. **Voice:** your own recording (recommended), ElevenLabs (uses your credits, I ask first), or a free test voice?
+4. **Voice:** Gemini TTS (natural Urdu, Hindi and English voices; your own Gemini key or AnimStudio), your own
+   recording, ElevenLabs (uses your credits, I ask first), or a free test voice? **If this computer has a voice.json
+   with `"engine": "gemini"` (check with `voice_gemini.py --show-config`), Gemini is the default: say so in the
+   question ("Voice: Gemini (your default) unless you want another").**
 5. **Format:** 9:16, 16:9 or both?
 6. **Length:** 30-60 s (default 45 s).
 7. **Music:** send a calm track, or I suggest 2-3 to download (Mixkit). Music cannot ship inside the skill
    (for a mythology or Indian story, the bundled CC0 tanpura or harmonium drone can be the music bed).
 8. **Your handle** for the closing curtain.
 
-Anything skipped gets the default (Urdu voice, Roman Urdu captions, own recording, 9:16, 45 s); say which defaults you used.
+Anything skipped gets the default (Urdu voice, Roman Urdu captions, 9:16, 45 s; voice: Gemini where voice.json says so,
+else own recording); say which defaults you used.
 
 ## Step 2: script
 Write it with `references/script_formula.md`: a surprising hook of 4 s or less, a fast story, a "but" twist at
@@ -85,6 +94,15 @@ mythology story add a column naming the telling each line follows, for example "
 A line that no named telling supports is fixed or dropped. (Idea credited to i-amraj/mytho-animator-skill, MIT.)
 
 ## Step 4: voice (one file per line, with the exact text)
+- **Gemini TTS:** `voice_gemini.py script.txt --out voice\ --lang ur` (`--voice Orus` by default; also Charon, Kore,
+  Puck, Leda, Fenrir and the other Gemini voices; `--style "..."` is the delivery note, default a calm storyteller in
+  the language). First run it with `--count` and tell the user the number of requests (free-tier keys have a small
+  daily limit). The route comes from `voice.json` (`--show-config` prints it, never a key):
+  - `animstudio`: through the local AnimStudio app's `tts-batch`, so the key stays inside AnimStudio.
+  - `api`: straight to Gemini with `GEMINI_API_KEY` from the environment. If it is missing, ask the user to set it
+    themselves (`setx GEMINI_API_KEY ...` in their own terminal, then a new shell); never ask them to paste a key in chat.
+  It writes the same files as the test voice, and keeps a `.gemini_cache\` so a re-run only voices changed lines.
+  Respellings work the same way (`--say "Jhelum=Jay-lum"`).
 - **Own recording:** ask for one file per script line (`parts/01.m4a` + the line's text), or one file for the whole script.
 - **ElevenLabs:** count characters, ask "This uses about N credits. OK?", generate only after yes.
 - **Free test voice:** `voice_edge.py script.txt --out voice\` (default `en-US-ChristopherNeural`, rate -12 %;
@@ -95,6 +113,8 @@ A line that no named telling supports is fixed or dropped. (Idea credited to i-a
 
 ## Step 5: word timing and captions
 - edge-tts: `words.json` already has the timings.
+- Gemini: `words.json` has exact line times but ESTIMATED word times (`"timing": "estimated"`): fine for the
+  storyboard; before the final render run `transcribe.py voice\voice.wav --lang ur --script script.txt --out voice\words.json`.
 - A recording: `transcribe.py voice.wav --lang ur --script script.txt --out voice\words.json`
   (Urdu/Hindi use the cached `large-v3-turbo`; `medium` or `large-v3` only after asking about the download).
 - Cards: `make_cards.py --words voice\words.json --script script.txt --mode roman_urdu --out captions.json`.
@@ -170,4 +190,4 @@ with headphones) and `CREDITS.txt`. Never say "it sounds good": Claude cannot li
   add the user's file. `assets/sfx/CREDITS.txt` lists CC0 files on Freesound that fit each kind: download them only
   after the user says yes.
 - Mythology tellings differ; the film follows the one named in the GRANTH CHECK, and the hand-over says which.
-- edge-tts is a test voice; whisper's Urdu spelling is rough (the script supplies the caption text, so only timing depends on it).
+- Gemini word times inside a line are estimated until transcribe.py runs; edge-tts is a test voice; whisper's Urdu spelling is rough (the script supplies the caption text, so only timing depends on it).
