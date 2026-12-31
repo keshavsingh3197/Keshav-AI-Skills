@@ -5,6 +5,13 @@ and screens/packaging. Each improvement gets a line here (newest first). Look at
 
 | Date | Area | What changed | Why |
 |---|---|---|---|
+| 2026-12-31 | Graphics | Title plate: soft dark band behind story/outro titles | Titles sat on the wall clock (RK-10 QA) |
+| 2026-12-31 | Graphics | `("glow", x, y, r, colour, k[, flicker])` light layer (lamp pools, phone light on faces, fire flicker) | Scenes were flat-lit; night scenes had no light sources |
+| 2026-12-31 | Graphics | New props `lamp_swing`, `cracks` (animated), `debris`, `pillow`, `table_open`; backgrounds `flat-quake`, `stairwell4` (stairwell sign takes a floor) | Earthquake story needed them; reusable for any disaster scene |
+| 2026-12-31 | Characters | New moods `angry` (heavy brows over the eyes, flush, gritted teeth) and `relief` (closed happy eyes); new pose `cover` (hands over head) | Only worried/shock/happy/sad/pain existed; arguments and relief looked the same |
+| 2026-12-31 | Screens | Lesson card fits 7-8 steps (tighter rows) above the caption; stills now split captions like the render | 8-step card ran into the caption |
+| 2026-12-31 | Story | `storyboard.py --check` pacing: scene > 28 s, same place + framing 3 scenes running, < 2 choices past 5 min, > 11 min | Owner: up to 10 min allowed, but never boring |
+| 2026-12-31 | Story | RK-09: inspector push-in, morning pull-back (fixed a same-shot stretch); RK-36 earthquake: 3 choices, a reveal after each, light beats | Pacing check findings; first long-form story |
 | 2026-12-31 | Characters | Doctor gets a white coat (lapels, pocket pen) + stethoscope (`coat`/`stethoscope` style keys) | Doctor and mother looked alike at small size |
 | 2026-12-31 | Visual style | 0.3 s smoothstep cross-fade between story scenes (`cut: True` keeps a hard cut) | Every scene change was a hard jump |
 | 2026-12-31 | Screens | Choice card sits on a blurred, darkened frame of the scene before it | Flat dark screen lost the story's place and mood |
@@ -18,8 +25,9 @@ and screens/packaging. Each improvement gets a line here (newest first). Look at
 | 2026-12-31 | General | Props/backgrounds: kitchen, khet-dusk, cabin-day, snake, balti, auto, dinner_table, khamba, earbuds, heater, gas_smell | New stories needed new places and objects |
 
 ## Ideas waiting for a run
-- Screens: big titles ("RAAT 1:00", the outro question) can sit on the wall clock (seen in RK-10 QA). Give titles a
-  backing plate, or keep props out of the title band (y < 260).
+- Pacing: 12 older stories still have 3 same-place scenes in a row (`storyboard.py --check`); reframe each before it renders.
+- Graphics: a real flower-pot prop falling (RK-36 uses debris chips); a lit "LIFT BAND" display.
+- Characters: Verma Uncle (kaka) and Papa look close at small size; give kaka a shawl or walking stick.
 - Sound: lift_ding, lift_hum, crowd, traffic, night, office, brakes, crash still empty; try again when Commons search is back.
 - Thumbnail: try a two-face split (worried face vs. the danger) and check click-through against the single face.
 - Lying-down poses look stiff (rot 70-80 on a standing figure); a proper lying pose would read better in hospital scenes.

@@ -2,7 +2,7 @@
 
     python storyboard.py rk24_gas_ki_badboo [--queue 2027-01-25]
     python storyboard.py --topics            # list every story's concept (read this before inventing a new one)
-    python storyboard.py --check [slug]      # script-craft warnings (hook, narrator in story, caption length)
+    python storyboard.py --check [slug]      # script-craft + pacing warnings (hook, narrator, slow scenes, same place)
 
 Every story must be a new concept. Before writing, the story is compared with all others: its main topic (first SEO
 tag) must be new, and it may share at most one specific tag with any one story (tags used across the whole library, like
@@ -99,6 +99,48 @@ def fit_captions(scenes, width=None):
     return n
 
 
+CHARS_PER_S = 11.0  # Hindi speech rate measured on RK-05..11 renders
+SLOW_SCENE_S = 28   # a story scene longer than this feels static: split it, move the camera, or add a reveal
+MAX_STORY_S = 660   # about 11 minutes, the owner's ceiling ("up to 10 minutes")
+
+
+def est_scene(sc):
+    """Estimated seconds of one scene, same formula the renderer uses (speech + gaps + hold)."""
+    return sum(len(l[2]) / CHARS_PER_S + sc.get("gap", 0.25) for l in sc.get("lines", [])) + sc.get("hold", 0) + 0.65
+
+
+def est_story(st):
+    return sum(est_scene(sc) for sc in st["scenes"])
+
+
+def pacing(st):
+    """Boredom warnings: slow scenes, the same picture too long, too few decisions for the length."""
+    out, scenes = [], st["scenes"]
+    run, last = 0, None
+    for i, sc in enumerate(scenes, 1):
+        if sc["kind"] == "story":
+            sec = est_scene(sc)
+            if sec > SLOW_SCENE_S:
+                out.append(f"pacing: scene {i} runs ~{sec:.0f}s; split it or add a reveal/new person/camera move")
+            bg = place(sc)
+            cam = sc.get("cam", (1.0, 1.04, 0.5, 0.5))
+            # same place but clearly reframed (zoom or focus point moved) still counts as a new picture
+            same = last is not None and bg == last[0] and all(abs(x - y) < 0.15 for x, y in zip(cam[1:], last[1][1:]))
+            run = run + 1 if same else 1
+            last = (bg, cam)
+            if run == 3:
+                out.append(f"pacing: scenes {i - 2}-{i} all in '{bg}'; change place, time of day or framing")
+        else:
+            run, last = 0, None
+    total = est_story(st)
+    choices = sum(sc["kind"] == "choice" for sc in scenes)
+    if total > 300 and choices < 2:
+        out.append(f"pacing: ~{total / 60:.1f} min with {choices} choice screen(s); long stories need one per big turn")
+    if total > MAX_STORY_S:
+        out.append(f"pacing: ~{total / 60:.1f} min is over the ~10 min ceiling")
+    return out
+
+
 def craft(st):
     """Script problems that make a story weaker (dialogue-first series rules). Returns a list of warnings."""
     out, scenes, width = [], st["scenes"], _width()
@@ -120,7 +162,7 @@ def craft(st):
         out.append("no choice screen: viewers need a moment to decide")
     if not any(s["kind"] == "steps" for s in scenes):
         out.append("no lesson card")
-    return out
+    return out + pacing(st)
 
 
 def topics(all_stories):
@@ -164,6 +206,8 @@ def main():
         for st in stories.STORIES:
             if a.slug and st["slug"] != a.slug:
                 continue
+            if a.slug:
+                print(f'{st["slug"]}: ~{est_story(st) / 60:.1f} min, {len(st["scenes"])} scenes')
             for w in craft(st):
                 print(f'{st["slug"]}: {w}')
                 n += 1

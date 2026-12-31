@@ -255,7 +255,7 @@ def bg_corridor(floor="9", nb="903"):
     return im
 
 
-def bg_stairwell():
+def bg_stairwell(floor="9"):
     im = Image.new("RGB", (LW, LH), "#4c5059")
     d = ImageDraw.Draw(im)
     d.rectangle((0, 0, LW, LH), fill="#6e727b")
@@ -271,7 +271,7 @@ def bg_stairwell():
         y = 380 + (x - 300) * 70 / 150
         d.line([(x, y), (x, y + 140)], fill="#2b2b2b", width=6)
     d.rounded_rectangle((1560, 120, 1800, 220), 12, fill="#f3efe4", outline="#1b1b1b", width=6)
-    d.text((1680, 170), "FLOOR 9", font=E.F("impact.ttf", 54), fill="#1b1b1b", anchor="mm")
+    d.text((1680, 170), f"FLOOR {floor}", font=E.F("impact.ttf", 54), fill="#1b1b1b", anchor="mm")
     return im
 
 
@@ -681,7 +681,7 @@ _BG = {"cabin": bg_car_cabin, "cabin-day": lambda: bg_car_cabin(True), "road-nig
        "balcony": bg_balcony, "street-fire": bg_street_fire, "street-dawn": lambda: bg_street_fire(True),
        "flat-midnight": lambda: bg_flat_night(12, 20, "504"), "corridor5": lambda: bg_corridor("5", "504"),
        "office-night": lambda: bg_office_night(), "river-dusk": lambda: bg_river(), "river-evening": lambda: bg_river(True),
-       "lift-dark": bg_lift_inside, "lift-lit": lambda: bg_lift_inside(False), "corridor7": lambda: bg_corridor("7", "702"),
+       "lift-dark": bg_lift_inside, "lift-lit": lambda: bg_lift_inside(False), "corridor7": lambda: bg_corridor("7", "702"), "flat-quake": lambda: bg_flat_night(3, 12, "702"), "stairwell4": lambda: bg_stairwell("4"),
        "mela": bg_mela, "mela-desk": lambda: bg_mela(True),
        "room-winter": bg_room_winter, "hospital": bg_hospital, "expressway": bg_expressway,
        "bathroom": bg_bathroom, "kitchen": lambda: bg_kitchen(), "khet-dusk": lambda: bg_khet(True), "khet-night": lambda: bg_khet(False), "kitchen-night": lambda: bg_kitchen(True), "flat-day": lambda: bg_flat_night(2, 0, "504", day=True),
@@ -1129,6 +1129,55 @@ def dinner_table(d, cx, by, s, t, w=900):
         d.ellipse((px + 18 * s, top - 18 * s, px + 52 * s, top + 2 * s), fill="#e0b020", outline="#7a5a10", width=2)  # dal
     d.rounded_rectangle((cx + w / 2 * s - 90 * s, top - 90 * s, cx + w / 2 * s - 40 * s, top), int(10 * s), fill="#c8ccd2", outline="#555", width=3)  # jug
 
+def table_open(d, cx, by, s, t, w=700, shake=0.0):
+    """A study/dining table with open legs (list it after crouching actors: only the top and legs cover them)."""
+    jx = shake * 10 * math.sin(t * 40)
+    top = by - 330 * s
+    lw = max(3, int(6 * s))
+    for lx in (cx - w / 2 * s + 30 * s, cx + w / 2 * s - 60 * s):
+        d.rectangle((lx + jx, top + 40 * s, lx + 30 * s + jx, by), fill="#6e4524", outline="#111", width=lw)
+    d.rectangle((cx - w / 2 * s + jx, top, cx + w / 2 * s + jx, top + 44 * s), fill="#8a5a32", outline="#111", width=lw)
+
+
+def lamp_swing(d, cx, cy, s, t, amp=0.0, on=True):
+    """Ceiling lamp on a wire from the top edge; amp (degrees) makes it swing, the first sign of a quake."""
+    ang = math.radians(amp * math.sin(t * 5.5))
+    lx, ly = cx + math.sin(ang) * cy, math.cos(ang) * cy
+    d.line([(cx, 0), (lx, ly)], fill="#111", width=max(3, int(5 * s)))
+    r = 70 * s
+    d.chord((lx - r, ly - r * 0.6, lx + r, ly + r * 0.9), 180, 360, fill="#2f6b5a", outline="#111", width=max(3, int(5 * s)))
+    d.ellipse((lx - 24 * s, ly + 4 * s, lx + 24 * s, ly + 40 * s), fill="#fff2b0" if on else "#777", outline="#111", width=3)
+
+
+def cracks(d, cx, cy, s, t, ext=1.0, seed=3):
+    """Jagged wall cracks spreading from cx, cy; animate with ext=(0, 1)."""
+    rnd = random.Random(seed)
+    for _ in range(4):
+        x, y, a = cx, cy, rnd.uniform(0, 2 * math.pi)
+        for k in range(9):
+            if k / 9 > ext:
+                break
+            a += rnd.uniform(-0.7, 0.7)
+            nx, ny = x + math.cos(a) * 45 * s, y + math.sin(a) * 45 * s
+            d.line([(x, y), (nx, ny)], fill="#1a1a1a", width=max(2, int((6 - k * 0.5) * s)))
+            x, y = nx, ny
+
+
+def debris(d, cx, cy, s, t, w=900, n=16, k=1.0):
+    """Plaster chips and dust falling from the ceiling band around cx (k = how much)."""
+    rnd = random.Random(11)
+    for i in range(int(n * k)):
+        x0, sp, ph, sz = rnd.uniform(-w / 2, w / 2), rnd.uniform(500, 900), rnd.random(), rnd.uniform(6, 16)
+        y = cy + ((t * sp / 1000 + ph) % 1) * 900
+        x = cx + x0 + 10 * math.sin(t * 3 + i)
+        d.polygon([(x, y), (x + sz * s, y + sz * 0.4 * s), (x + sz * 0.5 * s, y + sz * s)], fill="#cfc8bb", outline="#555")
+
+
+def pillow(d, cx, cy, s, t):
+    d.rounded_rectangle((cx - 120 * s, cy - 55 * s, cx + 120 * s, cy + 55 * s), int(40 * s), fill="#f1ede4", outline="#111", width=max(3, int(5 * s)))
+    d.line([(cx - 80 * s, cy), (cx + 80 * s, cy)], fill="#d9d2c2", width=max(2, int(4 * s)))
+
+
 def khamba(d, cx, by, s, t, sparks=False):
     """A concrete electric pole with a cross-arm and wires; sparks=True flickers blue-white sparks at its base."""
     d.rectangle((cx - 16 * s, by - 760 * s, cx + 16 * s, by), fill="#8d8d8d", outline="#333", width=max(2, int(4 * s)))
@@ -1153,7 +1202,8 @@ LPROPS = {"car": car_side, "torch": torch, "gps": gps_phone, "rope": lambda d, x
           "flames": flames, "truck": fire_truck, "dupatta": dupatta, "phonelight": phone_light,
           "towels": lambda d, x, y, s, t, **o: towels(d, x, y, s, t, o["x1"]),
           "glare": glare, "barrier": barrier, "stick": stick, "bottle": bottle, "peephole": peephole_ring, "balloons": balloons, "angithi": angithi, "lorry": lorry, "bucket": bucket_rod, "puppy": puppy, "kite": kite, "iron_rod": iron_rod,
-          "stool": stool, "shuttle": shuttle, "pills": pills, "earbuds": earbuds, "heater": heater, "gas_smell": gas_smell, "snake": snake, "balti": balti, "auto": auto, "dinner_table": dinner_table, "khamba": khamba}
+          "stool": stool, "shuttle": shuttle, "pills": pills, "earbuds": earbuds, "heater": heater, "gas_smell": gas_smell, "snake": snake, "balti": balti, "auto": auto, "dinner_table": dinner_table, "khamba": khamba,
+          "table_open": table_open, "lamp_swing": lamp_swing, "cracks": cracks, "debris": debris, "pillow": pillow}
 
 
 # =========================================================================== overlays
@@ -1186,7 +1236,19 @@ def chip(d, x, y, text, bg="white", fg="#111", size=36):
     d.text((x + 18, y + 11), text, font=f, fill=fg)
 
 
-def big_title(im, rows, y, pop=1.0):
+def title_plate(im, y, h, k=1.0):
+    """Soft dark band behind a story title so it stays readable over busy props (clocks, windows, signs)."""
+    band = np.zeros((LH, 1), np.float32)
+    y0, y1 = max(0, int(y - 40)), min(LH, int(y + h + 40))
+    ramp = np.linspace(0, np.pi, max(1, y1 - y0))
+    band[y0:y1, 0] = np.sin(ramp) ** 0.6 * 0.55 * min(1.0, max(0.0, k))
+    arr = np.asarray(im, np.float32) * (1 - band[..., None])
+    im.paste(Image.fromarray(arr.clip(0, 255).astype(np.uint8)))
+
+
+def big_title(im, rows, y, pop=1.0, plate=False):
+    if plate:
+        title_plate(im, y, sum(int(r[2] * 1.02) for r in rows), pop)
     layer = _rgba()
     ld = ImageDraw.Draw(layer)
     cy = 0
@@ -1264,6 +1326,27 @@ def apply_fog(im, f):
     return Image.fromarray(arr.clip(0, 255).astype(np.uint8))
 
 
+@lru_cache(64)
+def _glow_mask(r):
+    yy, xx = np.mgrid[-r:r, -r:r].astype(np.float32)
+    return (np.clip(1 - np.sqrt(xx ** 2 + yy ** 2) / r, 0, 1) ** 2)[..., None]
+
+
+def add_glow(im, x, y, r, colour, k):
+    """Additive soft light (screen blend) centred at x, y."""
+    r = int(r)
+    arr = np.asarray(im, np.float32)
+    x0, y0 = int(x) - r, int(y) - r
+    sx0, sy0, sx1, sy1 = max(0, x0), max(0, y0), min(LW, x0 + 2 * r), min(LH, y0 + 2 * r)
+    if sx0 >= sx1 or sy0 >= sy1:
+        return im
+    m = _glow_mask(r)[sy0 - y0:sy1 - y0, sx0 - x0:sx1 - x0] * k
+    c = np.array(Image.new("RGB", (1, 1), colour).getpixel((0, 0)), np.float32)
+    part = arr[sy0:sy1, sx0:sx1]
+    arr[sy0:sy1, sx0:sx1] = 255 - (255 - part) * (1 - m * c / 255)
+    return Image.fromarray(arr.clip(0, 255).astype(np.uint8))
+
+
 def draw_world(sc, t):
     im = None
     fogged = not sc.get("fog")
@@ -1300,6 +1383,11 @@ def draw_world(sc, t):
                 a0, a1 = opts["ext"]
                 opts["ext"] = a0 + (a1 - a0) * min(1.0, t / max(0.1, sc["dur"] * 0.8))
             LPROPS[name](ImageDraw.Draw(im, "RGBA"), x + mx, y + my, s, t, **opts)
+        elif kind == "glow":  # ("glow", x, y, radius, "#rrggbb", strength[, flicker]): lamp pool, screen light, fire
+            _, gx, gy, gr, gcol, gk, *gf = item
+            if gf and gf[0]:
+                gk *= 0.85 + 0.15 * math.sin(t * 13) * math.sin(t * 7.3 + 1)
+            im = add_glow(im, gx, gy, gr, gcol, gk)
         elif kind == "smoke":  # ("smoke", y_top, y_bottom, density[, rise])
             smoke_layer(ImageDraw.Draw(im, "RGBA"), t, item[1], item[2], item[3], item[4] if len(item) > 4 else False)
         elif kind == "water":  # water drawn in front of whatever came before it
@@ -1330,10 +1418,10 @@ def render_frame(sc, t):
                 chip(d, 50, y, text, bg, fg)
             y += 80
         if sc.get("title"):
-            big_title(im, sc["title"], 120, E.ease_back(t / 0.5))
+            big_title(im, sc["title"], 120, E.ease_back(t / 0.5), plate=True)
         if kind == "outro":
             big_title(im, sc.get("outro_title", [("AAP KYA KARTE?", "white", 110), ("COMMENT KARO", YEL, 120)]), 160,
-                      E.ease_back(t / 0.5))
+                      E.ease_back(t / 0.5), plate=True)
     elif kind == "choice":
         im = sc["backdrop"].copy() if sc.get("backdrop") is not None else Image.new("RGB", (LW, LH), "#14161c")
         d = ImageDraw.Draw(im)
@@ -1372,15 +1460,17 @@ def render_frame(sc, t):
             if k <= 0:
                 continue
             col, row = i % 2, i // 2
-            x0, y0 = 70 + col * 900, 300 + row * 190
+            # 7-8 steps: tighter rows so the 4th row ends above the narrator's caption (bottom ~180 px)
+            pitch, ch_ = (150, 130) if n > 6 else (190, 160)
+            x0, y0 = 70 + col * 900, (270 if n > 6 else 300) + row * pitch
             off = (1 - k) * LW
-            d.rounded_rectangle((x0 + off, y0, x0 + 880 + off, y0 + 160), 26, fill="white", outline="#111", width=6)
-            d.ellipse((x0 + 25 + off, y0 + 30, x0 + 125 + off, y0 + 130), fill="#2f9a4f", outline="#111", width=5)
-            d.text((x0 + 75 + off, y0 + 80), str(i + 1), font=E.F("impact.ttf", 66), fill="white", anchor="mm")
+            d.rounded_rectangle((x0 + off, y0, x0 + 880 + off, y0 + ch_), 26, fill="white", outline="#111", width=6)
+            d.ellipse((x0 + 25 + off, y0 + ch_ / 2 - 50, x0 + 125 + off, y0 + ch_ / 2 + 50), fill="#2f9a4f", outline="#111", width=5)
+            d.text((x0 + 75 + off, y0 + ch_ / 2), str(i + 1), font=E.F("impact.ttf", 66), fill="white", anchor="mm")
             size = 44
             while E.F("ariblk.ttf", size).getlength(txt) > 700 and size > 28:
                 size -= 2
-            d.text((x0 + 145 + off, y0 + 80), txt, font=E.F("ariblk.ttf", size), fill="#111", anchor="lm")
+            d.text((x0 + 145 + off, y0 + ch_ / 2), txt, font=E.F("ariblk.ttf", size), fill="#111", anchor="lm")
         im = camera(im, punch)
         big_title(im, [(sc.get("steps_title", "SAHI TARIKA"), YEL, 120)], 100, E.ease_back(t / 0.45))
 
@@ -1467,6 +1557,7 @@ def render_long(ep, stills=False):
     if stills:  # layout check without voices: one frame per scene
         for i, s in enumerate(scenes):
             s.update(dur=4.0, voice=[], vo_end=2.0, hold=s.get("hold", 2.0), t0=0)
+        fit_captions(scenes)  # same caption split as the real render
         add_backdrops(scenes)
         for i, s in enumerate(scenes):
             im = Image.fromarray(render_frame(s, 1.5 if s.get("kind") == "choice" else 2.5))

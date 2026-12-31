@@ -40,6 +40,11 @@ description: >-
 - **Characters speak the story.** No narrator during the story; the narrator only asks the two choice questions, reads
   the lesson card and the outro.
 - **Rotate genres** (thriller, horror, suspense, drama, emotion) and structures; never two of the same in a row.
+- **Length follows the story, up to about 10 minutes.** A bigger story may run long, but it must **never get boring**:
+  a new place, a new person, a reveal or a camera change at least every 20-30 s; stakes rise through the story; a
+  choice screen after each big turn (two or more in long stories); a light or warm beat between tense ones; no scene
+  where people only stand and explain. `python storyboard.py --check` flags slow stretches.
+- **Improvement is the default, every batch, even when nobody asks.** See "Improve every area, every batch" below.
 - **Every safety fact must be correct** (112, 108, 101, 1930, CPR rate 100–120/min, etc.). Stories are fictional and
   say so in the description.
 - **Every story is a new concept.** Read `python storyboard.py --topics` before inventing one; `storyboard.py` refuses a

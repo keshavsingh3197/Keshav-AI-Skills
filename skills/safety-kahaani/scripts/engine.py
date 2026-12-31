@@ -649,6 +649,9 @@ def person(d, style, cx, cy, s, t, talk=False, look=(1.0, 0.0), mood="worried", 
     blink = (t % 3.3) < 0.13
     lx, ly = look
     for ex in (-55, 55):
+        if mood == "relief":  # eyes closed in happy arcs
+            d.arc(B(ex - 38, -20, ex + 38, 30), 200, 340, fill=O, width=lw + 2)
+            continue
         if blink:
             d.line([P(ex - 40, 0), P(ex + 40, 0)], fill=O, width=lw)
             continue
@@ -662,11 +665,17 @@ def person(d, style, cx, cy, s, t, talk=False, look=(1.0, 0.0), mood="worried", 
         for ex in (-55, 55):
             d.ellipse(B(ex - 50, -54, ex + 50, 54), outline="#3a2a1a", width=lw)
         d.line([P(-5, -10), P(5, -10)], fill="#3a2a1a", width=lw)
-    raise_ = {"worried": 0, "shock": -22, "happy": -6, "pain": 4, "sad": 0}[mood]
+    raise_ = {"worried": 0, "shock": -22, "happy": -6, "pain": 4, "sad": 0, "angry": 0, "relief": -10}[mood]
     for ex, sgn in ((-55, -1), (55, 1)):
-        inner = -62 + raise_ - (12 if mood in ("worried", "pain", "sad") else 0)
-        outer = -58 + raise_ + (6 if mood in ("worried", "pain", "sad") else 0)
-        d.line([P(ex - sgn * 10, inner), P(ex + sgn * 38, outer)], fill=O, width=lw + 2)
+        inner = -62 + raise_ - (12 if mood in ("worried", "pain", "sad") else 0) + (12 if mood == "angry" else 0)
+        outer = -58 + raise_ + (6 if mood in ("worried", "pain", "sad") else 0) - (14 if mood == "angry" else 0)
+        if mood == "angry":  # steep, heavy brows pulled down to the nose
+            d.line([P(ex - sgn * 18, -18), P(ex + sgn * 44, -56)], fill=O, width=lw * 2 + 4)
+        else:
+            d.line([P(ex - sgn * 10, inner), P(ex + sgn * 38, outer)], fill=O, width=lw + 2)
+    if mood == "angry":  # flushed cheeks
+        for cx_ in (-85, 85):
+            d.ellipse(B(cx_ - 30, 40, cx_ + 30, 70), fill="#d8574a")
     if st["bindi"]:
         d.ellipse(B(-12, -100, 12, -76), fill="#d7263d")
     d.arc(B(-14, 30, 14, 60), 200, 340, fill=O, width=lw)
@@ -689,8 +698,13 @@ def person(d, style, cx, cy, s, t, talk=False, look=(1.0, 0.0), mood="worried", 
     elif talk:
         o = abs(math.sin(t * 17)) * 30 + 6
         d.ellipse(B(-28, 96 - o / 2, 28, 96 + o / 2), fill="#5a1f1f", outline=O, width=lw)
-    elif mood == "happy":
+    elif mood in ("happy", "relief"):
         d.chord(B(-40, 60, 40, 120), 0, 180, fill="#5a1f1f", outline=O, width=lw)
+    elif mood == "angry":
+        d.rounded_rectangle(B(-36, 96, 36, 126), radius=max(2, int(8 * s)), fill="white", outline=O, width=lw)
+        d.line([P(-36, 111), P(36, 111)], fill=O, width=max(2, lw // 2))
+        for tx in (-12, 12):
+            d.line([P(tx, 96), P(tx, 126)], fill=O, width=max(1, lw // 3))
     elif mood == "pain":
         d.rectangle(B(-34, 92, 34, 116), fill="white", outline=O, width=lw)
         d.line([P(-34, 104), P(34, 104)], fill=O, width=max(2, lw // 2))
@@ -722,6 +736,7 @@ def arm_targets(t, talk, mood, opts):
         "stop": (rest_l, (190, -40 + 10 * w)),
         "pray": ((-14, 300), (14, 300)),
         "reach": ((-120, -150 - 20 * w), (120, -150 + 20 * w)),
+        "cover": ((-70, -165), (70, -165)),  # hands over the head: drop, cover, hold on
     }[pose]
 
 

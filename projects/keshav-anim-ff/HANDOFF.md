@@ -32,7 +32,9 @@ after 13:30 IST run `python daily.py` in the studio folder (also in `skills/safe
 5. **Storyboard and frame check before every render**, then look at `qa_sheet.png` and `thumb.jpg`.
 6. **Nothing is uploaded or scheduled without the owner's OK** for that batch.
 7. Safety advice must be correct and current (helplines: 112, 108, 101, 1930 cyber, 1912 electricity, 1906 LPG).
-8. **Improve every area, every batch:** characters, visual style, sound, story/script, and screens/thumbnail. At least
+8. **Length up to about 10 min, never boring.** Long stories need something new every 20-30 s (place, person, reveal,
+   camera) and a choice after each big turn. `storyboard.py --check` flags slow stretches.
+9. **Improve every area, every batch, by default** (even if the request doesn't mention it): characters, visual style, sound, story/script, and screens/thumbnail. At least
    one improvement in each (start from the latest `qa_sheet.png`), fix the cause in the scripts or assets, and log it in
    [`skills/safety-kahaani/references/improvements.md`](../../skills/safety-kahaani/references/improvements.md).
 
@@ -97,4 +99,6 @@ After every render or upload: run `tracker.py`, copy any changed `stories.py` / 
 - Sound folders still empty: brakes, crash, crowd, lift_ding, lift_hum, night, office, traffic (Commons search was
   busy; re-run `python fetch_sfx.py` when it is back). Audio is gitignored; `sfx/CREDITS.md` lists every source.
 - RK-08..35 written (storyboards + scenes, stills checked), queued 9 Jan – 5 Feb.
+- RK-36 "Raat 3:12, Bhookamp!" (earthquake, ~3.5-4 min, 18 scenes, 3 choices) written, stills checked, queued 6 Feb.
+- `storyboard.py --check` still flags 12 older stories for 3 same-place scenes in a row: reframe each before it renders.
 - The skill's work is on branch `feat/safety-kahaani-skill`, open PR #3 (PR #2 is merged).
