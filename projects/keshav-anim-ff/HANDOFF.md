@@ -2,6 +2,8 @@
 
 Read this first if you are picking this channel's work up on another computer, account or AI tool.
 Live state: [`TRACKER.md`](TRACKER.md) / [`tracker.json`](tracker.json), or the site's `tracker.html` page.
+**Day by day:** [`DAILY_RUN.md`](DAILY_RUN.md) lists what to check, schedule and render each day. No timers run;
+after 13:30 IST run `python daily.py` in the studio folder (also in `skills/safety-kahaani/scripts/`).
 
 ## What this project is
 
@@ -13,7 +15,7 @@ Live state: [`TRACKER.md`](TRACKER.md) / [`tracker.json`](tracker.json), or the 
 | Slot (IST) | Series | Format |
 |---|---|---|
 | 12:30 | POV Safety shorts (EP-xx) | 9:16, 60–80 s |
-| 19:00 | comedy (separate pipeline, not in this tracker) | |
+| 19:00 | Viral 2D comedy (EP-xx), tracked in [`../viral-2d-comedy`](../viral-2d-comedy/HANDOFF.md) | 9:16 short |
 | 21:00 | Raat Ki Kahaani (RK-xx) | 16:9, 2–5 min family safety story |
 
 ## The owner's rules (keep them)

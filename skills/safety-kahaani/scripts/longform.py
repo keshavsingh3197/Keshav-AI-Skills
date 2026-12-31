@@ -77,16 +77,18 @@ def _trees(d, base, colour, seed, n=14, hmin=160, hmax=320):
         d.rectangle((x - 10, base - 20, x + 10, base + 30), fill=colour)
 
 
-def bg_car_cabin():
-    """Inside the car at night, camera on the dashboard looking back: side windows, rear window, rear seat."""
-    im = Image.new("RGB", (LW, LH), "#1a1d26")
+def bg_car_cabin(day=False):
+    """Inside the car, camera on the dashboard looking back: side windows, rear window, rear seat. day=True: parked in
+    hard sunshine (bright glass, warm cabin, no cabin light)."""
+    im = Image.new("RGB", (LW, LH), "#1a1d26" if not day else "#4a3a30")
     d = ImageDraw.Draw(im)
     for box in WINDOWS:
-        d.rounded_rectangle(box, 40, fill="#0c1430")
+        d.rounded_rectangle(box, 40, fill="#0c1430" if not day else "#ffe9a8")
         x0, y0, x1, y1 = box
-        _trees(d, y1 - 30, "#060a18", seed=x0, n=5, hmin=60, hmax=150)
-    d.rounded_rectangle((-40, -60, LW + 40, 120), 60, fill="#2a2e3a")  # roof liner
-    d.ellipse((880, 40, 1040, 90), fill="#f3e3a0")  # cabin light
+        _trees(d, y1 - 30, "#060a18" if not day else "#b9a46a", seed=x0, n=5, hmin=60, hmax=150)
+    d.rounded_rectangle((-40, -60, LW + 40, 120), 60, fill="#2a2e3a" if not day else "#6a5646")  # roof liner
+    if not day:
+        d.ellipse((880, 40, 1040, 90), fill="#f3e3a0")  # cabin light
     d.rounded_rectangle((330, 520, 1590, 1000), 70, fill="#3a3340", outline="#111", width=8)  # rear bench
     d.rounded_rectangle((330, 520, 1590, 600), 50, fill="#463d4d")
     return im
@@ -320,6 +322,41 @@ def bg_balcony():
         x, y = rnd.randint(1120, 1890), rnd.randint(220, 1000)
         d.rectangle((x, y, x + 26, y + 30), fill=rnd.choice(["#2a3150", "#c9a94a", "#2a3150"]))
     d.rectangle((0, 880, LW, LH), fill="#3c404c")  # balcony floor
+    return im
+
+
+def bg_balcony_day():
+    im = Image.new("RGB", (LW, LH))
+    d = ImageDraw.Draw(im)
+    for y in range(LH):  # afternoon sky
+        k = y / LH
+        d.line([(0, y), (LW, y)], fill=(int(120 + 70 * k), int(180 + 40 * k), int(235 + 10 * k)))
+    rnd = random.Random(21)
+    d.rectangle((1050, 150, 1920, LH), fill="#c9b79c")  # opposite tower in daylight
+    for row in range(8):
+        for col in range(7):
+            x, y = 1090 + col * 118, 190 + row * 110
+            d.rectangle((x, y, x + 70, y + 66), fill=rnd.choice(["#7fa3c4", "#93b5d3", "#6d8fae"]), outline="#8a7a62", width=4)
+    d.rectangle((640, 420, 1000, LH), fill="#d8cdb8")  # a farther, lower block
+    for row in range(5):
+        for col in range(3):
+            x, y = 670 + col * 110, 450 + row * 100
+            d.rectangle((x, y, x + 60, y + 56), fill="#9db9cf", outline="#9c8f78", width=3)
+    d.rectangle((0, 0, 380, LH), fill="#e6dccb")  # own wall, light paint
+    d.rectangle((60, 160, 340, 900), fill="#8fb3cf", outline="#5b4a36", width=10)  # sliding glass door
+    d.line([(200, 160), (200, 900)], fill="#5b4a36", width=8)
+    d.rectangle((0, 880, LW, LH), fill="#b9ab94")  # balcony floor tiles
+    for x in range(0, LW, 120):
+        d.line([(x, 880), (x - 60, LH)], fill="#a89a82", width=3)
+    # AC outdoor unit on a bracket OUTSIDE the railing, right side, lower than the rail top
+    d.rectangle((1480, 830, 1800, 1010), fill="#e9e9e4", outline="#7c7c76", width=6)
+    d.ellipse((1530, 850, 1680, 1000), fill="#cfcfc9", outline="#7c7c76", width=5)
+    for i in range(6):
+        a0 = i * math.pi / 3
+        d.line([(1605, 925), (1605 + 62 * math.cos(a0), 925 + 62 * math.sin(a0))], fill="#9a9a94", width=6)
+    d.line([(1470, 1010), (1820, 1010)], fill="#55554f", width=10)  # bracket
+    d.rectangle((420, 860, 520, 960), fill="#b5653a", outline="#6a3a1f", width=5)  # flower pot
+    d.ellipse((400, 760, 540, 880), fill="#3f8f4a")
     return im
 
 
@@ -637,7 +674,7 @@ def bg_blur(name):
     return base.resize((LW // 4, LH // 4), Image.BILINEAR).filter(ImageFilter.GaussianBlur(4)).resize((LW, LH), Image.BILINEAR)
 
 
-_BG = {"cabin": bg_car_cabin, "road-night": bg_road_night, "village-night": bg_village_night,
+_BG = {"cabin": bg_car_cabin, "cabin-day": lambda: bg_car_cabin(True), "road-night": bg_road_night, "village-night": bg_village_night,
        "underpass": bg_underpass, "underpass-dawn": lambda: bg_underpass(True),
        "flat-night": bg_flat_night, "corridor": bg_corridor, "stairwell": bg_stairwell, "building-ext": bg_building_ext,
        "balcony": bg_balcony, "street-fire": bg_street_fire, "street-dawn": lambda: bg_street_fire(True),
@@ -646,9 +683,9 @@ _BG = {"cabin": bg_car_cabin, "road-night": bg_road_night, "village-night": bg_v
        "lift-dark": bg_lift_inside, "lift-lit": lambda: bg_lift_inside(False), "corridor7": lambda: bg_corridor("7", "702"),
        "mela": bg_mela, "mela-desk": lambda: bg_mela(True),
        "room-winter": bg_room_winter, "hospital": bg_hospital, "expressway": bg_expressway,
-       "bathroom": bg_bathroom, "flat-day": lambda: bg_flat_night(2, 0, "504", day=True),
+       "bathroom": bg_bathroom, "kitchen": lambda: bg_kitchen(), "khet-dusk": lambda: bg_khet(True), "khet-night": lambda: bg_khet(False), "kitchen-night": lambda: bg_kitchen(True), "flat-day": lambda: bg_flat_night(2, 0, "504", day=True),
        "rooftop": bg_rooftop, "street-day": lambda: bg_street_fire(True, burnt=False),
-       "highway-dark": bg_highway_dark, "chowki": bg_chowki, "chowki-dawn": lambda: bg_chowki(True)}
+       "balcony-day": bg_balcony_day, "highway-dark": bg_highway_dark, "chowki": bg_chowki, "chowki-dawn": lambda: bg_chowki(True)}
 _FG = {"front-seats": fg_front_seats, "dash": fg_dash, "balcony-rail": fg_balcony_rail, "bushes": fg_bushes, "rail-near": fg_rail_near}
 
 
@@ -914,10 +951,208 @@ def iron_rod(d, cx, cy, s, t):
     d.line([(cx, cy), (cx + 60 * s, cy - 380 * s)], fill="#8a8f96", width=int(12 * s))
 
 
+def stool(d, cx, by, s, t, colour="#2f7cf6"):
+    """Plastic stool, by = floor line."""
+    w, h = 120 * s, 130 * s
+    d.polygon([(cx - w * .55, by - h), (cx + w * .55, by - h), (cx + w * .5, by - h + 18 * s), (cx - w * .5, by - h + 18 * s)], fill=colour, outline="#111", width=4)
+    for dx in (-w * .45, w * .45):
+        d.polygon([(cx + dx - 10 * s, by - h + 18 * s), (cx + dx + 10 * s, by - h + 18 * s), (cx + dx * 1.15 + 9 * s, by), (cx + dx * 1.15 - 9 * s, by)], fill=colour, outline="#111", width=3)
+
+
+def shuttle(d, cx, cy, s, t):
+    """Badminton shuttlecock lying on its side."""
+    d.polygon([(cx - 10 * s, cy - 14 * s), (cx + 46 * s, cy - 30 * s), (cx + 46 * s, cy + 30 * s), (cx - 10 * s, cy + 14 * s)], fill="#fbfbf6", outline="#333", width=3)
+    d.ellipse((cx - 30 * s, cy - 16 * s, cx + 2 * s, cy + 16 * s), fill="#e0412f", outline="#333", width=3)
+
+
+def pills(d, cx, cy, s, t, spilled=False):
+    """A blister strip of tablets and a small bottle; spilled=True scatters a few tablets."""
+    d.rounded_rectangle((cx - 80 * s, cy - 34 * s, cx + 80 * s, cy + 34 * s), int(8 * s), fill="#d9dde3", outline="#555", width=3)
+    for i in range(5):
+        for j in range(2):
+            x, y = cx - 62 * s + i * 31 * s, cy - 16 * s + j * 32 * s
+            d.ellipse((x - 10 * s, y - 10 * s, x + 10 * s, y + 10 * s), fill="#f07ca8" if (i + j) % 2 else "#f4f4f4", outline="#888", width=2)
+    d.rounded_rectangle((cx + 100 * s, cy - 60 * s, cx + 150 * s, cy + 34 * s), int(8 * s), fill="#c8792e", outline="#5a3412", width=3)
+    d.rectangle((cx + 98 * s, cy - 76 * s, cx + 152 * s, cy - 58 * s), fill="#f2f2f2", outline="#555", width=2)
+    if spilled:
+        rnd = random.Random(5)
+        for _ in range(6):
+            x, y = cx + rnd.uniform(-140, 40) * s, cy + rnd.uniform(50, 90) * s
+            d.ellipse((x - 9 * s, y - 9 * s, x + 9 * s, y + 9 * s), fill=rnd.choice(["#f07ca8", "#f4f4f4"]), outline="#888", width=2)
+
+def earbuds(d, cx, cy, s, t, music=True, ear=60):
+    """White earphones: two buds at the ears (cx +/- ear*s, cy), wires joining at the chest and running to a phone;
+    music=True draws small notes floating up so it reads as 'loud music'."""
+    for ex in (cx - ear * s, cx + ear * s):
+        d.ellipse((ex - 12 * s, cy - 12 * s, ex + 12 * s, cy + 12 * s), fill="#f6f6f6", outline="#333", width=3)
+        d.line([(ex, cy + 10 * s), (cx, cy + 150 * s)], fill="#f0f0f0", width=max(2, int(4 * s)))
+    d.line([(cx, cy + 150 * s), (cx + 40 * s, cy + 260 * s)], fill="#f0f0f0", width=max(2, int(4 * s)))
+    d.rounded_rectangle((cx + 20 * s, cy + 250 * s, cx + 70 * s, cy + 330 * s), int(8 * s), fill="#1b1b1b", outline="#555", width=3)
+    if music:
+        for k in range(3):
+            ph = (t * 0.7 + k / 3) % 1.0
+            x, y = cx + 90 * s + 30 * s * math.sin(ph * 6 + k), cy - 30 * s - 160 * s * ph
+            d.ellipse((x - 10 * s, y - 7 * s, x + 10 * s, y + 7 * s), fill=(255, 220, 80, int(255 * (1 - ph))))
+            d.line([(x + 9 * s, y), (x + 9 * s, y - 34 * s)], fill=(255, 220, 80, int(255 * (1 - ph))), width=max(2, int(4 * s)))
+
+
+def heater(d, cx, by, s, t, on=True):
+    """A small rod room heater on the floor; on=True makes the two rods glow orange and flicker a little."""
+    d.rounded_rectangle((cx - 130 * s, by - 230 * s, cx + 130 * s, by - 20 * s), int(18 * s), fill="#d8d8d8", outline="#111", width=6)
+    d.rectangle((cx - 100 * s, by - 200 * s, cx + 100 * s, by - 60 * s), fill="#2a2a2a")
+    for k, y in enumerate((by - 165 * s, by - 105 * s)):
+        glow = 200 + int(40 * math.sin(t * 7 + k)) if on else 90
+        col = (255, glow - 60, 40) if on else (90, 90, 90)
+        d.rounded_rectangle((cx - 92 * s, y - 12 * s, cx + 92 * s, y + 12 * s), int(10 * s), fill=col)
+    for gx in range(-90, 100, 30):
+        d.line([(cx + gx * s, by - 200 * s), (cx + gx * s, by - 60 * s)], fill="#8a8a8a", width=max(1, int(3 * s)))
+    d.rectangle((cx - 110 * s, by - 20 * s, cx + 110 * s, by), fill="#555", outline="#111", width=4)
+    if on:
+        d.ellipse((cx - 260 * s, by - 340 * s, cx + 260 * s, by + 60 * s), fill=(255, 130, 40, 45))
+
+def bg_kitchen(night=False):
+    """Indian kitchen: tiled wall, granite platform with a two-burner stove on the right, the red LPG cylinder with its
+    regulator in the open cabinet below, a window on the left, a switchboard by the door."""
+    im = Image.new("RGB", (LW, LH), "#d8cdb4" if not night else "#3a3a4e")
+    d = ImageDraw.Draw(im)
+    tile, line = ("#e6dcc4", "#c9bc9f") if not night else ("#45455c", "#38384c")
+    for y in range(0, 600, 80):
+        for x in range(0, LW, 80):
+            d.rectangle((x, y, x + 78, y + 78), fill=tile, outline=line, width=2)
+    d.rectangle((0, 760, LW, LH), fill="#6b5a48" if not night else "#2f2a28")  # floor
+    d.rectangle((150, 120, 560, 460), fill="#9fd0f0" if not night else "#141a33", outline="#3b2a1a", width=14)  # window
+    d.line([(355, 120), (355, 460)], fill="#3b2a1a", width=10)
+    d.rectangle((1000, 560, LW, 620), fill="#3c3c44", outline="#111", width=6)  # platform top
+    d.rectangle((1000, 620, LW, 900), fill="#8a6a48" if not night else "#4a3a2a", outline="#111", width=6)  # cabinet
+    d.rectangle((1460, 650, 1800, 880), fill="#2a2018")  # open shelf, dark inside
+    d.rounded_rectangle((1550, 680, 1710, 880), 40, fill="#c8312b", outline="#111", width=6)  # LPG cylinder
+    d.rectangle((1600, 650, 1660, 690), fill="#9a9a9a", outline="#111", width=4)  # regulator
+    d.ellipse((1612, 630, 1648, 660), fill="#f0b400", outline="#111", width=3)  # regulator knob
+    d.line([(1630, 650), (1560, 600), (1480, 590)], fill="#f2a900", width=8)  # pipe to the stove
+    d.rounded_rectangle((1200, 520, 1620, 570), 10, fill="#2a2a2a", outline="#111", width=5)  # stove
+    for bx in (1300, 1520):
+        d.ellipse((bx - 60, 510, bx + 60, 540), fill="#555", outline="#111", width=4)
+    for kx in (1260, 1340, 1480, 1560):
+        d.ellipse((kx - 12, 545, kx + 12, 569), fill="#bbb", outline="#111", width=2)
+    d.rounded_rectangle((760, 300, 900, 420), 10, fill="#f4f4f4", outline="#555", width=5)  # switchboard
+    for k in range(3):
+        d.rectangle((778 + k * 40, 330, 806 + k * 40, 380), fill="#ddd", outline="#111", width=3)
+    d.text((830, 400), "BIJLI", font=E.F("ariblk.ttf", 18), fill="#333", anchor="mm")
+    return im
+
+
+def gas_smell(d, cx, cy, s, t, k=1.0):
+    """Faint pale-green wavy lines drifting up, to show a smell of gas in the air (strength k)."""
+    for i in range(6):
+        ph = (t * 0.35 + i / 6) % 1.0
+        y = cy - 260 * s * ph
+        x0 = cx + (i - 2.5) * 70 * s
+        pts = [(x0 + j * 12 * s, y + 14 * s * math.sin(j * 0.9 + t * 3 + i)) for j in range(9)]
+        d.line(pts, fill=(170, 230, 160, int(200 * k * (1 - ph))), width=max(2, int(6 * s)))
+
+def bg_khet(dusk=True):
+    """Village edge at dusk: orange sky, tree line, a mud hut with a lantern on the left, green field and a footpath."""
+    im = Image.new("RGB", (LW, LH))
+    d = ImageDraw.Draw(im)
+    for y in range(620):
+        k = y / 620
+        c = (int(240 - 120 * k), int(150 - 60 * k), int(80 + 20 * k)) if dusk else (int(20 + 10 * k), int(26 + 14 * k), int(55 + 20 * k))
+        d.line([(0, y), (LW, y)], fill=c)
+    _trees(d, 640, "#2a2416" if dusk else "#070c18", seed=7, n=20, hmin=160, hmax=320)
+    d.rectangle((0, 620, LW, LH), fill="#4f6b2a" if dusk else "#16200f")  # field
+    for x in range(-200, LW + 200, 90):
+        d.line([(x, 640), (x - 160, LH)], fill="#5d7a33" if dusk else "#1c2a14", width=6)  # crop rows
+    d.polygon([(860, 620), (1060, 620), (1300, LH), (560, LH)], fill="#7a6040" if dusk else "#3a3326")  # footpath
+    d.rectangle((100, 420, 520, 760), fill="#9a6a3e", outline="#3b2a1a", width=8)  # mud hut
+    d.polygon([(70, 430), (310, 280), (550, 430)], fill="#8a7a3a", outline="#3b2a1a")  # thatch
+    d.rectangle((260, 560, 360, 760), fill="#3b2a1a")  # door
+    d.rectangle((424, 488, 436, 500), fill="#3b2a1a")  # lantern hook
+    d.rounded_rectangle((412, 500, 448, 548), 8, fill="#ffd36a", outline="#3b2a1a", width=4)  # lantern
+    return im
+
+
+def snake(d, cx, by, s, t, gone=False):
+    """A brown-and-black snake gliding along the ground (cx, by); gone=True draws only its tail leaving to the right."""
+    n = 6 if gone else 22
+    off = 300 * s if gone else 0
+    pts = [(cx + off + i * 18 * s, by - 14 * s * math.sin(i * 0.7 - t * 4)) for i in range(n)]
+    for i in range(len(pts) - 1):
+        w = max(3, int((16 - 0.4 * i) * s))
+        d.line([pts[i], pts[i + 1]], fill="#5a3d1e" if i % 3 else "#1d140a", width=w)
+    if not gone:
+        hx, hy = pts[0]
+        d.ellipse((hx - 18 * s, hy - 12 * s, hx + 10 * s, hy + 12 * s), fill="#5a3d1e", outline="#1d140a", width=3)
+        d.line([(hx - 18 * s, hy), (hx - 34 * s, hy - 4 * s)], fill="#d22", width=max(2, int(3 * s)))
+
+def balti(d, cx, by, s, t, splash=False, colour="#2f7fd1"):
+    """A plain plastic bucket full to the brim with water; splash=True throws a few drops up."""
+    d.polygon([(cx - 110 * s, by - 220 * s), (cx + 110 * s, by - 220 * s), (cx + 85 * s, by), (cx - 85 * s, by)], fill=colour, outline="#111")
+    d.ellipse((cx - 110 * s, by - 240 * s, cx + 110 * s, by - 200 * s), fill="#6fb6e8", outline="#111", width=4)
+    d.arc((cx - 112 * s, by - 290 * s, cx + 112 * s, by - 160 * s), 200, 340, fill="#111", width=max(2, int(6 * s)))  # handle
+    if splash:
+        for k in range(6):
+            ph = (t * 1.5 + k / 6) % 1.0
+            x = cx + (k - 2.5) * 40 * s
+            y = by - 240 * s - 120 * s * math.sin(ph * math.pi)
+            d.ellipse((x - 9 * s, y - 12 * s, x + 9 * s, y + 12 * s), fill=(150, 205, 245, 220))
+
+
+def auto(d, cx, by, s, t, moving=False, flip=False):
+    """An auto-rickshaw seen from the side: yellow-green body, black canopy, three wheels; flip faces it left."""
+    sx = -1 if flip else 1
+    bob = 3 * math.sin(t * 10) if moving else 0
+    y = by + bob
+    X = lambda v: cx + sx * v * s
+    body = [(X(-230), y - 40 * s), (X(-230), y - 200 * s), (X(120), y - 200 * s), (X(230), y - 120 * s), (X(240), y - 40 * s)]
+    d.polygon(body, fill="#2e8b3e", outline="#111", width=max(3, int(5 * s)))
+    d.polygon([(X(-230), y - 40 * s), (X(-230), y - 110 * s), (X(240), y - 110 * s), (X(240), y - 40 * s)], fill="#f2c230", outline="#111")
+    d.polygon([(X(-250), y - 200 * s), (X(-240), y - 290 * s), (X(150), y - 290 * s), (X(130), y - 200 * s)], fill="#1b1b1b", outline="#111")  # canopy
+    d.polygon([(X(-200), y - 195 * s), (X(-60), y - 195 * s), (X(-60), y - 120 * s), (X(-200), y - 120 * s)], fill="#1c2a44")  # open side
+    d.text((X(10), y - 75 * s), "DL 1R 0000", font=E.F("ariblk.ttf", max(10, int(26 * s))), fill="#111", anchor="mm")
+    for wx in (X(-160), X(170)):
+        r = 44 * s
+        d.ellipse((wx - r, y - 40 * s - r, wx + r, y - 40 * s + r), fill="#151515", outline="#111", width=4)
+        d.ellipse((wx - r * 0.4, y - 40 * s - r * 0.4, wx + r * 0.4, y - 40 * s + r * 0.4), fill="#8a8a8a")
+    d.ellipse((X(228) - 12 * s, y - 100 * s, X(228) + 12 * s, y - 76 * s), fill="#fff6c8")
+
+def dinner_table(d, cx, by, s, t, w=900):
+    """A dining table seen from the front (list it after the actors so it hides their legs): wooden top, plates with
+    roti, dal bowls and a steel jug."""
+    top = by - 300 * s
+    d.rectangle((cx - w / 2 * s, top, cx + w / 2 * s, top + 40 * s), fill="#8a5a32", outline="#111", width=max(3, int(5 * s)))
+    d.rectangle((cx - w / 2 * s + 20 * s, top + 40 * s, cx + w / 2 * s - 20 * s, by), fill="#6e4524", outline="#111", width=max(3, int(5 * s)))
+    for k in range(4):
+        px = cx + (k - 1.5) * (w / 4.2) * s
+        d.ellipse((px - 70 * s, top - 22 * s, px + 70 * s, top + 14 * s), fill="#e8e8ea", outline="#666", width=3)  # thali
+        d.ellipse((px - 40 * s, top - 18 * s, px + 10 * s, top + 4 * s), fill="#d9a55a", outline="#8a5a20", width=2)  # roti
+        d.ellipse((px + 18 * s, top - 18 * s, px + 52 * s, top + 2 * s), fill="#e0b020", outline="#7a5a10", width=2)  # dal
+    d.rounded_rectangle((cx + w / 2 * s - 90 * s, top - 90 * s, cx + w / 2 * s - 40 * s, top), int(10 * s), fill="#c8ccd2", outline="#555", width=3)  # jug
+
+def khamba(d, cx, by, s, t, sparks=False):
+    """A concrete electric pole with a cross-arm and wires; sparks=True flickers blue-white sparks at its base."""
+    d.rectangle((cx - 16 * s, by - 760 * s, cx + 16 * s, by), fill="#8d8d8d", outline="#333", width=max(2, int(4 * s)))
+    d.rectangle((cx - 120 * s, by - 720 * s, cx + 120 * s, by - 700 * s), fill="#555", outline="#222", width=3)
+    for k in (-100, 0, 100):
+        d.ellipse((cx + k * s - 8 * s, by - 735 * s, cx + k * s + 8 * s, by - 719 * s), fill="#d8d8d8")
+        d.line([(cx + k * s, by - 727 * s), (cx + k * s - 900 * s, by - 690 * s)], fill="#1a1a1a", width=max(2, int(3 * s)))
+        d.line([(cx + k * s, by - 727 * s), (cx + k * s + 900 * s, by - 700 * s)], fill="#1a1a1a", width=max(2, int(3 * s)))
+    d.rectangle((cx - 40 * s, by - 380 * s, cx + 40 * s, by - 300 * s), fill="#c9c9c9", outline="#333", width=3)  # junction box
+    d.line([(cx + 30 * s, by - 300 * s), (cx + 60 * s, by - 40 * s)], fill="#222", width=max(2, int(4 * s)))  # loose earth wire
+    if sparks and int(t * 8) % 2 == 0:
+        rnd = random.Random(int(t * 8))
+        for _ in range(7):
+            a = rnd.uniform(0, math.pi)
+            r = rnd.uniform(20, 70) * s
+            x0, y0 = cx + 60 * s, by - 40 * s
+            d.line([(x0, y0), (x0 + r * math.cos(a), y0 - r * math.sin(a))], fill=(200, 230, 255, 240), width=max(2, int(4 * s)))
+        d.ellipse((cx + 60 * s - 40 * s, by - 80 * s, cx + 60 * s + 40 * s, by), fill=(170, 210, 255, 90))
+
+
 LPROPS = {"car": car_side, "torch": torch, "gps": gps_phone, "rope": lambda d, x, y, s, t, **o: rope(d, x, y, o["x1"], o["y1"], s, t),
           "flames": flames, "truck": fire_truck, "dupatta": dupatta, "phonelight": phone_light,
           "towels": lambda d, x, y, s, t, **o: towels(d, x, y, s, t, o["x1"]),
-          "glare": glare, "barrier": barrier, "stick": stick, "bottle": bottle, "peephole": peephole_ring, "balloons": balloons, "angithi": angithi, "lorry": lorry, "bucket": bucket_rod, "puppy": puppy, "kite": kite, "iron_rod": iron_rod}
+          "glare": glare, "barrier": barrier, "stick": stick, "bottle": bottle, "peephole": peephole_ring, "balloons": balloons, "angithi": angithi, "lorry": lorry, "bucket": bucket_rod, "puppy": puppy, "kite": kite, "iron_rod": iron_rod,
+          "stool": stool, "shuttle": shuttle, "pills": pills, "earbuds": earbuds, "heater": heater, "gas_smell": gas_smell, "snake": snake, "balti": balti, "auto": auto, "dinner_table": dinner_table, "khamba": khamba}
 
 
 # =========================================================================== overlays

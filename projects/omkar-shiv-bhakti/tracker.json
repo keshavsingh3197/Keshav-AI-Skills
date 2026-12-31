@@ -1,0 +1,591 @@
+{
+ "schema": "keshav-tracker/1",
+ "updated": "2026-12-31 16:13 IST",
+ "project": {
+  "name": "Bhakti Katha films",
+  "skill": "rangmanch",
+  "handoff": "projects/omkar-shiv-bhakti/HANDOFF.md",
+  "channel": {
+   "name": "OMKAR SHIV Bhakti",
+   "handle": "@omkarshivbhakti",
+   "id": "UChEkPFnexqQTL0aPqcmwlMw"
+  },
+  "series": {
+   "bhakti_katha": {
+    "name": "Bhakti Katha",
+    "slot": "07:00 IST",
+    "format": "Rangmanch katha film"
+   }
+  },
+  "statuses": [
+   "idea",
+   "storyboard + scenes",
+   "needs voices",
+   "rendered",
+   "scheduled"
+  ]
+ },
+ "bhakti_katha": [
+  {
+   "n": "BK-01",
+   "slug": "govardhan",
+   "title": "Govardhan",
+   "planned": "2027-01-01T07:00:00+05:30",
+   "status": "scheduled",
+   "video_id": null,
+   "next": "nothing",
+   "length": "137.6 s",
+   "qa": "-"
+  },
+  {
+   "n": "BK-02",
+   "slug": "narasimha_prahlad",
+   "title": "Narasimha Prahlad",
+   "planned": "2027-01-02T07:00:00+05:30",
+   "status": "scheduled",
+   "video_id": null,
+   "next": "nothing",
+   "length": "124.1 s",
+   "qa": "97"
+  },
+  {
+   "n": "BK-03",
+   "slug": "gajendra_moksha",
+   "title": "Gajendra Moksha",
+   "planned": "2027-01-03T07:00:00+05:30",
+   "status": "scheduled",
+   "video_id": "RP9mnK-TN-U",
+   "next": "nothing",
+   "length": "121.7 s",
+   "qa": "94"
+  },
+  {
+   "n": "BK-04",
+   "slug": "sanjeevani",
+   "title": "Sanjeevani",
+   "planned": "2027-01-04T07:00:00+05:30",
+   "status": "scheduled",
+   "video_id": null,
+   "next": "nothing",
+   "length": "113.4 s",
+   "qa": "97"
+  },
+  {
+   "n": "BK-05",
+   "slug": "durga_mahishasur",
+   "title": "Durga Mahishasur",
+   "planned": "2027-01-05T07:00:00+05:30",
+   "status": "scheduled",
+   "video_id": null,
+   "next": "nothing",
+   "length": "121.5 s",
+   "qa": "97"
+  },
+  {
+   "n": "BK-06",
+   "slug": "sudama",
+   "title": "Sudama",
+   "planned": "2027-01-06T07:00:00+05:30",
+   "status": "scheduled",
+   "video_id": null,
+   "next": "nothing",
+   "length": "121.6 s",
+   "qa": "94"
+  },
+  {
+   "n": "BK-07",
+   "slug": "dhruv",
+   "title": "Dhruv",
+   "planned": "2027-01-07T07:00:00+05:30",
+   "status": "scheduled",
+   "video_id": null,
+   "next": "nothing",
+   "length": "124.4 s",
+   "qa": "94"
+  },
+  {
+   "n": "BK-08",
+   "slug": "shabari",
+   "title": "Shabari",
+   "planned": "2027-01-08T07:00:00+05:30",
+   "status": "scheduled",
+   "video_id": null,
+   "next": "nothing",
+   "length": "121.6 s",
+   "qa": "97"
+  },
+  {
+   "n": "BK-09",
+   "slug": "samudra_manthan",
+   "title": "Samudra Manthan",
+   "planned": "2027-01-09T07:00:00+05:30",
+   "status": "scheduled",
+   "video_id": "n5tqyxHl2K0",
+   "next": "nothing",
+   "length": "132.3 s",
+   "qa": "97"
+  },
+  {
+   "n": "BK-10",
+   "slug": "kevat",
+   "title": "Kevat",
+   "planned": "2027-01-10T07:00:00+05:30",
+   "status": "needs voices",
+   "video_id": null,
+   "next": "voice (then final render + schedule, automatic)",
+   "length": "-",
+   "qa": "-"
+  },
+  {
+   "n": "BK-11",
+   "slug": "gita_kurukshetra",
+   "title": "Gita Kurukshetra",
+   "planned": "2027-01-11T07:00:00+05:30",
+   "status": "needs voices",
+   "video_id": null,
+   "next": "voice (then final render + schedule, automatic)",
+   "length": "-",
+   "qa": "-"
+  },
+  {
+   "n": "BK-12",
+   "slug": "vaman_bali",
+   "title": "Vaman Bali",
+   "planned": "2027-01-12T07:00:00+05:30",
+   "status": "needs voices",
+   "video_id": null,
+   "next": "voice (then final render + schedule, automatic)",
+   "length": "-",
+   "qa": "-"
+  },
+  {
+   "n": "BK-13",
+   "slug": "kaliya_daman",
+   "title": "Kaliya Daman",
+   "planned": "2027-01-13T07:00:00+05:30",
+   "status": "needs voices",
+   "video_id": null,
+   "next": "voice (then final render + schedule, automatic)",
+   "length": "-",
+   "qa": "-"
+  },
+  {
+   "n": "BK-14",
+   "slug": "ajamil",
+   "title": "Ajamil",
+   "planned": "2027-01-14T07:00:00+05:30",
+   "status": "needs voices",
+   "video_id": null,
+   "next": "voice (then final render + schedule, automatic)",
+   "length": "-",
+   "qa": "-"
+  },
+  {
+   "n": "BK-15",
+   "slug": "ganga_avataran",
+   "title": "Ganga Avataran",
+   "planned": "2027-01-15T07:00:00+05:30",
+   "status": "needs voices",
+   "video_id": null,
+   "next": "voice (then final render + schedule, automatic)",
+   "length": "-",
+   "qa": "-"
+  },
+  {
+   "n": "BK-16",
+   "slug": "ram_setu",
+   "title": "Ram Setu",
+   "planned": "2027-01-16T07:00:00+05:30",
+   "status": "needs voices",
+   "video_id": null,
+   "next": "voice (then final render + schedule, automatic)",
+   "length": "-",
+   "qa": "-"
+  },
+  {
+   "n": "BK-17",
+   "slug": "hanuman_ram_milan",
+   "title": "Hanuman Ram Milan",
+   "planned": "2027-01-17T07:00:00+05:30",
+   "status": "needs voices",
+   "video_id": null,
+   "next": "voice (then final render + schedule, automatic)",
+   "length": "-",
+   "qa": "-"
+  },
+  {
+   "n": "BK-18",
+   "slug": "bharat_paduka",
+   "title": "Bharat Paduka",
+   "planned": "2027-01-18T07:00:00+05:30",
+   "status": "needs voices",
+   "video_id": null,
+   "next": "voice (then final render + schedule, automatic)",
+   "length": "-",
+   "qa": "-"
+  },
+  {
+   "n": "BK-19",
+   "slug": "shiv_parvati",
+   "title": "Shiv Parvati",
+   "planned": "2027-01-19T07:00:00+05:30",
+   "status": "needs voices",
+   "video_id": null,
+   "next": "voice (then final render + schedule, automatic)",
+   "length": "-",
+   "qa": "-"
+  },
+  {
+   "n": "BK-20",
+   "slug": "ganesh_parikrama",
+   "title": "Ganesh Parikrama",
+   "planned": "2027-01-20T07:00:00+05:30",
+   "status": "needs voices",
+   "video_id": null,
+   "next": "voice (then final render + schedule, automatic)",
+   "length": "-",
+   "qa": "-"
+  },
+  {
+   "n": "BK-21",
+   "slug": "damodar_leela",
+   "title": "Damodar Leela",
+   "planned": "2027-01-21T07:00:00+05:30",
+   "status": "needs voices",
+   "video_id": null,
+   "next": "voice (then final render + schedule, automatic)",
+   "length": "-",
+   "qa": "-"
+  },
+  {
+   "n": "BK-22",
+   "slug": "krishna_janm",
+   "title": "Krishna Janm",
+   "planned": "2027-01-22T07:00:00+05:30",
+   "status": "needs voices",
+   "video_id": null,
+   "next": "voice (then final render + schedule, automatic)",
+   "length": "-",
+   "qa": "-"
+  },
+  {
+   "n": "BK-23",
+   "slug": "bal_hanuman",
+   "title": "Bal Hanuman",
+   "planned": "2027-01-23T07:00:00+05:30",
+   "status": "needs voices",
+   "video_id": null,
+   "next": "voice (then final render + schedule, automatic)",
+   "length": "-",
+   "qa": "-"
+  },
+  {
+   "n": "BK-24",
+   "slug": "ahalya_uddhar",
+   "title": "Ahalya Uddhar",
+   "planned": "2027-01-24T07:00:00+05:30",
+   "status": "needs voices",
+   "video_id": null,
+   "next": "voice (then final render + schedule, automatic)",
+   "length": "-",
+   "qa": "-"
+  },
+  {
+   "n": "BK-25",
+   "slug": "dhanush_bhang",
+   "title": "Dhanush Bhang",
+   "planned": "2027-01-25T07:00:00+05:30",
+   "status": "needs voices",
+   "video_id": null,
+   "next": "voice (then final render + schedule, automatic)",
+   "length": "-",
+   "qa": "-"
+  },
+  {
+   "n": "BK-26",
+   "slug": "nachiketa",
+   "title": "Nachiketa",
+   "planned": "2027-01-26T07:00:00+05:30",
+   "status": "needs voices",
+   "video_id": null,
+   "next": "voice (then final render + schedule, automatic)",
+   "length": "-",
+   "qa": "-"
+  },
+  {
+   "n": "BK-27",
+   "slug": "jatayu",
+   "title": "Jatayu",
+   "planned": "2027-01-27T07:00:00+05:30",
+   "status": "needs voices",
+   "video_id": null,
+   "next": "voice (then final render + schedule, automatic)",
+   "length": "-",
+   "qa": "-"
+  },
+  {
+   "n": "BK-28",
+   "slug": "ashok_vatika",
+   "title": "Ashok Vatika",
+   "planned": "2027-01-28T07:00:00+05:30",
+   "status": "needs voices",
+   "video_id": null,
+   "next": "voice (then final render + schedule, automatic)",
+   "length": "-",
+   "qa": "-"
+  },
+  {
+   "n": "BK-29",
+   "slug": "draupadi_akshay_patra",
+   "title": "Draupadi Akshay Patra",
+   "planned": "2027-01-29T07:00:00+05:30",
+   "status": "needs voices",
+   "video_id": null,
+   "next": "voice (then final render + schedule, automatic)",
+   "length": "-",
+   "qa": "-"
+  },
+  {
+   "n": "BK-30",
+   "slug": "vibhishan_sharan",
+   "title": "Vibhishan Sharan",
+   "planned": "2027-01-30T07:00:00+05:30",
+   "status": "needs voices",
+   "video_id": null,
+   "next": "voice (then final render + schedule, automatic)",
+   "length": "-",
+   "qa": "-"
+  },
+  {
+   "n": "BK-31",
+   "slug": "savitri_satyavan",
+   "title": "Savitri Satyavan",
+   "planned": "2027-01-31T07:00:00+05:30",
+   "status": "needs voices",
+   "video_id": null,
+   "next": "voice (then final render + schedule, automatic)",
+   "length": "-",
+   "qa": "-"
+  },
+  {
+   "n": "BK-32",
+   "slug": "ganesh_lekhan",
+   "title": "Ganesh Lekhan",
+   "planned": "2027-02-01T07:00:00+05:30",
+   "status": "needs voices",
+   "video_id": null,
+   "next": "voice (then final render + schedule, automatic)",
+   "length": "-",
+   "qa": "-"
+  },
+  {
+   "n": "BK-33",
+   "slug": "ram_rajyabhishek",
+   "title": "Ram Rajyabhishek",
+   "planned": "2027-02-02T07:00:00+05:30",
+   "status": "needs voices",
+   "video_id": null,
+   "next": "voice (then final render + schedule, automatic)",
+   "length": "-",
+   "qa": "-"
+  },
+  {
+   "n": "BK-34",
+   "slug": "ambarish",
+   "title": "Ambarish",
+   "planned": "2027-02-03T07:00:00+05:30",
+   "status": "needs voices",
+   "video_id": null,
+   "next": "voice (then final render + schedule, automatic)",
+   "length": "-",
+   "qa": "-"
+  },
+  {
+   "n": "BK-35",
+   "slug": "garud_amrit",
+   "title": "Garud Amrit",
+   "planned": "2027-02-04T07:00:00+05:30",
+   "status": "needs voices",
+   "video_id": null,
+   "next": "voice (then final render + schedule, automatic)",
+   "length": "-",
+   "qa": "-"
+  },
+  {
+   "n": "BK-36",
+   "slug": "shravan_kumar",
+   "title": "Shravan Kumar",
+   "planned": "2027-02-05T07:00:00+05:30",
+   "status": "needs voices",
+   "video_id": null,
+   "next": "voice (then final render + schedule, automatic)",
+   "length": "-",
+   "qa": "-"
+  },
+  {
+   "n": "BK-37",
+   "slug": "nandi",
+   "title": "Nandi",
+   "planned": "2027-02-06T07:00:00+05:30",
+   "status": "needs voices",
+   "video_id": null,
+   "next": "voice (then final render + schedule, automatic)",
+   "length": "-",
+   "qa": "-"
+  },
+  {
+   "n": "BK-38",
+   "slug": "karn_kavach",
+   "title": "Karn Kavach",
+   "planned": "2027-02-07T07:00:00+05:30",
+   "status": "needs voices",
+   "video_id": null,
+   "next": "voice (then final render + schedule, automatic)",
+   "length": "-",
+   "qa": "-"
+  },
+  {
+   "n": "BK-39",
+   "slug": "valmiki_shloka",
+   "title": "Valmiki Shloka",
+   "planned": "2027-02-08T07:00:00+05:30",
+   "status": "needs voices",
+   "video_id": null,
+   "next": "voice (then final render + schedule, automatic)",
+   "length": "-",
+   "qa": "-"
+  },
+  {
+   "n": "BK-40",
+   "slug": "harishchandra",
+   "title": "Harishchandra",
+   "planned": "2027-02-09T07:00:00+05:30",
+   "status": "needs voices",
+   "video_id": null,
+   "next": "voice (then final render + schedule, automatic)",
+   "length": "-",
+   "qa": "-"
+  },
+  {
+   "n": "BK-41",
+   "slug": "lav_kush",
+   "title": "Lav Kush",
+   "planned": "2027-02-10T07:00:00+05:30",
+   "status": "needs voices",
+   "video_id": null,
+   "next": "voice (then final render + schedule, automatic)",
+   "length": "-",
+   "qa": "-"
+  },
+  {
+   "n": "BK-42",
+   "slug": "ram_vanvas",
+   "title": "Ram Vanvas",
+   "planned": "2027-02-11T07:00:00+05:30",
+   "status": "needs voices",
+   "video_id": null,
+   "next": "voice (then final render + schedule, automatic)",
+   "length": "-",
+   "qa": "-"
+  },
+  {
+   "n": "BK-43",
+   "slug": "vrikasur",
+   "title": "Vrikasur",
+   "planned": "2027-02-12T07:00:00+05:30",
+   "status": "needs voices",
+   "video_id": null,
+   "next": "voice (then final render + schedule, automatic)",
+   "length": "-",
+   "qa": "-"
+  },
+  {
+   "n": "BK-44",
+   "slug": "akrur_darshan",
+   "title": "Akrur Darshan",
+   "planned": "2027-02-13T07:00:00+05:30",
+   "status": "needs voices",
+   "video_id": null,
+   "next": "voice (then final render + schedule, automatic)",
+   "length": "-",
+   "qa": "-"
+  },
+  {
+   "n": "BK-45",
+   "slug": "hanuman_samudra_langhan",
+   "title": "Hanuman Samudra Langhan",
+   "planned": "2027-02-14T07:00:00+05:30",
+   "status": "needs voices",
+   "video_id": null,
+   "next": "voice (then final render + schedule, automatic)",
+   "length": "-",
+   "qa": "-"
+  },
+  {
+   "n": "BK-46",
+   "slug": "rantidev",
+   "title": "Rantidev",
+   "planned": "2027-02-15T07:00:00+05:30",
+   "status": "needs voices",
+   "video_id": null,
+   "next": "voice (then final render + schedule, automatic)",
+   "length": "-",
+   "qa": "-"
+  },
+  {
+   "n": "BK-47",
+   "slug": "ravan_kailash",
+   "title": "Ravan Kailash",
+   "planned": "2027-02-16T07:00:00+05:30",
+   "status": "needs voices",
+   "video_id": null,
+   "next": "voice (then final render + schedule, automatic)",
+   "length": "-",
+   "qa": "-"
+  },
+  {
+   "n": "BK-48",
+   "slug": "vidur_bhoj",
+   "title": "Vidur Bhoj",
+   "planned": "2027-02-17T07:00:00+05:30",
+   "status": "needs voices",
+   "video_id": null,
+   "next": "voice (then final render + schedule, automatic)",
+   "length": "-",
+   "qa": "-"
+  },
+  {
+   "n": "BK-49",
+   "slug": "lanka_dahan",
+   "title": "Lanka Dahan",
+   "planned": "2027-02-18T07:00:00+05:30",
+   "status": "needs voices",
+   "video_id": null,
+   "next": "voice (then final render + schedule, automatic)",
+   "length": "-",
+   "qa": "-"
+  },
+  {
+   "n": "BK-50",
+   "slug": "uddhav_gopi",
+   "title": "Uddhav Gopi",
+   "planned": "2027-02-19T07:00:00+05:30",
+   "status": "needs voices",
+   "video_id": null,
+   "next": "voice (then final render + schedule, automatic)",
+   "length": "-",
+   "qa": "-"
+  },
+  {
+   "n": "BK-51",
+   "slug": "angad_paon",
+   "title": "Angad Paon",
+   "planned": "2027-02-20T07:00:00+05:30",
+   "status": "needs voices",
+   "video_id": null,
+   "next": "voice (then final render + schedule, automatic)",
+   "length": "-",
+   "qa": "-"
+  }
+ ]
+}

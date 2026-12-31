@@ -1,0 +1,127 @@
+# Bhakti Katha series — handover (read this first in a new session or account)
+
+Everything is in this films folder (called `<films>` below; any folder works). Nothing depends on a Claude
+conversation or login: a new session, or a different Claude account, continues from these files.
+A copy of the shareable part (tools, scripts, granth notes, plans, series, tracker) is kept in the public
+Keshav-AI-Skills repo under `projects/omkar-shiv-bhakti/films/` — see "Copy to the repo" below.
+
+**Current status of every film: [TRACKER.md](TRACKER.md)** (rebuilt by `_tools/track.py`; it shows
+video, audio, voice, board, QA, YouTube and the next step for each film).
+
+Skill used: **`rangmanch`** (Keshav-AI-Skills, `skills/rangmanch`: engine `render.mjs`, `check_plan.py`,
+`sfx_cues.py`, `qa_score.py`, `voice_gemini.py`, `make_cards.py`). Tracking: the **`project-tracker`** skill.
+
+## What this is
+- Devotional katha films (Rangmanch shadow-puppet style), Hindi, for **OMKAR SHIV Bhakti**
+  (@omkarshivbhakti, channel `UChEkPFnexqQTL0aPqcmwlMw`), one a day at **07:00 IST** from 2027-01-01.
+  Order and dates: `series.json`. Films 12 onward have granth notes with *(verify)* items to re-check.
+- Katha only, from the granth (each film has `granth_check.md`); never called "mythology"; Hindi.
+- Voice: Gemini TTS `gemini-3.8-flash-lite-tts`, voice **Orus** (owner approved). Music: Mixkit
+  "Indian Meditations" (Ahjay Stelino), credited in every description; the file is `govardhan/music/` (download it
+  again from mixkit.co on a new computer — it is not in the repo).
+- Format: 16:9 when the final film (voice + 2.4 s curtain) is over 2 minutes, else 9:16.
+- End curtain call-to-action: @omkarshivbhakti only (never another channel's handle).
+
+## Per-computer settings: `paths.local.json` (never committed, never shared)
+```json
+{ "rangmanch": "<path to Keshav-AI-Skills>/skills/rangmanch",
+  "youtube_cli": "<path to Keshav-AnimStudio-AI>/backend/AnimStudio.YouTubeCli/AnimStudio.YouTubeCli.csproj",
+  "animstudio_user": "<AnimStudio user id, only for reconnecting YouTube>" }
+```
+Or set `RANGMANCH_SKILL` / `ANIMSTUDIO_YOUTUBE_CLI`. When the films folder sits inside the Keshav-AI-Skills checkout,
+the skill is found by itself. The Gemini key is read from the `GEMINI_API_KEY` environment variable only.
+Needs: Python 3, Node (for the engine), ffmpeg, .NET 10 (YouTube CLI).
+
+## How a film is made (one folder per film: `<films>/<slug>`)
+| Step | Command (`python -I -X utf8 _tools/katha.py <step> <slug>`, run in `<films>`) | Makes |
+|---|---|---|
+| script | written by hand (see `_tools/new_batch3.py`) | `script.txt`, `granth_check.md`, `make_plan.py` |
+| voice | `voice` | `voice/words.json`, `voice/voice.wav` (needs Gemini quota) |
+| timing estimate | `python -I -X utf8 _tools/est_timing.py <slug>` | `voice/est_words.json` (used while no voice) |
+| cards | `cards <slug> "<accent words>"` | `captions.json` (accent words are in `_tools/auto.py` ACCENT) |
+| board | `board` | `plan.json`, `out/storyboard.jpg` (look at it; fix `make_plan.py`) |
+| draft | `draft` | `drafts/<slug>_<fmt>_novoice.mp4` — picture + captions, **no audio**, + thumbnail |
+| film | `film` | `<slug>_<fmt>.mp4` final with voice, music, sfx, mastered, QA scored (refuses estimated timing) |
+| remaster | `remaster` | re-master + QA when only loudness failed |
+| meta | `python -I -X utf8 _tools/make_meta.py` | `youtube_pack/schedule_meta.json` for every finished film |
+| schedule | `powershell -ExecutionPolicy Bypass -File schedule_katha.ps1` | uploads + schedules every ready film not already on the channel |
+| track | `python -I -X utf8 _tools/track.py --channel` | `TRACKER.md`, `_scheduled.json` |
+
+A draft is never uploaded: the schedule script only picks up the final `<slug>_<fmt>.mp4` in the film folder.
+Mastering target: −14.8…−13.4 LUFS, true peak ≤ −1.2 dBTP (QA accepts −15…−13 LUFS, TP ≤ −1.0).
+
+## What runs by itself (restart these after a reboot, logout or new session)
+```
+cd <films>
+python -I -X utf8 _tools/voice_queue.py > _voice_queue.log 2>&1      # voices _voice_queue.txt in order
+python -I -X utf8 _tools/auto.py > _auto.out 2>&1                     # finishes + schedules each film once voiced
+```
+- `voice_queue.py` voices the slugs in `_voice_queue.txt`, skipping finished ones; while Google answers
+  HTTP 429 (quota) it retries every 10 minutes. Log: `_voice_queue.log`.
+- `auto.py` watches for each real voice, then: cards -> board on the real voice -> film -> remaster if needed
+  -> meta -> schedule -> tracker. Log: `_auto.log`. A film it cannot finish is listed in `_auto_stopped.json`
+  and under "Needs a person" in TRACKER.md; it never uploads a film that failed QA. To retry a stopped film, fix it,
+  remove its entry from `_auto_stopped.json`, and the next pass picks it up.
+- Both are safe to start again at any time: finished work is detected from the files and skipped.
+
+## Things only the person can do
+- **YouTube sign-in.** If scheduling says access expired, reconnect (opens Google sign-in; choose OMKAR SHIV Bhakti):
+  `dotnet run --no-build --project <youtube_cli> -- connect --user <animstudio_user>` (both from `paths.local.json`),
+  then run `schedule_katha.ps1`.
+- **Gemini quota.** The voice limit is Google's (AI Studio rate limit on the API key), not AnimStudio's.
+- YouTube upload quota resets 1:30 PM IST; just run `schedule_katha.ps1` again.
+- Uploading/scheduling a new batch needs the owner's OK for that batch.
+
+## Rules kept throughout
+- No API keys, tokens, the AnimStudio user id or computer paths go into the public repo or chat.
+- Storyboards are checked by eye before rendering (overlaps, figures on water, sizes in 16:9).
+- A figure whose look changes between shots gets its own id automatically (`kplan.py`).
+
+## Engine lessons (learned the hard way)
+- `check_plan` fails a stretch over 7 s with no big action. Count: bless, bow, raise_arm, walk, throw, startle, fly,
+  enter_fade, exit_fade, offer, pound. Do NOT count: pranam, nod, point, speak, kneel, sit_up. Add a late
+  `{"t": 4.2, "do": "raise_arm"}` to fix one.
+- Exactly one `slit` transition per film. Sfx kinds `splash`, `drum` are invalid; `fire_crackle` has no file.
+- `lightning` needs `"at": [seconds]` (a list); a number crashes the render.
+- No stagger/fall on deities, sages, Yama or vahanas.
+- `pillar` (`x`, `at`) splits with light: used as Ahalya's stone. A small `mountain` piece does not render in front.
+- `sheshnag5` facing left puts its hood about x+0.14; scale 1.35 makes a canopy.
+- `ravan` with `rides:"rath"` does not draw the chariot; `katha_box` works only in 9:16.
+- In 16:9 the title plate sits top-RIGHT on shot 1: keep figures clear of it.
+- `fire` / `bonfire` are tiny unless given `"scale"` (~2). Flying figures need `y` ≈ 0.6 or the top is cut.
+- `yuga_wheel`, `ayodhya`, `katha_box` stages are 9:16 only; `palace_gate` in 16:9 always shows night with a moon.
+- Ravan `pose: "sitg"` renders as a broken lean: use standing + `kneel`. Shiva's `bless` swings the trishul across the frame:
+  use his darshan pose to bless.
+- Vishnu reclining on Shesha: `sheshnag5` x .46 facing left, y .86, scale .9, layer 0, with `vishnu` pose recline at y .7.
+- `boy` is very small beside adults; use `man` for a youth. Ram/Lakshman bows cross neighbours: `held: "none"` when crowded.
+- Plans can be written by helpers in parallel (one per 3-4 films); board each with `_tools/board_est.py <slug>` and
+  look at every `out/storyboard.jpg` before drafting.
+- Every name the engine knows: `_catalog.txt`.
+
+## Files
+`series.json` (order, dates) · `TRACKER.md` (status) · `PENDING_UPLOADS.md` (local only: reconnect notes) ·
+`_tools/` (paths.py, kplan.py, katha.py, est_timing.py, voice_queue.py, auto.py, make_meta.py, track.py,
+export_repo.py, script writers) · `schedule_katha.ps1` · `_scheduled.json` (video ids) ·
+`_auto_stopped.json` (films needing a person) · `_BRIEF.md` (script-writing brief) · `_catalog.txt`.
+
+## Adding the next batch of films
+1. Write `script.txt` + `granth_check.md` together (see `_tools/new_batch3.py`: each line carries its sense and granth
+   place). Check `_catalog.txt` and existing folders so a story is not repeated (`samudra_manthan` already exists).
+2. `python -I -X utf8 _tools/est_timing.py <slug>` -> estimated timing for planning.
+3. Write `<slug>/make_plan.py` (copy a recent one). Rules: see "Engine lessons".
+4. Add the caption accent words to `ACCENT` in `_tools/auto.py`, then make cards and run `katha.py board <slug>`;
+   look at `out/storyboard.jpg` and fix overlaps.
+5. Add the film to `series.json` (next date, 07:00 +05:30), its metadata to `_tools/make_meta.py`, its slug to
+   `_voice_queue.txt`.
+6. `katha.py draft <slug>` for the picture-only draft. The autopilot re-reads `series.json` every pass, so it finishes
+   and schedules the film once the voice exists.
+7. Copy to the repo (below) and commit.
+
+## Copy to the repo (keeps a signed-out or new account from losing anything)
+```
+python -I -X utf8 _tools/export_repo.py <Keshav-AI-Skills checkout>
+```
+It copies the tools, `series.json`, `schedule_katha.ps1`, `_BRIEF.md`, `_catalog.txt`, this file, `TRACKER.md` and
+each film's `script.txt`, `granth_check.md`, `make_plan.py` into `projects/omkar-shiv-bhakti/films/`, refuses to copy
+anything holding a computer path, the AnimStudio id or a key, and rebuilds the project tracker. Media (voice, mp4,
+music) stays on the computer. Then commit and push in the repo.

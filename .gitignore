@@ -22,3 +22,6 @@ skills/safety-kahaani/scripts/sfx/**/*.ogg
 skills/safety-kahaani/scripts/sfx/**/*.wav
 skills/safety-kahaani/scripts/sfx/**/*.mp3
 skills/safety-kahaani/scripts/sfx/**/*.flac
+# viral-2d-comedy: per-computer paths and contact sheets stay local
+comedy.local.json
+skills/viral-2d-comedy/_sheets/

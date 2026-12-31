@@ -1,0 +1,261 @@
+{
+  "channel": "OMKAR SHIV Bhakti (@omkarshivbhakti)",
+  "slot": "07:00 IST",
+  "films": [
+    {
+      "tag": "Bhakti Katha 01",
+      "slug": "govardhan",
+      "publishAt": "2027-01-01T07:00:00+05:30"
+    },
+    {
+      "tag": "Bhakti Katha 02",
+      "slug": "narasimha_prahlad",
+      "publishAt": "2027-01-02T07:00:00+05:30"
+    },
+    {
+      "tag": "Bhakti Katha 03",
+      "slug": "gajendra_moksha",
+      "publishAt": "2027-01-03T07:00:00+05:30"
+    },
+    {
+      "tag": "Bhakti Katha 04",
+      "slug": "sanjeevani",
+      "publishAt": "2027-01-04T07:00:00+05:30"
+    },
+    {
+      "tag": "Bhakti Katha 05",
+      "slug": "durga_mahishasur",
+      "publishAt": "2027-01-05T07:00:00+05:30"
+    },
+    {
+      "tag": "Bhakti Katha 06",
+      "slug": "sudama",
+      "publishAt": "2027-01-06T07:00:00+05:30"
+    },
+    {
+      "tag": "Bhakti Katha 07",
+      "slug": "dhruv",
+      "publishAt": "2027-01-07T07:00:00+05:30"
+    },
+    {
+      "tag": "Bhakti Katha 08",
+      "slug": "shabari",
+      "publishAt": "2027-01-08T07:00:00+05:30"
+    },
+    {
+      "tag": "Bhakti Katha 09",
+      "slug": "samudra_manthan",
+      "publishAt": "2027-01-09T07:00:00+05:30"
+    },
+    {
+      "tag": "Bhakti Katha 10",
+      "slug": "kevat",
+      "publishAt": "2027-01-10T07:00:00+05:30"
+    },
+    {
+      "tag": "Bhakti Katha 11",
+      "slug": "gita_kurukshetra",
+      "publishAt": "2027-01-11T07:00:00+05:30"
+    },
+    {
+      "tag": "Bhakti Katha 12",
+      "slug": "vaman_bali",
+      "publishAt": "2027-01-12T07:00:00+05:30"
+    },
+    {
+      "tag": "Bhakti Katha 13",
+      "slug": "kaliya_daman",
+      "publishAt": "2027-01-13T07:00:00+05:30"
+    },
+    {
+      "tag": "Bhakti Katha 14",
+      "slug": "ajamil",
+      "publishAt": "2027-01-14T07:00:00+05:30"
+    },
+    {
+      "tag": "Bhakti Katha 15",
+      "slug": "ganga_avataran",
+      "publishAt": "2027-01-15T07:00:00+05:30"
+    },
+    {
+      "tag": "Bhakti Katha 16",
+      "slug": "ram_setu",
+      "publishAt": "2027-01-16T07:00:00+05:30"
+    },
+    {
+      "tag": "Bhakti Katha 17",
+      "slug": "hanuman_ram_milan",
+      "publishAt": "2027-01-17T07:00:00+05:30"
+    },
+    {
+      "tag": "Bhakti Katha 18",
+      "slug": "bharat_paduka",
+      "publishAt": "2027-01-18T07:00:00+05:30"
+    },
+    {
+      "tag": "Bhakti Katha 19",
+      "slug": "shiv_parvati",
+      "publishAt": "2027-01-19T07:00:00+05:30"
+    },
+    {
+      "tag": "Bhakti Katha 20",
+      "slug": "ganesh_parikrama",
+      "publishAt": "2027-01-20T07:00:00+05:30"
+    },
+    {
+      "tag": "Bhakti Katha 21",
+      "slug": "damodar_leela",
+      "publishAt": "2027-01-21T07:00:00+05:30"
+    },
+    {
+      "tag": "Bhakti Katha 22",
+      "slug": "krishna_janm",
+      "publishAt": "2027-01-22T07:00:00+05:30"
+    },
+    {
+      "tag": "Bhakti Katha 23",
+      "slug": "bal_hanuman",
+      "publishAt": "2027-01-23T07:00:00+05:30"
+    },
+    {
+      "tag": "Bhakti Katha 24",
+      "slug": "ahalya_uddhar",
+      "publishAt": "2027-01-24T07:00:00+05:30"
+    },
+    {
+      "tag": "Bhakti Katha 25",
+      "slug": "dhanush_bhang",
+      "publishAt": "2027-01-25T07:00:00+05:30"
+    },
+    {
+      "tag": "Bhakti Katha 26",
+      "slug": "nachiketa",
+      "publishAt": "2027-01-26T07:00:00+05:30"
+    },
+    {
+      "tag": "Bhakti Katha 27",
+      "slug": "jatayu",
+      "publishAt": "2027-01-27T07:00:00+05:30"
+    },
+    {
+      "tag": "Bhakti Katha 28",
+      "slug": "ashok_vatika",
+      "publishAt": "2027-01-28T07:00:00+05:30"
+    },
+    {
+      "tag": "Bhakti Katha 29",
+      "slug": "draupadi_akshay_patra",
+      "publishAt": "2027-01-29T07:00:00+05:30"
+    },
+    {
+      "tag": "Bhakti Katha 30",
+      "slug": "vibhishan_sharan",
+      "publishAt": "2027-01-30T07:00:00+05:30"
+    },
+    {
+      "tag": "Bhakti Katha 31",
+      "slug": "savitri_satyavan",
+      "publishAt": "2027-01-31T07:00:00+05:30"
+    },
+    {
+      "tag": "Bhakti Katha 32",
+      "slug": "ganesh_lekhan",
+      "publishAt": "2027-02-01T07:00:00+05:30"
+    },
+    {
+      "tag": "Bhakti Katha 33",
+      "slug": "ram_rajyabhishek",
+      "publishAt": "2027-02-02T07:00:00+05:30"
+    },
+    {
+      "tag": "Bhakti Katha 34",
+      "slug": "ambarish",
+      "publishAt": "2027-02-03T07:00:00+05:30"
+    },
+    {
+      "tag": "Bhakti Katha 35",
+      "slug": "garud_amrit",
+      "publishAt": "2027-02-04T07:00:00+05:30"
+    },
+    {
+      "tag": "Bhakti Katha 36",
+      "slug": "shravan_kumar",
+      "publishAt": "2027-02-05T07:00:00+05:30"
+    },
+    {
+      "tag": "Bhakti Katha 37",
+      "slug": "nandi",
+      "publishAt": "2027-02-06T07:00:00+05:30"
+    },
+    {
+      "tag": "Bhakti Katha 38",
+      "slug": "karn_kavach",
+      "publishAt": "2027-02-07T07:00:00+05:30"
+    },
+    {
+      "tag": "Bhakti Katha 39",
+      "slug": "valmiki_shloka",
+      "publishAt": "2027-02-08T07:00:00+05:30"
+    },
+    {
+      "tag": "Bhakti Katha 40",
+      "slug": "harishchandra",
+      "publishAt": "2027-02-09T07:00:00+05:30"
+    },
+    {
+      "tag": "Bhakti Katha 41",
+      "slug": "lav_kush",
+      "publishAt": "2027-02-10T07:00:00+05:30"
+    },
+    {
+      "tag": "Bhakti Katha 42",
+      "slug": "ram_vanvas",
+      "publishAt": "2027-02-11T07:00:00+05:30"
+    },
+    {
+      "tag": "Bhakti Katha 43",
+      "slug": "vrikasur",
+      "publishAt": "2027-02-12T07:00:00+05:30"
+    },
+    {
+      "tag": "Bhakti Katha 44",
+      "slug": "akrur_darshan",
+      "publishAt": "2027-02-13T07:00:00+05:30"
+    },
+    {
+      "tag": "Bhakti Katha 45",
+      "slug": "hanuman_samudra_langhan",
+      "publishAt": "2027-02-14T07:00:00+05:30"
+    },
+    {
+      "tag": "Bhakti Katha 46",
+      "slug": "rantidev",
+      "publishAt": "2027-02-15T07:00:00+05:30"
+    },
+    {
+      "tag": "Bhakti Katha 47",
+      "slug": "ravan_kailash",
+      "publishAt": "2027-02-16T07:00:00+05:30"
+    },
+    {
+      "tag": "Bhakti Katha 48",
+      "slug": "vidur_bhoj",
+      "publishAt": "2027-02-17T07:00:00+05:30"
+    },
+    {
+      "tag": "Bhakti Katha 49",
+      "slug": "lanka_dahan",
+      "publishAt": "2027-02-18T07:00:00+05:30"
+    },
+    {
+      "tag": "Bhakti Katha 50",
+      "slug": "uddhav_gopi",
+      "publishAt": "2027-02-19T07:00:00+05:30"
+    },
+    {
+      "tag": "Bhakti Katha 51",
+      "slug": "angad_paon",
+      "publishAt": "2027-02-20T07:00:00+05:30"
+    }
+  ]
+}

@@ -6,7 +6,7 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; connect-src 'self'; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Production tracker · Keshav AI Skills</title>
-<meta name="description" content="What is scheduled, rendered, waiting for voices or still an idea, for every project made with these skills.">
+<meta name="description" content="Every channel, every series: what is scheduled, rendered, waiting for voices or still an idea.">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="assets/css/site.css">
 <script src="assets/js/tracker.js" defer></script>
@@ -16,8 +16,10 @@
   <div class="wrap">
     <a class="brand" href="./"><span class="brand-mark" aria-hidden="true">K</span>Keshav AI Skills</a>
     <nav class="nav" aria-label="Site">
+      <a class="hide-sm" href="#channels">Channels</a>
+      <a class="hide-sm" href="#week">Next 7 days</a>
+      <a href="#project">Details</a>
       <a href="./#skills">Skills</a>
-      <a href="tracker.html" aria-current="page">Tracker</a>
       <a href="https://github.com/keshavsingh3197/Keshav-AI-Skills" rel="noopener">GitHub</a>
     </nav>
   </div>
@@ -27,49 +29,52 @@
   <section class="hero hero-tight">
     <div class="wrap">
       <span class="eyebrow">Production tracker</span>
-      <h1 id="t-name">Loading…</h1>
-      <p class="lede" id="t-lede">What is scheduled, what is rendered, what still needs voices, and what is only an idea.
-        Built from <code>projects/&lt;name&gt;/tracker.json</code> on every push.</p>
-      <div class="tk-bar">
-        <label class="tk-pick" id="t-pick-wrap" hidden>Project
-          <select id="t-pick"></select>
-        </label>
-        <span class="tk-updated" id="t-updated"></span>
-        <a class="btn" id="t-handoff" href="#" rel="noopener" hidden>Hand-off guide</a>
-        <a class="btn" id="t-raw" href="#" hidden>Raw JSON</a>
-      </div>
+      <h1>Every channel, every video</h1>
+      <p class="lede">Which channel a video is for, when it goes out, and what it still needs. Built from
+        <code>projects/</code> on every push, so any computer, account or AI tool sees the same state.</p>
+      <ul class="tk-legend" id="t-legend" aria-label="What the colours mean"></ul>
     </div>
   </section>
 
-  <section class="block block-tight">
+  <section class="block block-tight" id="channels" aria-labelledby="h-channels">
     <div class="wrap">
+      <div class="section-head"><span class="eyebrow">Step 1</span><h2 id="h-channels">Channels</h2>
+        <p class="muted">Each channel and the series that go out on it, one series per time slot (IST).</p></div>
+      <div class="tk-channels" id="t-channels"></div>
+    </div>
+  </section>
+
+  <section class="block block-tight" id="week" aria-labelledby="h-week">
+    <div class="wrap">
+      <div class="section-head"><span class="eyebrow">Step 2</span><h2 id="h-week">Next 7 days</h2>
+        <p class="muted">What publishes each day on every channel. Anything not green is not on YouTube yet.</p></div>
+      <div class="tk-week" id="t-week"></div>
+    </div>
+  </section>
+
+  <section class="block block-tight" id="project" aria-labelledby="h-project">
+    <div class="wrap">
+      <div class="section-head"><span class="eyebrow">Step 3</span><h2 id="h-project">Details by channel</h2></div>
+      <div class="tabs tk-tabs" id="t-tabs" role="tablist" aria-label="Choose a channel"></div>
+      <div class="tk-viewing" id="t-viewing"></div>
       <div class="tk-tiles" id="t-tiles" aria-label="Totals by status"></div>
       <div class="tk-progress" aria-hidden="true"><span id="t-progress"></span></div>
-    </div>
-  </section>
 
-  <section class="block block-tight">
-    <div class="wrap">
-      <div class="section-head"><span class="eyebrow">Next up</span><h2>Still to finish</h2></div>
+      <h3 class="tk-h3">Still to finish</h3>
       <ol class="tk-next" id="t-next"></ol>
-    </div>
-  </section>
+      <button class="btn tk-more" id="t-more" type="button" hidden></button>
 
-  <section class="block block-tight">
-    <div class="wrap">
-      <div class="explorer-bar">
-        <div class="section-head tk-head"><span class="eyebrow">Everything</span><h2>By series</h2></div>
+      <div class="explorer-bar tk-bar2">
+        <h3 class="tk-h3">All videos</h3>
         <div class="filters tk-filters" id="t-filters" role="group" aria-label="Show status"></div>
       </div>
       <div id="t-series"></div>
-    </div>
-  </section>
 
-  <section class="block block-tight">
-    <div class="wrap">
-      <div class="section-head"><span class="eyebrow">Sound</span><h2>Sound-effect folders</h2>
-        <p class="muted">Recordings found per kind. A kind with none stays silent in the video until files are added.</p></div>
-      <div class="tags" id="t-sound"></div>
+      <div id="t-sound-wrap" hidden>
+        <h3 class="tk-h3">Sound-effect folders</h3>
+        <p class="muted">Recordings found per kind. A kind with none stays silent until files are added.</p>
+        <div class="tags" id="t-sound"></div>
+      </div>
     </div>
   </section>
 
@@ -78,7 +83,7 @@
 
 <footer>
   <div class="wrap">
-    <span>Keshav AI Skills</span>
+    <span id="t-updated">Keshav AI Skills</span>
     <span><a href="https://github.com/keshavsingh3197/Keshav-AI-Skills/tree/main/projects" rel="noopener">projects/ on GitHub</a></span>
   </div>
 </footer>

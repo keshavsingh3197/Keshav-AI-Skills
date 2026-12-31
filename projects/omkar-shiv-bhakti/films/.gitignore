@@ -1,0 +1,21 @@
+# per-computer settings, media and run state stay on the computer
+paths.local.json
+PENDING_UPLOADS.md
+*.mp4
+*.wav
+*.mp3
+*.jpg
+*.png
+*.log
+*.out
+*/voice/
+*/out/
+*/drafts/
+*/sound/
+*/music/
+*/youtube_pack/
+*/plan.json
+*/captions.json
+_scheduled.json
+_auto_stopped.json
+_voice_queue.txt

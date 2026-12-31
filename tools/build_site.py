@@ -114,8 +114,18 @@ def publish_projects(out):
             json.dump(data, f, ensure_ascii=False)
         index.append({"id": name, "name": (data.get("project") or {}).get("name", name), "updated": data.get("updated", "")})
         print(f"project {name}: tracker -> data/projects/{name}.json")
+    channels = []
+    reg = os.path.join(PROJECTS, "channels.json")
+    if os.path.isfile(reg):
+        with open(reg, encoding="utf-8") as f:
+            channels = json.load(f).get("channels", [])
+        known = {p["id"] for p in index}
+        for c in channels:
+            for s in c.get("slots", []):
+                if s.get("project") and s["project"] not in known:
+                    raise SystemExit(f"projects/channels.json: {c.get('name')} {s.get('time')} names unknown project {s['project']!r}")
     with open(os.path.join(pdir, "index.json"), "w", encoding="utf-8") as f:
-        json.dump({"projects": index}, f, ensure_ascii=False, indent=1)
+        json.dump({"projects": index, "channels": channels}, f, ensure_ascii=False, indent=1)
 
 
 def main():

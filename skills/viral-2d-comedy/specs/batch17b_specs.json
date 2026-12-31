@@ -1,0 +1,516 @@
+[
+ {
+  "dir": "ep121_tau_bhool_YQbUPp0gPhQ",
+  "n": 121,
+  "slug": "ep121_tau_bhool",
+  "banner": "ताऊ को ताई की याद आई… चप्पल पड़ी! 😂🩴",
+  "base": "Ep121_ViralSquad_Tau_Ki_Bhool_Toon2D",
+  "scene": "scenes/expansion/place - Desi Charpai Room.png",
+  "cast": {
+   "naveen": [
+    "Naveen",
+    "raccoon",
+    "भतीजा नवीन",
+    "#dc2626",
+    "checked shirt, jeans"
+   ],
+   "tau": [
+    "Tau",
+    "elder",
+    "भुलक्कड़ ताऊ",
+    "#b45309",
+    "white kurta, dhoti"
+   ],
+   "amma": [
+    "Amma",
+    "woman",
+    "पड़ोस वाली अम्मा",
+    "#64748b",
+    "grey saree, white hair bun, slipper in hand"
+   ]
+  },
+  "captions": [
+   [
+    8.08,
+    10.0,
+    "naveen",
+    "ताऊ, कहां जा रहे हो? 🤔"
+   ],
+   [
+    10.1,
+    12.2,
+    "tau",
+    "अरे, ज़रा बाहर होके आता हूं! 🚶"
+   ],
+   [
+    12.32,
+    14.3,
+    "naveen",
+    "ठीक है।"
+   ],
+   [
+    17.28,
+    19.4,
+    "naveen",
+    "कहां रह गए ताऊ? अब तक ना आए! 🤨"
+   ],
+   [
+    24.24,
+    26.3,
+    "amma",
+    "नालायक! तुझे शर्म ना आई बुढ़ापे में?! 😠🩴"
+   ],
+   [
+    26.48,
+    28.6,
+    "naveen",
+    "ओए ओए! अरे अम्मा, क्यों मार रही हो मेरे ताऊ को? 😳"
+   ],
+   [
+    28.64,
+    32.1,
+    "amma",
+    "भैया, मैं खाट पे सो रही थी — ये बुड्ढा मुझे अपनी घरवाली समझ के जगाने लगा! 😤"
+   ],
+   [
+    32.32,
+    35.6,
+    "naveen",
+    "छी छी छी ताऊ! तुमने तो हमारी नाक कटवा दी! 🤦"
+   ],
+   [
+    35.76,
+    41.0,
+    "tau",
+    "भैया, मैं भूल गया… मुझे तेरी ताई की याद आ गई, एक लव स्टोरी फ़िल्म देख के! 🥺"
+   ],
+   [
+    41.3,
+    45.7,
+    "outro",
+    "हाहाहा!! ताऊ का रोमांस, अम्मा की चप्पल!! 😂🩴"
+   ]
+  ],
+  "stickers": [
+   [
+    "stk_kahan",
+    "ताऊ कहां गए? 🤨",
+    "#7c3aed",
+    "#ffffff"
+   ],
+   [
+    "stk_chappal",
+    "चप्पल सेवा! 🩴",
+    "#dc2626",
+    "#ffffff"
+   ],
+   [
+    "stk_yaad",
+    "ताई की याद आ गई! 🥺",
+    "#facc15",
+    "#111827"
+   ]
+  ],
+  "acts": [
+   {
+    "t": [
+     0.0,
+     24.24
+    ],
+    "who": [
+     [
+      "naveen",
+      "neutral",
+      "neutral",
+      "think",
+      "explain"
+     ],
+     [
+      "tau",
+      "happy",
+      "happy",
+      "nod",
+      "explain"
+     ]
+    ],
+    "stk": [
+     [
+      "stk_kahan",
+      17.5,
+      22.0
+     ]
+    ]
+   },
+   {
+    "t": [
+     24.24,
+     35.76
+    ],
+    "z": [
+     1.04,
+     1.12
+    ],
+    "shake": [
+     24.24,
+     26.5
+    ],
+    "who": [
+     [
+      "naveen",
+      "shock",
+      "shock",
+      "plead",
+      "explain"
+     ],
+     [
+      "tau",
+      "shock",
+      "shock",
+      "cower",
+      "cower"
+     ],
+     [
+      "amma",
+      "angry",
+      "angry",
+      "slap-swing",
+      "explain"
+     ]
+    ],
+    "stk": [
+     [
+      "stk_chappal",
+      24.5,
+      28.5
+     ]
+    ]
+   },
+   {
+    "t": [
+     35.76,
+     45.929
+    ],
+    "z": [
+     1.06,
+     1.15
+    ],
+    "p": [
+     -0.03,
+     0.04
+    ],
+    "who": [
+     [
+      "naveen",
+      "awkward",
+      "awkward",
+      "facepalm",
+      "facepalm"
+     ],
+     [
+      "tau",
+      "sad",
+      "sad",
+      "plead",
+      "plead"
+     ],
+     [
+      "amma",
+      "angry",
+      "angry",
+      "hands-on-hips",
+      "hands-on-hips"
+     ]
+    ],
+    "stk": [
+     [
+      "stk_yaad",
+      36.0,
+      41.0
+     ]
+    ]
+   }
+  ],
+  "thumb": {
+   "lines": [
+    "ताऊ ये",
+    "क्या किया?!",
+    "🩴😂"
+   ],
+   "badge": "ताई की याद आ गई!!",
+   "actors": [
+    [
+     "naveen",
+     "shock",
+     "facepalm"
+    ],
+    [
+     "amma",
+     "angry",
+     "hands-on-hips"
+    ]
+   ]
+  },
+  "title": "Tau Ko Tai Ki Yaad Aa Gayi! 😂🩴 | Viral 2D Comedy EP-121 #shorts #funny",
+  "desc": "ताऊ 'ज़रा बाहर होके आता हूं' बोलकर गए… और लौटे अम्मा की चप्पल खाकर! 🩴\nलव स्टोरी फ़िल्म देखकर ताऊ को ताई की याद आई — और ग़लत खाट पे ताई समझ बैठे! 😂\n\n⏱️ Comedy Beats:\n0:08 कहां जा रहे हो? 🤔\n0:17 अब तक ना आए! 🤨\n0:24 शर्म ना आई?! 🩴\n0:28 घरवाली समझ लिया! 😤\n0:35 ताई की याद आ गई! 🥺\n\n🎨 Viral Squad 2D Comedy Series ({TAG}) — Subscribe for Daily Viral Comedy Shorts!\n\n#shorts #funny #comedy #2danimation #desicomedy #naveencomedy #tau #indiananimation #hindicomedy #viral",
+  "tags": [
+   "tau comedy hindi",
+   "tai ki yaad comedy",
+   "desi 2d comedy shorts",
+   "hindi cartoon comedy",
+   "chappal comedy",
+   "funny hindi animation",
+   "village tau comedy animation",
+   "viral comedy animation 2027"
+  ]
+ },
+ {
+  "dir": "ep122_shayar_ladka_kUjRwMI5-f4",
+  "n": 122,
+  "slug": "ep122_shayar_ladka",
+  "banner": "रिश्ते में शायरी… शायर लड़का! 😂🎤",
+  "base": "Ep122_ViralSquad_Shayar_Ladka_Toon2D",
+  "scene": "scenes/ep01_jijaji/place - House Aangan Courtyard.png",
+  "cast": {
+   "naveen": [
+    "Naveen",
+    "raccoon",
+    "शायर नवीन",
+    "#dc2626",
+    "kurta with nehru jacket, scarf"
+   ],
+   "papa": [
+    "Papa",
+    "elder",
+    "नवीन के पापा",
+    "#b45309",
+    "white kurta, cap"
+   ],
+   "thakur": [
+    "Thakur Sahab",
+    "king",
+    "लड़की के पिता",
+    "#7c3aed",
+    "cream kurta, shawl, big mustache"
+   ]
+  },
+  "captions": [
+   [
+    6.24,
+    8.6,
+    "thakur",
+    "देखो जी, हमें तुम्हारा लौंडा तो पसंद है — पर ये काम क्या करे जी? 🤔"
+   ],
+   [
+    8.7,
+    13.7,
+    "papa",
+    "हमारा लड़का बहुत बड़ा शायर है जी! बात-बात पे शायरी मार देता! ✍️"
+   ],
+   [
+    13.84,
+    16.3,
+    "thakur",
+    "अरे वाह! ये तो बहुत बढ़िया बात है — एक शायरी हमें भी सुनवा दो! 😊"
+   ],
+   [
+    16.4,
+    18.7,
+    "papa",
+    "चल बेटा, एक शायरी सुना दे! 👉"
+   ],
+   [
+    23.2,
+    28.5,
+    "naveen",
+    "चाय पिला के तेने दिल तो जीत लिया… बाबा-बाबा! अब जान भी लेगी के?! 🎤"
+   ],
+   [
+    28.6,
+    30.4,
+    "thakur",
+    "वाह भाई वाह, बहुत बढ़िया! 👏"
+   ],
+   [
+    30.56,
+    36.5,
+    "naveen",
+    "मुंह फेर के खड़ी होगी… और मुंह पे फूंक मार देगी के?! 🎤😤"
+   ],
+   [
+    37.0,
+    42.8,
+    "outro",
+    "हाहाहा!! शायरी सुनके रिश्ता टूंग-टूंग!! 😂🎤"
+   ]
+  ],
+  "stickers": [
+   [
+    "stk_shayar",
+    "बहुत बड़ा शायर! ✍️",
+    "#7c3aed",
+    "#ffffff"
+   ],
+   [
+    "stk_irshad",
+    "इरशाद! 🎤",
+    "#2563eb",
+    "#ffffff"
+   ],
+   [
+    "stk_wah",
+    "वाह?… वाह?! 😶",
+    "#facc15",
+    "#111827"
+   ]
+  ],
+  "acts": [
+   {
+    "t": [
+     0.0,
+     23.2
+    ],
+    "who": [
+     [
+      "naveen",
+      "happy",
+      "happy",
+      "nod",
+      "nod"
+     ],
+     [
+      "papa",
+      "happy",
+      "happy",
+      "nod",
+      "explain"
+     ],
+     [
+      "thakur",
+      "neutral",
+      "happy",
+      "think",
+      "explain"
+     ]
+    ],
+    "stk": [
+     [
+      "stk_shayar",
+      9.0,
+      13.7
+     ],
+     [
+      "stk_irshad",
+      17.0,
+      22.0
+     ]
+    ]
+   },
+   {
+    "t": [
+     23.2,
+     30.56
+    ],
+    "z": [
+     1.04,
+     1.12
+    ],
+    "who": [
+     [
+      "naveen",
+      "happy",
+      "laugh",
+      "explain",
+      "explain"
+     ],
+     [
+      "thakur",
+      "neutral",
+      "happy",
+      "clap",
+      "clap"
+     ]
+    ]
+   },
+   {
+    "t": [
+     30.56,
+     43.05
+    ],
+    "z": [
+     1.06,
+     1.15
+    ],
+    "p": [
+     -0.03,
+     0.04
+    ],
+    "shake": [
+     36.5,
+     38.0
+    ],
+    "who": [
+     [
+      "naveen",
+      "happy",
+      "laugh",
+      "explain",
+      "explain"
+     ],
+     [
+      "papa",
+      "awkward",
+      "awkward",
+      "facepalm",
+      "facepalm"
+     ],
+     [
+      "thakur",
+      "shock",
+      "shock",
+      "facepalm",
+      "facepalm"
+     ]
+    ],
+    "stk": [
+     [
+      "stk_wah",
+      31.0,
+      36.5
+     ]
+    ]
+   }
+  ],
+  "thumb": {
+   "lines": [
+    "शायर",
+    "लड़का!",
+    "🎤😂"
+   ],
+   "badge": "चाय पिला के…!! ☕",
+   "actors": [
+    [
+     "naveen",
+     "happy",
+     "explain"
+    ],
+    [
+     "thakur",
+     "shock",
+     "facepalm"
+    ]
+   ]
+  },
+  "title": "Rishte Mein Shayar Ladka! 😂🎤 | Viral 2D Comedy EP-122 #shorts #funny",
+  "desc": "ठाकुर साहब: 'लड़का तो पसंद है, पर काम क्या करे?' — पापा: 'बहुत बड़ा शायर है!' ✍️\n'एक शायरी सुनाओ!' — और नवीन ने ऐसी शायरी मारी कि रिश्ता टूंग-टूंग हो गया! 😂🎤\n\n⏱️ Comedy Beats:\n0:06 काम क्या करे? 🤔\n0:08 बहुत बड़ा शायर! ✍️\n0:16 शायरी सुना दे! 🎤\n0:23 चाय पिला के… ☕\n0:30 मुंह फेर के… 😶\n\n🎨 Viral Squad 2D Comedy Series ({TAG}) — Subscribe for Daily Viral Comedy Shorts!\n\n#shorts #funny #comedy #2danimation #desicomedy #naveencomedy #shayari #indiananimation #hindicomedy #viral",
+  "tags": [
+   "shayar ladka comedy",
+   "rishta shayari comedy hindi",
+   "desi 2d comedy shorts",
+   "hindi cartoon comedy",
+   "funny shayari animation",
+   "funny hindi animation",
+   "village rishta comedy",
+   "viral comedy animation 2027"
+  ]
+ }
+]

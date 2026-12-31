@@ -1,13 +1,26 @@
 {
  "schema": "keshav-tracker/1",
- "updated": "2026-12-31 14:14 IST",
+ "updated": "2026-12-31 16:43 IST",
  "project": {
-  "name": "KESHAV ANIM FF",
+  "name": "Safety stories",
   "skill": "safety-kahaani",
   "handoff": "projects/keshav-anim-ff/HANDOFF.md",
+  "channel": {
+   "name": "KESHAV ANIM FF",
+   "handle": "@keshav-anim-ff",
+   "id": "UC9k7WYGuPndYSpmdTUWr7eA"
+  },
   "series": {
-   "raat_ki_kahaani": "Raat Ki Kahaani · long stories · 21:00 IST",
-   "pov_shorts": "POV Safety shorts · 12:30 IST"
+   "raat_ki_kahaani": {
+    "name": "Raat Ki Kahaani",
+    "slot": "21:00 IST",
+    "format": "16:9 long story, 2-5 min"
+   },
+   "pov_shorts": {
+    "name": "POV Safety shorts",
+    "slot": "12:30 IST",
+    "format": "9:16 short, 60-80 s"
+   }
   },
   "statuses": [
    "idea",
@@ -25,9 +38,9 @@
    "lines": 47,
    "planned": "2027-01-02T21:00:00+05:30",
    "voice_model": "gemini-3.8-flash-tts",
-   "status": "rendered",
-   "video_id": null,
-   "next": "frames check + schedule (last try: YouTube daily upload limit; retry after 13:30 IST)"
+   "status": "scheduled",
+   "video_id": "dK6CIeN7veU",
+   "next": "nothing (owner can watch it in YouTube Studio)"
   },
   {
    "n": "RK-02",
@@ -36,9 +49,9 @@
    "lines": 32,
    "planned": "2027-01-03T21:00:00+05:30",
    "voice_model": "gemini-3.8-flash-lite-tts",
-   "status": "rendered",
-   "video_id": null,
-   "next": "frames check + schedule"
+   "status": "scheduled",
+   "video_id": "kva7Qvewd3g",
+   "next": "nothing (owner can watch it in YouTube Studio)"
   },
   {
    "n": "RK-03",
@@ -47,9 +60,9 @@
    "lines": 28,
    "planned": "2027-01-04T21:00:00+05:30",
    "voice_model": "gemini-3.8-flash-lite-tts",
-   "status": "rendered",
-   "video_id": null,
-   "next": "frames check + schedule"
+   "status": "scheduled",
+   "video_id": "YOMmg5osuu0",
+   "next": "nothing (owner can watch it in YouTube Studio)"
   },
   {
    "n": "RK-04",
@@ -58,9 +71,9 @@
    "lines": 25,
    "planned": "2027-01-05T21:00:00+05:30",
    "voice_model": "gemini-3.8-flash-lite-tts",
-   "status": "rendered",
-   "video_id": null,
-   "next": "frames check + schedule"
+   "status": "scheduled",
+   "video_id": "Dn-mkdEInak",
+   "next": "nothing (owner can watch it in YouTube Studio)"
   },
   {
    "n": "RK-05",
@@ -69,9 +82,9 @@
    "lines": 27,
    "planned": "2027-01-06T21:00:00+05:30",
    "voice_model": "gemini-3.8-flash-lite-tts",
-   "status": "needs voices",
+   "status": "rendered",
    "video_id": null,
-   "next": "11 voice lines failed (quota); re-run render after 13:30 IST"
+   "next": "frames check + schedule"
   },
   {
    "n": "RK-06",
@@ -80,9 +93,9 @@
    "lines": 21,
    "planned": "2027-01-07T21:00:00+05:30",
    "voice_model": "gemini-3.8-flash-lite-tts",
-   "status": "storyboard + scenes",
+   "status": "rendered",
    "video_id": null,
-   "next": "voices + render"
+   "next": "frames check + schedule"
   },
   {
    "n": "RK-07",
@@ -91,9 +104,9 @@
    "lines": 23,
    "planned": "2027-01-08T21:00:00+05:30",
    "voice_model": "gemini-3.8-flash-lite-tts",
-   "status": "storyboard + scenes",
+   "status": "rendered",
    "video_id": null,
-   "next": "voices + render"
+   "next": "frames check + schedule"
   },
   {
    "n": "RK-08",
@@ -200,6 +213,204 @@
    "title": "Online Dost Ne Akele Milne Bulaya 😨📱 Jaoge Ya Batoge?",
    "lines": 15,
    "planned": "2027-01-18T21:00:00+05:30",
+   "voice_model": "gemini-3.8-flash-lite-tts",
+   "status": "storyboard + scenes",
+   "video_id": null,
+   "next": "voices + render"
+  },
+  {
+   "n": "RK-18",
+   "slug": "rk18_balcony_ki_railing",
+   "title": "7th Floor Ki Balcony, Shuttle AC Pe Gira: Stool Pe Chadhoge? 😱",
+   "lines": 17,
+   "planned": "2027-01-19T21:00:00+05:30",
+   "voice_model": "gemini-3.8-flash-lite-tts",
+   "status": "storyboard + scenes",
+   "video_id": null,
+   "next": "voices + render"
+  },
+  {
+   "n": "RK-19",
+   "slug": "rk19_dadaji_ki_meethi_goli",
+   "title": "Dadaji Ki 'Meethi Goli' Kha Li 😨💊 Ulti Karwaoge Ya 108?",
+   "lines": 16,
+   "planned": "2027-01-20T21:00:00+05:30",
+   "voice_model": "gemini-3.8-flash-lite-tts",
+   "status": "storyboard + scenes",
+   "video_id": null,
+   "next": "voices + render"
+  },
+  {
+   "n": "RK-20",
+   "slug": "rk20_like_karo_paise_kamao",
+   "title": "Like Karo, ₹150 Lo: Part-Time Job Ya Jaal? 😱📱",
+   "lines": 16,
+   "planned": "2027-01-21T21:00:00+05:30",
+   "voice_model": "gemini-3.8-flash-lite-tts",
+   "status": "storyboard + scenes",
+   "video_id": null,
+   "next": "voices + render"
+  },
+  {
+   "n": "RK-21",
+   "slug": "rk21_dadaji_ko_chakkar",
+   "title": "Dadaji Ko Walk Pe Chakkar: Sugar Patient Ko Meetha Doge? 😨🍬",
+   "lines": 16,
+   "planned": "2027-01-22T21:00:00+05:30",
+   "voice_model": "gemini-3.8-flash-lite-tts",
+   "status": "storyboard + scenes",
+   "video_id": null,
+   "next": "voices + render"
+  },
+  {
+   "n": "RK-22",
+   "slug": "rk22_kaan_mein_earphone",
+   "title": "Kaan Mein Earphone, Saamne Truck! 😱🎧 Sadak Par Ek Galti",
+   "lines": 15,
+   "planned": "2027-01-23T21:00:00+05:30",
+   "voice_model": "gemini-3.8-flash-lite-tts",
+   "status": "storyboard + scenes",
+   "video_id": null,
+   "next": "voices + render"
+  },
+  {
+   "n": "RK-23",
+   "slug": "rk23_heater_aur_rajai",
+   "title": "Heater Ke Paas Rajai, Raat 2 Baje Aag! 🔥😨 Paani Daaloge?",
+   "lines": 14,
+   "planned": "2027-01-24T21:00:00+05:30",
+   "voice_model": "gemini-3.8-flash-lite-tts",
+   "status": "storyboard + scenes",
+   "video_id": null,
+   "next": "voices + render"
+  },
+  {
+   "n": "RK-24",
+   "slug": "rk24_gas_ki_badboo",
+   "title": "Subah 5 Baje Gas Ki Badboo! Light Jalaoge? 😱🔥",
+   "lines": 15,
+   "planned": "2027-01-25T21:00:00+05:30",
+   "voice_model": "gemini-3.8-flash-lite-tts",
+   "status": "storyboard + scenes",
+   "video_id": null,
+   "next": "voices + render"
+  },
+  {
+   "n": "RK-25",
+   "slug": "rk25_qr_scan_karo_paise_lo",
+   "title": "Paise Lene Ke Liye PIN Daalo? 😨📱 QR Code Scam",
+   "lines": 13,
+   "planned": "2027-01-26T21:00:00+05:30",
+   "voice_model": "gemini-3.8-flash-lite-tts",
+   "status": "storyboard + scenes",
+   "video_id": null,
+   "next": "voices + render"
+  },
+  {
+   "n": "RK-26",
+   "slug": "rk26_khet_mein_saanp",
+   "title": "Khet Mein Saanp Ne Kaata! Zeher Chooso Ya Hospital? 😱🐍",
+   "lines": 15,
+   "planned": "2027-01-27T21:00:00+05:30",
+   "voice_model": "gemini-3.8-flash-lite-tts",
+   "status": "storyboard + scenes",
+   "video_id": null,
+   "next": "voices + render"
+  },
+  {
+   "n": "RK-27",
+   "slug": "rk27_aaj_raat_bijli_kategi",
+   "title": "'Aaj Raat 9:30 Bijli Kategi' SMS! Officer Ka Number? 😨⚡",
+   "lines": 14,
+   "planned": "2027-01-28T21:00:00+05:30",
+   "voice_model": "gemini-3.8-flash-lite-tts",
+   "status": "storyboard + scenes",
+   "video_id": null,
+   "next": "voices + render"
+  },
+  {
+   "n": "RK-28",
+   "slug": "rk28_band_gaadi_mein_gudiya",
+   "title": "Bas 5 Minute... Band Gaadi Mein Bachchi! 😱🚗 Sheesha Todoge?",
+   "lines": 17,
+   "planned": "2027-01-29T21:00:00+05:30",
+   "voice_model": "gemini-3.8-flash-lite-tts",
+   "status": "storyboard + scenes",
+   "video_id": null,
+   "next": "voices + render"
+  },
+  {
+   "n": "RK-29",
+   "slug": "rk29_25_lakh_ki_lottery",
+   "title": "Dadaji Ki 25 Lakh Ki Lottery! Pehle Tax Bhejo? 🤑😨",
+   "lines": 14,
+   "planned": "2027-01-30T21:00:00+05:30",
+   "voice_model": "gemini-3.8-flash-lite-tts",
+   "status": "storyboard + scenes",
+   "video_id": null,
+   "next": "voices + render"
+  },
+  {
+   "n": "RK-30",
+   "slug": "rk30_balti_bhar_paani",
+   "title": "Sirf Ek Balti Paani... 2 Saal Ki Chinki! 😱🪣 Ulta Latkaoge?",
+   "lines": 14,
+   "planned": "2027-01-31T21:00:00+05:30",
+   "voice_model": "gemini-3.8-flash-lite-tts",
+   "status": "storyboard + scenes",
+   "video_id": null,
+   "next": "voices + render"
+  },
+  {
+   "n": "RK-31",
+   "slug": "rk31_raat_ka_auto",
+   "title": "Raat 11 Baje Auto Ne Raasta Badla! 😨🛺 Chup Rahogi Ya...?",
+   "lines": 14,
+   "planned": "2027-02-01T21:00:00+05:30",
+   "voice_model": "gemini-3.8-flash-lite-tts",
+   "status": "storyboard + scenes",
+   "video_id": null,
+   "next": "voices + render"
+  },
+  {
+   "n": "RK-32",
+   "slug": "rk32_mummy_main_musibat_mein",
+   "title": "Mummy Bachao! Awaaz Bete Ki, Par Beta Nahi? 😱📞",
+   "lines": 14,
+   "planned": "2027-02-02T21:00:00+05:30",
+   "voice_model": "gemini-3.8-flash-lite-tts",
+   "status": "storyboard + scenes",
+   "video_id": null,
+   "next": "voices + render"
+  },
+  {
+   "n": "RK-33",
+   "slug": "rk33_gale_mein_atka_nivala",
+   "title": "Dadaji Ke Gale Mein Atka Nivala! Paani Pilaoge? 😨🍽️",
+   "lines": 14,
+   "planned": "2027-02-03T21:00:00+05:30",
+   "voice_model": "gemini-3.8-flash-lite-tts",
+   "status": "storyboard + scenes",
+   "video_id": null,
+   "next": "voices + render"
+  },
+  {
+   "n": "RK-34",
+   "slug": "rk34_gas_ka_dard_ya_dil",
+   "title": "Papa Ko 'Gas' Ka Dard... Ya Heart Attack? 😨❤️",
+   "lines": 16,
+   "planned": "2027-02-04T21:00:00+05:30",
+   "voice_model": "gemini-3.8-flash-lite-tts",
+   "status": "storyboard + scenes",
+   "video_id": null,
+   "next": "voices + render"
+  },
+  {
+   "n": "RK-35",
+   "slug": "rk35_baarish_mein_khamba",
+   "title": "Baarish Ka Paani Aur Khambe Mein Current! Haath Pakdoge? 😱⚡",
+   "lines": 15,
+   "planned": "2027-02-05T21:00:00+05:30",
    "voice_model": "gemini-3.8-flash-lite-tts",
    "status": "storyboard + scenes",
    "video_id": null,

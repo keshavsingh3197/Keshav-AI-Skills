@@ -86,6 +86,26 @@
       "slug": "rk17_insta_wala_dost",
       "planned_ist": "2027-01-18T21:00:00+05:30",
       "voice_model": "gemini-3.8-flash-lite-tts"
+    },
+    {
+      "slug": "rk18_balcony_ki_railing",
+      "planned_ist": "2027-01-19T21:00:00+05:30",
+      "voice_model": "gemini-3.8-flash-lite-tts"
+    },
+    {
+      "slug": "rk19_dadaji_ki_meethi_goli",
+      "planned_ist": "2027-01-20T21:00:00+05:30",
+      "voice_model": "gemini-3.8-flash-lite-tts"
+    },
+    {
+      "slug": "rk20_like_karo_paise_kamao",
+      "planned_ist": "2027-01-21T21:00:00+05:30",
+      "voice_model": "gemini-3.8-flash-lite-tts"
+    },
+    {
+      "slug": "rk21_dadaji_ko_chakkar",
+      "planned_ist": "2027-01-22T21:00:00+05:30",
+      "voice_model": "gemini-3.8-flash-lite-tts"
     }
   ]
 }

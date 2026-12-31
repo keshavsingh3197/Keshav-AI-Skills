@@ -17,13 +17,13 @@
 - **thumb:** `dict(scene=i, face=(style, mood, x, y, scale), text=[(text, colour, size)], zoom, focus)`.
 
 ## Backgrounds
-`cabin`, `road-night`, `village-night`, `underpass`, `underpass-dawn`, `flat-night`, `corridor`, `stairwell`, `building-ext`, `balcony`, `street-fire`, `street-dawn`, `flat-midnight`, `corridor5`, `office-night`, `river-dusk`, `river-evening`, `lift-dark`, `lift-lit`, `corridor7`, `mela`, `mela-desk`, `room-winter`, `hospital`, `expressway`, `bathroom`, `flat-day`, `highway-dark`, `chowki`, `chowki-dawn` (add `:blur` for close-ups)
+`cabin`, `cabin-day`, `road-night`, `village-night`, `underpass`, `underpass-dawn`, `flat-night`, `corridor`, `stairwell`, `building-ext`, `balcony`, `street-fire`, `street-dawn`, `flat-midnight`, `corridor5`, `office-night`, `river-dusk`, `river-evening`, `lift-dark`, `lift-lit`, `corridor7`, `mela`, `mela-desk`, `room-winter`, `hospital`, `expressway`, `bathroom`, `flat-day`, `rooftop`, `street-day`, `balcony-day`, `highway-dark`, `chowki`, `chowki-dawn`, `kitchen`, `kitchen-night`, `khet-dusk`, `khet-night` (add `:blur` for close-ups)
 
 ## Foregrounds
 `front-seats`, `dash`, `balcony-rail`, `bushes`, `rail-near`
 
 ## Props
-`car`, `torch`, `gps`, `rope`, `flames`, `truck`, `dupatta`, `phonelight`, `towels`, `glare`, `barrier`, `stick`, `bottle`, `peephole`, `balloons`, `angithi`, `lorry`, `bucket`
+`car`, `torch`, `gps`, `rope`, `flames`, `truck`, `dupatta`, `phonelight`, `towels`, `glare`, `barrier`, `stick`, `bottle`, `peephole`, `balloons`, `angithi`, `lorry`, `bucket`, `puppy`, `kite`, `iron_rod`, `stool`, `shuttle`, `pills`, `earbuds` (opts `ear`, `music`), `heater` (opt `on`), `gas_smell` (opt `k`), `snake` (opt `gone`), `balti` (opts `splash`, `colour`), `auto` (opts `moving`, `flip`), `dinner_table` (opt `w`; list after the actors), `khamba` (opt `sparks`)
 
 ## Cast (Gemini voice)
 | style | voice | voice brief | outfit |

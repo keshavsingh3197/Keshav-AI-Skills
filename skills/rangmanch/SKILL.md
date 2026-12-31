@@ -203,6 +203,12 @@ any silent cue and on music closer than 20 dB to the voice on any speech frame, 
 Hand over: the MP4 path(s), the QA score, the granth the film follows, `granth_check.md`, `SOUND.md` (loudness numbers,
 music licence, the 5 moments to check with headphones) and `CREDITS.txt`. Never say "it sounds good": Claude cannot listen.
 
+## Running a daily series
+
+A whole channel series made with this skill (scripts, granth checks, plans, the production tools, autopilot and the
+hand-off) lives in [`projects/omkar-shiv-bhakti/`](../../projects/omkar-shiv-bhakti/HANDOFF.md): Bhakti Katha on
+OMKAR SHIV Bhakti. Start there to continue it or to copy its set-up for another series.
+
 ## Known limits (say them)
 - The bundled CC0 library has no wood clack, rope creak, cloth swish, low war drum, war horn, sword or fire crackle
   yet. Most play a close real stand-in; fire has none (an aarti or havan flame needs the user's own file, or drop it).

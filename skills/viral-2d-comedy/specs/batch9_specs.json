@@ -1,0 +1,371 @@
+[
+{
+ "dir": "ep62_chupa_lover_MWY_gMmsbzE", "n": 62, "slug": "ep62_chupa_lover",
+ "banner": "पापा आ गए, छुप जा! 😂🩴", "base": "Ep62_ViralSquad_Papa_Aa_Gaye_Chhup_Ja_Toon2D",
+ "scene": "scenes/ep01_jijaji/place - House Aangan Courtyard.png",
+ "cast": {
+  "naveen": ["Aashiq Rocket", "raccoon", "आशिक़ नवीन (रॉकेट)", "#dc2626", "white shirt, blue jeans"],
+  "pinki":  ["Pinki", "woman", "पिंकी", "#db2777", "pink suit with dupatta"],
+  "papa":   ["Pinki ke Papa", "elder", "पिंकी के पापा", "#475569", "white kurta, grey waistcoat"]
+ },
+ "captions": [
+  [3.12, 6.80, "naveen", "ए जी, सुनो! मुझे तुमसे एक बात कहनी है! 😊"],
+  [6.96, 7.70, "pinki", "क्या बात? 🤨"],
+  [7.84, 9.70, "naveen", "मैं तुमसे बहुत ज़्यादा प्यार करूं! 💘"],
+  [9.84, 11.10, "pinki", "तो मैं क्या करूं इसमें? 😏"],
+  [11.28, 12.90, "naveen", "अजी, तुम भी मुझसे प्यार कर लो! 🥺"],
+  [13.04, 14.70, "pinki", "कर लूंगी — पर एक शर्त है! ☝️"],
+  [14.88, 17.10, "naveen", "बताओ! हर शर्त मंज़ूर है तुम्हारी! 🙌"],
+  [17.28, 20.70, "pinki", "तुम्हें मुझसे शादी करनी पड़ेगी! 💍"],
+  [20.88, 22.40, "naveen", "शादी तो आज ही कर लो! 😍"],
+  [22.56, 26.10, "pinki", "ठीक है! फिर मेरे घर चलो — एक कप चाय पिलाऊंगी! ☕"],
+  [26.32, 30.50, "naveen", "घर पे तो तुम्हारे पापा होंगे — मुझे देख के क्या कहेंगे? 😰"],
+  [30.64, 33.00, "pinki", "पापा आज किसी काम से बाहर गए हैं! 😉"],
+  [33.12, 37.60, "naveen", "तो ठीक है — चलो! ☕"],
+  [37.84, 46.60, "naveen", "मज़ा आएगा! चाय भी, बातें भी… 😍☕"],
+  [46.80, 49.50, "pinki", "लगता है पापा आ रहे हैं! अब क्या करूं?! 😱"],
+  [49.68, 53.20, "pinki", "तुम यहीं कहीं छुप जाओ — जल्दी! 🫣"],
+  [53.36, 57.30, "pinki", "आई पापा, आई! 🏃‍♀️"],
+  [57.44, 61.30, "papa", "दिन में ही कुंडी लगा के बैठी है — यहां कौन से चोर आ रहे हैं?! 🤨"],
+  [61.44, 62.10, "pinki", "एक सेकंड! 😬"],
+  [62.24, 63.60, "pinki", "अरे पापा, इस कमरे में क्या कर रहे हो?! 😰"],
+  [63.76, 70.10, "papa", "तू चुप हो जा! मेरे कागज़ रह गए यहां… 📄"],
+  [70.32, 78.50, "papa", "…और ये चप्पल किसकी है?! 🩴😠"],
+  [78.72, 83.70, "naveen", "म… मैं, भाई! 😅"],
+  [83.92, 85.20, "outro", "हाहाहा!! चाय भी गई, चप्पल भी पकड़ी गई!! 😂🩴"]
+ ],
+ "stickers": [
+  ["stk_shart",   "एक शर्त — शादी! 💍",   "#db2777", "#ffffff"],
+  ["stk_papa",    "पापा आ गए!! 😱",       "#dc2626", "#ffffff"],
+  ["stk_chappal", "किसकी चप्पल?! 🩴",     "#facc15", "#111827"]
+ ],
+ "acts": [
+  {"t": [0.0, 46.8], "who": [["naveen","happy","happy","nod","explain"],["pinki","neutral","laugh","hands-on-hips","shrug"]],
+   "hearts": true, "stk": [["stk_shart", 17.5, 22.5]]},
+  {"t": [46.8, 57.44], "z": [1.05, 1.12], "p": [0.03, -0.02], "speedlines": [49.68, 53.2],
+   "who": [["naveen","shock","shock","cower","cower"],["pinki","shock","shock","cower","plead"]],
+   "stk": [["stk_papa", 47.0, 52.0]]},
+  {"t": [57.44, 85.38], "z": [1.06, 1.14], "p": [-0.03, 0.04], "shake": [70.32, 73.0],
+   "who": [["naveen","awkward","awkward","cower","shrug"],["pinki","shock","shock","cower","plead"],["papa","angry","angry","hands-on-hips","hands-on-hips"]],
+   "stk": [["stk_chappal", 71.0, 77.0]]}
+ ],
+ "thumb": {"lines": ["पापा आ गए!!", "छुप जा जल्दी", "चप्पल पकड़ी 😂"], "badge": "ये चप्पल किसकी है?! 🩴",
+  "actors": [["naveen","shock","cower"],["pinki","shock","cower"],["papa","angry","hands-on-hips"]]},
+ "title": "Papa Aa Gaye, Chhup Ja! 😂🩴 | Viral 2D Comedy EP-62 #shorts #funny",
+ "desc": "आशिक़ नवीन (Rocket) पिंकी के घर चाय पीने आया — 'पापा तो बाहर गए हैं!' ☕\n…तभी पापा लौट आए, और एक चप्पल ने सारा भेद खोल दिया! 🩴😂\n\n⏱️ Comedy Beats:\n0:13 एक शर्त — शादी! 💍\n0:26 पापा होंगे तो? 😰\n0:49 छुप जाओ जल्दी! 🫣\n1:10 ये चप्पल किसकी?! 🩴\n1:18 मैं भाई! 😅\n\n🎨 Viral Squad 2D Comedy Series ({TAG}) — Subscribe for Daily Viral Comedy Shorts!\n\n#shorts #funny #comedy #2danimation #desicomedy #naveencomedy #lovecomedy #indiananimation #hindicomedy #viral #rocket",
+ "tags": ["papa aa gaye comedy", "lover hides comedy 2d", "chappal comedy hindi", "desi 2d comedy shorts", "hindi cartoon comedy", "love story comedy animation", "funny hindi animation", "viral comedy animation 2027"]
+},
+{
+ "dir": "ep63_parcel_tip_Tfk2H5OoiiI", "n": 63, "slug": "ep63_parcel_tip",
+ "banner": "₹300 की टिप, दुआ उलटी 😂📦", "base": "Ep63_ViralSquad_Parcel_Wale_Ki_Dua_Toon2D",
+ "scene": "scenes/ep01_jijaji/place - Village Gali.png",
+ "cast": {
+  "naveen": ["Gym Rocket", "raccoon", "जिम वाला नवीन (रॉकेट)", "#dc2626", "black vest, grey track pants"],
+  "chhotu": ["Chhotu Delivery", "scholar", "छोटू (डिलीवरी)", "#ea580c", "orange delivery t-shirt, cap"],
+  "bahu":   ["Chhotu ki Bahu", "woman", "छोटू की बहू", "#7c3aed", "purple saree"]
+ },
+ "captions": [
+  [0.32, 2.60, "naveen", "ला भाई ला, हमारा पार्सल दे! 📦"],
+  [2.72, 4.40, "chhotu", "आ गए भैया जी — हां जी! 📦"],
+  [4.58, 10.10, "naveen", "हुंह… हुंह… डोला बन रहा है! 💪"],
+  [10.32, 12.80, "chhotu", "ये क्या कर रहे हो भैया?! 😳"],
+  [12.90, 18.50, "naveen", "जवानी का खून है भाई — जिम करें हैं! बॉडी तो बननी है! 💪"],
+  [18.64, 22.30, "naveen", "देख ना — डोला ऊपर को बढ़िया हो रहा है! 💪"],
+  [22.48, 26.80, "naveen", "यार, पार्सल भी कमज़ोरी मंगा लिया! कितने रुपए हुए तेरे? 💸"],
+  [26.96, 29.60, "chhotu", "₹200 हो गए भैया! 🧾"],
+  [29.76, 36.60, "naveen", "ले, ₹500 रख! ₹300 टिप के रख ले अपने — यूं ही तो मज़ा है! 😎"],
+  [36.80, 38.50, "chhotu", "₹300 की टिप?! 🤑"],
+  [38.72, 43.30, "chhotu", "भैया, तुम तो बहुत मालदार आदमी हो — ज़िंदगी में मौज ही मौज होगी! 😍"],
+  [43.52, 51.30, "naveen", "मौज तो है — बस एक ही कमी है! कोई सुंदर-सुशील कन्या आ जावे, फिर मौज ही मौज! 💘"],
+  [51.52, 60.00, "chhotu", "कैसी छोटी बात कर रहे हो! मैं भगवान से दुआ करूंगा — तुम्हें आज ही कन्या मिल जा! 🙏"],
+  [60.16, 66.00, "naveen", "वाह भाई वाह! तूने तो मेरी मनोकामना पूरी कर दी! ले, ₹500 और रख! 💸"],
+  [66.08, 72.00, "chhotu", "आज ही मिल जाएगी भैया — तुम बेफ़िक्र रहो! 😇"],
+  [72.16, 72.80, "naveen", "बस भैया बस! 🙌"],
+  [72.96, 78.40, "chhotu", "आ जा, बैठ जा! 🛵"],
+  [78.56, 81.90, "naveen", "ये कौन है भैया?! 😳"],
+  [82.00, 86.50, "chhotu", "ये मेरी बहू है! 😁"],
+  [86.60, 88.40, "outro", "हाहाहा!! दुआ कबूल — पर कन्या उसकी!! 😂🛵"]
+ ],
+ "stickers": [
+  ["stk_tip",  "₹300 टिप! 🤑",       "#16a34a", "#ffffff"],
+  ["stk_dua",  "आज ही कन्या! 🙏",    "#db2777", "#ffffff"],
+  ["stk_bahu", "मेरी बहू है! 😁",    "#facc15", "#111827"]
+ ],
+ "acts": [
+  {"t": [0.0, 51.52], "who": [["naveen","happy","laugh","hands-on-hips","explain"],["chhotu","neutral","surprised","nod","shrug"]],
+   "stk": [["stk_tip", 30.5, 36.5]]},
+  {"t": [51.52, 72.96], "z": [1.05, 1.12], "p": [0.03, -0.02], "hearts": true,
+   "who": [["naveen","happy","laugh","clap","clap"],["chhotu","happy","laugh","nod","plead"]],
+   "stk": [["stk_dua", 53.0, 59.0]]},
+  {"t": [72.96, 88.7], "z": [1.06, 1.14], "p": [-0.03, 0.04], "shake": [82.0, 84.5],
+   "who": [["naveen","shock","shock","facepalm","facepalm"],["chhotu","laugh","laugh","nod","hands-on-hips"],["bahu","happy","happy","wave","wave"]],
+   "stk": [["stk_bahu", 82.2, 86.4]]}
+ ],
+ "thumb": {"lines": ["₹800 टिप!!", "दुआ मिली…", "कन्या किसकी? 😂"], "badge": "ये मेरी बहू है!! 🛵",
+  "actors": [["naveen","shock","facepalm"],["chhotu","laugh","clap"],["bahu","happy","nod"]]},
+ "title": "Parcel Wale Ki Dua 😂📦 | Viral 2D Comedy EP-63 #shorts #funny",
+ "desc": "जिम वाला नवीन (Rocket) ₹200 के पार्सल पर ₹800 टिप दे गया — बदले में डिलीवरी वाले छोटू ने दुआ दी: 'आज ही कन्या मिलेगी!' 🙏\n…कन्या आई भी — पर छोटू की बाइक पर! 🛵😂\n\n⏱️ Comedy Beats:\n0:12 जवानी का खून! 💪\n0:29 ₹300 टिप रख! 🤑\n0:43 बस एक कमी है… 💘\n0:51 आज ही कन्या मिलेगी! 🙏\n1:18 ये मेरी बहू है! 😁\n\n🎨 Viral Squad 2D Comedy Series ({TAG}) — Subscribe for Daily Viral Comedy Shorts!\n\n#shorts #funny #comedy #2danimation #desicomedy #naveencomedy #gymcomedy #indiananimation #hindicomedy #viral #rocket",
+ "tags": ["delivery boy comedy", "parcel tip comedy 2d", "gym boy comedy hindi", "desi 2d comedy shorts", "hindi cartoon comedy", "dua comedy", "funny hindi animation", "viral comedy animation 2027"]
+},
+{
+ "dir": "ep64_dost_alibi_e4JZhw0nNOA", "n": 64, "slug": "ep64_dost_alibi",
+ "banner": "दोस्त की झूठी गवाही 😂👵", "base": "Ep64_ViralSquad_Dost_Ki_Jhoothi_Gawahi_Toon2D",
+ "scene": "scenes/expansion/place - Village Chowk Tea Stall.png",
+ "cast": {
+  "naveen": ["Gawah Rocket", "raccoon", "गवाह नवीन (रॉकेट)", "#dc2626", "yellow shirt, blue jeans"],
+  "bunty":  ["Bunty", "scholar", "बंटी", "#0ea5e9", "blue checked shirt, black trousers"],
+  "bhabhi": ["Bhabhi", "woman", "भाभी (बंटी की बहू)", "#db2777", "red saree"]
+ },
+ "captions": [
+  [0.32, 5.20, "bunty", "नवीन! पिछले हफ्ते मैं काजल से मिलने गया — बहू को पता चल गया! 😰"],
+  [5.36, 10.40, "bunty", "मैंने तेरा नाम ले लिया! बचा ले यार — वो पीछे-पीछे आ रही है! 🙏"],
+  [10.56, 11.20, "naveen", "भाभी नमस्ते! 🙏"],
+  [11.36, 13.30, "bhabhi", "नमस्ते। ये पिछले हफ्ते कहां था? 🤨"],
+  [13.44, 15.00, "naveen", "पिछले हफ्ते तो मेरे साथ ही था! 😇"],
+  [15.12, 18.10, "bhabhi", "पर इसने तो बोला था मेरठ गया था? 🤨"],
+  [18.24, 20.30, "naveen", "मेरठ! मैं और ये — दोनों साथ गए! 😅"],
+  [20.40, 26.20, "bhabhi", "पर इसने तो कहा था दादी गुज़र गई! 😏"],
+  [26.40, 36.20, "naveen", "दादी दिल्ली की हैं ना! जैसे ही पता चला, हम मेरठ से सीधे दिल्ली गए — सारा काम निपटा के आए! 😅"],
+  [36.40, 41.40, "bhabhi", "पर इसकी गाड़ी में बोतल मिली थी मुझे! 🍾"],
+  [41.60, 52.90, "naveen", "भाभी, दादी के गम में मुझसे रहा ना गया — थोड़ी मैंने पी ली, बोतल इसकी गाड़ी में रह गई! इसने ना पी बेचारे ने! 🙈"],
+  [53.04, 56.90, "bhabhi", "और ये तो पायल के साथ था! 😠"],
+  [57.12, 70.40, "naveen", "अरे वो कॉलेज वाली काजल? मेरी दोस्त है! दादी से बहुत लगाव था उसका — इसीलिए वो भी दिल्ली गई थी! 😅"],
+  [70.64, 73.80, "bhabhi", "काजल तो इसके बच्चे की मां बनने वाली है! 😡"],
+  [74.00, 76.50, "naveen", "म… मां?! 😳"],
+  [76.72, 83.80, "naveen", "भाभी, बहुत बड़ी गलतफ़हमी है! काजल के पेट में इसका बच्चा ना है — वो मेरी दादी है! 🤯"],
+  [84.00, 84.50, "bhabhi", "दादी?! 😵"],
+  [84.64, 96.50, "naveen", "हां! दादी की आख़िरी इच्छा थी कि काजल की कोख से जन्म लें — इस बेचारे ने बस मेरी बात मान ली! 🙏"],
+  [96.72, 102.80, "naveen", "इसकी कोई गलती ना — वो बच्चा ना, वो मेरी दादी है! 👵"],
+  [103.04, 103.80, "bhabhi", "कोई गलती तो ना? 🤨"],
+  [103.92, 112.00, "naveen", "इसकी कोई गलती ना — ये तो बहुत भला आदमी है! मेरे कहने पे करा है इसने! 😇"],
+  [112.24, 116.40, "bhabhi", "ठीक है… ले चलो इसे घर! 😤"],
+  [116.50, 117.70, "outro", "हाहाहा!! गवाही में दादी का नया जन्म!! 😂👵"]
+ ],
+ "stickers": [
+  ["stk_alibi",  "झूठा गवाह! 🤥",       "#7c3aed", "#ffffff"],
+  ["stk_bottle", "बोतल किसकी? 🍾",      "#16a34a", "#ffffff"],
+  ["stk_dadi",   "बच्चा = दादी?! 👵",   "#dc2626", "#ffffff"]
+ ],
+ "acts": [
+  {"t": [0.0, 10.56], "who": [["naveen","neutral","surprised","nod","nod"],["bunty","shock","shock","plead","plead"]]},
+  {"t": [10.56, 53.04], "z": [1.04, 1.1], "p": [0.03, -0.02],
+   "who": [["naveen","happy","laugh","explain","explain"],["bunty","awkward","awkward","cower","nod"],["bhabhi","angry","angry","hands-on-hips","hands-on-hips"]],
+   "stk": [["stk_alibi", 13.5, 19.5], ["stk_bottle", 37.0, 42.0]]},
+  {"t": [53.04, 117.934], "z": [1.06, 1.14], "p": [-0.03, 0.04], "shake": [76.72, 79.5],
+   "who": [["naveen","laugh","laugh","explain","explain"],["bunty","awkward","awkward","cower","shrug"],["bhabhi","shock","angry","hands-on-hips","hands-on-hips"]],
+   "stk": [["stk_dadi", 78.0, 84.0]]}
+ ],
+ "thumb": {"lines": ["झूठा गवाह!!", "बच्चा = दादी", "भाभी हैरान 😂"], "badge": "वो बच्चा ना, मेरी दादी है!! 👵",
+  "actors": [["naveen","laugh","explain"],["bunty","awkward","cower"],["bhabhi","shock","hands-on-hips"]]},
+ "title": "Dost Ki Jhoothi Gawahi 😂👵 | Viral 2D Comedy EP-64 #shorts #funny",
+ "desc": "बंटी पकड़ा गया तो दोस्त नवीन (Rocket) को गवाह बना दिया — मेरठ, दिल्ली, दादी, बोतल… हर सवाल का नया बहाना! 🤥\n…और आख़िर में: 'वो बच्चा ना, मेरी दादी है!' 👵😂\n\n⏱️ Comedy Beats:\n0:05 तेरा नाम ले लिया! 🙏\n0:26 दादी दिल्ली की हैं! 😅\n0:41 बोतल किसकी? 🍾\n1:16 वो मेरी दादी है! 🤯\n1:43 बहुत भला आदमी है! 😇\n\n🎨 Viral Squad 2D Comedy Series ({TAG}) — Subscribe for Daily Viral Comedy Shorts!\n\n#shorts #funny #comedy #2danimation #desicomedy #naveencomedy #dostcomedy #indiananimation #hindicomedy #viral #rocket",
+ "tags": ["dost ki gawahi comedy", "jhootha bahana comedy 2d", "bhabhi comedy hindi", "desi 2d comedy shorts", "hindi cartoon comedy", "friend alibi comedy", "funny hindi animation", "viral comedy animation 2027"]
+},
+{
+ "dir": "ep65_bahu_ya_baap_mXF_UXMWv4Q", "n": 65, "slug": "ep65_bahu_ya_baap",
+ "banner": "बाप या बहू? 😂🫓", "base": "Ep65_ViralSquad_Baap_Ya_Bahu_Toon2D",
+ "scene": "scenes/ep01_jijaji/place - House Aangan Courtyard.png",
+ "cast": {
+  "naveen": ["Pati Rocket", "raccoon", "पति नवीन (रॉकेट)", "#dc2626", "green kurta, white pyjama"],
+  "lali":   ["Lali", "woman", "लाली (नवीन की बहू)", "#db2777", "orange saree"],
+  "papa":   ["Papa", "elder", "नवीन के पापा", "#475569", "white kurta, brown shawl"]
+ },
+ "captions": [
+  [3.27, 10.30, "papa", "अरे लाली, खाना ला दे बेटा! 🍛"],
+  [12.72, 18.30, "papa", "अरे बेटा, सुनाई ना आई? खाना ला मुझे! 😩"],
+  [18.48, 23.00, "naveen", "ए! बिलकुल बहरी हो रही है? पापा कब से खाना मांग रहे हैं! 😤"],
+  [36.80, 38.40, "naveen", "अरे, तू कहां जा रही है अब?! 😳"],
+  [38.50, 39.95, "lali", "मैं जा रही हूं — अपने गांव! 🧳"],
+  [40.08, 41.00, "naveen", "गांव क्यों?! 😰"],
+  [41.12, 42.95, "lali", "या तो बाप के साथ रह ले, या मेरे साथ! ☝️"],
+  [43.12, 46.30, "naveen", "तेरे साथ रहूंगा! तू अंदर चल — बाप को छोड़ दूंगा! 🙏"],
+  [46.48, 49.40, "lali", "बहुत बढ़िया! मैं तेरे बाप की भी रोटी सेकूं, तेरी भी?! 😤"],
+  [49.60, 54.70, "naveen", "रोटी मैं सेक लूंगा! आज से सारी रोटी मैं बनाऊंगा — अंदर चल, चार आदमी सुनेंगे! 🫓"],
+  [54.88, 56.10, "lali", "जाऊंगी! बिलकुल जाऊंगी! 🧳"],
+  [56.24, 61.80, "naveen", "कपड़े भी मैं धो लूंगा, बर्तन भी मैं मांज लूंगा — अंदर चल दे! पूरा मोहल्ला सुन रहा है! 🧺"],
+  [62.00, 63.90, "lali", "मैं जाऊंगी — बिलकुल ना रुकूंगी! 🙅‍♀️"],
+  [64.08, 67.50, "naveen", "मेरी बात तो सुन! सारा मोहल्ला सुन रहा है — बेइज़्ज़ती हो जाएगी! 😭"],
+  [67.68, 70.00, "lali", "तेरी बेइज़्ज़ती हो या कुछ भी — अंदर ना जाऊंगी! 😤"],
+  [70.08, 71.10, "naveen", "अरे चल दे अंदर! 🙏"],
+  [71.20, 75.80, "lali", "ना जाऊंगी! ना जाऊंगी!! 🙅‍♀️"],
+  [76.32, 79.00, "papa", "कहां भाग रही है?! उठा ले इसे! 🏋️"],
+  [79.12, 80.10, "naveen", "मैं हूं भाई! 😎"],
+  [80.24, 83.80, "naveen", "उठा लिया! चल अंदर तेरे को! 💪"],
+  [84.00, 85.70, "outro", "हाहाहा!! बहू भी अंदर, रोटी भी मेरी!! 😂🫓"]
+ ],
+ "stickers": [
+  ["stk_khana", "खाना ला दे! 🍛",        "#ea580c", "#ffffff"],
+  ["stk_baap",  "बाप या बहू?! ⚖️",       "#7c3aed", "#ffffff"],
+  ["stk_roti",  "रोटी मैं सेकूंगा! 🫓",  "#facc15", "#111827"]
+ ],
+ "acts": [
+  {"t": [0.0, 36.8], "who": [["naveen","angry","angry","hands-on-hips","point"],["lali","neutral","neutral","hands-on-hips","shrug"],["papa","sad","sad","plead","plead"]],
+   "stk": [["stk_khana", 4.0, 10.0]]},
+  {"t": [36.8, 76.32], "z": [1.05, 1.12], "p": [0.03, -0.02], "shake": [41.12, 43.0],
+   "who": [["naveen","sad","sad","plead","plead"],["lali","angry","angry","hands-on-hips","hands-on-hips"]],
+   "stk": [["stk_baap", 41.2, 46.0], ["stk_roti", 49.8, 55.0]]},
+  {"t": [76.32, 85.96], "z": [1.06, 1.14], "p": [-0.03, 0.04], "speedlines": [79.12, 84.0], "hearts": true,
+   "who": [["naveen","laugh","laugh","hands-on-hips","clap"],["lali","surprised","shock","shrug","shrug"],["papa","laugh","laugh","clap","clap"]]}
+ ],
+ "thumb": {"lines": ["बाप या बहू?!", "रोटी मैं", "सेकूंगा 😂"], "badge": "कपड़े भी, बर्तन भी मैं!! 🫓",
+  "actors": [["naveen","sad","plead"],["lali","angry","hands-on-hips"],["papa","shock","shrug"]]},
+ "title": "Baap Ya Bahu? 😂🫓 | Viral 2D Comedy EP-65 #shorts #funny",
+ "desc": "लाली गांव जाने को तैयार — 'या तो बाप के साथ रह ले, या मेरे साथ!' ⚖️\nपति नवीन (Rocket) ने रोटी, कपड़े, बर्तन सब अपने सिर ले लिए… फिर भी ना मानी तो? 💪😂\n\n⏱️ Comedy Beats:\n0:03 लाली, खाना ला दे! 🍛\n0:41 बाप या बहू?! ⚖️\n0:49 रोटी मैं सेकूंगा! 🫓\n0:56 कपड़े भी, बर्तन भी! 🧺\n1:19 मैं हूं भाई! 😎\n\n🎨 Viral Squad 2D Comedy Series ({TAG}) — Subscribe for Daily Viral Comedy Shorts!\n\n#shorts #funny #comedy #2danimation #desicomedy #naveencomedy #patipatni #indiananimation #hindicomedy #viral #rocket",
+ "tags": ["baap ya bahu comedy", "pati patni comedy 2d", "roti comedy hindi", "desi 2d comedy shorts", "hindi cartoon comedy", "family comedy animation", "funny hindi animation", "viral comedy animation 2027"]
+},
+{
+ "dir": "ep66_latrine_naksha_8zedRJZzXXk", "n": 66, "slug": "ep66_latrine_naksha",
+ "banner": "400 गज में 20 लैट्रिन 😂🚽", "base": "Ep66_ViralSquad_Mistri_Ka_Naksha_Toon2D",
+ "scene": "scenes/expansion/place - Under Construction House.png",
+ "cast": {
+  "naveen": ["Mistri Rocket", "raccoon", "मिस्त्री नवीन (रॉकेट)", "#dc2626", "khaki shirt, pencil behind ear"],
+  "tau":    ["Tau", "elder", "ताऊ", "#475569", "white kurta, white dhoti, turban"]
+ },
+ "captions": [
+  [0.08, 5.50, "naveen", "देखो ताऊ — ये है तुम्हारा 400 गज का प्लॉट! एंट्री यहां से दे दी! 📐"],
+  [6.08, 9.40, "naveen", "और इसके बगल में दे दी — लैट्रिन! 🚽"],
+  [9.60, 19.60, "naveen", "तुम बाहर से आ रहे, तेज़ लैट्रिन आ रही — अंदर तक कौन जावे! गेट पे ही आराम से कर लोगे! 🚪🚽"],
+  [19.76, 24.60, "naveen", "इसके बगल में दे दिया एक रूम! 🛏️"],
+  [24.80, 29.20, "naveen", "और रूम के कोने में — लैट्रिन! 🚽"],
+  [29.44, 38.80, "naveen", "सोचो, कोई बंदा रूम में रुका है — बाहर क्यों जावे? यहीं आराम से कर लेगा! 😌"],
+  [38.96, 46.60, "naveen", "यहां तुम्हारा बेडरूम — एक लैट्रिन यहां, एक लैट्रिन यहां! 🛏️🚽🚽"],
+  [46.80, 58.50, "naveen", "दो लैट्रिन! तुम और तुम्हारी मिसेज़ — दोनों की एक साथ आ जावे, तो दोनों एक साथ कर लोगे! 👫"],
+  [58.72, 62.00, "naveen", "यहां तुम्हारी रसोई! 🍳"],
+  [62.16, 64.10, "naveen", "…और कोने में दे दी — लैट्रिन! 🚽"],
+  [64.24, 66.80, "tau", "रसोई में लैट्रिन?! 😱"],
+  [66.96, 81.30, "naveen", "हां जी! मिसेज़ रसोई में काम कर रहीं, अचानक तेज़ आ जावे — यहीं कर लेंगी! काम भी, लैट्रिन भी — दोनों एक साथ! 🍳🚽"],
+  [81.44, 88.80, "naveen", "यहां ड्राइंग रूम — एक लैट्रिन यहां, एक यहां, एक यहां! 🛋️"],
+  [88.90, 90.30, "tau", "ड्राइंग रूम में तीन?! 😵"],
+  [90.40, 101.50, "naveen", "तीन आदमी बैठे हैं — तीनों की एक साथ आ जावे, तो एक यहां, एक यहां, एक यहां — काम बराबर! ⚖️"],
+  [101.68, 104.60, "naveen", "यहां बना दी तुम्हारी बैठक! 🪑"],
+  [104.80, 112.80, "naveen", "बैठक में — एक लैट्रिन, दो, तीन… चार लैट्रिन! 🚽🚽🚽🚽"],
+  [112.96, 125.50, "naveen", "कल को लौंडे के रिश्ते वाले आवें — चारों की एक साथ आ जावे तो? चारों आराम से! 🤝"],
+  [125.68, 130.70, "naveen", "ये तुम्हारी लॉबी — घूमने-फिरने के लिए! 🚶"],
+  [130.88, 145.00, "naveen", "यहां बढ़िया सोचा — बच्चों की शादी में बहुत रिश्तेदार आवेंगे! उनके लिए — एक लैट्रिन यहां, एक यहां, एक यहां… 🎉"],
+  [145.12, 152.80, "naveen", "ऐसे करते-करते सात-आठ लैट्रिन दे देंगे — सारे रिश्तेदारों का जुगाड़! बढ़िया एकदम! 👌"],
+  [152.96, 159.50, "tau", "अरे भैया, ये नक्शा बनाया है या पखाना?! अपना नक्शा अपने पास रख! 😤📜"],
+  [159.60, 160.70, "outro", "हाहाहा!! 400 गज में 20 लैट्रिन!! 😂🚽"]
+ ],
+ "stickers": [
+  ["stk_gate",    "गेट पे लैट्रिन! 🚪🚽",    "#0ea5e9", "#ffffff"],
+  ["stk_rasoi",   "रसोई में लैट्रिन?! 🍳",   "#dc2626", "#ffffff"],
+  ["stk_baithak", "बैठक में चार! 🚽",        "#facc15", "#111827"],
+  ["stk_naksha",  "नक्शा या पखाना?! 📜",     "#7c3aed", "#ffffff"]
+ ],
+ "acts": [
+  {"t": [0.0, 62.16], "who": [["naveen","happy","laugh","explain","explain"],["tau","neutral","surprised","nod","nod"]],
+   "stk": [["stk_gate", 10.0, 16.0]]},
+  {"t": [62.16, 112.96], "z": [1.05, 1.12], "p": [0.03, -0.02], "shake": [64.24, 66.5],
+   "who": [["naveen","laugh","laugh","explain","explain"],["tau","shock","shock","facepalm","facepalm"]],
+   "stk": [["stk_rasoi", 64.3, 70.0], ["stk_baithak", 105.0, 111.0]]},
+  {"t": [112.96, 160.891], "z": [1.06, 1.14], "p": [-0.03, 0.04], "shake": [152.96, 156.0],
+   "who": [["naveen","happy","laugh","explain","clap"],["tau","angry","angry","hands-on-hips","hands-on-hips"]],
+   "stk": [["stk_naksha", 153.2, 159.0]]}
+ ],
+ "thumb": {"lines": ["400 गज में", "20 लैट्रिन!!", "मिस्त्री 😂"], "badge": "रसोई में भी लैट्रिन!! 🚽",
+  "actors": [["naveen","laugh","explain"],["tau","shock","facepalm"]]},
+ "title": "Mistri Ka Naksha: 400 Gaj Mein 20 Latrine 😂🚽 | Viral 2D Comedy EP-66 #shorts #funny",
+ "desc": "मिस्त्री नवीन (Rocket) ने ताऊ के 400 गज के प्लॉट का नक्शा बनाया — गेट, रूम, बेडरूम, रसोई, बैठक… हर जगह लैट्रिन! 🚽📐\nताऊ बोले: 'ये नक्शा बनाया है या पखाना?!' 😂\n\n⏱️ Comedy Beats:\n0:06 गेट पे लैट्रिन! 🚪\n0:38 बेडरूम में दो! 🛏️\n1:04 रसोई में लैट्रिन?! 🍳\n1:44 बैठक में चार! 🪑\n2:32 नक्शा या पखाना?! 📜\n\n🎨 Viral Squad 2D Comedy Series ({TAG}) — Subscribe for Daily Viral Comedy Shorts!\n\n#shorts #funny #comedy #2danimation #desicomedy #naveencomedy #mistricomedy #indiananimation #hindicomedy #viral #rocket",
+ "tags": ["mistri naksha comedy", "latrine comedy 2d", "ghar ka naksha comedy hindi", "desi 2d comedy shorts", "hindi cartoon comedy", "tau comedy animation", "funny hindi animation", "viral comedy animation 2027"]
+},
+{
+ "dir": "ep67_tractor_dalali_XUDxYdrp0d4", "n": 67, "slug": "ep67_tractor_dalali",
+ "banner": "दलाली में ही पैसा है 😂🚜", "base": "Ep67_ViralSquad_Tractor_Ki_Dalali_Toon2D",
+ "scene": "scenes/ep01_jijaji/place - Village Car Lane.png",
+ "cast": {
+  "naveen": ["Dalal Rocket", "raccoon", "दलाल नवीन (रॉकेट)", "#dc2626", "white kurta, gold chain, sunglasses"],
+  "tau":    ["Tau", "elder", "ताऊ (ट्रैक्टर वाले)", "#475569", "white kurta, turban"],
+  "rinku":  ["Rinku", "scholar", "रिंकू (ख़रीदार)", "#16a34a", "green shirt, jeans"]
+ },
+ "captions": [
+  [0.16, 5.30, "naveen", "ये ट्रैक्टर बेचना है? बिक जावेगा ताऊ — बताओ क्या रुपए मांग रहे हो? 🚜"],
+  [5.52, 7.00, "tau", "ज़्यादा ना भैया — 80 हज़ार! 💰"],
+  [7.20, 13.70, "naveen", "ताऊ, अकल पे पत्थर पड़ गए?! ये 80,000 का माल दिखे है? ज़्यादा से ज़्यादा 40,000 दे सकूं! 🙄"],
+  [13.92, 20.40, "tau", "40,000 तो बहुत कम! चलो — तुम्हारी ना मेरी, 50,000 में कर लो! 🤝"],
+  [20.56, 22.80, "naveen", "ठीक है — 50,000 में डील डन! लो पकड़ो पैसा! 💵"],
+  [22.96, 25.00, "tau", "पैसा तो पूरा है भैया? 🤨"],
+  [25.20, 33.50, "naveen", "ये मूंछ देख रहे हो ताऊ? ईमानदारी की मूंछ है — एक नोट फालतू हो सके, कम ना हो सकता! 👨"],
+  [33.68, 35.60, "tau", "इसे लेके कब जाओगे भैया? 🚜"],
+  [35.76, 39.30, "naveen", "लौंडा आ रहा है थोड़ी देर में — अभी लेके चला जाएगा! ⏳"],
+  [39.44, 42.90, "naveen", "लो, आ भी गया! आजा भैया — ये ट्रैक्टर बिक रहा है! 🚜"],
+  [43.04, 44.00, "rinku", "कितने का? 🤔"],
+  [44.16, 47.50, "naveen", "₹1,20,000! 💰"],
+  [47.68, 50.10, "naveen", "1,20,000 से ज़्यादा का माल है! 😎"],
+  [50.24, 57.30, "naveen", "चल तेरे लिए 1 लाख… चल, तुम्हारी ना मेरी — 80,000 में डील डन कर लो! 🤝"],
+  [57.44, 60.50, "rinku", "चल ठीक है — ले पैसे! 💵"],
+  [60.64, 61.50, "naveen", "पैसे तो पूरे हैं? 🤨"],
+  [61.68, 62.60, "rinku", "एकदम पूरे हैं! 👍"],
+  [62.80, 66.80, "naveen", "मैं हूं भाई! 😎"],
+  [66.96, 70.90, "naveen", "ठीक है ताऊ — चाबी दे दियो इसे, ट्रैक्टर लेके चला जाएगा! 🔑"],
+  [71.04, 78.00, "naveen", "ना डॉक्टर, ना इंजीनियर, ना सरकारी नौकरी — पैसा सिर्फ़ दलाली में! सिस्टम है भाई! 😎💸"],
+  [78.10, 79.40, "outro", "हाहाहा!! 50 में ख़रीदा, 80 में बेचा!! 😂🚜"]
+ ],
+ "stickers": [
+  ["stk_50k",    "50,000 में डील! 🤝",      "#0ea5e9", "#ffffff"],
+  ["stk_moonch", "ईमानदारी की मूंछ! 👨",    "#7c3aed", "#ffffff"],
+  ["stk_80k",    "80,000 में बेचा! 💸",     "#16a34a", "#ffffff"],
+  ["stk_dalali", "सिस्टम है भाई! 😎",        "#facc15", "#111827"]
+ ],
+ "acts": [
+  {"t": [0.0, 39.44], "who": [["naveen","happy","laugh","hands-on-hips","explain"],["tau","neutral","sad","nod","plead"]],
+   "stk": [["stk_50k", 20.6, 25.0], ["stk_moonch", 26.0, 32.0]]},
+  {"t": [39.44, 66.96], "z": [1.05, 1.12], "p": [0.03, -0.02],
+   "who": [["naveen","happy","laugh","explain","explain"],["tau","surprised","shock","shrug","shrug"],["rinku","neutral","surprised","nod","nod"]],
+   "stk": [["stk_80k", 55.0, 60.5]]},
+  {"t": [66.96, 79.552], "z": [1.06, 1.14], "p": [-0.03, 0.04], "speedlines": [71.04, 78.0],
+   "who": [["naveen","laugh","laugh","hands-on-hips","clap"],["tau","shock","shock","facepalm","facepalm"],["rinku","happy","happy","nod","nod"]],
+   "stk": [["stk_dalali", 72.0, 78.0]]}
+ ],
+ "thumb": {"lines": ["50 में लिया", "80 में बेचा!", "दलाल 😂"], "badge": "पैसा सिर्फ़ दलाली में!! 💸",
+  "actors": [["naveen","laugh","hands-on-hips"],["tau","shock","shrug"],["rinku","happy","nod"]]},
+ "title": "Tractor Ki Dalali 😂🚜 | Viral 2D Comedy EP-67 #shorts #funny",
+ "desc": "दलाल नवीन (Rocket) ने ताऊ का ट्रैक्टर 50,000 में ख़रीदा — और ताऊ के सामने ही 80,000 में बेच दिया! 🚜💸\n'ना डॉक्टर, ना इंजीनियर — पैसा सिर्फ़ दलाली में!' 😎😂\n\n⏱️ Comedy Beats:\n0:07 अकल पे पत्थर?! 🙄\n0:20 50,000 में डील! 🤝\n0:25 ईमानदारी की मूंछ! 👨\n0:50 80,000 में बेचा! 💸\n1:11 सिस्टम है भाई! 😎\n\n🎨 Viral Squad 2D Comedy Series ({TAG}) — Subscribe for Daily Viral Comedy Shorts!\n\n#shorts #funny #comedy #2danimation #desicomedy #naveencomedy #dalali #indiananimation #hindicomedy #viral #rocket",
+ "tags": ["tractor dalali comedy", "dalal comedy 2d", "tau tractor comedy hindi", "desi 2d comedy shorts", "hindi cartoon comedy", "business comedy animation", "funny hindi animation", "viral comedy animation 2027"]
+},
+{
+ "dir": "ep68_netaji_mama_laOB6ijgKAE", "n": 68, "slug": "ep68_netaji_mama",
+ "banner": "नेता जी निकले मामा 😂🎤", "base": "Ep68_ViralSquad_Netaji_Nikle_Mama_Toon2D",
+ "scene": "scenes/ep01_jijaji/place - Village Gali Mid.png",
+ "cast": {
+  "naveen": ["Reporter Rocket", "raccoon", "रिपोर्टर नवीन (रॉकेट)", "#dc2626", "blue blazer, holding mic"],
+  "netaji": ["Netaji", "elder", "नेता जी", "#f8fafc", "white kurta-pyjama, Nehru cap, saffron scarf"]
+ },
+ "captions": [
+  [0.16, 6.80, "naveen", "नमस्कार दोस्तों! देखिए सड़क का कितना बुरा हाल है — गड्ढों में पानी भरा पड़ा है! 🎤🕳️"],
+  [6.96, 8.80, "naveen", "पीछे नेता जी आ रहे हैं — उन्हीं से बात करते हैं! 🎤"],
+  [8.96, 14.10, "naveen", "नेता जी, आपके राज में सड़क का इतना बुरा हाल — ये सही होगी या नहीं? 🤨"],
+  [14.24, 15.60, "netaji", "अरे भाई, आप हो कहां के? 🤔"],
+  [15.76, 18.90, "naveen", "इससे आपको क्या लेना-देना? सड़क के बारे में बताइए! 😤"],
+  [19.04, 21.10, "netaji", "बताओ तो सही — कहां के निवासी हो? 🤔"],
+  [21.28, 25.80, "naveen", "मैं फलाना गांव, फलानी तहसील का निवासी हूं! 🏡"],
+  [25.90, 30.60, "netaji", "अरे! उस गांव में तो मेरी बहन ब्याही है — तू मेरा भांजा, मैं तेरा मामा! 🤗"],
+  [30.72, 33.00, "netaji", "खड़े क्या देख रहे हो? माला पहनाओ भांजे राजा को! 🌼"],
+  [33.12, 36.50, "netaji", "खाने-पीने का सामान भी दो! 🍬"],
+  [36.64, 43.20, "netaji", "लो भांजे राजा — और अपनी विदाई भी लो! 💵"],
+  [43.44, 58.60, "naveen", "दोस्तों, नेता जी तो बहुत दूरदर्शी हैं — मेरी समझ में फेर हो गया था! ये गड्ढे इसलिए हैं कि लोग तेज़ बाइक ना चलाएं और एक्सीडेंट ना हो! धन्यवाद! 🙏"],
+  [58.72, 64.60, "naveen", "नेता जी ज़िंदाबाद! नेता जी ज़िंदाबाद! ✊🌼"],
+  [64.84, 65.70, "outro", "हाहाहा!! सवाल गड्ढे का, जवाब मामा का!! 😂🎤"]
+ ],
+ "stickers": [
+  ["stk_gaddha",    "गड्ढे ही गड्ढे! 🕳️",     "#0ea5e9", "#ffffff"],
+  ["stk_mama",      "मामा निकले!! 🤗",         "#db2777", "#ffffff"],
+  ["stk_mala",      "माला + विदाई! 🌼",        "#facc15", "#111827"],
+  ["stk_zindabad",  "नेता जी ज़िंदाबाद! ✊",    "#16a34a", "#ffffff"]
+ ],
+ "acts": [
+  {"t": [0.0, 25.9], "who": [["naveen","angry","angry","explain","point"],["netaji","neutral","neutral","hands-on-hips","think"]],
+   "stk": [["stk_gaddha", 1.0, 6.5]]},
+  {"t": [25.9, 43.44], "z": [1.05, 1.12], "p": [0.03, -0.02], "hearts": true,
+   "who": [["naveen","surprised","happy","nod","nod"],["netaji","happy","laugh","clap","clap"]],
+   "stk": [["stk_mama", 26.0, 31.0], ["stk_mala", 31.5, 37.0]]},
+  {"t": [43.44, 65.829], "z": [1.06, 1.14], "p": [-0.03, 0.04], "speedlines": [58.72, 64.6],
+   "who": [["naveen","happy","laugh","explain","clap"],["netaji","laugh","laugh","nod","wave"]],
+   "stk": [["stk_zindabad", 58.8, 64.5]]}
+ ],
+ "thumb": {"lines": ["मामा निकले!!", "सवाल गायब", "ज़िंदाबाद 😂"], "badge": "गड्ढे भी अच्छे काम के!! 🕳️",
+  "actors": [["naveen","laugh","clap"],["netaji","happy","nod"]]},
+ "title": "Netaji Nikle Mama 😂🎤 | Viral 2D Comedy EP-68 #shorts #funny",
+ "desc": "रिपोर्टर नवीन (Rocket) सड़क के गड्ढों पर नेता जी से सवाल करने गया — 'आप कहां के हो?' 🎤🕳️\nजवाब मिला: 'तू मेरा भांजा, मैं तेरा मामा!' …माला, मिठाई, विदाई — और रिपोर्ट पलट गई! 😂🌼\n\n⏱️ Comedy Beats:\n0:08 सड़क कब सही होगी? 🤨\n0:19 कहां के निवासी हो? 🤔\n0:25 मैं तेरा मामा! 🤗\n0:30 माला पहनाओ! 🌼\n0:43 गड्ढे भी अच्छे काम के! 🕳️\n\n🎨 Viral Squad 2D Comedy Series ({TAG}) — Subscribe for Daily Viral Comedy Shorts!\n\n#shorts #funny #comedy #2danimation #desicomedy #naveencomedy #reportercomedy #indiananimation #hindicomedy #viral #rocket",
+ "tags": ["netaji mama comedy", "reporter comedy 2d", "sadak gaddhe comedy hindi", "desi 2d comedy shorts", "hindi cartoon comedy", "neta ji comedy animation", "funny hindi animation", "viral comedy animation 2027"]
+}
+]

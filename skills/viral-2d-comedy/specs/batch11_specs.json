@@ -1,0 +1,2050 @@
+[
+ {
+  "dir": "ep76_eent_devta__DHu4meicGk",
+  "n": 76,
+  "slug": "ep76_eent_devta",
+  "banner": "बस चार ईंट ली थी 😂🧱",
+  "base": "Ep76_ViralSquad_Bas_Chaar_Eent_Toon2D",
+  "scene": "scenes/expansion/place - Under Construction House.png",
+  "cast": {
+   "naveen": [
+    "Eent Rocket",
+    "raccoon",
+    "नवीन (रॉकेट)",
+    "#dc2626",
+    "brown vest, lungi, brick sack"
+   ],
+   "bhaisahab": [
+    "Bhai Sahab",
+    "elder",
+    "भाई साहब (ईंटों वाले)",
+    "#475569",
+    "white kurta, grey waistcoat"
+   ]
+  },
+  "captions": [
+   [
+    34.4,
+    39.7,
+    "bhaisahab",
+    "क्या ले जा रहा है इसमें?! 🤨🧱"
+   ],
+   [
+    39.8,
+    46.8,
+    "naveen",
+    "भाई साहब, मैंने तो बस चार ईंट ली! देवता का थान बनवा रहे हैं ना — चार ईंटों की ज़रूरत थी! 🙏"
+   ],
+   [
+    46.9,
+    49.7,
+    "bhaisahab",
+    "चार ईंट?! तमाम चट्टा खाली कर दिया तूने! 😤"
+   ],
+   [
+    49.92,
+    57.3,
+    "naveen",
+    "कैसी बात कर रहे हो भाई साहब! गांव-बस्ती में इतना तो चल जावे — मैं काहे को चट्टा खाली करता? 😇"
+   ],
+   [
+    57.52,
+    65.9,
+    "bhaisahab",
+    "सारा चट्टा खाली हो गया — मेरे मकान में अभी एक ईंट ना लगी! बहुत दिन से इंतज़ार कर रहा था — कब पकड़ा जाएगा! 😠"
+   ],
+   [
+    66.16,
+    80.9,
+    "naveen",
+    "भाई साहब, मैंने तो ये चार ही लीं — कोई और ले गया होगा! हमारा तो गांव में बहुत तगड़ा नाम है — पूछ लो! 😎"
+   ],
+   [
+    81.0,
+    89.0,
+    "bhaisahab",
+    "चार चाहिए थीं तो पूछता तो सही! गांव-बस्ती में दो-चार चीज़ों की पूछताछ ना चलती? 🙄"
+   ],
+   [
+    91.52,
+    100.5,
+    "bhaisahab",
+    "पहले ही आधा चट्टा खाली कर दिया — हम तो अच्छे-भले शहर से आए, तुमने लूट खाए हम! 😩"
+   ],
+   [
+    100.72,
+    108.6,
+    "naveen",
+    "अच्छा, बुरा मत मानो — ये लो, चार ईंट वापस धरे दे रहा हूं! 🧱"
+   ],
+   [
+    108.7,
+    111.7,
+    "bhaisahab",
+    "धरे मत! आधे चट्टे के पैसे दे — पैसे लूंगा मैं! 💸"
+   ],
+   [
+    111.8,
+    116.0,
+    "naveen",
+    "आधे चट्टे के पैसे किस हिसाब से? जब मैंने लिया ही ना! 🤷"
+   ],
+   [
+    116.24,
+    122.0,
+    "bhaisahab",
+    "पूरा चट्टा लगा था — ₹10,000 दे! 💰"
+   ],
+   [
+    122.08,
+    126.9,
+    "naveen",
+    "मतलब एक ईंट ₹2500 की पड़ेगी?! लेता ना देखा, चुराता ना देखा — अपनी ईंट पकड़ो! 😤"
+   ],
+   [
+    127.12,
+    133.3,
+    "bhaisahab",
+    "अरे रुको तो सही! इतना गुस्सा?! 😠"
+   ],
+   [
+    133.52,
+    135.2,
+    "outro",
+    "हाहाहा!! चार ईंट का देवता, ₹10,000 का चट्टा!! 😂🧱"
+   ]
+  ],
+  "stickers": [
+   [
+    "stk_raat",
+    "रात का मिशन! 🌙🧱",
+    "#1e3a8a",
+    "#ffffff"
+   ],
+   [
+    "stk_chaar",
+    "बस चार ईंट! 🧱",
+    "#dc2626",
+    "#ffffff"
+   ],
+   [
+    "stk_2500",
+    "₹2500 की एक ईंट?! 💸",
+    "#facc15",
+    "#111827"
+   ]
+  ],
+  "acts": [
+   {
+    "t": [
+     0.0,
+     34.4
+    ],
+    "who": [
+     [
+      "naveen",
+      "happy",
+      "happy",
+      "hands-on-hips",
+      "hands-on-hips"
+     ]
+    ],
+    "stk": [
+     [
+      "stk_raat",
+      3.0,
+      12.0
+     ]
+    ]
+   },
+   {
+    "t": [
+     34.4,
+     91.52
+    ],
+    "z": [
+     1.05,
+     1.12
+    ],
+    "p": [
+     0.03,
+     -0.02
+    ],
+    "who": [
+     [
+      "naveen",
+      "awkward",
+      "laugh",
+      "shrug",
+      "explain"
+     ],
+     [
+      "bhaisahab",
+      "angry",
+      "angry",
+      "hands-on-hips",
+      "point"
+     ]
+    ],
+    "stk": [
+     [
+      "stk_chaar",
+      40.0,
+      46.0
+     ]
+    ]
+   },
+   {
+    "t": [
+     91.52,
+     135.419
+    ],
+    "z": [
+     1.06,
+     1.14
+    ],
+    "p": [
+     -0.03,
+     0.04
+    ],
+    "shake": [
+     122.08,
+     125.0
+    ],
+    "who": [
+     [
+      "naveen",
+      "angry",
+      "angry",
+      "hands-on-hips",
+      "explain"
+     ],
+     [
+      "bhaisahab",
+      "sad",
+      "angry",
+      "facepalm",
+      "hands-on-hips"
+     ]
+    ],
+    "stk": [
+     [
+      "stk_2500",
+      122.2,
+      127.0
+     ]
+    ]
+   }
+  ],
+  "thumb": {
+   "lines": [
+    "बस चार ईंट!",
+    "चट्टा ग़ायब",
+    "देवता 😂"
+   ],
+   "badge": "एक ईंट ₹2500 की?! 🧱",
+   "actors": [
+    [
+     "naveen",
+     "laugh",
+     "shrug"
+    ],
+    [
+     "bhaisahab",
+     "angry",
+     "hands-on-hips"
+    ]
+   ]
+  },
+  "title": "Bas Chaar Eent Li Thi 😂🧱 | Viral 2D Comedy EP-76 #shorts #funny",
+  "desc": "नवीन (Rocket) पकड़ा गया तो बोला — 'बस चार ईंट ली, देवता का थान बनवाना है!' 🙏🧱\n…पर भाई साहब का पूरा चट्टा खाली! अब ₹10,000 का हिसाब — 'एक ईंट ₹2500 की?!' 😂\n\n⏱️ Comedy Beats:\n0:34 क्या ले जा रहा है? 🤨\n0:39 बस चार ईंट! 🧱\n1:06 हमारा तगड़ा नाम है! 😎\n1:56 ₹10,000 दे! 💰\n2:02 एक ईंट ₹2500?! 💸\n\n🎨 Viral Squad 2D Comedy Series ({TAG}) — Subscribe for Daily Viral Comedy Shorts!\n\n#shorts #funny #comedy #2danimation #desicomedy #naveencomedy #eentchor #indiananimation #hindicomedy #viral #rocket",
+  "tags": [
+   "eent chor comedy",
+   "brick thief comedy 2d",
+   "chaar eent comedy hindi",
+   "desi 2d comedy shorts",
+   "hindi cartoon comedy",
+   "gaon comedy animation",
+   "funny hindi animation",
+   "viral comedy animation 2027"
+  ]
+ },
+ {
+  "dir": "ep77_gehun_chidiya_cYv3NPhBXRc",
+  "n": 77,
+  "slug": "ep77_gehun_chidiya",
+  "banner": "चिड़ियों का दाना, 20 किलो गेहूं 😂🌾",
+  "base": "Ep77_ViralSquad_Chidiyon_Ka_Dana_Toon2D",
+  "scene": "scenes/ep01_jijaji/place - House Aangan Courtyard.png",
+  "cast": {
+   "naveen": [
+    "Beta Rocket",
+    "raccoon",
+    "बेटा नवीन (रॉकेट)",
+    "#dc2626",
+    "yellow t-shirt, black jeans"
+   ],
+   "papa": [
+    "Papa",
+    "elder",
+    "नवीन के पापा",
+    "#475569",
+    "white kurta, brown shawl"
+   ],
+   "kamla": [
+    "Kamla",
+    "woman",
+    "कमला (मम्मी)",
+    "#7c3aed",
+    "purple saree"
+   ]
+  },
+  "captions": [
+   [
+    17.28,
+    21.7,
+    "naveen",
+    "आज मज़ा आएगा! 😏"
+   ],
+   [
+    21.92,
+    33.2,
+    "naveen",
+    "ये तो कम है — और भरने पड़ेंगे! 🌾🧺"
+   ],
+   [
+    37.76,
+    51.5,
+    "naveen",
+    "बस! हो गया आज का काम… चलो! 🏃"
+   ],
+   [
+    51.74,
+    56.2,
+    "papa",
+    "तू क्या कर रहा है भाई, अंदर? 🤨"
+   ],
+   [
+    56.4,
+    59.3,
+    "naveen",
+    "कुछ भी ना कर रहा पापा — वैसे ही गया था! 😇"
+   ],
+   [
+    59.52,
+    70.0,
+    "papa",
+    "हां? ये कट्टा नीचे उतार! 😤"
+   ],
+   [
+    70.24,
+    74.0,
+    "papa",
+    "गेहूं कहां ले जा रहा है, गेहूं?! 🌾"
+   ],
+   [
+    74.24,
+    78.7,
+    "naveen",
+    "कहीं ना पापा — चिड़ियों को दाना डालने जा रहा हूं! 🐦"
+   ],
+   [
+    78.96,
+    83.0,
+    "papa",
+    "इतने सारे गेहूं — चिड़ियों के दाने को?! 😳"
+   ],
+   [
+    83.28,
+    93.9,
+    "naveen",
+    "गुरु जी से पूछा मैंने! बोले — रोज़ 20 किलो गेहूं चिड़ियों को खिलाओगे, तो पापा की उम्र लंबी होगी! 🙏🐦"
+   ],
+   [
+    94.24,
+    101.7,
+    "papa",
+    "जिस उम्र में तू है ना — उससे हम भी निकले हैं! आजा ज़रा! 😠"
+   ],
+   [
+    102.0,
+    107.1,
+    "papa",
+    "अरी कमला! ज़रा आइयो! 📢"
+   ],
+   [
+    107.36,
+    110.8,
+    "kamla",
+    "क्या कर दिया इसने? 🤨"
+   ],
+   [
+    111.04,
+    115.5,
+    "papa",
+    "गेहूं की टंकी खाली कर दी — कट्टे में ले जा रहा है! 🌾"
+   ],
+   [
+    115.76,
+    128.4,
+    "kamla",
+    "मैं तो पहले ही बता रही थी! कल इसकी जेब से सिगरेट निकली! करता-धरता कुछ ना — इसका ख़र्चा कैसे चल रहा? 😤🚬"
+   ],
+   [
+    128.64,
+    136.3,
+    "naveen",
+    "मम्मी, मैंने गेहूं ऐसे ना लिया! चिड़ियों को दाना — गुरु जी ने बताया, पापा की उम्र लंबी होगी! 🙏"
+   ],
+   [
+    136.56,
+    141.8,
+    "papa",
+    "उम्र?! अभी बताता हूं उम्र! 😡🩴"
+   ],
+   [
+    142.0,
+    143.1,
+    "outro",
+    "हाहाहा!! 20 किलो दाना, चिड़िया कौन?! 😂🐦"
+   ]
+  ],
+  "stickers": [
+   [
+    "stk_katta",
+    "कट्टा भर गेहूं! 🌾",
+    "#ea580c",
+    "#ffffff"
+   ],
+   [
+    "stk_guruji",
+    "गुरु जी का उपाय! 🙏",
+    "#7c3aed",
+    "#ffffff"
+   ],
+   [
+    "stk_20kg",
+    "रोज़ 20 किलो दाना?! 🐦",
+    "#facc15",
+    "#111827"
+   ]
+  ],
+  "acts": [
+   {
+    "t": [
+     0.0,
+     51.74
+    ],
+    "who": [
+     [
+      "naveen",
+      "happy",
+      "laugh",
+      "hands-on-hips",
+      "explain"
+     ]
+    ],
+    "stk": [
+     [
+      "stk_katta",
+      22.0,
+      32.0
+     ]
+    ]
+   },
+   {
+    "t": [
+     51.74,
+     102.0
+    ],
+    "z": [
+     1.05,
+     1.12
+    ],
+    "p": [
+     0.03,
+     -0.02
+    ],
+    "who": [
+     [
+      "naveen",
+      "awkward",
+      "happy",
+      "cower",
+      "explain"
+     ],
+     [
+      "papa",
+      "angry",
+      "angry",
+      "hands-on-hips",
+      "point"
+     ]
+    ],
+    "stk": [
+     [
+      "stk_guruji",
+      84.0,
+      90.0
+     ],
+     [
+      "stk_20kg",
+      90.0,
+      95.0
+     ]
+    ]
+   },
+   {
+    "t": [
+     102.0,
+     143.267
+    ],
+    "z": [
+     1.06,
+     1.14
+    ],
+    "p": [
+     -0.03,
+     0.04
+    ],
+    "shake": [
+     136.56,
+     139.5
+    ],
+    "who": [
+     [
+      "naveen",
+      "awkward",
+      "sad",
+      "cower",
+      "plead"
+     ],
+     [
+      "papa",
+      "angry",
+      "angry",
+      "hands-on-hips",
+      "hands-on-hips"
+     ],
+     [
+      "kamla",
+      "angry",
+      "angry",
+      "hands-on-hips",
+      "hands-on-hips"
+     ]
+    ]
+   }
+  ],
+  "thumb": {
+   "lines": [
+    "20 किलो गेहूं",
+    "चिड़ियों को!",
+    "गुरु जी 😂"
+   ],
+   "badge": "पापा की उम्र लंबी होगी!! 🐦",
+   "actors": [
+    [
+     "naveen",
+     "laugh",
+     "explain"
+    ],
+    [
+     "papa",
+     "angry",
+     "hands-on-hips"
+    ],
+    [
+     "kamla",
+     "shock",
+     "hands-on-hips"
+    ]
+   ]
+  },
+  "title": "Chidiyon Ka Dana: 20 Kilo Gehun 😂🌾 | Viral 2D Comedy EP-77 #shorts #funny",
+  "desc": "बेटा नवीन (Rocket) कट्टा भर गेहूं ले जाते पकड़ा गया — 'चिड़ियों को दाना डालने जा रहा था!' 🐦🌾\n'गुरु जी बोले, रोज़ 20 किलो खिलाओ तो पापा की उम्र लंबी होगी!' …पापा ने उम्र का हिसाब वहीं कर दिया! 😂\n\n⏱️ Comedy Beats:\n0:21 और भरने पड़ेंगे! 🧺\n1:10 गेहूं कहां ले जा रहा? 🌾\n1:23 गुरु जी का उपाय! 🙏\n1:55 जेब से सिगरेट! 🚬\n2:16 अभी बताता हूं उम्र! 🩴\n\n🎨 Viral Squad 2D Comedy Series ({TAG}) — Subscribe for Daily Viral Comedy Shorts!\n\n#shorts #funny #comedy #2danimation #desicomedy #naveencomedy #papabeta #indiananimation #hindicomedy #viral #rocket",
+  "tags": [
+   "gehun chor beta comedy",
+   "chidiya dana comedy 2d",
+   "papa beta comedy hindi",
+   "desi 2d comedy shorts",
+   "hindi cartoon comedy",
+   "guru ji upay comedy",
+   "funny hindi animation",
+   "viral comedy animation 2027"
+  ]
+ },
+ {
+  "dir": "ep78_katiya_seva_ie6bd4Pr7ts",
+  "n": 78,
+  "slug": "ep78_katiya_seva",
+  "banner": "इंसानियत का सेवा धर्म 😂🐃",
+  "base": "Ep78_ViralSquad_Seva_Dharm_Wala_Chor_Toon2D",
+  "scene": "scenes/ep01_jijaji/place - Village Gali.png",
+  "cast": {
+   "naveen": [
+    "Sevadar Rocket",
+    "raccoon",
+    "सेवादार नवीन (रॉकेट)",
+    "#dc2626",
+    "saffron gamchha, white vest, rope"
+   ],
+   "maaji": [
+    "Maa Ji",
+    "woman",
+    "मां जी",
+    "#a16207",
+    "white saree, grey hair, glasses"
+   ]
+  },
+  "captions": [
+   [
+    0.56,
+    12.2,
+    "naveen",
+    "भैंस-कटिया बिकाओ! अरे है कोई — भैंस-कटिया बिकाओ? 📢🐃"
+   ],
+   [
+    25.92,
+    35.7,
+    "naveen",
+    "आज तो काम बनेगा — कम से कम ₹1 लाख का! फिर दो महीने सड़कों पे ना घूमना पड़े! 😏💰"
+   ],
+   [
+    35.92,
+    42.4,
+    "maaji",
+    "हाय हाय हाय! 😱"
+   ],
+   [
+    42.64,
+    50.1,
+    "maaji",
+    "अरे कौन है भैया?! कहां ले जा रहा है इसे?! 🐃"
+   ],
+   [
+    50.32,
+    51.7,
+    "naveen",
+    "राम-राम मां जी! 🙏"
+   ],
+   [
+    51.92,
+    55.1,
+    "maaji",
+    "राम-राम तो ठीक है — तू है कौन? 🤨"
+   ],
+   [
+    55.28,
+    61.3,
+    "naveen",
+    "तुम्हारी कटिया धूप में खुली घूम रही थी — सोचा, यहां खंभे से बांध दूं! 🪢"
+   ],
+   [
+    61.52,
+    69.4,
+    "naveen",
+    "धूप में बांध रहा हूं — थोड़ी देर में छाया आ जाएगी ना! ☀️➡️🌳"
+   ],
+   [
+    69.6,
+    73.8,
+    "maaji",
+    "तू यहां का तो ना लग रहा — हमारे गांव का तो ना है! 🤔"
+   ],
+   [
+    74.0,
+    85.8,
+    "naveen",
+    "मैं यहां का ना हूं — मैं तो सेवा करूं! कोई ढोर-डंगर, बड़े-बूढ़े रस्ते में घूमते मिलें, उन्हें छाया में पहुंचा दूं! गर्मी बहुत है! 🙏"
+   ],
+   [
+    86.0,
+    88.3,
+    "maaji",
+    "ला, सेवा कार्ड दिखा अपना! 🪪"
+   ],
+   [
+    88.56,
+    93.8,
+    "naveen",
+    "सेवा कार्ड ना बनवाया — यूं ही चल रहा मेरा इंसानियत का सेवा धर्म! 😇"
+   ],
+   [
+    94.0,
+    97.7,
+    "maaji",
+    "ओ हो… तुझे भगवान ने भेजा मदद करने?! 😏"
+   ],
+   [
+    97.92,
+    99.4,
+    "naveen",
+    "पशुओं से बहुत प्यार करूं! 🐃❤️"
+   ],
+   [
+    99.6,
+    100.7,
+    "maaji",
+    "मैं समझ गई तुझे! 🧐"
+   ],
+   [
+    100.96,
+    103.0,
+    "maaji",
+    "चोर है तू?! 😠"
+   ],
+   [
+    103.28,
+    109.6,
+    "naveen",
+    "ना ना! ऐसा ना हूं! रुको, सुनो तो! 😰"
+   ],
+   [
+    110.16,
+    114.2,
+    "naveen",
+    "अरे सुन! अरे भागो रे!! 🏃💨"
+   ],
+   [
+    114.3,
+    115.4,
+    "outro",
+    "हाहाहा!! सेवा कार्ड ना बना, कटिया पकड़ी गई!! 😂🐃"
+   ]
+  ],
+  "stickers": [
+   [
+    "stk_lakh",
+    "₹1 लाख का काम! 💰",
+    "#16a34a",
+    "#ffffff"
+   ],
+   [
+    "stk_seva",
+    "इंसानियत का सेवा धर्म! 🙏",
+    "#ea580c",
+    "#ffffff"
+   ],
+   [
+    "stk_card",
+    "सेवा कार्ड दिखा! 🪪",
+    "#facc15",
+    "#111827"
+   ]
+  ],
+  "acts": [
+   {
+    "t": [
+     0.0,
+     35.92
+    ],
+    "who": [
+     [
+      "naveen",
+      "happy",
+      "laugh",
+      "hands-on-hips",
+      "explain"
+     ]
+    ],
+    "stk": [
+     [
+      "stk_lakh",
+      27.0,
+      34.0
+     ]
+    ]
+   },
+   {
+    "t": [
+     35.92,
+     86.0
+    ],
+    "z": [
+     1.05,
+     1.12
+    ],
+    "p": [
+     0.03,
+     -0.02
+    ],
+    "who": [
+     [
+      "naveen",
+      "happy",
+      "happy",
+      "nod",
+      "explain"
+     ],
+     [
+      "maaji",
+      "shock",
+      "surprised",
+      "hands-on-hips",
+      "think"
+     ]
+    ],
+    "stk": [
+     [
+      "stk_seva",
+      76.0,
+      84.0
+     ]
+    ]
+   },
+   {
+    "t": [
+     86.0,
+     115.496
+    ],
+    "z": [
+     1.06,
+     1.14
+    ],
+    "p": [
+     -0.03,
+     0.04
+    ],
+    "speedlines": [
+     110.16,
+     114.2
+    ],
+    "who": [
+     [
+      "naveen",
+      "awkward",
+      "shock",
+      "shrug",
+      "cower"
+     ],
+     [
+      "maaji",
+      "angry",
+      "angry",
+      "hands-on-hips",
+      "hands-on-hips"
+     ]
+    ],
+    "stk": [
+     [
+      "stk_card",
+      86.2,
+      92.0
+     ]
+    ]
+   }
+  ],
+  "thumb": {
+   "lines": [
+    "सेवा धर्म!",
+    "कटिया ले चला",
+    "पकड़ा गया 😂"
+   ],
+   "badge": "सेवा कार्ड दिखा!! 🪪",
+   "actors": [
+    [
+     "naveen",
+     "awkward",
+     "shrug"
+    ],
+    [
+     "maaji",
+     "angry",
+     "hands-on-hips"
+    ]
+   ]
+  },
+  "title": "Seva Dharm Wala Chor 😂🐃 | Viral 2D Comedy EP-78 #shorts #funny",
+  "desc": "सेवादार नवीन (Rocket) मां जी की कटिया 'छाया में बांधने' ले चला — 'मेरा तो इंसानियत का सेवा धर्म है!' 🙏🐃\nमां जी बोलीं: 'सेवा कार्ड दिखा!' …और राज़ खुल गया! 😂\n\n⏱️ Comedy Beats:\n0:25 ₹1 लाख का काम! 💰\n0:55 धूप में बांध दूं! ☀️\n1:14 मैं तो सेवा करूं! 🙏\n1:26 सेवा कार्ड दिखा! 🪪\n1:40 चोर है तू?! 😠\n\n🎨 Viral Squad 2D Comedy Series ({TAG}) — Subscribe for Daily Viral Comedy Shorts!\n\n#shorts #funny #comedy #2danimation #desicomedy #naveencomedy #sevadar #indiananimation #hindicomedy #viral #rocket",
+  "tags": [
+   "seva dharm chor comedy",
+   "bhains katiya comedy 2d",
+   "maa ji smart comedy hindi",
+   "desi 2d comedy shorts",
+   "hindi cartoon comedy",
+   "seva card comedy",
+   "funny hindi animation",
+   "viral comedy animation 2027"
+  ]
+ },
+ {
+  "dir": "ep79_dabang_aashiq_kzNirqaSNv0",
+  "n": 79,
+  "slug": "ep79_dabang_aashiq",
+  "banner": "फ़ोन पे दबंग, अंधेरे से डर 😂🌙",
+  "base": "Ep79_ViralSquad_Phone_Pe_Dabang_Toon2D",
+  "scene": "scenes/expansion/place - Desi Charpai Room.png",
+  "cast": {
+   "naveen": [
+    "Dabang Rocket",
+    "raccoon",
+    "दबंग नवीन (रॉकेट)",
+    "#dc2626",
+    "black vest, gold chain, phone"
+   ],
+   "babu": [
+    "Babu",
+    "woman",
+    "बाबू (सेटिंग)",
+    "#db2777",
+    "pink suit"
+   ],
+   "papa": [
+    "Papa",
+    "elder",
+    "नवीन के पापा",
+    "#475569",
+    "white kurta, lantern"
+   ]
+  },
+  "captions": [
+   [
+    0.24,
+    4.2,
+    "naveen",
+    "हेलो! हां… 📱"
+   ],
+   [
+    4.4,
+    6.4,
+    "naveen",
+    "कहां है? 🤔"
+   ],
+   [
+    6.64,
+    8.3,
+    "babu",
+    "घर बैठी हूं… 😔"
+   ],
+   [
+    8.56,
+    11.2,
+    "naveen",
+    "इतनी उदास कैसे हो रही है? 🥺"
+   ],
+   [
+    11.44,
+    13.5,
+    "babu",
+    "कुछ ना… मेरा दिमाग ख़राब हो रहा है! 😩"
+   ],
+   [
+    13.76,
+    15.4,
+    "naveen",
+    "कैसे? 🤨"
+   ],
+   [
+    15.68,
+    23.8,
+    "babu",
+    "घर वालों की पड़ोसी से लड़ाई हो गई — बहुत झगड़ा हुआ! 😢"
+   ],
+   [
+    24.0,
+    28.1,
+    "naveen",
+    "किसकी हिम्मत हो गई?! 😤"
+   ],
+   [
+    28.32,
+    45.3,
+    "naveen",
+    "बचेगा ना तेरा पड़ोसी! अगर किसी ने तेरे घर वालों को हाथ भी लगाया ना — पूरे मोहल्ले में तहलका मचा दूंगा! 💥😠"
+   ],
+   [
+    45.52,
+    52.7,
+    "naveen",
+    "तू मेरे गुस्से को जाने है? मेरा गुस्सा बहुत ख़तरनाक है! 🔥"
+   ],
+   [
+    52.96,
+    58.1,
+    "naveen",
+    "टेंशन मत ले — कल का दिन तेरा होगा! 😎"
+   ],
+   [
+    58.32,
+    62.3,
+    "babu",
+    "ठीक है बाबू, टेंशन ना लूंगी! बाय! 😊"
+   ],
+   [
+    62.48,
+    65.9,
+    "naveen",
+    "बाय! 😘"
+   ],
+   [
+    66.16,
+    74.9,
+    "naveen",
+    "पापा! ओ पापा! अंधेरा हो रहा है — मुझे बाहर तक सुसू करवा लाओ! डर लग रहा है! 😭🌙"
+   ],
+   [
+    75.28,
+    76.4,
+    "outro",
+    "हाहाहा!! फ़ोन पे दबंग, अंधेरे से डर!! 😂🌙"
+   ]
+  ],
+  "stickers": [
+   [
+    "stk_dabang",
+    "दबंग मोड ऑन! 😤",
+    "#dc2626",
+    "#ffffff"
+   ],
+   [
+    "stk_gussa",
+    "गुस्सा ख़तरनाक! 🔥",
+    "#ea580c",
+    "#ffffff"
+   ],
+   [
+    "stk_andhera",
+    "अंधेरे से डर!! 🌙",
+    "#1e3a8a",
+    "#ffffff"
+   ]
+  ],
+  "acts": [
+   {
+    "t": [
+     0.0,
+     24.0
+    ],
+    "who": [
+     [
+      "naveen",
+      "neutral",
+      "happy",
+      "nod",
+      "explain"
+     ],
+     [
+      "babu",
+      "sad",
+      "sad",
+      "plead",
+      "plead"
+     ]
+    ],
+    "hearts": true
+   },
+   {
+    "t": [
+     24.0,
+     66.16
+    ],
+    "z": [
+     1.05,
+     1.12
+    ],
+    "p": [
+     0.03,
+     -0.02
+    ],
+    "shake": [
+     28.32,
+     31.0
+    ],
+    "who": [
+     [
+      "naveen",
+      "angry",
+      "angry",
+      "hands-on-hips",
+      "point"
+     ],
+     [
+      "babu",
+      "happy",
+      "happy",
+      "nod",
+      "nod"
+     ]
+    ],
+    "stk": [
+     [
+      "stk_dabang",
+      28.5,
+      35.0
+     ],
+     [
+      "stk_gussa",
+      46.0,
+      52.0
+     ]
+    ]
+   },
+   {
+    "t": [
+     66.16,
+     76.533
+    ],
+    "z": [
+     1.06,
+     1.14
+    ],
+    "p": [
+     -0.03,
+     0.04
+    ],
+    "who": [
+     [
+      "naveen",
+      "shock",
+      "sad",
+      "cower",
+      "plead"
+     ],
+     [
+      "papa",
+      "surprised",
+      "laugh",
+      "hands-on-hips",
+      "facepalm"
+     ]
+    ],
+    "stk": [
+     [
+      "stk_andhera",
+      66.3,
+      74.0
+     ]
+    ]
+   }
+  ],
+  "thumb": {
+   "lines": [
+    "फ़ोन पे दबंग",
+    "अंधेरे से",
+    "डर 😂"
+   ],
+   "badge": "पापा, सुसू करवा लाओ!! 🌙",
+   "actors": [
+    [
+     "naveen",
+     "shock",
+     "cower"
+    ],
+    [
+     "papa",
+     "laugh",
+     "facepalm"
+    ]
+   ]
+  },
+  "title": "Phone Pe Dabang, Andhere Se Dar 😂🌙 | Viral 2D Comedy EP-79 #shorts #funny",
+  "desc": "फ़ोन पे दबंग नवीन (Rocket) — 'पूरे मोहल्ले में तहलका मचा दूंगा! मेरा गुस्सा बहुत ख़तरनाक है!' 😤🔥\n…फ़ोन रखते ही: 'पापा! अंधेरा हो रहा है, बाहर तक ले चलो!' 🌙😂\n\n⏱️ Comedy Beats:\n0:15 पड़ोसी से लड़ाई! 😢\n0:24 किसकी हिम्मत?! 😤\n0:45 गुस्सा ख़तरनाक है! 🔥\n0:58 ठीक है बाबू! 😊\n1:06 पापा, डर लग रहा! 🌙\n\n🎨 Viral Squad 2D Comedy Series ({TAG}) — Subscribe for Daily Viral Comedy Shorts!\n\n#shorts #funny #comedy #2danimation #desicomedy #naveencomedy #aashiq #indiananimation #hindicomedy #viral #rocket",
+  "tags": [
+   "phone pe dabang comedy",
+   "dabang aashiq comedy 2d",
+   "andhere se dar comedy hindi",
+   "desi 2d comedy shorts",
+   "hindi cartoon comedy",
+   "babu shona comedy",
+   "funny hindi animation",
+   "viral comedy animation 2027"
+  ]
+ },
+ {
+  "dir": "ep80_cycle_zubaan_nAQPHxTSOho",
+  "n": 80,
+  "slug": "ep80_cycle_zubaan",
+  "banner": "ज़ुबान की कीमत ₹1000 😂🚲",
+  "base": "Ep80_ViralSquad_Zubaan_Ki_Keemat_Toon2D",
+  "scene": "scenes/expansion/place - Village Bus Stand.png",
+  "cast": {
+   "naveen": [
+    "Cycle Wala Rocket",
+    "raccoon",
+    "साइकिल वाला नवीन (रॉकेट)",
+    "#dc2626",
+    "blue shirt, grey trousers"
+   ],
+   "garib": [
+    "Garib Bhai",
+    "scholar",
+    "गरीब भाई",
+    "#78716c",
+    "faded brown shirt, dhoti"
+   ],
+   "tau": [
+    "Tau",
+    "elder",
+    "ताऊ",
+    "#475569",
+    "white kurta, turban"
+   ]
+  },
+  "captions": [
+   [
+    0.56,
+    2.9,
+    "garib",
+    "भैया, ये साइकिल कितने की दी है? 🚲"
+   ],
+   [
+    3.0,
+    4.8,
+    "naveen",
+    "₹1000 की है भैया! 💰"
+   ],
+   [
+    4.9,
+    8.0,
+    "garib",
+    "थोड़ी कम लगा लो! 🙏"
+   ],
+   [
+    8.08,
+    22.8,
+    "garib",
+    "बहुत गरीब आदमी हूं — घर में खाने को दाने भी ना! बालक ज़िद कर रहा था साइकिल की — ₹500 की लगा लो यार! 🥺"
+   ],
+   [
+    26.32,
+    33.0,
+    "naveen",
+    "ठीक है, चल — वैसे 500 में मेरी ख़रीद भी ना… पर बालक की ख़ुशी के लिए ले जा! 🙂"
+   ],
+   [
+    33.1,
+    35.1,
+    "garib",
+    "भगवान तुम्हारा भला करे भैया! 🙏"
+   ],
+   [
+    35.28,
+    37.2,
+    "tau",
+    "अरे भैया, साइकिल बेच रहे हो? 🚲"
+   ],
+   [
+    37.36,
+    38.9,
+    "naveen",
+    "अब तो ताऊ, बेच दी मैंने इन्हें! 👍"
+   ],
+   [
+    39.12,
+    40.5,
+    "tau",
+    "कितने की बेची? 🤔"
+   ],
+   [
+    40.72,
+    44.0,
+    "naveen",
+    "गरीब आदमी है — इसलिए ₹500 की दे दी! 😇"
+   ],
+   [
+    44.24,
+    49.4,
+    "tau",
+    "मैं इस साइकिल के ₹1500 दे रहा हूं — मेरी पोती ने रो-रो के बेहाल कर रखा! 💸"
+   ],
+   [
+    49.68,
+    57.2,
+    "naveen",
+    "ताऊ, बात पैसे की ना है — कुछ बात ज़ुबान की भी होवे! अब तो इसे दे दी — बेचारे का बालक खेल लेगा! 🤝"
+   ],
+   [
+    57.44,
+    63.9,
+    "naveen",
+    "…अरे लाओ ताऊ, पैसे दो! मेरी ज़ुबान की कोई कीमत ना — लो पकड़ो साइकिल! 😎🚲"
+   ],
+   [
+    64.16,
+    67.8,
+    "garib",
+    "ये क्या हुआ?! 😭"
+   ],
+   [
+    67.9,
+    69.3,
+    "outro",
+    "हाहाहा!! ज़ुबान की कीमत ₹1500!! 😂🚲"
+   ]
+  ],
+  "stickers": [
+   [
+    "stk_1000",
+    "₹1000 की साइकिल! 🚲",
+    "#0ea5e9",
+    "#ffffff"
+   ],
+   [
+    "stk_zubaan",
+    "ज़ुबान की बात! 🤝",
+    "#16a34a",
+    "#ffffff"
+   ],
+   [
+    "stk_1500",
+    "₹1500 → ज़ुबान ख़त्म!! 😎",
+    "#facc15",
+    "#111827"
+   ]
+  ],
+  "acts": [
+   {
+    "t": [
+     0.0,
+     35.28
+    ],
+    "who": [
+     [
+      "naveen",
+      "neutral",
+      "happy",
+      "hands-on-hips",
+      "explain"
+     ],
+     [
+      "garib",
+      "sad",
+      "sad",
+      "plead",
+      "plead"
+     ]
+    ],
+    "stk": [
+     [
+      "stk_1000",
+      3.0,
+      8.0
+     ]
+    ]
+   },
+   {
+    "t": [
+     35.28,
+     57.44
+    ],
+    "z": [
+     1.05,
+     1.12
+    ],
+    "p": [
+     0.03,
+     -0.02
+    ],
+    "who": [
+     [
+      "naveen",
+      "happy",
+      "happy",
+      "nod",
+      "explain"
+     ],
+     [
+      "garib",
+      "happy",
+      "happy",
+      "nod",
+      "nod"
+     ],
+     [
+      "tau",
+      "neutral",
+      "neutral",
+      "think",
+      "plead"
+     ]
+    ],
+    "stk": [
+     [
+      "stk_zubaan",
+      50.0,
+      56.0
+     ]
+    ]
+   },
+   {
+    "t": [
+     57.44,
+     69.358
+    ],
+    "z": [
+     1.06,
+     1.14
+    ],
+    "p": [
+     -0.03,
+     0.04
+    ],
+    "shake": [
+     57.44,
+     60.0
+    ],
+    "who": [
+     [
+      "naveen",
+      "laugh",
+      "laugh",
+      "clap",
+      "clap"
+     ],
+     [
+      "garib",
+      "shock",
+      "sad",
+      "facepalm",
+      "facepalm"
+     ],
+     [
+      "tau",
+      "happy",
+      "happy",
+      "nod",
+      "nod"
+     ]
+    ],
+    "stk": [
+     [
+      "stk_1500",
+      57.6,
+      64.0
+     ]
+    ]
+   }
+  ],
+  "thumb": {
+   "lines": [
+    "ज़ुबान की",
+    "बात है…",
+    "₹1500 😂"
+   ],
+   "badge": "मेरी ज़ुबान की कोई कीमत ना!! 🚲",
+   "actors": [
+    [
+     "naveen",
+     "laugh",
+     "clap"
+    ],
+    [
+     "garib",
+     "shock",
+     "facepalm"
+    ],
+    [
+     "tau",
+     "happy",
+     "nod"
+    ]
+   ]
+  },
+  "title": "Zubaan Ki Keemat 😂🚲 | Viral 2D Comedy EP-80 #shorts #funny",
+  "desc": "नवीन (Rocket) ने गरीब भाई को ₹1000 की साइकिल ₹500 में दे दी — 'बात ज़ुबान की है!' 🤝🚲\n…तभी ताऊ ने ₹1500 बोले — और ज़ुबान की कीमत तुरंत तय हो गई! 😎😂\n\n⏱️ Comedy Beats:\n0:03 ₹1000 की है! 💰\n0:08 बहुत गरीब हूं! 🥺\n0:26 बालक की ख़ुशी! 🙂\n0:44 ₹1500 दे रहा हूं! 💸\n0:57 ज़ुबान की कोई कीमत ना! 😎\n\n🎨 Viral Squad 2D Comedy Series ({TAG}) — Subscribe for Daily Viral Comedy Shorts!\n\n#shorts #funny #comedy #2danimation #desicomedy #naveencomedy #cycle #indiananimation #hindicomedy #viral #rocket",
+  "tags": [
+   "zubaan ki keemat comedy",
+   "cycle sale comedy 2d",
+   "twist comedy hindi",
+   "desi 2d comedy shorts",
+   "hindi cartoon comedy",
+   "tau cycle comedy",
+   "funny hindi animation",
+   "viral comedy animation 2027"
+  ]
+ },
+ {
+  "dir": "ep81_sad_song_q8xiv0L9St0",
+  "n": 81,
+  "slug": "ep81_sad_song",
+  "banner": "सैड सॉन्ग की शूटिंग 😂🎬",
+  "base": "Ep81_ViralSquad_Sad_Song_Ki_Shooting_Toon2D",
+  "scene": "scenes/ep01_jijaji/place - Village Gali Mid.png",
+  "cast": {
+   "naveen": [
+    "Director Rocket",
+    "raccoon",
+    "डायरेक्टर नवीन (रॉकेट)",
+    "#dc2626",
+    "black cap, white t-shirt, phone camera"
+   ],
+   "tau": [
+    "Tarachand Tau",
+    "elder",
+    "ताराचंद ताऊ",
+    "#475569",
+    "white kurta, turban"
+   ],
+   "setting": [
+    "Setting",
+    "woman",
+    "नवीन की सेटिंग",
+    "#db2777",
+    "red suit"
+   ]
+  },
+  "captions": [
+   [
+    0.4,
+    6.0,
+    "naveen",
+    "ताऊ, तैयार हो? एक… दो… तीन… स्टार्ट! 🎬"
+   ],
+   [
+    6.24,
+    13.1,
+    "tau",
+    "🎵 (दर्द भरा गाना…) 🎵"
+   ],
+   [
+    13.36,
+    22.5,
+    "naveen",
+    "कट! बेकार है! ऐसा कोई सैड सॉन्ग आवे? आवाज़ में वो फ़ीलिंग लाओ — जैसे किसी ने धोखा दे दिया हो! 😤🎬"
+   ],
+   [
+    22.72,
+    24.7,
+    "tau",
+    "पर यार, मुझे तो आज तक किसी ने धोखा ही ना दिया! 🤷"
+   ],
+   [
+    24.88,
+    41.5,
+    "naveen",
+    "यूं भी बड़ी समस्या है! चलो — मेरी सेटिंग को फ़ोन करो, कहो 'मैं तुमसे प्यार करूं'! वो तुम्हें ठुकराएगी, तब आएगी धोखे वाली फ़ीलिंग! 💔"
+   ],
+   [
+    41.68,
+    49.0,
+    "naveen",
+    "चलो, नंबर लिखो… 📱"
+   ],
+   [
+    49.28,
+    50.3,
+    "tau",
+    "हेलो… हेलो! 📞"
+   ],
+   [
+    50.56,
+    54.5,
+    "tau",
+    "मैं नवीन का ताऊ ताराचंद बोल रहा हूं — मैं तुमसे बहुत प्यार करूं! 💘"
+   ],
+   [
+    54.72,
+    62.0,
+    "setting",
+    "अरे बाबू, पहले बताना था ना! वो दो दिन का लौंडा किसे पसंद है — सारी प्रॉपर्टी तो तुम्हारे नाम है! मैं भी तुम्हें बहुत पसंद करती हूं! 😍"
+   ],
+   [
+    62.1,
+    67.5,
+    "naveen",
+    "…ये क्या हो गया?! 😱💔"
+   ],
+   [
+    67.76,
+    69.8,
+    "naveen",
+    "🎵 (अब असली दर्द भरा गाना…) 😭🎵"
+   ],
+   [
+    69.9,
+    70.6,
+    "outro",
+    "हाहाहा!! ताऊ को फ़ीलिंग, नवीन को धोखा!! 😂💔"
+   ]
+  ],
+  "stickers": [
+   [
+    "stk_cut",
+    "कट! बेकार! 🎬",
+    "#dc2626",
+    "#ffffff"
+   ],
+   [
+    "stk_feeling",
+    "धोखे वाली फ़ीलिंग! 💔",
+    "#7c3aed",
+    "#ffffff"
+   ],
+   [
+    "stk_property",
+    "प्रॉपर्टी ताऊ के नाम! 🏠",
+    "#facc15",
+    "#111827"
+   ]
+  ],
+  "acts": [
+   {
+    "t": [
+     0.0,
+     49.28
+    ],
+    "who": [
+     [
+      "naveen",
+      "happy",
+      "angry",
+      "hands-on-hips",
+      "explain"
+     ],
+     [
+      "tau",
+      "sad",
+      "sad",
+      "plead",
+      "shrug"
+     ]
+    ],
+    "stk": [
+     [
+      "stk_cut",
+      13.4,
+      18.0
+     ],
+     [
+      "stk_feeling",
+      30.0,
+      36.0
+     ]
+    ]
+   },
+   {
+    "t": [
+     49.28,
+     62.1
+    ],
+    "z": [
+     1.05,
+     1.12
+    ],
+    "p": [
+     0.03,
+     -0.02
+    ],
+    "hearts": true,
+    "who": [
+     [
+      "naveen",
+      "neutral",
+      "neutral",
+      "nod",
+      "nod"
+     ],
+     [
+      "tau",
+      "happy",
+      "happy",
+      "nod",
+      "explain"
+     ],
+     [
+      "setting",
+      "happy",
+      "laugh",
+      "hands-on-hips",
+      "explain"
+     ]
+    ],
+    "stk": [
+     [
+      "stk_property",
+      56.0,
+      62.0
+     ]
+    ]
+   },
+   {
+    "t": [
+     62.1,
+     70.635
+    ],
+    "z": [
+     1.06,
+     1.14
+    ],
+    "p": [
+     -0.03,
+     0.04
+    ],
+    "shake": [
+     62.1,
+     64.5
+    ],
+    "who": [
+     [
+      "naveen",
+      "shock",
+      "sad",
+      "facepalm",
+      "facepalm"
+     ],
+     [
+      "tau",
+      "laugh",
+      "laugh",
+      "clap",
+      "clap"
+     ],
+     [
+      "setting",
+      "happy",
+      "happy",
+      "hands-on-hips",
+      "hands-on-hips"
+     ]
+    ]
+   }
+  ],
+  "thumb": {
+   "lines": [
+    "सैड सॉन्ग",
+    "की शूटिंग…",
+    "सेटिंग गई 😂"
+   ],
+   "badge": "प्रॉपर्टी तो ताऊ के नाम!! 🏠",
+   "actors": [
+    [
+     "naveen",
+     "shock",
+     "facepalm"
+    ],
+    [
+     "tau",
+     "laugh",
+     "clap"
+    ],
+    [
+     "setting",
+     "happy",
+     "hands-on-hips"
+    ]
+   ]
+  },
+  "title": "Sad Song Ki Shooting 😂🎬 | Viral 2D Comedy EP-81 #shorts #funny",
+  "desc": "डायरेक्टर नवीन (Rocket) ने ताऊ को धोखे वाली फ़ीलिंग दिलाने के लिए अपनी ही सेटिंग को फ़ोन करवाया… 📞💔\nसेटिंग बोली: 'प्रॉपर्टी तो तुम्हारे नाम है — मैं भी तुम्हें पसंद करती हूं!' अब असली दर्द नवीन को! 😭😂\n\n⏱️ Comedy Beats:\n0:00 एक, दो, तीन — स्टार्ट! 🎬\n0:13 कट! बेकार! 😤\n0:24 सेटिंग को फ़ोन करो! 📞\n0:54 प्रॉपर्टी तुम्हारे नाम! 🏠\n1:02 ये क्या हो गया?! 💔\n\n🎨 Viral Squad 2D Comedy Series ({TAG}) — Subscribe for Daily Viral Comedy Shorts!\n\n#shorts #funny #comedy #2danimation #desicomedy #naveencomedy #sadsong #indiananimation #hindicomedy #viral #rocket",
+  "tags": [
+   "sad song shooting comedy",
+   "tau setting comedy 2d",
+   "dhokha comedy hindi",
+   "desi 2d comedy shorts",
+   "hindi cartoon comedy",
+   "director comedy animation",
+   "funny hindi animation",
+   "viral comedy animation 2027"
+  ]
+ },
+ {
+  "dir": "ep82_bidi_bhoot_7eTdmVb08Z8",
+  "n": 82,
+  "slug": "ep82_bidi_bhoot",
+  "banner": "बीड़ी मांगने वाला भूत 😂👻",
+  "base": "Ep82_ViralSquad_Bidi_Wala_Bhoot_Toon2D",
+  "scene": "scenes/ep01_jijaji/place - Village Car Lane.png",
+  "cast": {
+   "naveen": [
+    "Darpok Rocket",
+    "raccoon",
+    "डरपोक नवीन (रॉकेट)",
+    "#dc2626",
+    "white vest, striped shorts, torch"
+   ],
+   "bhoot": [
+    "Bidi Bhoot",
+    "elder",
+    "बीड़ी वाला भूत",
+    "#94a3b8",
+    "pale white sheet-like robe, messy white hair"
+   ]
+  },
+  "captions": [
+   [
+    13.76,
+    18.8,
+    "naveen",
+    "आआ… कौन है?! 😱"
+   ],
+   [
+    19.04,
+    21.5,
+    "bhoot",
+    "बीड़ी है? बीड़ी! 👻🚬"
+   ],
+   [
+    21.6,
+    24.1,
+    "naveen",
+    "तू कौन है भैया?! 😨"
+   ],
+   [
+    24.32,
+    29.7,
+    "bhoot",
+    "मेरी 15 साल पहले मौत हो गई थी… 👻"
+   ],
+   [
+    29.92,
+    33.8,
+    "bhoot",
+    "बीड़ी है? बीड़ी बताओ, बीड़ी! 🚬"
+   ],
+   [
+    34.0,
+    38.6,
+    "naveen",
+    "भैया, मैं बीड़ी-पीड़ी ना पीता! और तू मर गया तो यहां क्या कर रहा है?! 😰"
+   ],
+   [
+    38.8,
+    45.5,
+    "bhoot",
+    "मैं ऊपर रहूं — पेड़ के खोखले में! 🌳👻"
+   ],
+   [
+    45.76,
+    54.9,
+    "naveen",
+    "भैया, हाथ जोड़ रहा हूं — मैं बीड़ी ना पीता! मुझे घर जाने दो! 🙏"
+   ],
+   [
+    55.2,
+    57.9,
+    "naveen",
+    "सच्ची, मैं बीड़ी ना पीता! 😭"
+   ],
+   [
+    58.08,
+    66.0,
+    "bhoot",
+    "बीड़ी ना दी तो… छोड़ूंगा ना तुझे! या तो बीड़ी दो! 👻😠"
+   ],
+   [
+    66.72,
+    71.3,
+    "naveen",
+    "भैया, मेरा तीन बार का लक है — मुझे छोड़ दो! 😭"
+   ],
+   [
+    71.52,
+    74.8,
+    "naveen",
+    "धड़कन बढ़ गई — भगवान कसम, बहुत तेज़! 💓"
+   ],
+   [
+    75.04,
+    79.1,
+    "bhoot",
+    "ये बात तो पेड़ की जड़ में सुसू करने से पहले सोचनी थी! 😤🌳"
+   ],
+   [
+    79.36,
+    81.8,
+    "naveen",
+    "कैसे भैया?! 😳"
+   ],
+   [
+    82.0,
+    89.4,
+    "bhoot",
+    "तूने ही तो मुझे आज़ाद किया — पेड़ की जड़ में सुसू करके! 👻💧"
+   ],
+   [
+    89.68,
+    94.4,
+    "naveen",
+    "भैया, मैं मर जाऊंगा — मुझे छोड़ दो! 😭"
+   ],
+   [
+    94.64,
+    101.1,
+    "naveen",
+    "किसी और के पल्ले पड़ जाओ — मुझे छोड़ो भैया! 🙏"
+   ],
+   [
+    101.36,
+    106.4,
+    "naveen",
+    "मेरा तो मुंह सूख रहा है… 😵"
+   ],
+   [
+    106.64,
+    108.1,
+    "naveen",
+    "चलो भैया… भागो!! 🏃💨"
+   ],
+   [
+    108.2,
+    109.2,
+    "outro",
+    "हाहाहा!! भूत को बीड़ी, नवीन को सबक!! 😂👻"
+   ]
+  ],
+  "stickers": [
+   [
+    "stk_bidi",
+    "बीड़ी है? 🚬",
+    "#78716c",
+    "#ffffff"
+   ],
+   [
+    "stk_15",
+    "15 साल पुराना भूत! 👻",
+    "#1e3a8a",
+    "#ffffff"
+   ],
+   [
+    "stk_jad",
+    "पेड़ की जड़ में सुसू?! 🌳",
+    "#facc15",
+    "#111827"
+   ]
+  ],
+  "acts": [
+   {
+    "t": [
+     0.0,
+     45.76
+    ],
+    "who": [
+     [
+      "naveen",
+      "shock",
+      "shock",
+      "cower",
+      "cower"
+     ],
+     [
+      "bhoot",
+      "neutral",
+      "laugh",
+      "hands-on-hips",
+      "explain"
+     ]
+    ],
+    "stk": [
+     [
+      "stk_bidi",
+      19.2,
+      24.0
+     ],
+     [
+      "stk_15",
+      24.4,
+      29.8
+     ]
+    ]
+   },
+   {
+    "t": [
+     45.76,
+     82.0
+    ],
+    "z": [
+     1.05,
+     1.12
+    ],
+    "p": [
+     0.03,
+     -0.02
+    ],
+    "shake": [
+     58.08,
+     61.0
+    ],
+    "who": [
+     [
+      "naveen",
+      "sad",
+      "sad",
+      "plead",
+      "plead"
+     ],
+     [
+      "bhoot",
+      "angry",
+      "angry",
+      "hands-on-hips",
+      "point"
+     ]
+    ],
+    "stk": [
+     [
+      "stk_jad",
+      75.2,
+      81.0
+     ]
+    ]
+   },
+   {
+    "t": [
+     82.0,
+     109.32
+    ],
+    "z": [
+     1.06,
+     1.14
+    ],
+    "p": [
+     -0.03,
+     0.04
+    ],
+    "speedlines": [
+     106.64,
+     108.1
+    ],
+    "who": [
+     [
+      "naveen",
+      "shock",
+      "sad",
+      "cower",
+      "plead"
+     ],
+     [
+      "bhoot",
+      "laugh",
+      "laugh",
+      "hands-on-hips",
+      "explain"
+     ]
+    ]
+   }
+  ],
+  "thumb": {
+   "lines": [
+    "बीड़ी है?",
+    "भूत आया!!",
+    "डरपोक 😂"
+   ],
+   "badge": "15 साल पुराना भूत!! 👻",
+   "actors": [
+    [
+     "naveen",
+     "shock",
+     "cower"
+    ],
+    [
+     "bhoot",
+     "laugh",
+     "hands-on-hips"
+    ]
+   ]
+  },
+  "title": "Bidi Wala Bhoot 😂👻 | Viral 2D Comedy EP-82 #shorts #funny",
+  "desc": "रात को डरपोक नवीन (Rocket) के सामने आया 15 साल पुराना भूत — 'बीड़ी है? बीड़ी!' 👻🚬\nपता चला, भूत को आज़ाद नवीन ने ही किया था — पेड़ की जड़ में सुसू करके! 🌳😂\n\n⏱️ Comedy Beats:\n0:19 बीड़ी है? बीड़ी! 🚬\n0:24 15 साल पहले मौत! 👻\n0:45 हाथ जोड़ रहा हूं! 🙏\n1:15 पेड़ की जड़ में सुसू! 🌳\n1:46 भागो!! 🏃\n\n🎨 Viral Squad 2D Comedy Series ({TAG}) — Subscribe for Daily Viral Comedy Shorts!\n\n#shorts #funny #comedy #2danimation #desicomedy #naveencomedy #bhoot #indiananimation #hindicomedy #viral #rocket",
+  "tags": [
+   "bidi wala bhoot comedy",
+   "bhoot comedy 2d",
+   "darpok comedy hindi",
+   "desi 2d comedy shorts",
+   "hindi cartoon comedy",
+   "horror comedy animation",
+   "funny hindi animation",
+   "viral comedy animation 2027"
+  ]
+ }
+]

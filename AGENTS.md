@@ -6,8 +6,11 @@ Guide for any AI coding tool (Claude Code, Codex, Gemini / Antigravity, Copilot.
 
 - `skills/<name>/` — installable agent skills (each has `SKILL.md` with frontmatter `name` + `description`).
   - `rangmanch` — devotional katha films. `safety-kahaani` — Hindi safety-story videos.
-    `project-tracker` — reading and updating the production trackers.
-- `projects/<name>/` — ongoing productions: `tracker.json` (state), `TRACKER.md` (tables), `HANDOFF.md` (how to pick
+    `project-tracker` — reading and updating the production trackers. `viral-2d-comedy` — the daily
+    19:00 comedy Shorts (batches of 7).
+- `projects/channels.json` — every YouTube channel, its time slots, and which project tracks each slot.
+  **Check the channel before any upload.**
+- `projects/<name>/` — ongoing productions (`keshav-anim-ff` and `viral-2d-comedy` → KESHAV ANIM FF, `omkar-shiv-bhakti` → OMKAR SHIV Bhakti): `tracker.json` (state), `TRACKER.md` (tables), `HANDOFF.md` (how to pick
   the work up and the owner's rules). Schema: `projects/README.md`.
 - `site/` + `tools/build_site.py` — the static showcase site, skill zips, and the `tracker.html` dashboard. CI
   (`.github/workflows/pages.yml`) compiles every script, builds the site, and deploys it from `main`.

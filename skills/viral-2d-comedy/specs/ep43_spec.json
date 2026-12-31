@@ -1,0 +1,44 @@
+{
+ "dir": "ep43_khiladi_rd9mIH8kHXo", "n": 43, "slug": "ep43_khiladi",
+ "banner": "पापा तो खिलाड़ी निकले 😂📱", "base": "Ep43_ViralSquad_Papa_To_Khiladi_Nikle_Toon2D",
+ "scene": "scenes/expansion/place - Desi Charpai Room.png",
+ "cast": {
+  "naveen": ["Beta Rocket", "raccoon", "बेटा नवीन (रॉकेट)", "#dc2626", "white shirt, blue jeans"],
+  "papa":   ["Papa", "elder", "पापा", "#0f766e", "white kurta, white lungi, cap, moustache"]
+ },
+ "captions": [
+  [0.56, 3.70, "naveen", "पापा! मैं कॉलेज से आ गया! 🎒"],
+  [3.76, 6.40, "papa", "और बता बेटा, कॉलेज का पहला दिन कैसा रहा? 🙂"],
+  [6.48, 14.20, "naveen", "पापा, पहला दिन इतना बढ़िया रहा — ऐसा दिन तो जीवन में ना आया! 😍"],
+  [14.24, 29.00, "naveen", "एक लड़की भागी-भागी आई, गाल पे पप्पी कर दी, और नंबर भी दिया! बोली — 'बाबू, घर पहुंच के कॉल करना!' 😘📱"],
+  [29.04, 34.75, "naveen", "अब मैं खाना खाने जा रहा — फिर अपनी बाबू को कॉल भी करना है! 📞"],
+  [34.80, 45.30, "papa", "सुन! हमारे घर में ऐसे गंदे काम ना होते — खानदानी लोग हैं हम! ऊपर जाके पढ़ाई कर! 😡🩴"],
+  [49.04, 57.15, "papa", "मज़ा आ गया! अब आएंगे मेरे पुराने दिन — इसे मैं सेट करता हूं! …हैलो, क्या हाल है जान? 😏📱"],
+  [57.20, 63.55, "naveen", "बढ़िया हाल है जी! …अरे पापा, यूं मेरा ही नंबर है — नया लिया मैंने! 😂"],
+  [63.60, 76.70, "naveen", "पापा, तू तो बड़ा तगड़ा शक्ति कपूर निकला! लड़की का नाम सुनते ही चैट चलने लगी! 😏"],
+  [76.72, 87.40, "naveen", "ये आदत तो तेरे से ही आई मेरे अंदर! तूने तो सारी ज़मीन भी इन्हीं कामों में बेची! 😤"],
+  [87.44, 94.90, "naveen", "मम्मी के करम फोड़ दिए! चल, तेरा इलाज करवाऊंगा — नहीं तो सारी ज़मीन बेच देगा! 😂"],
+  [94.96, 96.20, "outro", "हाहाहाहा!! बेटा टेस्ट में पास, पापा फेल!! 😂📱"]
+ ],
+ "stickers": [
+  ["stk_number", "नंबर भी दिया! 📱",       "#db2777", "#ffffff"],
+  ["stk_khandani","खानदानी लोग हैं! 😤",   "#0284c7", "#ffffff"],
+  ["stk_jaan",   "हैलो जान! 😏",           "#7c3aed", "#ffffff"],
+  ["stk_shakti", "पापा शक्ति कपूर!! 😂",   "#facc15", "#111827"]
+ ],
+ "acts": [
+  {"t": [0.0, 45.36], "who": [["naveen","happy","laugh","wave","explain"],["papa","neutral","angry","nod","gossip-point"]],
+   "stk": [["stk_number", 18.0, 25.0], ["stk_khandani", 36.0, 43.0]]},
+  {"t": [45.36, 57.2], "z": [1.05, 1.12], "p": [0.04, -0.03], "hearts": true,
+   "who": [["papa","happy","laugh","explain","explain"]],
+   "stk": [["stk_jaan", 52.0, 57.0]]},
+  {"t": [57.2, 94.96], "z": [1.06, 1.14], "p": [-0.04, 0.05], "shake": [57.2, 62.0],
+   "who": [["naveen","laugh","laugh","gossip-point","gossip-point"],["papa","awkward","awkward","facepalm","plead"]],
+   "stk": [["stk_shakti", 64.0, 71.0]]}
+ ],
+ "thumb": {"lines": ["बेटे का नंबर!!", "पापा ने पटाया", "शक्ति कपूर 😂"], "badge": "यूं मेरा ही नंबर है पापा!! 📱",
+  "actors": [["naveen","laugh","gossip-point"],["papa","awkward","facepalm"]]},
+ "title": "Papa To Khiladi Nikle 😂📱 | Viral 2D Comedy EP-43 #shorts #funny",
+ "desc": "बेटे नवीन (Rocket) ने बताया — कॉलेज में लड़की ने नंबर दिया! पापा बोले 'हम खानदानी लोग हैं!' 😤\nफिर पापा ने खुद उसी नंबर पे कॉल किया — 'हैलो जान!' 😏 …और नंबर निकला बेटे का ही!! 📱😂\n\n⏱️ Comedy Beats:\n0:06 कॉलेज का पहला दिन! 😍\n0:14 लड़की ने नंबर दिया! 📱\n0:34 हम खानदानी लोग हैं! 😤\n0:49 हैलो जान! 😏\n0:57 यूं मेरा ही नंबर है! 😂\n\n🎨 Viral Squad 2D Comedy Series ({TAG}) — Subscribe for Daily Viral Comedy Shorts!\n\n#shorts #funny #comedy #2danimation #desicomedy #naveencomedy #papa #indiananimation #hindicomedy #viral #rocket",
+ "tags": ["papa khiladi comedy", "papa beta phone comedy", "shakti kapoor papa comedy", "desi 2d comedy shorts", "hindi cartoon comedy", "college number comedy", "funny hindi animation", "viral comedy animation 2027"]
+}
