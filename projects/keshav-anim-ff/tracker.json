@@ -1,6 +1,6 @@
 {
  "schema": "keshav-tracker/1",
- "updated": "2026-12-31 15:16 IST",
+ "updated": "2026-12-31 15:30 IST",
  "project": {
   "name": "Safety stories",
   "skill": "safety-kahaani",
@@ -93,9 +93,9 @@
    "lines": 21,
    "planned": "2027-01-07T21:00:00+05:30",
    "voice_model": "gemini-3.8-flash-lite-tts",
-   "status": "storyboard + scenes",
+   "status": "rendered",
    "video_id": null,
-   "next": "voices + render"
+   "next": "frames check + schedule"
   },
   {
    "n": "RK-07",
@@ -104,9 +104,9 @@
    "lines": 23,
    "planned": "2027-01-08T21:00:00+05:30",
    "voice_model": "gemini-3.8-flash-lite-tts",
-   "status": "storyboard + scenes",
+   "status": "rendered",
    "video_id": null,
-   "next": "voices + render"
+   "next": "frames check + schedule"
   },
   {
    "n": "RK-08",

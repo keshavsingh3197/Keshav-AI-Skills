@@ -1,6 +1,6 @@
 # KESHAV ANIM FF — production tracker
 
-_Updated 2026-12-31 15:16 IST by `tracker.py`. Source of truth for what is made, what is left and what is scheduled._
+_Updated 2026-12-31 15:30 IST by `tracker.py`. Source of truth for what is made, what is left and what is scheduled._
 
 ## At a glance
 
@@ -14,8 +14,8 @@ _Updated 2026-12-31 15:16 IST by `tracker.py`. Source of truth for what is made,
 | # | Story | Status | Next step | Planned slot |
 |---|---|---|---|---|
 | RK-05 | Shaam 6 Baje, Dost Nadi Mein Doob Raha Hai: Kood Ke Bachaoge? 😢🌊 | rendered | frames check + schedule | 2027-01-06 21:00 |
-| RK-06 | Raat 10:40, Lift Beech Mein Atak Gayi: Darwaza Kholke Koodoge? 😰🛗 | storyboard + scenes | voices + render | 2027-01-07 21:00 |
-| RK-07 | Mele Mein Gudiya Kho Gayi: Anjaan Uncle Ke Saath Jaayegi? 😢🎡 | storyboard + scenes | voices + render | 2027-01-08 21:00 |
+| RK-06 | Raat 10:40, Lift Beech Mein Atak Gayi: Darwaza Kholke Koodoge? 😰🛗 | rendered | frames check + schedule | 2027-01-07 21:00 |
+| RK-07 | Mele Mein Gudiya Kho Gayi: Anjaan Uncle Ke Saath Jaayegi? 😢🎡 | rendered | frames check + schedule | 2027-01-08 21:00 |
 | RK-08 | Band Kamre Mein Angithi: Subah Uthoge? 😨🔥 | storyboard + scenes | voices + render | 2027-01-09 21:00 |
 | RK-09 | Subah 5:50, Kohre Mein Expressway: Overtake Karoge? 😱🌫️ | storyboard + scenes | voices + render | 2027-01-10 21:00 |
 | RK-10 | 5,000 Ka Loan, 12,000 Ki Dhamki: Rahul Chhupayega Ya Batayega? 😰📱 | storyboard + scenes | voices + render | 2027-01-11 21:00 |
@@ -44,8 +44,8 @@ _Updated 2026-12-31 15:16 IST by `tracker.py`. Source of truth for what is made,
 | RK-03 | `rk03_highway_pe_madad` | Raat 1:10, Highway Pe Aurat Madad Maang Rahi Hai: Rukoge Ya Nahi? 😨🚗 | 28 | gemini-3.8-flash-lite-tts | scheduled | YOMmg5osuu0 | 2027-01-04 21:00 |
 | RK-04 | `rk04_darwaze_pe_dastak` | Raat 12:20, Darwaze Pe 'Bijli Wala': Khologe Ya Nahi? 😱🚪 | 25 | gemini-3.8-flash-lite-tts | scheduled | Dn-mkdEInak | 2027-01-05 21:00 |
 | RK-05 | `rk05_nadi_mein_dost` | Shaam 6 Baje, Dost Nadi Mein Doob Raha Hai: Kood Ke Bachaoge? 😢🌊 | 27 | gemini-3.8-flash-lite-tts | rendered |  | 2027-01-06 21:00 |
-| RK-06 | `rk06_lift_mein_band` | Raat 10:40, Lift Beech Mein Atak Gayi: Darwaza Kholke Koodoge? 😰🛗 | 21 | gemini-3.8-flash-lite-tts | storyboard + scenes |  | 2027-01-07 21:00 |
-| RK-07 | `rk07_mele_mein_gudiya` | Mele Mein Gudiya Kho Gayi: Anjaan Uncle Ke Saath Jaayegi? 😢🎡 | 23 | gemini-3.8-flash-lite-tts | storyboard + scenes |  | 2027-01-08 21:00 |
+| RK-06 | `rk06_lift_mein_band` | Raat 10:40, Lift Beech Mein Atak Gayi: Darwaza Kholke Koodoge? 😰🛗 | 21 | gemini-3.8-flash-lite-tts | rendered |  | 2027-01-07 21:00 |
+| RK-07 | `rk07_mele_mein_gudiya` | Mele Mein Gudiya Kho Gayi: Anjaan Uncle Ke Saath Jaayegi? 😢🎡 | 23 | gemini-3.8-flash-lite-tts | rendered |  | 2027-01-08 21:00 |
 | RK-08 | `rk08_angithi_wali_raat` | Band Kamre Mein Angithi: Subah Uthoge? 😨🔥 | 24 | gemini-3.8-flash-lite-tts | storyboard + scenes |  | 2027-01-09 21:00 |
 | RK-09 | `rk09_kohre_mein_expressway` | Subah 5:50, Kohre Mein Expressway: Overtake Karoge? 😱🌫️ | 20 | gemini-3.8-flash-lite-tts | storyboard + scenes |  | 2027-01-10 21:00 |
 | RK-10 | `rk10_loan_app_ka_jaal` | 5,000 Ka Loan, 12,000 Ki Dhamki: Rahul Chhupayega Ya Batayega? 😰📱 | 23 | gemini-3.8-flash-lite-tts | storyboard + scenes |  | 2027-01-11 21:00 |
