@@ -1,6 +1,6 @@
 {
  "schema": "keshav-tracker/1",
- "updated": "2026-12-31 14:35 IST",
+ "updated": "2026-12-31 14:44 IST",
  "project": {
   "name": "Safety stories",
   "skill": "safety-kahaani",
@@ -38,9 +38,9 @@
    "lines": 47,
    "planned": "2027-01-02T21:00:00+05:30",
    "voice_model": "gemini-3.8-flash-tts",
-   "status": "rendered",
-   "video_id": null,
-   "next": "frames check + schedule (last try: YouTube daily upload limit; retry after 13:30 IST)"
+   "status": "scheduled",
+   "video_id": "dK6CIeN7veU",
+   "next": "nothing (owner can watch it in YouTube Studio)"
   },
   {
    "n": "RK-02",
@@ -49,9 +49,9 @@
    "lines": 32,
    "planned": "2027-01-03T21:00:00+05:30",
    "voice_model": "gemini-3.8-flash-lite-tts",
-   "status": "rendered",
-   "video_id": null,
-   "next": "frames check + schedule"
+   "status": "scheduled",
+   "video_id": "kva7Qvewd3g",
+   "next": "nothing (owner can watch it in YouTube Studio)"
   },
   {
    "n": "RK-03",
@@ -60,9 +60,9 @@
    "lines": 28,
    "planned": "2027-01-04T21:00:00+05:30",
    "voice_model": "gemini-3.8-flash-lite-tts",
-   "status": "rendered",
-   "video_id": null,
-   "next": "frames check + schedule"
+   "status": "scheduled",
+   "video_id": "YOMmg5osuu0",
+   "next": "nothing (owner can watch it in YouTube Studio)"
   },
   {
    "n": "RK-04",
@@ -71,9 +71,9 @@
    "lines": 25,
    "planned": "2027-01-05T21:00:00+05:30",
    "voice_model": "gemini-3.8-flash-lite-tts",
-   "status": "rendered",
-   "video_id": null,
-   "next": "frames check + schedule"
+   "status": "scheduled",
+   "video_id": "Dn-mkdEInak",
+   "next": "nothing (owner can watch it in YouTube Studio)"
   },
   {
    "n": "RK-05",
@@ -82,9 +82,9 @@
    "lines": 27,
    "planned": "2027-01-06T21:00:00+05:30",
    "voice_model": "gemini-3.8-flash-lite-tts",
-   "status": "needs voices",
+   "status": "storyboard + scenes",
    "video_id": null,
-   "next": "11 voice lines failed (quota); re-run render after 13:30 IST"
+   "next": "voices + render"
   },
   {
    "n": "RK-06",
@@ -235,6 +235,28 @@
    "title": "Dadaji Ki 'Meethi Goli' Kha Li 😨💊 Ulti Karwaoge Ya 108?",
    "lines": 16,
    "planned": "2027-01-20T21:00:00+05:30",
+   "voice_model": "gemini-3.8-flash-lite-tts",
+   "status": "storyboard + scenes",
+   "video_id": null,
+   "next": "voices + render"
+  },
+  {
+   "n": "RK-20",
+   "slug": "rk20_like_karo_paise_kamao",
+   "title": "Like Karo, ₹150 Lo: Part-Time Job Ya Jaal? 😱📱",
+   "lines": 16,
+   "planned": "2027-01-21T21:00:00+05:30",
+   "voice_model": "gemini-3.8-flash-lite-tts",
+   "status": "storyboard + scenes",
+   "video_id": null,
+   "next": "voices + render"
+  },
+  {
+   "n": "RK-21",
+   "slug": "rk21_dadaji_ko_chakkar",
+   "title": "Dadaji Ko Walk Pe Chakkar: Sugar Patient Ko Meetha Doge? 😨🍬",
+   "lines": 16,
+   "planned": "2027-01-22T21:00:00+05:30",
    "voice_model": "gemini-3.8-flash-lite-tts",
    "status": "storyboard + scenes",
    "video_id": null,

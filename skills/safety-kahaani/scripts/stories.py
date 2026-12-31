@@ -2176,3 +2176,172 @@ GOLI = dict(slug="rk19_dadaji_ki_meethi_goli", thumb=dict(scene=1, face=("kaka",
           "child safety hindi", "grandparents story", "family story hindi", "emotional story hindi", "moral story hindi"]))
 
 STORIES.append(GOLI)
+
+
+# --------------------------------------------------------------------------- RK-20  "like videos, earn money" task scam (storyboard: storyboards/rk20_like_karo_paise_kamao.md)
+TASK = dict(slug="rk20_like_karo_paise_kamao", thumb=dict(scene=3, face=("beta", "shock", 1660, 600, 1.0),
+                                                       text=[("LIKE KARO, 150 RS LO", "white", 120), ("JAAL!", RED, 180)]),
+            scenes=[
+    dict(kind="story", layers=close("beta", "happy", "flat-midnight:blur", {"pose": "phone"}), tint=NIGHT, cam=(1.0, 1.06, 0.5, 0.5),
+         chips=[("RAAT 10:30 · 'PART-TIME JOB'", "white", "#111", 0)], fx=[("phone_ring", 0.0)],
+         title=[("RAAT 10:30", "white", 110), ("GHAR BAITHE KAMAAI...", YEL, 100)],
+         lines=[("caller", "Telegram 'mentor'", "बधाई हो! पार्ट टाइम जॉब। हर वीडियो लाइक करने के डेढ़ सौ रुपये। बस स्क्रीनशॉट भेजो।",
+                 ["BADHAAI ho! Part-time job.", "Har video LIKE karne ke 150 rupaye. Bas SCREENSHOT bhejo."], "overly friendly online recruiter, fast and sweet"),
+                ("beta", "Rahul", "सच में? तीन लाइक... और ये देखो, चार सौ पचास आ गए!", ["Sach mein? Teen like...", "...aur ye dekho, 450 AA GAYE!"], "college boy, amazed, excited")]),
+    dict(kind="story", layers=flat(("actor", "beta", 760, 600, 0.62, "happy", (1, 0.2), {"pose": "phone"}),
+                                   ("actor", "sunny", 1040, 610, 0.6, "worried", (-1, 0.2), {"pose": "open"})), tint=NIGHT,
+         cam=(1.0, 1.05, 0.45, 0.5), chips=[("'PREPAID TASK' · ₹5,000 DO, ₹8,000 LO", RED, "white", 0)],
+         lines=[("beta", "Rahul", "अब प्रीपेड टास्क है। पाँच हज़ार डालो, एक घंटे में आठ हज़ार वापस!", ["Ab PREPAID task hai.", "PAANCH hazaar daalo, ek ghante mein AATH hazaar wapas!"], "college boy, thrilled"),
+                ("sunny", "Sunny", "भाई, पहले थोड़े पैसे देते हैं ताकि भरोसा हो जाए... यही तो जाल होता है।", ["Bhai, pehle THODE paise dete hain taaki bharosa ho jaaye...", "...yahi to JAAL hota hai."], "friend, uneasy")]),
+    dict(kind="choice", hold=2.8, a=("RS 5,000 DAAL DO", "450 to mile the"), b=("RUKO", "pehle check karo"),
+         lines=[("narr", "", "आप राहुल होते तो क्या करते? पाँच हज़ार डाल देते... या रुककर जाँच करते?",
+                 ["Aap Rahul hote to?", "PAANCH hazaar daal dete... ya RUK ke jaanch karte?"], ASK)]),
+    dict(kind="story", layers=close("beta", "shock", "flat-midnight:blur", {"pose": "phone"}), tint=NIGHT, cam=(1.02, 1.1, 0.5, 0.5), red=True,
+         chips=[("PAISE NIKAALNE KE LIYE ₹20,000 AUR?", RED, "white", 0)],
+         lines=[("beta", "Rahul", "मैंने डाल दिए... पर अब बैलेंस निकालने के लिए बीस हज़ार की टैक्स फ़ीस माँग रहे हैं!", ["Maine DAAL diye...", "...par ab nikaalne ke liye BEES hazaar ki 'tax fee' maang rahe hain!"], "college boy, panicking"),
+                ("caller", "Telegram 'mentor'", "जल्दी करो, वरना तुम्हारा अकाउंट फ़्रीज़ और सारा पैसा ज़ब्त।", ["JALDI karo...", "...warna account FREEZE aur saara paisa ZABT."], "recruiter now cold and threatening")]),
+    dict(kind="choice", hold=2.8, a=("RS 20,000 AUR DO", "pehle wale bachaao"), b=("PAPA + 1930", "abhi, isi waqt"),
+         lines=[("narr", "", "अब क्या करते? पहले वाले पैसे बचाने के लिए बीस हज़ार और देते... या अभी पापा को बताकर उन्नीस तीस पर शिकायत करते?",
+                 ["Ab kya karte?", "BEES hazaar aur dete... ya abhi PAPA ko bata ke 1930?"], ASK)]),
+    dict(kind="story", layers=flat(("actor", "papa", 560, 590, 0.62, "worried", (1, 0.2), {"pose": "phone"}),
+                                   ("actor", "beta", 820, 600, 0.62, "sad", (-1, 0.2), {"pose": "clasp", "tear": True}),
+                                   ("actor", "beti", 1060, 660, 0.5, "worried", (-1, 0.2))), tint=NIGHT,
+         cam=(1.0, 1.05, 0.45, 0.5), chips=[("1930 · JITNA JALDI, UTNA ACHHA", YEL, "#111", 0)],
+         lines=[("beta", "Rahul", "पापा, सॉरी... मैं लालच में आ गया।", ["Papa, SORRY...", "...main LAALACH mein aa gaya."], "college boy crying, ashamed"),
+                ("papa", "Papa", "बताया, यही सही किया। पहले उन्नीस तीस, फिर बैंक को फ़ोन, ट्रांज़ैक्शन की डिटेल साथ। एक पैसा और नहीं।",
+                 ["BATAYA, yahi sahi kiya.", "Pehle 1930, phir BANK ko phone, transaction detail saath. Ek paisa AUR nahi."], "father, calm, taking charge")]),
+    dict(kind="story", layers=[("bg", "chowki-dawn"),
+                               ("actor", "police", 700, 600, 0.62, "happy", (1, 0.2), {"pose": "open"}),
+                               ("actor", "beta", 940, 610, 0.6, "sad", (-1, 0.2)),
+                               ("actor", "papa", 1160, 590, 0.62, "worried", (-1, 0.2))],
+         cam=(1.0, 1.04, 0.5, 0.5), chips=[("SUBAH · CYBER CELL", "white", "#111", 0)],
+         lines=[("police", "Inspector", "रात को ही शिकायत हो गई, इसलिए उस खाते में पैसे रोक दिए गए हैं। देर करते तो निकल जाते।",
+                 ["Raat ko hi SHIKAYAT ho gayi, isliye us khaate mein paise ROK diye gaye hain.", "DER karte to nikal jaate."], "police inspector, steady"),
+                ("police", "Inspector", "और कोई तुम्हारा बैंक खाता किराए पर माँगे, तो मना करना। वो भी इसी गिरोह का काम है।",
+                 ["Aur koi tumhara bank khaata KIRAYE pe maange...", "...to MANA karna. Wo bhi isi giroh ka kaam hai."], "police inspector, warning")]),
+    dict(kind="story", layers=flat(("actor", "beta", 700, 600, 0.62, "happy", (1, 0.2), {"pose": "phone"}),
+                                   ("actor", "sunny", 960, 610, 0.6, "happy", (-1, 0.2)),
+                                   ("actor", "beti", 1180, 660, 0.5, "happy", (-1, 0.2), {"pose": "point", "dir": -1}), bg="flat-day"),
+         cam=(1.0, 1.04, 0.45, 0.5), chips=[("EK HAFTE BAAD", "white", "#111", 0)],
+         lines=[("beta", "Rahul", "कॉलेज ग्रुप में सबको बता दिया। तीन लोगों को वही मैसेज आया था!", ["College group mein SABKO bata diya.", "TEEN logon ko wahi message aaya tha!"], "college boy, relieved"),
+                ("beti", "Gudiya", "भैया, असली कमाई ट्यूशन पढ़ाकर करो! मुझे पढ़ाओ, मैं पचास दूँगी!", ["Bhaiya, ASLI kamaai tuition padha ke karo!", "Mujhe padhao, main PACHAAS doongi!"], "little girl teasing, laughing")]),
+    dict(kind="steps", steps_title="'LIKE KARO, PAISE LO' JOB: YAAD RAKHO",
+         steps=["LIKE / REVIEW SE KAMAAI = SCAM", "PEHLE CHHOTE PAISE = JAAL", "'PEHLE BHARO, PHIR NIKAALO' KABHI NAHI",
+                "TELEGRAM / WHATSAPP JOB? JAANCH KARO", "BANK KHAATA KIRAYE PE MAT DO", "1930 TURANT · BANK KO PHONE"],
+         lines=[("narr", "", "वीडियो लाइक करने, रिव्यू लिखने या रेटिंग देने के पैसे देने वाली नौकरी ठगी है। पहले छोटे पैसे देकर भरोसा जीतते हैं, फिर बड़ा 'प्रीपेड टास्क' माँगते हैं। पैसे निकालने के लिए फ़ीस या टैक्स माँगें, तो एक रुपया मत दो। अनजान टेलीग्राम या व्हाट्सएप जॉब की पहले जाँच करो। अपना बैंक खाता किसी को किराए पर मत दो। ठगी हो जाए तो तुरंत उन्नीस तीस पर शिकायत करो, और बैंक को फ़ोन करो।",
+                 ["LIKE / REVIEW se kamaai = SCAM.", "Pehle CHHOTE paise = JAAL.", "'Pehle bharo, phir nikaalo' KABHI nahi.",
+                  "Telegram / WhatsApp job? JAANCH karo.", "Bank khaata KIRAYE pe mat do.", "1930 TURANT, bank ko phone."], None)]),
+    dict(kind="outro", layers=ghar(("actor", "papa", 420, 590, 0.6, "happy", (1, 0.2), {"pose": "open"}),
+                                   ("actor", "mummy", 620, 590, 0.6, "happy", (1, 0.2)),
+                                   ("actor", "beta", 820, 610, 0.58, "happy", (1, 0.2), {"pose": "stop"}),
+                                   ("actor", "beti", 1000, 680, 0.48, "happy", (1, 0.2))),
+         cam=(1.04, 1.0, 0.45, 0.5), outro_title=[("AAPKO AISA MESSAGE AAYA?", "white", 90), ("COMMENT KARO", YEL, 130)],
+         lines=[("narr", "", "आपको भी ऐसा पार्ट टाइम जॉब मैसेज आया है? कमेंट में बताओ, और ये वीडियो कॉलेज वाले हर दोस्त तक पहुँचाओ।",
+                 ["Aapko bhi aisa MESSAGE aaya hai?", "COMMENT karo, aur ye video SHARE karo."], None)]),
+], seo=dict(
+    title="Like Karo, ₹150 Lo: Part-Time Job Ya Jaal? 😱📱 | Raat Ki Kahaani",
+    description=("रात साढ़े दस बजे राहुल को मैसेज आया: 'हर वीडियो लाइक करने के ₹150'। तीन लाइक, ₹450 सच में आ गए… फिर 'प्रीपेड टास्क': "
+                 "₹5,000 डालो, ₹8,000 लो। और फिर पैसे निकालने के लिए ₹20,000 'टैक्स फ़ीस'। आप क्या करते?\n\n"
+                 "✅ ऐसी 'नौकरी' से बचो:\n"
+                 "1. लाइक, रिव्यू, रेटिंग के पैसे देने वाली नौकरी ठगी है\n"
+                 "2. पहले छोटे पैसे देकर भरोसा जीतते हैं — यही जाल है\n"
+                 "3. 'पहले पैसे डालो, फिर निकालो' या निकालने की फ़ीस — कभी नहीं\n"
+                 "4. अनजान टेलीग्राम / व्हाट्सएप जॉब की कंपनी की जाँच करो\n"
+                 "5. अपना बैंक खाता या UPI किसी को 'किराए' पर मत दो — ये भी अपराध है\n"
+                 "6. ठगी हो तो तुरंत 1930 या cybercrime.gov.in और अपने बैंक को फ़ोन — जितनी जल्दी, उतना पैसा बचने की उम्मीद\n\n"
+                 "🎭 कहानी और किरदार काल्पनिक हैं; सुरक्षा सलाह असली है।\n"
+                 "🌙 Raat Ki Kahaani — har kahaani mein ek sabak. Subscribe karein!\n\n"
+                 "#hindistory #animatedstory #raatkikahaani #taskscam #cyberfraud #2danimation"),
+    tags=["part time job scam", "raat ki kahani", "hindi animated story", "task scam hindi", "telegram job fraud",
+          "1930 helpline", "cyber fraud hindi", "college students", "suspense story hindi", "moral story hindi"]))
+
+STORIES.append(TASK)
+
+
+# --------------------------------------------------------------------------- RK-21  low blood sugar on a morning walk (storyboard: storyboards/rk21_dadaji_ko_chakkar.md)
+CHAKKAR = dict(slug="rk21_dadaji_ko_chakkar", thumb=dict(scene=2, face=("kaka", "pain", 1660, 600, 1.0),
+                                                       text=[("SUGAR PATIENT KO", "white", 120), ("MEETHA DOGE?", RED, 150)]),
+               scenes=[
+    dict(kind="story", layers=[("bg", "street-day"),
+                               ("actor", "kaka", 700, 620, 0.62, "happy", (1, 0.2), {"pose": "open", "move": (80, 0), "walk": True}),
+                               ("actor", "beta", 940, 630, 0.6, "happy", (1, 0.2), {"move": (80, 0), "walk": True})],
+         cam=(1.0, 1.05, 0.5, 0.6), chips=[("SUBAH 7:30 · MORNING WALK", "white", "#111", 0)],
+         title=[("SUBAH 7:30", "white", 110), ("KHAALI PET WALK...", YEL, 110)],
+         lines=[("kaka", "Dadaji", "आज एकादशी का व्रत है, कुछ नहीं खाया। पर शुगर की दवाई तो ले ली थी।", ["Aaj EKADASHI ka vrat hai, kuchh NAHI khaya.", "Par SUGAR ki dawai to le li thi."], "old man cheerful, walking"),
+                ("beta", "Rahul", "दादाजी, दवाई लेकर खाली पेट? चलो धीरे चलते हैं।", ["Dadaji, dawai le ke KHAALI pet?", "Chalo DHEERE chalte hain."], "grandson, a little worried")]),
+    dict(kind="story", layers=[("bg", "street-day"),
+                               ("actor", "kaka", 860, 620, 0.62, "pain", (1, 0.2), {"pose": "clutch", "rot": 10}),
+                               ("actor", "beta", 1100, 630, 0.6, "shock", (-1, 0.2), {"pose": "stop"})],
+         shake=(4, 1.2), cam=(1.04, 1.1, 0.5, 0.55), red=True, chips=[("PASEENA · KAANPNA · CHAKKAR", RED, "white", 0)],
+         lines=[("kaka", "Dadaji", "राहुल... हाथ काँप रहे हैं... पसीना... सब घूम रहा है...", ["Rahul... haath KAANP rahe hain...", "...PASEENA... sab GHOOM raha hai..."], "old man confused, weak, sweating")]),
+    dict(kind="story", layers=[("bg", "street-day"),
+                               ("actor", "aurat", 560, 630, 0.6, "worried", (1, 0.2), {"pose": "stop"}),
+                               ("actor", "kaka", 860, 640, 0.62, "pain", (1, 0.2), {"pose": "clutch", "rot": 10}),
+                               ("actor", "beta", 1100, 630, 0.6, "worried", (-1, 0.2), {"pose": "clasp"})],
+         cam=(1.0, 1.06, 0.5, 0.55),
+         lines=[("aurat", "Raahgir aunty", "शुगर के मरीज़ हैं? तो मीठा बिल्कुल मत देना! बस पानी पिलाओ।", ["SUGAR ke mareez hain?", "To MEETHA bilkul mat dena! Bas PAANI pilao."], "passer-by woman, sure of herself, wrong")]),
+    dict(kind="choice", hold=2.8, a=("MEETHA MAT DO", "sugar patient hain"), b=("TURANT CHEENI / JUICE", "hosh mein hain"),
+         lines=[("narr", "", "आप क्या करते? शुगर के मरीज़ हैं तो मीठा न देते... या तुरंत चीनी या जूस देते?",
+                 ["Aap kya karte?", "MEETHA na dete... ya TURANT cheeni ya juice?"], ASK)]),
+    dict(kind="story", layers=[("bg", "street-day"),
+                               ("actor", "kaka", 860, 640, 0.62, "sad", (1, 0.2), {"pose": "clasp", "rot": 6}),
+                               ("actor", "beta", 1080, 630, 0.6, "worried", (-1, 0.2), {"pose": "point", "dir": -1})],
+         cam=(1.0, 1.06, 0.5, 0.55), chips=[("LOW SUGAR · 3 CHAMMACH CHEENI / AADHA GLASS JUICE", YEL, "#111", 0)],
+         lines=[("beta", "Rahul", "नहीं आंटी! दवाई लेकर खाना नहीं खाया, ये लो शुगर है। दादाजी होश में हैं, निगल सकते हैं। दादाजी, ये जूस पियो।",
+                 ["Nahi aunty! Ye LOW sugar hai.", "Dadaji HOSH mein hain, nigal sakte hain. Dadaji, ye JUICE piyo."], "grandson, firm and fast"),
+                ("beta", "Rahul", "पंद्रह मिनट बैठो, फिर देखेंगे।", ["PANDRAH minute baitho...", "...phir dekhenge."], "grandson, calm")]),
+    dict(kind="story", layers=close("kaka", "happy", "street-day:blur", {"pose": "open"}), cam=(1.0, 1.05, 0.5, 0.5),
+         chips=[("15 MINUTE BAAD", "white", "#111", 0)],
+         lines=[("kaka", "Dadaji", "अब ठीक लग रहा है... काँपना बंद। बेटा, मुझे लगा मीठा मेरे लिए ज़हर है।", ["Ab THEEK lag raha hai... kaanpna BAND.", "Beta, mujhe laga MEETHA mere liye zehar hai."], "old man relieved, surprised"),
+                ("beta", "Rahul", "शुगर बहुत कम हो जाए, तो उसी वक़्त मीठा ही दवाई है। अब कुछ खाना खाओ, फिर डॉक्टर।", ["Sugar bahut KAM ho jaaye...", "...to usi waqt MEETHA hi dawai hai. Ab KHAANA, phir doctor."], "grandson, gentle")]),
+    dict(kind="choice", hold=2.8, a=("MUNH MEIN CHEENI DAALO", "jaldi asar"), b=("KUCHH NAHI, 108", "karwat se litao"),
+         lines=[("narr", "", "और अगर दादाजी बेहोश हो जाते? आप मुँह में चीनी डालते... या कुछ नहीं डालते और एक सौ आठ बुलाते?",
+                 ["Aur agar Dadaji BEHOSH ho jaate?", "MUNH mein cheeni... ya KUCHH nahi, 108?"], ASK)]),
+    dict(kind="story", layers=[("bg", "hospital"),
+                               ("actor", "doctor", 700, 600, 0.62, "happy", (1, 0.2), {"pose": "open"}),
+                               ("actor", "kaka", 940, 600, 0.62, "happy", (-1, 0.2)),
+                               ("actor", "beta", 1160, 610, 0.6, "happy", (-1, 0.2))],
+         cam=(1.0, 1.04, 0.5, 0.5), chips=[("CLINIC · DAWAI KI JAANCH", "white", "#111", 0)],
+         lines=[("doctor", "Doctor", "राहुल ने बिल्कुल सही किया। बेहोश व्यक्ति के मुँह में कुछ भी डालने से साँस की नली में जा सकता है, तब सिर्फ़ एक सौ आठ।",
+                 ["Rahul ne bilkul SAHI kiya.", "BEHOSH ke munh mein kuchh bhi daalne se saans ki nali mein ja sakta hai... tab sirf 108."], "doctor, clear and kind"),
+                ("doctor", "Doctor", "व्रत रखना हो तो पहले मुझसे पूछिए, दवाई बदलनी पड़ती है। और जेब में ग्लूकोज़ रखिए।",
+                 ["VRAT rakhna ho to pehle mujhse poochhiye, dawai BADALNI padti hai.", "Aur JEB mein glucose rakhiye."], "doctor, warm")]),
+    dict(kind="story", layers=[("bg", "street-day"),
+                               ("actor", "kaka", 700, 620, 0.62, "happy", (1, 0.2), {"pose": "open"}),
+                               ("actor", "beta", 940, 630, 0.6, "happy", (1, 0.2)),
+                               ("actor", "beti", 1160, 680, 0.5, "happy", (-1, 0.2), {"pose": "point", "dir": -1})],
+         cam=(1.0, 1.04, 0.5, 0.6), chips=[("AGLI SUBAH · JEB MEIN GLUCOSE + CARD", "white", "#111", 0)],
+         lines=[("beti", "Gudiya", "दादाजी, आपकी जेब में ग्लूकोज़ और कार्ड! 'मुझे शुगर है' लिखा है!", ["Dadaji, aapki jeb mein GLUCOSE aur CARD!", "'Mujhe SUGAR hai' likha hai!"], "little girl, proud"),
+                ("kaka", "Dadaji", "और नाश्ता करके ही वॉक! चलो, आज पार्क के तीन चक्कर!", ["Aur NAASHTA karke hi walk!", "Chalo, aaj park ke TEEN chakkar!"], "old man laughing, energetic")]),
+    dict(kind="steps", steps_title="LOW SUGAR: YAAD RAKHO",
+         steps=["PASEENA, KAANPNA = LOW SUGAR?", "HOSH MEIN? 3 CHAMMACH CHEENI / JUICE", "15 MIN BAAD CHECK, PHIR KHAANA",
+                "BEHOSH? MUNH MEIN KUCHH NAHI · 108", "DAWAI LI TO KHAANA MAT CHHODO", "JEB MEIN GLUCOSE + CARD"],
+         lines=[("narr", "", "शुगर की दवाई लेने वाले को अचानक पसीना, काँपना, चक्कर या घबराहट हो, तो शुगर कम हो सकती है। व्यक्ति होश में है और निगल सकता है, तो तुरंत तीन चम्मच चीनी, ग्लूकोज़ या आधा गिलास जूस दो। पंद्रह मिनट बाद फिर देखो, ठीक हो तो कुछ खाना खिलाओ। बेहोश हो, तो मुँह में कुछ मत डालो, करवट से लिटाओ और एक सौ आठ बुलाओ। दवाई लेकर खाना मत छोड़ो, व्रत से पहले डॉक्टर से पूछो, और जेब में ग्लूकोज़ और कार्ड रखो।",
+                 ["Paseena, kaanpna, chakkar = LOW SUGAR?", "Hosh mein? 3 chammach CHEENI / JUICE.", "15 min baad CHECK, phir KHAANA.",
+                  "BEHOSH? Munh mein KUCHH nahi, 108.", "Dawai li to KHAANA mat chhodo.", "Jeb mein GLUCOSE + CARD."], None)]),
+    dict(kind="outro", layers=[("bg", "street-day"),
+                               ("actor", "papa", 420, 630, 0.6, "happy", (1, 0.2), {"pose": "open"}),
+                               ("actor", "kaka", 620, 620, 0.6, "happy", (1, 0.2)),
+                               ("actor", "beta", 820, 630, 0.58, "happy", (1, 0.2), {"pose": "stop"}),
+                               ("actor", "beti", 1000, 690, 0.48, "happy", (1, 0.2))],
+         cam=(1.04, 1.0, 0.45, 0.6), outro_title=[("GHAR MEIN SUGAR PATIENT?", "white", 90), ("SHARE KARO", YEL, 130)],
+         lines=[("narr", "", "आपके घर में किसी को शुगर है? ये वीडियो उन्हें और उनके साथ रहने वालों को ज़रूर दिखाओ, और कमेंट में बताओ।",
+                 ["Ghar mein kisi ko SUGAR hai?", "Ye video unhe zaroor DIKHAO, aur COMMENT karo."], None)]),
+], seo=dict(
+    title="Dadaji Ko Walk Pe Chakkar: Sugar Patient Ko Meetha Doge? 😨🍬 | Raat Ki Kahaani",
+    description=("एकादशी का व्रत, शुगर की दवाई ले ली, और खाली पेट मॉर्निंग वॉक… दादाजी को अचानक पसीना, काँपना और चक्कर। "
+                 "राह चलती आंटी कहती हैं 'शुगर के मरीज़ को मीठा मत देना!' आप क्या करते?\n\n"
+                 "✅ लो शुगर (हाइपोग्लाइसीमिया) में:\n"
+                 "1. शुगर की दवाई / इंसुलिन लेने वाले को पसीना, काँपना, चक्कर, घबराहट, उलझन — शुगर कम हो सकती है\n"
+                 "2. होश में है और निगल सकता है: तुरंत 3 चम्मच चीनी / ग्लूकोज़ या आधा गिलास जूस\n"
+                 "3. 15 मिनट बाद फिर देखो (मशीन हो तो जाँचो), ठीक हो तो कुछ खाना\n"
+                 "4. बेहोश हो: मुँह में कुछ मत डालो, करवट से लिटाओ, 108\n"
+                 "5. दवाई लेकर खाना मत छोड़ो; व्रत रखना हो तो पहले डॉक्टर से पूछो\n"
+                 "6. जेब में ग्लूकोज़ / टॉफ़ी और 'मुझे डायबिटीज़ है' वाला कार्ड रखो\n\n"
+                 "🎭 कहानी और किरदार काल्पनिक हैं; सुरक्षा सलाह असली है।\n"
+                 "🌙 Raat Ki Kahaani — har kahaani mein ek sabak. Subscribe karein!\n\n"
+                 "#hindistory #animatedstory #raatkikahaani #diabetes #lowsugar #2danimation"),
+    tags=["low sugar first aid", "raat ki kahani", "hindi animated story", "hypoglycemia hindi", "diabetes tips hindi",
+          "sugar patient care", "grandparents story", "family story hindi", "health awareness hindi", "moral story hindi"]))
+
+STORIES.append(CHAKKAR)
