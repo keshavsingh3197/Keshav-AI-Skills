@@ -24,7 +24,9 @@ f.shot(4, sky="dawn", set=GHAT, cast=[KARNA(0.36, [a(0.4, "raise_arm"), a(2.6, "
        camera=cam(0.5))
 f.shot(5, sky="night", set=DREAM, cast=[KARNA(0.36, [a(2.0, "close_eyes", dur=1)], opts={"pose": "lie", "eyes": "half"})], sfx=[{"t": 0.3, "kind": "drone_tanpura"}],
        transition="dissolve", camera=cam(0.5, 0.55, 0.05))
-f.shot(6, sky="night", set=DREAM, cast=[KARNA(0.36, [a(0.4, "bow"), a(4.2, "startle")])], sfx=[{"t": 0.3, "kind": "conch"}], camera=cam(0.55))
+# 6: Surya's warning; Indra-as-brahmana seen only as a passing vision, begging (armour and earrings); "do not give the earrings"
+f.shot(6, sky="night", set=DREAM, cast=[KARNA(0.36, [a(0.4, "bow"), a(5.4, "startle")]),
+       BRAH(0.66, [a(1.4, "enter_fade"), a(2.8, "offer"), a(4.6, "exit_fade")])], sfx=[{"t": 0.3, "kind": "conch"}], camera=cam(0.55))
 f.shot(7, sky="night", set=DREAM, cast=[KARNA(0.36, [a(0.4, "raise_arm"), a(2.6, "offer")])], camera=cam(0.4, 0.5, 0.05))
 f.shot(8, sky="night", set=DREAM, cast=[KARNA(0.36, [a(0.4, "bow"), a(4.0, "raise_arm")])], sfx=[{"t": 0.3, "kind": "bell"}], camera=cam(0.55))
 f.shot(9, sky="dawn", set=[{"piece": "sunrise", "x": 0.8, "y": 0.36}, {"piece": "hills"}, {"piece": "flowers", "count": 14}, {"piece": "birds", "count": 3, "x0": 0.55, "x1": 0.9, "y": 0.22}],

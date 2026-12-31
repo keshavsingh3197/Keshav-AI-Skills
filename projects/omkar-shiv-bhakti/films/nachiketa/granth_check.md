@@ -23,6 +23,6 @@ Sources cited from the granth (Gita Press numbering) as known when writing, 2026
 | 15 | नचिकेता बोला, ये सब तो नश्वर हैं, मुझे बस वही ज्ञान चाहिए। | Nachiketa: all that passes; I want only this | 1.1.26-29 (these last till tomorrow; wealth does not satisfy; I choose only that boon) |
 | 16 | उसकी दृढ़ता देखकर, यमराज प्रसन्न हो गए। | Seeing his resolve Yama was pleased | 1.1.15-16 (Yama pleased, tuṣṭaḥ, prīyamāṇaḥ), 1.2.4 (desires did not tempt you), 1.2.9-11 (praise of his firmness) |
 | 17 | बोले, आत्मा न कभी जन्म लेती है, न कभी मरती है। | The Self is never born, never dies | 1.2.18 |
-| 18 | न जायते म्रियते वा विपश्चिन्। | Teaching verse | Katha 1.2.18, first pada: matches the Sanskrit (न जायते म्रियते वा विपश्चि-न्नायं..., sandhi only) |
+| 18 | न जायते म्रियते वा विपश्चित्। | The wise Self is not born and does not die | Katha 1.2.18 (न जायते म्रियते वा विपश्चिन्नायं...; quoted to the pause form विपश्चित्) Rewritten 2026-12-31 (second check) |
 | 19 | आत्मा अजन्मा है, नित्य है, शरीर के मरने पर भी नहीं मरती। | Meaning | 1.2.18 (ajo nityaḥ ... na hanyate hanyamāne śarīre): faithful meaning |
 | 20 | हरि ॐ तत् सत्। | Hari Om Tat Sat | closing |

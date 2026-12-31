@@ -163,10 +163,18 @@ def main():
     events = []  # (time, what)
     prev_end = 0.0
     ids_all = set(); mounts = {}
+    prev_key = None
     joins = []
     for i, s in enumerate(shots):
         sid = s.get("id", f"#{i}")
         st, en = float(s.get("start", -1)), float(s.get("end", -1))
+        m = re.match(r"s(\d+)([a-z]?)$", str(sid))
+        if m:
+            key = (int(m.group(1)), m.group(2))
+            if i > 0 and prev_key is not None and key <= prev_key:
+                # shots written out of order (e.g. after swapping script lines) get the wrong line's timing
+                r.fail(f"{sid}: comes after {shots[i-1].get('id')}; put the shot blocks back in script order")
+            prev_key = key
         if i == 0 and abs(st) > eps:
             r.fail(f"{sid}: first shot must start at 0 (starts {st})")
         if i > 0 and abs(st - prev_end) > eps:

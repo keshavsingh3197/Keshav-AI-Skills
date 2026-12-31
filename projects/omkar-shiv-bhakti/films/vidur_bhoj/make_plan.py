@@ -5,11 +5,12 @@ from kplan import Film, c, cam
 f = Film(__file__)
 WIDE = f.format == "16x9"
 a = lambda t, do, **k: {"t": t, "do": do, **k}
-BOX = [{"piece": "katha_box", "at": 0.5, "name": "विदुर"}] if not WIDE else [{"piece": "parnakuti", "x": 0.12, "scale": 1.6}, {"piece": "trees"}, {"piece": "flowers", "count": 12}]
+BOX = [{"piece": "katha_box", "at": 0.5, "name": "विदुर"}] if not WIDE else [{"piece": "palace", "x": 0.12}, {"piece": "lamp", "x": 0.9}, {"piece": "flowers", "count": 12}]
 HASTI = [{"piece": "city_gate", "x": 0.84}, {"piece": "hills"}]
 MAHAL = [{"piece": "palace", "x": 0.86}, {"piece": "throne", "x": 0.68}, {"piece": "lamp", "x": 0.12}, {"piece": "flowers", "count": 10, "x0": 0.4, "x1": 0.95}]
-KUTI = [{"piece": "parnakuti", "x": 0.86, "scale": 1.6}, {"piece": "trees"}, {"piece": "flowers", "count": 8, "x0": 0.05, "x1": 0.6}]
-KUTI_IN = [{"piece": "parnakuti", "x": 0.88, "scale": 1.6}, {"piece": "trees"}, {"piece": "lamp", "x": 0.1}]
+# Vidura's house in Hastinapura (CE 5.89.34 vesma vidurasya): a house, not a leaf hut
+KUTI = [{"piece": "palace", "x": 0.86}, {"piece": "trees"}, {"piece": "flowers", "count": 8, "x0": 0.05, "x1": 0.6}]
+KUTI_IN = [{"piece": "pillar", "x": 0.9}, {"piece": "lamp", "x": 0.1}, {"piece": "lamp", "x": 0.78}]
 LIGHT = [{"piece": "sunrise", "x": 0.5, "y": 0.38}, {"piece": "lotus_lake", "y": 0.78}, {"piece": "flowers", "count": 24}]
 KR = lambda x=0.5, acts=None, facing="left", opts=None, **kw: c("krishna", "krishna", x, facing, {"held": "none", **(opts or {})}, acts, **kw)
 KRD = lambda x=0.5, acts=None, **kw: c("krishna_d", "krishna", x, "right", {"pose": "darshan"}, acts, **{"scale": 1.1, **kw})
@@ -40,12 +41,12 @@ f.shot(10, sky="day", set=KUTI, cast=[KR(0.66, [a(0.4, "speak", dur=1.6), a(1.0,
        DRONA(0.26, [a(2.4, "bow"), a(3.8, "walk", to=-0.3, dur=2.0)], "left"), KRIPA(0.12, [a(2.6, "bow"), a(4.0, "walk", to=-0.45, dur=2.0)], "left")], camera=cam(0.5))
 f.shot(11, sky="day", set=KUTI_IN + [{"piece": "flowers", "count": 12}], cast=[VIDUR(0.34, [a(0.4, "pranam"), a(1.8, "offer"), a(3.6, "raise_arm"), a(5.4, "bow")], opts={"held": "lamp"}),
        KR(0.62, [a(4.4, "bless")], opts={"pose": "sitg"})], sfx=[{"t": 0.4, "kind": "bell"}], camera=cam(0.48, 0.55, 0.05))
-f.shot(12, sky="day", set=KUTI_IN, cast=[VIDUR(-0.1, [a(0.3, "walk", to=0.34, dur=2.4), a(3.2, "offer"), a(5.0, "pranam")], opts={"held": "kalash"}),
-       KR(0.62, [a(4.0, "nod")], opts={"pose": "sitg"})], transition="dissolve", camera=cam(0.48, 0.55, 0.05))
-f.shot(13, sky="day", set=KUTI_IN, cast=[VIDUR(0.36, [a(0.4, "speak", dur=2.2), a(1.2, "raise_arm"), a(3.8, "pranam")], opts={"pose": "sitg", "held": "kalash"}),
-       KR(0.62, [a(2.6, "nod"), a(4.6, "bless")], opts={"pose": "sitg"})], camera=cam(0.5, 0.55, 0.05))
-f.shot(14, sky="day", set=KUTI, cast=[KR(0.3, [a(0.4, "offer"), a(3.2, "offer")], "right", opts={"held": "kalash"}), VIPRA("vipra1", 0.56, [a(1.4, "bow"), a(4.4, "bless")]),
+f.shot(12, sky="day", set=KUTI_IN + [{"piece": "flowers", "count": 18, "x0": 0.42, "x1": 0.8}], cast=[VIDUR(-0.1, [a(0.3, "walk", to=0.36, dur=2.0), a(2.6, "offer"), a(4.0, "offer"), a(5.6, "pranam")], opts={"held": "kalash"}),
+       KR(0.62, [a(4.6, "nod")], opts={"pose": "sitg"})], transition="dissolve", camera=cam(0.48, 0.55, 0.05))
+f.shot(13, sky="day", set=KUTI, cast=[KR(0.3, [a(0.4, "offer"), a(3.2, "offer")], "right", opts={"held": "kalash"}), VIPRA("vipra1", 0.56, [a(1.4, "bow"), a(4.4, "bless")]),
        VIPRA("vipra2", 0.72, [a(2.0, "bow"), a(4.8, "bless")])], transition="dissolve", camera=cam(0.45))
+f.shot(14, sky="day", set=KUTI_IN, cast=[VIDUR(0.36, [a(0.4, "speak", dur=2.2), a(1.2, "raise_arm"), a(3.8, "pranam")], opts={"pose": "sitg", "held": "kalash"}),
+       KR(0.62, [a(2.6, "nod"), a(4.6, "bless")], opts={"pose": "sitg"})], camera=cam(0.5, 0.55, 0.05))
 f.shot(15, sky="sunset", set=KUTI_IN + [{"piece": "flowers", "count": 22}], cast=[VIDUR(0.36, [a(0.4, "offer"), a(4.6, "pranam")], opts={"pose": "sitg", "held": "kalash"}),
        KR(0.62, [a(1.6, "raise_arm"), a(3.4, "bless")], opts={"pose": "sitg"})], transition="slit", sfx=[{"t": 0.3, "kind": "bansuri", "end": 6.4}], camera=cam(0.48, 0.5, 0.05), thumb=True)
 f.shot(16, sky="lotus", set=LIGHT, cast=[KRD(0.5, [a(0.4, "enter_fade"), a(3.0, "bless")])], sfx=[{"t": 0.4, "kind": "conch"}], camera=cam(0.5, 0.42, 0.04))

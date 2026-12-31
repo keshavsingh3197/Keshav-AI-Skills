@@ -31,13 +31,13 @@ f.shot(6, sky="dusk", set=GOKUL, cast=[UD(0.3, [a(2.4, "offer")], "right"), NAND
        sfx=[{"t": 0.4, "kind": "sarangi"}], camera=cam(0.6))
 f.shot(7, sky="dawn", set=GOKUL, cast=[GOPI("g1", 0.28, [a(0.4, "startle")]), GOPI("g2", 0.44, [a(1.4, "point", dur=1.2), a(4.2, "walk", to=0.48, dur=1)]),
        c("rath", "rath", 0.8, "left", {"driver": "none"}, mount_opts={"driver": "none"})], camera=cam(0.55))
-f.shot(8, sky="day", set=VRAJ, cast=[GOPI("g1", 0.14), GOPI("g2", 0.3, [a(2.8, "nod")]), GOPI("g3", 0.46), UD(0.72, [a(0.4, "raise_arm"), a(1.6, "speak", dur=2.2), a(4.2, "raise_arm")])],
-       transition="glide", camera=cam(0.6))
-f.shot(9, sky="day", set=VRAJ, cast=[GOPI("g1", 0.14, [a(0.4, "offer"), a(1.4, "speak", dur=2)]), GOPI("g2", 0.3, [a(2.4, "bow")]), GOPI("g3", 0.46, [a(4.2, "raise_arm")]),
-       UD(0.72, [a(3.4, "nod")])], camera=cam(0.3))
-f.shot(10, sky="day", set=[{"piece": "river"}, {"piece": "flowers", "count": 22, "x0": 0.5, "x1": 0.95}, {"piece": "trees"}],
-       cast=[GOPI("g2", 0.35, [a(0.4, "raise_arm"), a(1.6, "point", dur=1.4), a(4.2, "offer")])], transition="dissolve", sfx=[{"t": 0.4, "kind": "sarangi"}],
+f.shot(8, sky="day", set=[{"piece": "river"}, {"piece": "flowers", "count": 22, "x0": 0.5, "x1": 0.95}, {"piece": "trees"}],
+       cast=[GOPI("g2", 0.35, [a(0.4, "raise_arm"), a(1.6, "point", dur=1.4), a(3.4, "speak", dur=1.4), a(5.2, "offer")])], transition="dissolve", sfx=[{"t": 0.4, "kind": "sarangi"}],
        camera=cam(0.45, 0.55, 0.05, "push"))
+f.shot(9, sky="day", set=VRAJ, cast=[GOPI("g1", 0.14), GOPI("g2", 0.3, [a(2.8, "nod")]), GOPI("g3", 0.46), UD(0.72, [a(0.4, "raise_arm"), a(1.6, "speak", dur=2.2), a(4.2, "raise_arm")])],
+       transition="glide", camera=cam(0.6))
+f.shot(10, sky="day", set=VRAJ, cast=[GOPI("g1", 0.14, [a(0.4, "offer"), a(1.4, "speak", dur=2)]), GOPI("g2", 0.3, [a(2.4, "bow")]), GOPI("g3", 0.46, [a(4.2, "raise_arm")]),
+       UD(0.72, [a(3.4, "nod")])], camera=cam(0.3))
 f.shot(11, sky="dusk", set=VRAJ, cast=[GOPI("g1", 0.14, [a(2.0, "bow")]), GOPI("g2", 0.3, [a(2.4, "bow")]), GOPI("g3", 0.46, [a(4.2, "raise_arm")]),
        KR(0.74, [a(0.4, "enter_fade")], "left", layer=1)], sfx=[{"t": 0.4, "kind": "bansuri"}], camera=cam(0.5))
 f.shot(12, sky="dusk", set=VRAJ + [{"piece": "flowers", "count": 24}], cast=[GOPI("g1", 0.14), GOPI("g2", 0.3, [a(3.0, "nod")]), GOPI("g3", 0.46),
@@ -45,16 +45,17 @@ f.shot(12, sky="dusk", set=VRAJ + [{"piece": "flowers", "count": 24}], cast=[GOP
        sfx=[{"t": 0.4, "kind": "slit_riser"}, {"t": 2.2, "kind": "bell"}], camera=cam(0.6, 0.55, 0.05, "push"))
 f.shot(13, sky="dusk", set=VRAJ, cast=[GOPI("g1", 0.14), GOPI("g2", 0.3), GOPI("g3", 0.46, [a(3.0, "nod")]),
        UD(0.72, [a(0.4, "raise_arm"), a(1.4, "speak", dur=1.6), a(4.2, "bow")], held="none")], camera=cam(0.6))
-f.shot(14, sky="moonlit", set=[{"piece": "stars"}, {"piece": "big_moon", "x": 0.14, "y": 0.2}, {"piece": "banyan", "x": 0.88}, {"piece": "lamp", "x": 0.62}],
-       cast=[GOPI("g1", 0.26, [a(1.6, "raise_arm")]), GOPI("g2", 0.42, [a(2.6, "raise_arm")]), UD(0.72, [a(0.4, "raise_arm"), a(4.2, "offer")], held="none")],
-       transition="dissolve", sfx=[{"t": 0.3, "kind": "drone_harmonium", "end": 7.0}, {"t": 0.6, "kind": "bansuri"}], camera=cam(0.5))
+# 14 Uddhava praises the gopis: only their birth is fruitful, what use even being Brahma
+f.shot(14, sky="dusk", set=VRAJ, cast=[GOPI("g1", 0.14, [a(4.6, "bow")]), GOPI("g2", 0.3, [a(4.2, "bow")]), GOPI("g3", 0.46, [a(5.0, "bow")]),
+       UD(0.72, [a(0.4, "speak", dur=2), a(2.8, "pranam"), a(5.4, "bow")], held="none")], sfx=[{"t": 0.6, "kind": "bansuri"}], camera=cam(0.6, 0.5, 0.05, "push"))
 f.shot(15, sky="day", set=[{"piece": "reeds"}, {"piece": "flowers", "count": 26}, {"piece": "trees"}],
        cast=[UD(0.5, [a(0.4, "bow"), a(2.6, "raise_arm")], "right", held="none")], camera=cam(0.5, 0.55, 0.05, "push"))
 f.shot(16, sky="day", set=[{"piece": "reeds"}, {"piece": "flowers", "count": 20}, {"piece": "dust", "x": 0.35, "y": 0.722, "at": 1.4}],
        cast=[GOPI("g1", -0.1, [a(0.3, "walk", to=0.36, dur=2.4)]), GOPI("g2", -0.3, [a(0.5, "walk", to=0.16, dur=2.4)]), UD(0.76, [a(2.4, "bow")], held="none")],
        camera=cam(0.5, 0.5, 0.03, "pan_right"))
-f.shot(17, sky="dusk", set=MATHURA, cast=[UD(-0.1, [a(0.4, "walk", to=0.34, dur=2.2), a(2.8, "offer"), a(5.2, "bow")], "right", held="none"),
-       KR(0.7, [a(3.6, "nod")], "left")], transition="glide", camera=cam(0.55))
+# 17 after many months in Vraja he returns to Mathura and tells the Lord of Vraja's love
+f.shot(17, sky="dusk", set=MATHURA, cast=[UD(-0.1, [a(0.4, "walk", to=0.34, dur=2.2), a(2.8, "speak", dur=1.6), a(4.6, "offer"), a(6.2, "bow")], "right", held="none"),
+       KR(0.7, [a(3.6, "nod")], "left")], transition="dissolve", camera=cam(0.55))
 f.shot(18, sky="sunrise", set=[{"piece": "sunrise", "x": 0.5, "y": 0.36}, {"piece": "flowers", "count": 28}], cast=[KR_D(0.5, [a(0.4, "bless"), a(4.2, "bless")])],
        transition="dissolve", sfx=[{"t": 0.4, "kind": "bell"}], camera=cam(0.5, 0.45, 0.04, "rise"), thumb=True)
 f.shot(19, sky="sunrise", set=[{"piece": "sunrise", "x": 0.5, "y": 0.36}, {"piece": "flowers", "count": 30}],

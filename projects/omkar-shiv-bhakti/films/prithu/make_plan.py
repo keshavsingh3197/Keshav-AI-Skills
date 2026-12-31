@@ -51,11 +51,11 @@ f.shot(13, sky="day", set=FIELD, cast=[GAU(0.6), VATS(0.86), PRITHU(0.3, [a(0.4,
        sfx=[{"t": 0.4, "kind": "bell"}], camera=cam(0.45))
 f.shot(14, sky="sunrise", set=GREEN, cast=[PRITHU(0.28, [a(0.4, "raise_arm"), a(3.8, "bless")], held="kalash"), GAU(0.72, None, scale=0.6)],
        transition="dissolve", sfx=[{"t": 0.3, "kind": "bansuri", "end": 5}], camera=cam(0.5, 0.5, 0.05))
-f.shot(15, upto="गाँव", sky="day", set=[{"piece": "mountains"}, {"piece": "dust"}, {"piece": "clouds", "count": 2}],
-       cast=[PRITHU(0.2, [a(0.4, "walk", to=0.42, dur=2.0), a(2.6, "pound"), a(4.4, "raise_arm")])], sfx=[{"t": 2.6, "kind": "thud"}], camera=cam(0.45))
-f.shot(15, sky="day", set=GAON, cast=[PRAJA("praja1", "villager", 0.66, "brown", [a(0.3, "walk", to=0.56, dur=1.4)]), PRAJA("stri", "woman", 0.26, "ochre", [a(0.6, "raise_arm")], "right")],
+f.shot(15, sky="sunrise", set=GREEN, cast=[PRITHU(0.3, [a(0.4, "bless"), a(4.2, "raise_arm")], held="none"), MATA(0.68, [a(2.0, "bow")])], transition="dissolve", camera=cam(0.5))
+f.shot(16, upto="गाँव", sky="day", set=[{"piece": "mountains"}, {"piece": "dust"}, {"piece": "clouds", "count": 2}],
+       cast=[PRITHU(0.2, [a(0.4, "walk", to=0.42, dur=2.0), a(2.6, "strike"), a(4.4, "strike")])], sfx=[{"t": 2.6, "kind": "thud"}, {"t": 4.4, "kind": "thud"}], camera=cam(0.45))  # 16 then he levels the hills with his bow
+f.shot(16, sky="day", set=GAON, cast=[PRAJA("praja1", "villager", 0.66, "brown", [a(0.3, "walk", to=0.56, dur=1.4)]), PRAJA("stri", "woman", 0.26, "ochre", [a(0.6, "raise_arm")], "right")],
        transition="dissolve", camera=cam(0.5))
-f.shot(16, sky="sunrise", set=GREEN, cast=[PRITHU(0.3, [a(0.4, "bless"), a(4.2, "raise_arm")], held="none"), MATA(0.68, [a(2.0, "bow")])], transition="dissolve", camera=cam(0.5))
 f.shot(17, sky="day", set=GAON + [{"piece": "flowers", "count": 20}], cast=[PRITHU(0.5, [a(0.4, "bless"), a(4.6, "bless")], held="none"),
        PRAJA("praja1", "villager", 0.24, "brown", [a(1.0, "raise_arm"), a(4.0, "raise_arm")], "right"), PRAJA("stri", "woman", 0.7, "ochre", [a(1.8, "raise_arm")]),
        PRAJA("vriddh", "old_man", 0.08, "cream", [a(2.6, "raise_arm")], "right")], sfx=[{"t": 0.4, "kind": "dhol"}], camera=cam(0.5))

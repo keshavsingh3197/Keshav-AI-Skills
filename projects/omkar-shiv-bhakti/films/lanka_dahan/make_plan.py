@@ -24,8 +24,12 @@ f.shot(1, sky="ember", set=BOX, title={"hindi": "लंका दहन"}, cast=
        sfx=[{"t": 0.3, "kind": "conch_dark"}], camera=cam(0.35, 0.5, 0.04))
 f.shot(2, sky="day", set=GROVE, cast=[SITA(0.15, None, opts={"held": "none"}), HAN(0.45, [a(0.4, "pound"), a(2.0, "walk", to=0.6, dur=1.6), a(4.2, "pound")])],
        sfx=[{"t": 0.5, "kind": "thud"}, {"t": 4.3, "kind": "thud"}], camera=cam(0.5))
-f.shot(3, sky="day", set=GROVE, cast=[HAN(0.3, [a(0.4, "raise_arm"), a(2.0, "pound")]), RAK("r1", 1.05, [a(0.3, "walk", to=0.62, dur=1.6), a(2.4, "startle"), a(3.8, "exit_fade")]),
-       RAK("r2", 1.25, [a(0.5, "walk", to=0.86, dur=1.6), a(2.6, "startle"), a(4.2, "exit_fade")])], sfx=[{"t": 2.1, "kind": "thud"}], camera=cam(0.5))
+# 3: Ravana's warriors, Akshakumara among them, come and are slain by Hanuman (they fall and fade: no gore)
+f.shot(3, sky="day", set=GROVE, cast=[HAN(0.3, [a(0.3, "raise_arm"), a(1.3, "walk", to=0.42, dur=0.5), a(1.9, "strike"), a(3.2, "strike"), a(3.9, "walk", to=0.6, dur=0.6), a(4.7, "strike"), a(6.3, "raise_arm")]),
+       RAK("r1", 1.05, [a(0.2, "walk", to=0.56, dur=1.3), a(2.1, "fall"), a(3.4, "exit_fade")]),
+       RAK("r2", 1.2, [a(0.4, "walk", to=0.7, dur=1.4), a(3.4, "fall"), a(4.4, "exit_fade")]),
+       RAK("akshakumar", 1.35, [a(1.4, "walk", to=0.84, dur=1.6), a(3.6, "walk", to=0.76, dur=0.8), a(4.9, "fall"), a(6.2, "exit_fade")], scale=0.88)],
+       sfx=[{"t": 2.1, "kind": "thud"}, {"t": 3.4, "kind": "thud"}, {"t": 4.9, "kind": "thud"}], camera=cam(0.55))
 f.shot(4, sky="dusk", set=[{"piece": "trees"}, {"piece": "hills"}, {"piece": "shakti_bolt", "t0": 1.1, "t1": 2.4}],
        cast=[MEGH(0.18, [a(0.4, "raise_arm"), a(1.0, "throw")]), HAN(0.8, [a(2.4, "startle")], "left")], sfx=[{"t": 1.0, "kind": "swish"}, {"t": 2.4, "kind": "thunder"}],
        camera=cam(0.5))

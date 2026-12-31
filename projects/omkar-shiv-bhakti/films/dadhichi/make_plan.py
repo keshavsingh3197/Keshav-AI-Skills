@@ -32,7 +32,8 @@ f.shot(5, sky="vaikuntha", set=VAIK, cast=[INDRA(0.2, [a(6.0, "bow")]), VISH(0.6
 f.shot(6, sky="day", set=ASH, cast=[INDRA(-0.1, [a(0.4, "walk", to=0.18, dur=2.6)]), DEVA("deva1", -0.25, [a(0.6, "walk", to=0.34, dur=2.8)]),
        RISHI(0.74, [a(4.0, "bless")], pose="sitg")], transition="glide", camera=cam(0.5))
 f.shot(7, sky="day", set=ASH, cast=[INDRA(0.18, [a(0.4, "bow"), a(3.0, "offer")]), DEVA("deva1", 0.34, [a(1.0, "bow")]), RISHI(0.74, None, pose="sitg")], camera=cam(0.45))
-f.shot(8, sky="day", set=ASH, cast=[INDRA(0.18, [a(3.0, "startle")]), DEVA("deva1", 0.34), RISHI(0.74, [a(0.4, "raise_arm"), a(1.8, "point", dur=1.4), a(4.4, "raise_arm")])], camera=cam(0.6, 0.45, 0.05))
+# 8 to hear dharma from them, the rishi says, laughing, everyone loves his own body
+f.shot(8, sky="day", set=ASH, cast=[INDRA(0.18, [a(3.4, "nod")]), DEVA("deva1", 0.34), RISHI(0.74, [a(0.4, "nod"), a(1.4, "speak", dur=2), a(4.4, "raise_arm")], pose="sitg")], camera=cam(0.6, 0.45, 0.05))
 f.shot(9, sky="day", set=ASH, cast=[INDRA(0.18, [a(0.4, "raise_arm"), a(2.4, "offer"), a(4.6, "bow")]), DEVA("deva1", 0.34, [a(1.4, "bow")]), RISHI(0.74, [a(3.6, "nod")])], camera=cam(0.4, 0.45, 0.05))
 f.shot(10, sky="day", set=ASH, cast=[INDRA(0.18), DEVA("deva1", 0.34), RISHI(0.74, [a(0.4, "bless"), a(3.8, "raise_arm")])], sfx=[{"t": 0.4, "kind": "bell"}], camera=cam(0.65, 0.45, 0.05))
 f.shot(11, sky="day", set=ASH, cast=[INDRA(0.18, [a(3.0, "bow")]), DEVA("deva1", 0.34), RISHI(0.74, [a(0.4, "raise_arm"), a(5.0, "bless")])], camera=cam(0.6, 0.45, 0.04))

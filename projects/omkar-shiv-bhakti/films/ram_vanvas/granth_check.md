@@ -24,6 +24,6 @@ Sources cited from the granth (Gita Press numbering) as known when writing, 2026
 | 16 | राम और लक्ष्मण ने, राजसी वस्त्र उतारकर, वल्कल धारण किए। | Rama and Lakshmana took off royal dress and wore bark garments | Line rewritten 2026-12-31 to follow the text (the old line added: "तीनों ने, राजसी वस्त्र उतारकर" (all three took off royal dress).). Rama and Lakshmana discarded their fine clothes and put on bark (Ayodhya 37.7-8); Rama tied the bark over Sita's silk garment (37.14), and Dasharatha then had fine clothes and ornaments brought for Sita (Valmiki (valmikiramayan.net) Ayodhya 39.15-16). |
 | 17 | पूरी अयोध्या, रोती हुई, रथ के पीछे दौड़ी। | All Ayodhya ran weeping after the chariot | Valmiki (valmikiramayan.net) Ayodhya 40.20, 40.27, 40.43-45 |
 | 18 | श्री राम ने, सबको प्रणाम किया, और वन की ओर, चल पड़े। | Shri Ram bowed to all and went toward the forest | Valmiki (valmikiramayan.net) Ayodhya 39.37-38 (Rama salutes the mothers with joined palms), 40.1-3 |
-| 19 | रघुकुल रीति सदा चलि आई, प्रान जाहुँ बरु बचनु न जाई। | Verse | Manas (sanskritdocuments) Ayodhya, chaupai before doha 28 (Kaikeyi's words; text matches word for word) |
+| 19 | रघुकुल रीति सदा चलि आई, प्रान जाहुँ बरु बचनु न जाई। | Verse | Manas (sanskritdocuments) Ayodhya, chaupai before doha 28 (Dasharatha's words: राउ हँसि कहई; text matches word for word) |
 | 20 | प्राण चले जाएँ, पर दिया हुआ वचन, नहीं जाता। | Meaning | Manas (sanskritdocuments) Ayodhya, chaupai before doha 28 |
 | 21 | जय श्री राम। | Jai Shri Ram | jaikara |

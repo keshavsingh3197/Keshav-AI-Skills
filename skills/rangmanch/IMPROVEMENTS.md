@@ -9,6 +9,13 @@ Each batch of films leaves the engine better (SKILL.md, "Improve the engine ever
 - **`check_plan.py` warns on an inherited mount.** The engine keeps a figure on its first `rides` until a shot sets
   `rides: null`; a missed dismount left Indra on Airavata in Bal Hanuman. Now: `WARN s16/indra: still rides 'airavata'
   from its first shot; set rides to it again, or null to dismount`.
+- **Second, independent pass checks order and doer, not only details.** Fresh readers given only the text found
+  wrong sequence (Rantideva gave the water before his vow; Gandiva returned before the Pashupata), a wrong direction
+  (Vrikasur fled "north"), and wrong doers; lines fixed in 23 films. Rule: after line fixes, a second reader who did
+  not write the lines checks the story's order against the chapter.
+- **`check_plan.py` fails shots written out of order.** Swapping script lines left shot blocks out of order in four
+  films; `kplan.save()` does not sort, so those shots got the wrong line's timing. Now:
+  `FAIL s10: comes after s11; put the shot blocks back in script order`.
 
 ## 2026-12-31 (Bhakti Katha batch 6)
 - **Granth fidelity built in.** `scripts/check_granth.py` (every script line sourced in granth_check.md, closing lines

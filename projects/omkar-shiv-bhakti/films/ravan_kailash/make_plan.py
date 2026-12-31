@@ -19,10 +19,12 @@ MANTRI = lambda x=0.25, acts=None, facing="right", **kw: c("mantri", "rakshasa",
 f.thumb("रावण और कैलाश")
 f.shot(1, sky="kailash", set=BOX, title={"hindi": "रावण और कैलाश"}, cast=[RAVAN(0.28, [a(0.4, "raise_arm"), a(3.4, "point", dur=1.2)], "right", scale=0.8)],
        sfx=[{"t": 0.3, "kind": "conch_dark"}], camera=cam(0.45, 0.5, 0.04))
-f.shot(2, sky="sunset", set=[{"piece": "clouds", "count": 4}, {"piece": "hills"}, {"piece": "pushpak", "x": 0.45, "y": 0.52}],
-       cast=[RAVAN(0.45, [a(0.4, "raise_arm"), a(3.4, "point", dur=1.2)], "right", y=0.52, scale=0.5)], transition="glide",
+# 2: after beating Kubera he flies on toward the Sharavana (reed forest), not home: reeds ahead on the right
+f.shot(2, sky="sunset", set=[{"piece": "clouds", "count": 4}, {"piece": "hills"}, {"piece": "reeds"}, {"piece": "trees"}, {"piece": "pushpak", "x": 0.45, "y": 0.52}],
+       cast=[RAVAN(0.45, [a(0.4, "raise_arm"), a(2.6, "point", dur=1.2), a(3.8, "raise_arm")], "right", y=0.52, scale=0.5)], transition="glide",
        sfx=[{"t": 0.3, "kind": "tabla"}], camera=cam(0.45, 0.45, 0.04, "pan_right"))
-f.shot(3, sky="kailash", set=[{"piece": "kailash", "x": 0.74, "y": 0.22}, {"piece": "clouds", "count": 2}, {"piece": "pushpak", "x": 0.34, "y": 0.52}],
+# 3: the vimana stops over Mahadeva's mountain beside the Sharavana reed forest
+f.shot(3, sky="kailash", set=[{"piece": "kailash", "x": 0.74, "y": 0.22}, {"piece": "reeds"}, {"piece": "clouds", "count": 2}, {"piece": "pushpak", "x": 0.34, "y": 0.52}],
        cast=[RAVAN(0.34, [a(1.2, "startle")], "right", y=0.52, scale=0.5)], sfx=[{"t": 1.2, "kind": "thud"}], camera=cam(0.4, 0.45, 0.05))
 f.shot(4, sky="kailash", set=KAIL_L + [{"piece": "flowers", "count": 10, "x0": 0.05, "x1": 0.5}], cast=[NANDI(0.3, [a(0.6, "nod")]),
        RAVAN(0.76, [a(2.6, "raise_arm")])], transition="glide", sfx=[{"t": 0.4, "kind": "bell"}], camera=cam(0.35, 0.55, 0.05))

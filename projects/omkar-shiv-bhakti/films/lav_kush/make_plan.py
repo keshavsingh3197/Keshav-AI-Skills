@@ -36,11 +36,14 @@ f.shot(8, sky="day", set=[{"piece": "trees"}, {"piece": "hills"}, {"piece": "par
        KUSH(0.4, [a(3.0, "nod")])], camera=cam(0.62, 0.5, 0.05, "push"))
 f.shot(9, sky="dusk", set=YAJNA, cast=[RISHI("rishi1", 0.1, None, "right"), LUV(0.3, [a(0.4, "raise_arm"), a(1.6, "speak", dur=2)]), KUSH(0.42, [a(0.6, "raise_arm")]),
        RISHI("rishi2", 0.82, [a(2.0, "nod")])], sfx=[{"t": 0.3, "kind": "sitar"}], camera=cam(0.4))
-f.shot(10, sky="dusk", set=YAJNA, cast=[RISHI("rishi1", 0.1, [a(0.4, "bow")], "right"), LUV(0.3, [a(1.4, "speak", dur=2)]), KUSH(0.42, [a(2.4, "raise_arm")]),
-       RISHI("rishi2", 0.82, [a(1.0, "pranam")])], sfx=[{"t": 0.3, "kind": "bansuri"}], camera=cam(0.5, 0.5, 0.04, "pull"))
+# 10: Rama himself hears the boys sing at the yajna and grows curious
+f.shot(10, sky="dusk", set=YAJNA, cast=[RISHI("rishi1", 0.1, [a(0.4, "bow")], "right"), LUV(0.3, [a(0.4, "speak", dur=2.4)]), KUSH(0.42, [a(0.6, "speak", dur=2.2)]),
+       RAM(1.1, [a(0.3, "walk", to=0.76, dur=2.2), a(2.8, "turn"), a(3.8, "point", dur=1.2)], "left")], sfx=[{"t": 0.3, "kind": "bansuri"}], camera=cam(0.55, 0.5, 0.04, "pull"))
 f.shot(11, sky="court", set=COURT, cast=[RAM(0.3, [a(0.4, "raise_arm")]), KUSH(1.1, [a(0.8, "walk", to=0.84, dur=2.4)], "left"), LUV(1.25, [a(1.0, "walk", to=0.68, dur=2.6), a(3.8, "pranam")], "left")],
        transition="glide", camera=cam(0.5, 0.55, 0.05))
-f.shot(12, sky="court", set=COURT, cast=[RAM(0.3, [a(1.6, "close_eyes", dur=1.2)]), LUV(0.68, [a(0.4, "raise_arm"), a(1.4, "speak", dur=2)], "left"), KUSH(0.84, [a(2.4, "raise_arm")], "left")],
+# 12: the first day, twenty sargas from the beginning, sung in the court
+f.shot(12, sky="court", set=COURT, cast=[RAM(0.3, [a(1.6, "close_eyes", dur=1.2), a(3.8, "nod")]), LUV(0.68, [a(0.4, "raise_arm"), a(1.0, "speak", dur=3.4)], "left"),
+       KUSH(0.84, [a(1.2, "speak", dur=3.2), a(2.4, "raise_arm")], "left")],
        transition="dissolve", sfx=[{"t": 0.3, "kind": "sitar"}], camera=cam(0.7, 0.55, 0.05))
 f.shot(13, sky="court", set=COURT + [{"piece": "ring_heap", "x": 0.5, "scale": 0.6}], cast=[RAM(0.3, [a(0.4, "offer"), a(3.6, "raise_arm")]), LUV(0.68, [a(2.0, "pranam")], "left"),
        KUSH(0.84, [a(2.4, "pranam")], "left")], transition="dissolve", sfx=[{"t": 0.4, "kind": "bell"}], camera=cam(0.45, 0.55, 0.05))
@@ -50,9 +53,10 @@ f.shot(15, sky="court", set=COURT, cast=[RAM(0.3, [a(0.4, "raise_arm"), a(1.4, "
        transition="dissolve", camera=cam(0.3, 0.55, 0.05))
 f.shot(16, upto="जिसमें", sky="dusk", set=ASHRAM + [{"piece": "lamp", "x": 0.66}], cast=[VAL(0.5, [a(0.3, "raise_arm")], "left", opts={"pose": "sit"})], camera=cam(0.5, 0.55, 0.05, "push"))
 f.shot(16, sky="court", set=COURT, cast=[RAM(0.3, [a(0.6, "nod")]), LUV(0.68, [a(0.3, "offer")], "left"), KUSH(0.84, [a(0.6, "bow")], "left")], camera=cam(0.5, 0.55, 0.05))
-f.shot(17, sky="dawn", set=ASHRAM + [{"piece": "sunrise", "x": 0.5, "y": 0.36}, {"piece": "flowers", "count": 18}],
-       cast=[LUV(0.3, [a(1.8, "bow")]), SITA(0.5, [a(0.4, "bless"), a(3.8, "raise_arm")], "right"), KUSH(0.7, [a(2.2, "bow")], "left")],
-       transition="slit", sfx=[{"t": 0.3, "kind": "conch"}], camera=cam(0.5, 0.45, 0.05), thumb=True)
+# 17: after many days of the katha, Rama knows the boys are Sita's sons (in the court; Sita is not there)
+f.shot(17, sky="court", set=COURT, cast=[RAM(0.3, [a(0.4, "nod"), a(3.4, "startle"), a(4.8, "raise_arm")]), LUV(0.68, [a(0.3, "speak", dur=2.6)], "left"),
+       KUSH(0.84, [a(0.5, "speak", dur=2.4), a(5.6, "pranam")], "left")],
+       transition="slit", sfx=[{"t": 3.4, "kind": "conch"}], camera=cam(0.4, 0.5, 0.05), thumb=True)
 f.shot(18, sky="court", set=COURT, cast=[RAM(0.24, [a(0.4, "raise_arm"), a(1.6, "point", dur=1.2)]), c("doot", "messenger", 0.46, "right", None, [a(1.2, "bow"), a(3.0, "walk", to=1.4, dur=2.4)]), LUV(0.68, None, "left"), KUSH(0.84, None, "left")],
        sfx=[{"t": 0.3, "kind": "sarangi"}], camera=cam(0.55, 0.55, 0.05))
 f.shot(19, sky="sunrise", set=[{"piece": "sunrise", "x": 0.6, "y": 0.38}, {"piece": "hills"}, {"piece": "flowers", "count": 22}],

@@ -23,7 +23,9 @@ f.shot(3, sky="day", set=[{"piece": "hills"}, {"piece": "clouds", "count": 3}, {
        cast=[VAS(0.3), DEV(0.45, None, "right"), KANSA(0.72, [a(1.3, "startle"), a(3.4, "raise_arm")])], sfx=[{"t": 1.2, "kind": "thunder"}], camera=cam(0.5))
 f.shot(4, sky="storm", set=[{"piece": "hills"}, {"piece": "lightning", "at": [0.6]}, {"piece": "dust"}], cast=[KANSA(0.55, [a(0.4, "startle"), a(2.0, "point", dur=1.4)])],
        sfx=[{"t": 0.5, "kind": "thunder"}], camera=cam(0.55, 0.5, 0.06, "push"))
-f.shot(5, sky="night", set=JAIL, cast=[VAS(0.32, [a(1.4, "bow")]), DEV(0.48, [a(1.6, "close_eyes", dur=1)], "right"), KANSA(0.78, [a(0.4, "point", dur=1.2), a(2.6, "exit_fade")])], camera=cam(0.5))
+# 5 after hearing Narada, Kamsa throws his sister and her husband into prison
+f.shot(5, sky="night", set=JAIL, cast=[c("narad", "narad", 0.9, "left", None, [a(0.3, "speak", dur=1.2), a(1.8, "exit_fade")], scale=0.85),
+       VAS(0.32, [a(3.0, "bow")]), DEV(0.48, [a(3.4, "close_eyes", dur=1)], "right"), KANSA(0.7, [a(2.0, "point", dur=1.2), a(4.2, "exit_fade")])], camera=cam(0.5))
 f.shot(6, sky="night", set=JAIL, cast=[VAS(0.35, [a(0.6, "bow")]), DEV(0.6, [a(1.2, "close_eyes", dur=1.2), a(3.4, "bow")])], sfx=[{"t": 0.3, "kind": "sarangi"}], camera=cam(0.5, 0.55, 0.05))
 f.shot(7, sky="moonlit", set=[{"piece": "stars"}, {"piece": "palace", "x": 0.85}],
        cast=[MAYA(0.4, [a(0.4, "enter_fade"), a(2.2, "bless")], scale=0.8), c("rohini", "queen", 0.68, "left", {"color": "ochre"}, [a(1.2, "pranam"), a(3.6, "bow")])], camera=cam(0.5))

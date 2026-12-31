@@ -41,7 +41,7 @@ f.shot(13, sky="day", set=TAMASA, cast=[VAL(0.45, [a(0.4, "startle"), a(2.0, "sp
 f.shot(14, sky="dawn", set=ASHRAM + [{"piece": "sunrise", "x": 0.62, "y": 0.36}], cast=[VAL(0.15, [a(0.3, "walk", to=0.34, dur=1.8), a(3.4, "bow")]),
        BRAHMA(0.64, [a(1.6, "enter_fade")], rides="hamsa")], sfx=[{"t": 1.6, "kind": "conch"}], camera=cam(0.5))
 f.shot(15, sky="dawn", set=ASHRAM + [{"piece": "sunrise", "x": 0.62, "y": 0.36}, {"piece": "flowers", "count": 10}],
-       cast=[BRAHMA(0.64, [a(0.4, "bless"), a(4.2, "raise_arm")]), VAL(0.34, [a(2.2, "pranam"), a(6.2, "bow")])], camera=cam(0.55))
+       cast=[BRAHMA(0.64, [a(0.4, "speak", dur=3.0), a(0.8, "bless"), a(4.0, "speak", dur=2.4), a(4.4, "point", dur=1.4)]), VAL(0.34, [a(2.2, "pranam"), a(6.4, "bow")])], camera=cam(0.55))
 f.shot(16, sky="sunrise", set=[{"piece": "himalaya"}, {"piece": "river", "y": 0.6}, {"piece": "trees"}],
        cast=[BRAHMA(0.64, [a(0.4, "raise_arm"), a(5.6, "exit_fade")]), VAL(0.34, [a(3.0, "bow")])], sfx=[{"t": 5.6, "kind": "dissolve"}], camera=cam(0.5, 0.45, 0.03, "rise"))
 f.shot(17, sky="dusk", set=ASHRAM + [{"piece": "lamp", "x": 0.6}], cast=[VAL(0.4, [a(0.4, "raise_arm"), a(3.6, "bow")], opts={"pose": "sit"})],

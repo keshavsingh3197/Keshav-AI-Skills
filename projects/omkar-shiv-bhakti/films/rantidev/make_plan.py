@@ -39,7 +39,8 @@ f.shot(5, sky="sunrise", set=HOME + [{"piece": "sunrise", "x": 0.55, "y": 0.4}],
 f.shot(6, sky="day", set=HOME, cast=[RANTI(0.32, [a(2.2, "pranam")]), VIPRA(1.1, [a(0.3, "walk", to=0.66, dur=2.2)])], transition="dissolve", camera=cam(0.5))
 f.shot(7, sky="day", set=HOME, cast=[RANTI(0.32, [a(0.4, "bow"), a(2.4, "offer")], opts={"held": "kalash"}), VIPRA(0.66, [a(4.2, "bless")])],
        sfx=[{"t": 4.2, "kind": "bell"}], camera=cam(0.5))
-f.shot(8, sky="day", set=HOME, cast=[RANTI(0.32, [a(3.0, "offer")], opts={"held": "kalash"}), ATITHI(1.1, [a(0.4, "walk", to=0.64, dur=2.2), a(4.2, "bow")])],
+# 8 a shudra guest; remembering the Lord, the king feeds him too
+f.shot(8, sky="day", set=HOME, cast=[RANTI(0.32, [a(2.8, "close_eyes", dur=0.8), a(4.0, "offer")], opts={"held": "kalash"}), ATITHI(1.1, [a(0.4, "walk", to=0.64, dur=2.2), a(5.2, "bow")])],
        camera=cam(0.5))
 f.shot(9, sky="dusk", set=HOME, cast=[RANTI(0.32, [a(3.4, "startle")], opts={"held": "kalash"}), VRIDDH(1.1, [a(0.3, "walk", to=0.68, dur=2.8)])],
        transition="dissolve", camera=cam(0.55))
@@ -48,12 +49,17 @@ f.shot(11, sky="dusk", set=HOME + [{"piece": "lamp", "x": 0.72}], cast=[RANTI(0.
        sfx=[{"t": 0.3, "kind": "sarangi"}], camera=cam(0.42, 0.55, 0.05, "push"))
 f.shot(12, sky="dusk", set=HOME, cast=[RANTI(0.32, [a(3.8, "startle")], opts={"held": "kalash"}), PYASA(1.1, [a(0.4, "walk", to=0.66, dur=2.4), a(3.2, "raise_arm")])],
        camera=cam(0.5))
-f.shot(13, sky="sunset", set=HOME, cast=[RANTI(0.34, [a(0.4, "bow"), a(3.0, "offer")], opts={"held": "kalash"}), PYASA(0.66, [a(5.0, "bow")])], camera=cam(0.45, 0.5, 0.05))
-f.shot(14, sky="sunset", set=HOME + [{"piece": "lamp", "x": 0.72}], cast=[RANTI(0.42, [a(0.4, "raise_arm"), a(4.0, "bow")])], camera=cam(0.45, 0.5, 0.05, "push"))
-f.shot(15, sky="night", set=NIGHT, cast=[RANTI(0.42, [a(0.4, "bow")], opts={"pose": "sitg", "eyes": "closed"})],
-       transition="dissolve", sfx=[{"t": 0.3, "kind": "drone_tanpura"}], camera=cam(0.45, 0.55, 0.05, "rise"))
-f.shot(16, upto="अपने", sky="dusk", set=HOME, cast=[VIPRA(0.14, [a(0.4, "exit_fade")]), ATITHI(0.33, [a(0.6, "exit_fade")]),
-       VRIDDH(0.52, [a(0.8, "exit_fade")]), PYASA(0.7, [a(1.0, "exit_fade")])], camera=cam(0.5))
+# 13 parched himself, the king hears the pitiful voice and is filled with compassion: he still HOLDS the water
+f.shot(13, sky="sunset", set=HOME, cast=[RANTI(0.34, [a(0.4, "close_eyes", dur=1.2), a(2.6, "turn"), a(4.4, "bow")], opts={"held": "kalash"}), PYASA(0.66, [a(1.4, "raise_arm"), a(5.6, "bow")])],
+       camera=cam(0.45, 0.5, 0.05))
+# 14-15 he speaks his vow, water still in hand
+f.shot(14, sky="sunset", set=HOME + [{"piece": "lamp", "x": 0.72}], cast=[RANTI(0.38, [a(0.4, "speak"), a(2.8, "raise_arm"), a(5.0, "bow")], opts={"held": "kalash"}), PYASA(0.68, [a(3.6, "bow")])],
+       camera=cam(0.45, 0.5, 0.05, "push"))
+f.shot(15, sky="sunset", set=HOME + [{"piece": "lamp", "x": 0.72}], cast=[RANTI(0.38, [a(0.4, "pranam"), a(2.6, "close_eyes", dur=1)], opts={"held": "kalash"}), PYASA(0.68, None)],
+       sfx=[{"t": 0.3, "kind": "drone_tanpura"}], camera=cam(0.42, 0.5, 0.05, "rise"))
+# 16 only now he gives the water; then the guests reveal their true forms
+f.shot(16, upto="तभी", sky="sunset", set=HOME, cast=[RANTI(0.38, [a(0.3, "offer")], opts={"held": "kalash"}), PYASA(0.68, [a(1.2, "bow"), a(2.2, "exit_fade")])],
+       sfx=[{"t": 0.3, "kind": "water_flow"}], camera=cam(0.5))
 f.shot(16, sky="kshir", set=LIGHT, cast=[BRAHMA(0.22, [a(1.4, "enter_fade")]), VISHNU(0.5, [a(0.3, "enter_fade")]), SHIVA(0.78, [a(0.9, "enter_fade")])],
        transition="slit", sfx=[{"t": 0.3, "kind": "conch"}], camera=cam(0.5, 0.45, 0.05), thumb=True)
 f.shot(17, sky="kshir", set=LIGHT, cast=[BRAHMA(0.22, [a(2.4, "bless")]), VISHNU(0.5, [a(0.4, "bless")]), SHIVA(0.78, [a(4.4, "bless")])],

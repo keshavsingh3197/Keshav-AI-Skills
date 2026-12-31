@@ -52,12 +52,16 @@ f.shot(14, sky="sunrise", set=SAGAR + [{"piece": "flowers", "count": 14}],
 f.shot(15, sky="storm", set=SAGAR + [{"piece": "lightning", "at": [3.8]}],
        cast=[HAN(0.25, [a(5.0, "fly", to=0.75, y=0.55, dur=2.0)], fly=True, y=0.6), SIMHIKA(0.68, [a(0.4, "enter_rise"), a(4.0, "exit_fade")])],
        sfx=[{"t": 0.3, "kind": "conch_dark"}, {"t": 3.8, "kind": "thunder"}], camera=cam(0.5))
-f.shot(16, sky="sunset", set=[{"piece": "sea"}, {"piece": "lanka", "x": 0.68, "scale": 0.8}, {"piece": "clouds", "count": 2}],
-       cast=[HAN(-0.1, [a(0.3, "fly", to=0.25, y=0.58, dur=2.4)], fly=True, y=0.6, scale=0.8)], transition="slit", sfx=[{"t": 0.3, "kind": "conch"}],
+# 16: he lands on the peak of Mount Lamba on the shore (Lanka not yet seen)
+LAMBA = {"piece": "mountain", "x": 0.55, "y": 0.66, "scale": 0.9, "tone": "#3f5a33"}
+f.shot(16, sky="dusk", set=[{"piece": "sea"}, LAMBA, {"piece": "clouds", "count": 2}],
+       cast=[HAN(0.05, [a(0.3, "fly", to=0.5, y=0.42, dur=2.4), a(2.8, "exit_fade")], fly=True, y=0.5, scale=0.8),
+             HAN(0.55, [a(2.9, "enter_fade"), a(4.0, "raise_arm")], y=0.42, scale=0.6)], sfx=[{"t": 2.8, "kind": "thud"}],
+       camera=cam(0.5, 0.5, 0.05))
+# 17: from that peak he sees golden Lanka across the water
+f.shot(17, sky="sunset", set=[{"piece": "sea"}, {"piece": "mountain", "x": 0.14, "y": 0.7, "scale": 0.8, "tone": "#3f5a33"}, {"piece": "lanka", "x": 0.7, "scale": 0.8}, {"piece": "clouds", "count": 2}],
+       cast=[HAN(0.14, [a(0.4, "turn"), a(1.4, "point", dur=1.4)], y=0.5, scale=0.55)], transition="slit", sfx=[{"t": 0.3, "kind": "conch"}],
        camera=cam(0.6, 0.5, 0.05))
-f.shot(17, sky="dusk", set=[{"piece": "hills"}, {"piece": "lanka", "x": 0.82, "scale": 0.5}],
-       cast=[HAN(0.15, [a(0.4, "fly", to=0.4, y=0.66, dur=2.2), a(2.8, "exit_fade")], fly=True, y=0.55), HAN(0.42, [a(2.9, "enter_fade")])],
-       camera=cam(0.45, 0.55, 0.05))
 f.shot(18, sky="night", set=[{"piece": "lanka", "x": 0.62, "scale": 0.8}, {"piece": "moon", "x": 0.2, "y": 0.2}],
        cast=[HAN(0.1, [a(0.4, "walk", to=0.3, dur=3.0), a(4.2, "walk", to=0.44, dur=2.0)], scale=0.5)], transition="dissolve",
        sfx=[{"t": 0.3, "kind": "drone_tanpura", "end": 6.0}], camera=cam(0.4, 0.6, 0.06))

@@ -119,6 +119,14 @@ python -I -X utf8 _tools/auto.py > _auto.out 2>&1                     # finishes
   (vajra; airavata when riding), kamdev, rati, balaram, yashoda, cow/calf, kirata_shiva, boar, shivling.
 - `rides` stays on a figure id in later shots until a shot sets `rides=None`; `check_plan` now WARNs when a later shot
   inherits a mount silently.
+- **Second independent pass 2026-12-31** (owner asked: "Bhasmasur story wrong"). Fresh readers re-checked every line
+  for order, doer, place and invented quotes; the first audit had missed some (Vrikasur fled "north": SB 10.88 says to
+  the ends of earth and sky; Rantidev gave the water before the vow; Kirat: Gandiva returned before Pashupata).
+  Lines fixed in 23 films (vrikasur, jatayu, bal_hanuman, hanuman_ram_milan, rantidev, uddhav_gopi, putana_moksha,
+  brahma_moh, dadhichi, nachiketa, prithu, kirat_arjun, vidur_bhoj, karn_kavach, nandi, shravan_kumar, valmiki_shloka,
+  lav_kush, hanuman_samudra_langhan, lanka_dahan, ravan_kailash, ram_vanvas, krishna_janm); shots matched after.
+  Pre-pass files: `_backup_audit2/<slug>/`. Published narasimha_prahlad (film 07) lines 15-16 ("evening", "end in the
+  Lord's tejas") are not in SB 7.8.29 (doorway, thighs, nails): fixing it needs a re-voice and re-upload (owner's call).
 
 ## Files
 `series.json` (order, dates) · `TRACKER.md` (status) · `PENDING_UPLOADS.md` (local only: reconnect notes) ·

@@ -26,15 +26,15 @@ f.shot(2, sky="asur_hall", set=[{"piece": "asur_hall"}], cast=[ASUR(0.22, [a(0.4
 f.shot(3, sky="day", set=VAN, cast=[ASUR(0.3, [a(2.2, "raise_arm"), a(4.6, "point", dur=1.2)]), NARAD(0.72, [a(0.4, "enter_fade")])],
        transition="dissolve", camera=cam(0.5))
 f.shot(4, sky="day", set=VAN, cast=[ASUR(0.3, [a(2.4, "nod")]), NARAD(0.72, [a(0.4, "raise_arm"), a(1.8, "point", dur=1.2)])], sfx=[{"t": 1.6, "kind": "bell"}], camera=cam(0.6))
-f.shot(5, sky="snow", set=KEDAR, cast=[ASUR(0.36, [a(0.4, "bow"), a(3.2, "raise_arm")], pose="sitg")], transition="dissolve",
+f.shot(5, sky="snow", set=KEDAR, cast=[ASUR(0.4, [a(0.4, "offer"), a(3.0, "offer")], pose="sitg")], transition="dissolve",
        sfx=[{"t": 0.3, "kind": "drone_tanpura", "end": 5.0}], camera=cam(0.45, 0.55, 0.05))
-f.shot(6, sky="snow", set=KEDAR, cast=[ASUR(0.36, [a(3.4, "bow")], pose="sitg"), SHIV(0.74, [a(0.4, "enter_fade"), a(2.4, "bless")], pose="darshan")],
+f.shot(6, sky="snow", set=KEDAR, cast=[ASUR(0.4, [a(0.4, "raise_arm"), a(2.6, "startle")], pose="sitg"), SHIV(0.66, [a(1.6, "enter_fade"), a(3.4, "bless")], pose="darshan")],
        sfx=[{"t": 0.3, "kind": "conch"}], camera=cam(0.6, 0.5, 0.05))
 f.shot(7, sky="snow", set=HIM, cast=[ASUR(0.3, [a(0.4, "raise_arm"), a(2.6, "point", dur=1.4), a(4.6, "kneel", dur=1)]), SHIV(0.72)], camera=cam(0.4))
 f.shot(8, sky="snow", set=HIM, cast=[ASUR(0.3, [a(2.6, "bow")]), SHIV(0.72, [a(0.4, "bless")], pose="darshan")], sfx=[{"t": 0.5, "kind": "bell"}], camera=cam(0.65, 0.5, 0.05))
 f.shot(9, sky="dusk", set=HIM, cast=[ASUR(0.22, [a(0.4, "raise_arm"), a(2.2, "walk", to=0.42, dur=1.6)]), SHIV(0.7, [a(1.4, "turn"), a(4.2, "walk", to=0.92, dur=2.2)])],
        sfx=[{"t": 0.3, "kind": "conch_dark"}], camera=cam(0.5, 0.5, 0.05))
-f.shot(10, sky="dusk", set=HIM, cast=[ASUR(0.05, [a(0.6, "walk", to=0.3, dur=3.4)]), SHIV(0.55, [a(0.4, "walk", to=0.8, dur=3.4)], "right")],
+f.shot(10, sky="dusk", set=HIM, cast=[ASUR(0.05, [a(0.6, "walk", to=0.3, dur=3.4), a(4.6, "walk", to=0.62, dur=2.4)]), SHIV(0.55, [a(0.4, "walk", to=0.8, dur=3.4), a(4.4, "walk", to=1.4, dur=2.2)], "right")],
        sfx=[{"t": 0.3, "kind": "storm_wind"}], camera=cam(0.5, 0.5, 0.03, "pan_right"))
 f.shot(11, sky="day", set=[{"piece": "clouds", "count": 4}, {"piece": "sunrise", "x": 0.5, "y": 0.36}],
        cast=[INDRA(0.35, [a(0.4, "raise_arm")]), NARAD(0.68, [a(1.8, "bow")])], transition="dissolve", camera=cam(0.5))
@@ -43,7 +43,7 @@ f.shot(12, sky="kshir", set=[{"piece": "milk_ocean", "y": 0.78}, {"piece": "clou
 f.shot(13, sky="dawn", set=VAN, cast=[ASUR(0.3, [a(2.8, "startle")]), BATU(0.6, [a(0.4, "enter_fade"), a(4.2, "pranam")])], transition="dissolve",
        sfx=[{"t": 0.4, "kind": "bell"}], camera=cam(0.6, 0.55, 0.05))
 f.shot(14, sky="dawn", set=VAN, cast=[ASUR(0.3, [a(3.0, "nod")]), BATU(0.6, [a(0.4, "offer")])], camera=cam(0.5, 0.55, 0.05))
-f.shot(15, sky="dawn", set=VAN, cast=[ASUR(0.3, [a(2.6, "raise_arm")]), BATU(0.6, [a(0.4, "point", dur=1.4)])], camera=cam(0.45, 0.55, 0.05))
+f.shot(15, sky="dawn", set=VAN, cast=[ASUR(0.3, [a(0.4, "speak", dur=2), a(1.0, "raise_arm")]), BATU(0.6, [a(3.0, "raise_arm"), a(4.4, "nod")])], camera=cam(0.45, 0.55, 0.05))
 f.shot(16, sky="dusk", set=VAN, cast=[ASUR(0.3, [a(2.8, "nod")]), BATU(0.6, [a(0.4, "raise_arm")])], camera=cam(0.6, 0.55, 0.05))
 f.shot(17, sky="dusk", set=[{"piece": "hills"}, {"piece": "clouds", "count": 2, "dark": True}, {"piece": "lightning", "at": [1.6]}],
        cast=[ASUR(0.42, [a(0.4, "raise_arm"), a(1.7, "startle"), a(2.0, "fall")]), BATU(0.7, [a(4.2, "bless")])], transition="slit",
