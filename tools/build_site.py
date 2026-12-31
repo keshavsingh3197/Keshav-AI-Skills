@@ -8,6 +8,9 @@ For every skills/<name>/SKILL.md this writes:
   _site/downloads/<name>.zip           the installable skill (top folder <name>/), same rules as the skill's package.ps1
   _site/downloads/manifest.json        name, size, sha256, file count and build time of every zip (the page reads it)
   _site/data/<name>.catalog.json      the skill's menu of names (when it has scripts/catalog.py)
+For every projects/<name>/tracker.json (see projects/README.md):
+  _site/data/projects/<name>.json      the production tracker the tracker.html dashboard draws
+  _site/data/projects/index.json       the list of projects
 and copies site/ (the pages) plus the fonts the pages borrow from the skills (single source, nothing duplicated in git).
 Standard library only.
 """
@@ -25,6 +28,7 @@ import zipfile
 ROOT = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
 SKILLS = os.path.join(ROOT, "skills")
 SITE = os.path.join(ROOT, "site")
+PROJECTS = os.path.join(ROOT, "projects")
 
 # what never ships in a skill zip (mirrors skills/rangmanch/scripts/package.ps1)
 SKIP_DIRS = {".venv", "venv", "__pycache__", "node_modules", ".git", "out", "renders", "cache", ".cache", "_tests", "tmp"}
@@ -93,6 +97,27 @@ def sha256(path):
     return h.hexdigest()
 
 
+def publish_projects(out):
+    """Copy every projects/<name>/tracker.json for the dashboard; each must be valid JSON with a known schema."""
+    pdir = os.path.join(out, "data", "projects")
+    os.makedirs(pdir, exist_ok=True)
+    index = []
+    for name in sorted(os.listdir(PROJECTS)) if os.path.isdir(PROJECTS) else []:
+        src = os.path.join(PROJECTS, name, "tracker.json")
+        if not re.fullmatch(r"[a-z0-9][a-z0-9-]*", name) or not os.path.isfile(src):
+            continue
+        with open(src, encoding="utf-8") as f:
+            data = json.load(f)
+        if not str(data.get("schema", "")).startswith("keshav-tracker/"):
+            raise SystemExit(f"{src}: missing schema 'keshav-tracker/1' (see projects/README.md)")
+        with open(os.path.join(pdir, f"{name}.json"), "w", encoding="utf-8") as f:
+            json.dump(data, f, ensure_ascii=False)
+        index.append({"id": name, "name": (data.get("project") or {}).get("name", name), "updated": data.get("updated", "")})
+        print(f"project {name}: tracker -> data/projects/{name}.json")
+    with open(os.path.join(pdir, "index.json"), "w", encoding="utf-8") as f:
+        json.dump({"projects": index}, f, ensure_ascii=False, indent=1)
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--out", default=os.path.join(ROOT, "_site"))
@@ -143,6 +168,7 @@ def main():
     manifest = {"built": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), "skills": built}
     with open(os.path.join(dl, "manifest.json"), "w", encoding="utf-8") as f:
         json.dump(manifest, f, ensure_ascii=False, indent=1)
+    publish_projects(out)
     open(os.path.join(out, ".nojekyll"), "w").close()
     print(f"site -> {out}")
     return 0

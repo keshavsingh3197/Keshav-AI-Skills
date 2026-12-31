@@ -7,6 +7,7 @@ including the checks and stops a careful person would add. The showcase site let
 |---|---|---|
 | **Rangmanch** (रंगमंच) | Short devotional katha films on a hand-made paper stage: script, Granth check, voice, word-timed captions, a storyboard gate, render, real sound, −14 LUFS master and a QA score. Hindi or English, 9:16 and/or 16:9. | [`skills/rangmanch`](skills/rangmanch) |
 | **Safety Kahaani** | Flat 2D Hindi safety story videos for YouTube, drawn in code: long "Raat Ki Kahaani" family stories (16:9) and "POV Safety" shorts (9:16), with spoken dialogue (Gemini TTS via AnimStudio), choice cards, lesson cards, real sound effects, thumbnails and a production tracker. | [`skills/safety-kahaani`](skills/safety-kahaani) |
+| **Project tracker** | Reads and updates the production trackers in `projects/`: what is scheduled, rendered, waiting for voices or still an idea, the next step for each item, and the owner's rules in each project's `HANDOFF.md`. Any AI tool can pick the work up from it. | [`skills/project-tracker`](skills/project-tracker) |
 
 ## Install a skill
 1. Download `<skill>.zip` from the showcase site (or build it yourself, see below).
@@ -44,8 +45,15 @@ automatically. Add a card to `site/index.html` and, if you like, a page like `si
 `scripts/catalog.py --json` gets its name list published for the page's explorer.
 
 ## Project trackers
-`projects/<channel>/TRACKER.md` records what each channel has made, what is left and what is scheduled, so work can
-continue from any computer or account. Regenerate it with `skills/safety-kahaani/scripts/tracker.py`.
+
+`projects/<name>/` holds each ongoing production's live state, so work continues from any computer, account or AI
+tool: `tracker.json` (machine-readable, schema in [`projects/README.md`](projects/README.md)), `TRACKER.md` (tables)
+and `HANDOFF.md` (how to pick it up, and the owner's rules).
+
+- **Dashboard:** `tracker.html` on the published site (or locally after `tools/build_site.py`, served with
+  `python -I -m http.server 8000 --directory _site`): totals, a "still to finish" list, per-series tables, sound folders.
+- **Terminal / agents:** `python -I -X utf8 skills/project-tracker/scripts/tracker_status.py` (`--json`, `--check`).
+- **AI tools:** [`AGENTS.md`](AGENTS.md) explains the repo and where to start.
 
 ## Licences of bundled assets
 Rangmanch ships fonts under the SIL Open Font Licence 1.1 (texts beside each font) and sound recordings under CC0 1.0

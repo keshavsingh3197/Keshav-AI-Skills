@@ -48,7 +48,9 @@ def long_rows():
         if vid:
             status, nxt = "scheduled", "nothing (owner can watch it in YouTube Studio)"
         elif rendered:
-            status, nxt = "rendered", "frames check + schedule" + (f" (last try: {err})" if err else "")
+            if err and re.search(r"quota|used its YouTube API", err, re.I):
+                err = "YouTube daily upload limit; retry after 13:30 IST"
+            status, nxt = "rendered", "frames check + schedule" + (f" (last try: {err[:120]})" if err else "")
         elif failed:
             status, nxt = "needs voices", f"{failed} voice lines failed (quota); re-run render after 13:30 IST"
         elif os.path.exists(os.path.join("storyboards", slug + ".md")):
@@ -63,9 +65,13 @@ def long_rows():
 
 def short_rows():
     m = json.load(open("series_manifest.json", encoding="utf-8"))
-    return [dict(slug=e["slug"], video_id=e.get("youtube_video_id"), planned=e.get("scheduled_ist", ""),
-                 status="scheduled" if e.get("youtube_video_id") else "rendered" if os.path.exists(f"out/{e['slug']}/short.mp4") else "to make")
-            for e in m["episodes"]]
+    nxt = {"scheduled": "nothing", "rendered": "owner watches it, then schedule at 12:30 IST", "to make": "write + render"}
+    rows = []
+    for e in m["episodes"]:
+        st = "scheduled" if e.get("youtube_video_id") else "rendered" if os.path.exists(f"out/{e['slug']}/short.mp4") else "to make"
+        rows.append(dict(n=e["slug"].split("_")[0].upper().replace("EP", "EP-"), slug=e["slug"], video_id=e.get("youtube_video_id"),
+                         planned=e.get("scheduled_ist", ""), status=st, next=nxt[st]))
+    return rows
 
 
 def sfx_rows():
@@ -87,7 +93,11 @@ def main():
     os.makedirs(a.out, exist_ok=True)
     now = dt.datetime.now(dt.timezone(dt.timedelta(hours=5, minutes=30))).strftime("%Y-%m-%d %H:%M IST")
     L, S, X = long_rows(), short_rows(), sfx_rows()
-    json.dump(dict(updated=now, raat_ki_kahaani=L, pov_shorts=S, sound_kinds=dict(X)), open(os.path.join(a.out, "tracker.json"), "w", encoding="utf-8"),
+    project = dict(name="KESHAV ANIM FF", skill="safety-kahaani", handoff="projects/keshav-anim-ff/HANDOFF.md",
+                   series=dict(raat_ki_kahaani="Raat Ki Kahaani · long stories · 21:00 IST",
+                               pov_shorts="POV Safety shorts · 12:30 IST"),
+                   statuses=["idea", "storyboard + scenes", "needs voices", "rendered", "scheduled"])
+    json.dump(dict(schema="keshav-tracker/1", updated=now, project=project, raat_ki_kahaani=L, pov_shorts=S, sound_kinds=dict(X)), open(os.path.join(a.out, "tracker.json"), "w", encoding="utf-8"),
               ensure_ascii=False, indent=1)
     todo = [r for r in L if r["status"] != "scheduled"]
     last_long = max((r["planned"] for r in L if r["status"] == "scheduled"), default="none")

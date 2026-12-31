@@ -1,6 +1,6 @@
 # KESHAV ANIM FF — production tracker
 
-_Updated 2026-12-31 14:00 IST by `tracker.py`. Source of truth for what is made, what is left and what is scheduled._
+_Updated 2026-12-31 14:14 IST by `tracker.py`. Source of truth for what is made, what is left and what is scheduled._
 
 ## At a glance
 
@@ -13,7 +13,7 @@ _Updated 2026-12-31 14:00 IST by `tracker.py`. Source of truth for what is made,
 
 | # | Story | Status | Next step | Planned slot |
 |---|---|---|---|---|
-| RK-01 | Raat 11:40, GPS Ne Paani Bhare Underpass Ka Shortcut Dikhaya: Gaadi Nikaloge Ya Waapas Mudoge? 😱 | rendered | frames check + schedule (last try: Unhandled exception. AnimStudio.Infrastructure.Publishing.YouTubePublishException: This server has used its YouTube API ) | 2027-01-02 21:00 |
+| RK-01 | Raat 11:40, GPS Ne Paani Bhare Underpass Ka Shortcut Dikhaya: Gaadi Nikaloge Ya Waapas Mudoge? 😱 | rendered | frames check + schedule (last try: YouTube daily upload limit; retry after 13:30 IST) | 2027-01-02 21:00 |
 | RK-02 | Raat 2:15, 9th Floor Pe Aag: Lift Loge Ya Seedhi? 😱🔥 | rendered | frames check + schedule | 2027-01-03 21:00 |
 | RK-03 | Raat 1:10, Highway Pe Aurat Madad Maang Rahi Hai: Rukoge Ya Nahi? 😨🚗 | rendered | frames check + schedule | 2027-01-04 21:00 |
 | RK-04 | Raat 12:20, Darwaze Pe 'Bijli Wala': Khologe Ya Nahi? 😱🚪 | rendered | frames check + schedule | 2027-01-05 21:00 |

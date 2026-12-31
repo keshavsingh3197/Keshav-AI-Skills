@@ -1,5 +1,22 @@
 {
- "updated": "2026-12-31 14:00 IST",
+ "schema": "keshav-tracker/1",
+ "updated": "2026-12-31 14:14 IST",
+ "project": {
+  "name": "KESHAV ANIM FF",
+  "skill": "safety-kahaani",
+  "handoff": "projects/keshav-anim-ff/HANDOFF.md",
+  "series": {
+   "raat_ki_kahaani": "Raat Ki Kahaani · long stories · 21:00 IST",
+   "pov_shorts": "POV Safety shorts · 12:30 IST"
+  },
+  "statuses": [
+   "idea",
+   "storyboard + scenes",
+   "needs voices",
+   "rendered",
+   "scheduled"
+  ]
+ },
  "raat_ki_kahaani": [
   {
    "n": "RK-01",
@@ -10,7 +27,7 @@
    "voice_model": "gemini-3.8-flash-tts",
    "status": "rendered",
    "video_id": null,
-   "next": "frames check + schedule (last try: Unhandled exception. AnimStudio.Infrastructure.Publishing.YouTubePublishException: This server has used its YouTube API )"
+   "next": "frames check + schedule (last try: YouTube daily upload limit; retry after 13:30 IST)"
   },
   {
    "n": "RK-02",
@@ -191,106 +208,140 @@
  ],
  "pov_shorts": [
   {
+   "n": "EP-01",
    "slug": "ep01_cooker",
    "video_id": "_tV86HUYSck",
    "planned": "2027-01-01T12:30:00+05:30",
-   "status": "scheduled"
+   "status": "scheduled",
+   "next": "nothing"
   },
   {
+   "n": "EP-02",
    "slug": "ep02_phone_battery",
    "video_id": "XwNm5imY978",
    "planned": "2027-01-02T12:30:00+05:30",
-   "status": "scheduled"
+   "status": "scheduled",
+   "next": "nothing"
   },
   {
+   "n": "EP-03",
    "slug": "ep03_burn",
    "video_id": "xweGcmpbEhI",
    "planned": "2027-01-03T12:30:00+05:30",
-   "status": "scheduled"
+   "status": "scheduled",
+   "next": "nothing"
   },
   {
+   "n": "EP-04",
    "slug": "ep04_nosebleed",
    "video_id": "ZLF_wncd8UY",
    "planned": "2027-01-04T12:30:00+05:30",
-   "status": "scheduled"
+   "status": "scheduled",
+   "next": "nothing"
   },
   {
+   "n": "EP-05",
    "slug": "ep05_otp_scam",
    "video_id": "yluwtVvpKcY",
    "planned": "2027-01-05T12:30:00+05:30",
-   "status": "scheduled"
+   "status": "scheduled",
+   "next": "nothing"
   },
   {
+   "n": "EP-06",
    "slug": "ep06_snake_bite",
    "video_id": "ma1kGB4lpzk",
    "planned": "2027-01-06T12:30:00+05:30",
-   "status": "scheduled"
+   "status": "scheduled",
+   "next": "nothing"
   },
   {
+   "n": "EP-07",
    "slug": "ep07_accident_helmet",
    "video_id": "vcb7xWfEzB0",
    "planned": "2027-01-07T12:30:00+05:30",
-   "status": "scheduled"
+   "status": "scheduled",
+   "next": "nothing"
   },
   {
+   "n": "EP-08",
    "slug": "ep08_button_battery",
    "video_id": "URsnRi5y950",
    "planned": "2027-01-08T12:30:00+05:30",
-   "status": "scheduled"
+   "status": "scheduled",
+   "next": "nothing"
   },
   {
+   "n": "EP-09",
    "slug": "ep09_heart_attack",
    "video_id": "a_KZtVXu6jg",
    "planned": "2027-01-09T12:30:00+05:30",
-   "status": "scheduled"
+   "status": "scheduled",
+   "next": "nothing"
   },
   {
+   "n": "EP-10",
    "slug": "ep10_seizure",
    "video_id": "mfQqn4QZDsg",
    "planned": "2027-01-10T12:30:00+05:30",
-   "status": "scheduled"
+   "status": "scheduled",
+   "next": "nothing"
   },
   {
+   "n": "EP-11",
    "slug": "ep11_ghar_mein_koi",
    "video_id": null,
    "planned": "2027-01-11T12:30:00+05:30",
-   "status": "rendered"
+   "status": "rendered",
+   "next": "owner watches it, then schedule at 12:30 IST"
   },
   {
+   "n": "EP-12",
    "slug": "ep12_peeke_mat_chalao",
    "video_id": "CnPEiGEz7Z8",
    "planned": "2027-01-12T12:30:00+05:30",
-   "status": "scheduled"
+   "status": "scheduled",
+   "next": "nothing"
   },
   {
+   "n": "EP-13",
    "slug": "ep13_gale_mein_atka",
    "video_id": "OhKezFPRj1Y",
    "planned": "2027-01-13T12:30:00+05:30",
-   "status": "scheduled"
+   "status": "scheduled",
+   "next": "nothing"
   },
   {
+   "n": "EP-14",
    "slug": "ep14_digital_arrest",
    "video_id": "KvdJuyILh34",
    "planned": "2027-01-14T12:30:00+05:30",
-   "status": "scheduled"
+   "status": "scheduled",
+   "next": "nothing"
   },
   {
+   "n": "EP-15",
    "slug": "ep15_gas_ki_smell",
    "video_id": "1etnmBrNKkY",
    "planned": "2027-01-15T12:30:00+05:30",
-   "status": "scheduled"
+   "status": "scheduled",
+   "next": "nothing"
   },
   {
+   "n": "EP-16",
    "slug": "ep16_code_word",
    "video_id": "Jt3tzm4-MH4",
    "planned": "2027-01-16T12:30:00+05:30",
-   "status": "scheduled"
+   "status": "scheduled",
+   "next": "nothing"
   },
   {
+   "n": "EP-17",
    "slug": "ep17_lakwa_ke_lakshan",
    "video_id": "pqqaqbwh72g",
    "planned": "2027-01-17T12:30:00+05:30",
-   "status": "scheduled"
+   "status": "scheduled",
+   "next": "nothing"
   }
  ],
  "sound_kinds": {
