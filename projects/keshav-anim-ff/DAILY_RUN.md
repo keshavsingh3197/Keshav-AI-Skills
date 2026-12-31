@@ -44,7 +44,8 @@ New story? `python storyboard.py <slug> --queue YYYY-MM-DD` writes its storyboar
 | 11 Jan | RK-26, RK-27 → 27, 28 Jan | RK-28, RK-29 |
 | 12 Jan | RK-28, RK-29 → 29, 30 Jan | RK-30, RK-31 |
 | 13 Jan | RK-30, RK-31 → 31 Jan, 1 Feb | RK-32, RK-33 |
-| 14 Jan | RK-32, RK-33 → 2, 3 Feb | next new stories |
+| 14 Jan | RK-32, RK-33 → 2, 3 Feb | RK-34, RK-35 |
+| 15 Jan | RK-34, RK-35 → 4, 5 Feb | next new stories |
 
 Each story is scheduled at least a day before it publishes. If a day is missed, do two days' checks
 together; the publish dates stay the same.

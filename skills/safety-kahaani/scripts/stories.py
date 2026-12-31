@@ -3331,3 +3331,179 @@ NIVALA = dict(slug="rk33_gale_mein_atka_nivala", thumb=dict(scene=1, face=("kaka
           "elderly safety", "108 ambulance", "first aid hindi", "suspense story hindi", "moral story hindi"]))
 
 STORIES.append(NIVALA)
+
+
+# --------------------------------------------------------------------------- RK-34  "just gas" chest pain is a heart attack (storyboard: storyboards/rk34_gas_ka_dard_ya_dil.md)
+DIL = dict(slug="rk34_gas_ka_dard_ya_dil", thumb=dict(scene=1, face=("papa", "pain", 1660, 600, 1.0),
+                                                   text=[("SEENE MEIN DARD", "white", 130), ("SIRF GAS?", RED, 160)]),
+           scenes=[
+    dict(kind="story", layers=ghar(("actor", "papa", 620, 600, 0.62, "pain", (1, 0.2), {"pose": "clutch"}),
+                                   ("actor", "mummy", 900, 600, 0.62, "worried", (-1, 0.2)), bg="flat-night"),
+         cam=(1.0, 1.05, 0.45, 0.55), chips=[("RAAT 10:30 · KHAANE KE BAAD", "white", "#111", 0)],
+         title=[("RAAT 10:30", "white", 110), ("SEENE MEIN JALAN...", YEL, 110)],
+         lines=[("papa", "Papa", "आज छोले ज़्यादा खा लिए, सीने में जलन सी है। गैस है, सोडा पीकर सो जाता हूँ।", ["Aaj CHHOLE zyada kha liye, SEENE mein jalan si hai.", "GAS hai, soda pee ke so jaata hoon."], "father, uncomfortable, brushing it off"),
+                ("mummy", "Mummy", "हाँ, लेट जाओ, सुबह तक ठीक हो जाएगा।", ["Haan, LET jao,", "subah tak theek ho jaayega."], "wife, tired, not alarmed")]),
+    dict(kind="story", layers=ghar(("actor", "papa", 620, 600, 0.62, "pain", (1, 0.2), {"pose": "clutch", "rot": 6}),
+                                   ("actor", "beta", 880, 610, 0.6, "shock", (-1, 0.2), {"pose": "stop"}), bg="flat-night"),
+         red=True, cam=(1.04, 1.1, 0.4, 0.55), chips=[("PASEENA · BAAYAN HAATH · SAANS PHOOLNA", RED, "white", 0)],
+         lines=[("papa", "Papa", "दबाव बढ़ रहा है... बायाँ हाथ भारी लग रहा है... पसीना...", ["DABAAV badh raha hai...", "...BAAYAN haath bhaari... PASEENA..."], "father breathless, scared, sweating"),
+                ("beta", "Rahul", "पापा, ये गैस नहीं लग रहा! पसीना, बाएँ हाथ में दर्द, साँस फूल रही है!", ["Papa, ye GAS nahi lag raha!", "Paseena, BAAYE haath mein dard, SAANS phool rahi!"], "teenager alarmed")]),
+    dict(kind="choice", hold=2.8, a=("GAS KI DAWAI, SO JAO", "subah dekhenge"), b=("ABHI 108", "har minute keemti"),
+         lines=[("narr", "", "आप क्या करते? गैस की दवाई देकर सुला देते... या अभी एक सौ आठ बुलाते?",
+                 ["Aap kya karte?", "GAS ki dawai... ya ABHI 108?"], ASK)]),
+    dict(kind="story", layers=ghar(("actor", "beta", 620, 610, 0.6, "worried", (1, 0.2), {"pose": "phone"}),
+                                   ("actor", "papa", 880, 620, 0.62, "pain", (-1, 0.2), {"pose": "clasp", "rot": 8}),
+                                   ("actor", "mummy", 1100, 600, 0.62, "worried", (-1, 0.2)), bg="flat-night"),
+         cam=(1.0, 1.06, 0.5, 0.55), chips=[("108 · BAITHAAO · KAPDE DHEELE · CHALNA NAHI", YEL, "#111", 0)],
+         lines=[("beta", "Rahul", "एक सौ आठ? पापा को सीने में दर्द, पसीना, साँस फूल रही है। पता: फ़्लैट नौ सौ चार, सनराइज़ टावर।",
+                 ["108? Papa ko SEENE mein dard, paseena, saans phool rahi.", "Pata: flat 904, Sunrise Tower."], "teenager on phone, clear"),
+                ("beta", "Rahul", "पापा, आराम से बैठो, चलना नहीं। मम्मी, उनका कुर्ता ढीला करो, और दरवाज़ा खोल के रखो।",
+                 ["Papa, aaraam se BAITHO, chalna NAHI.", "Mummy, kurta DHEELA karo, DARWAAZA khol ke rakho."], "teenager, calm and in charge")]),
+    dict(kind="story", layers=ghar(("actor", "papa", 900, 700, 0.62, "sad", (1, 0.2), {"rot": 80, "still": True}),
+                                   ("actor", "beta", 620, 610, 0.6, "shock", (1, 0.2), {"pose": "stop"}),
+                                   ("actor", "mummy", 1180, 600, 0.62, "shock", (-1, 0.2), {"pose": "cheeks"}), bg="flat-night"),
+         shake=(6, 1.0), red=True, cam=(1.04, 1.12, 0.5, 0.6), chips=[("PAPA GIR GAYE · NA HOSH, NA SAANS", RED, "white", 0)],
+         lines=[("mummy", "Mummy", "सुनिए! सुनिए! आँखें खोलिए! पानी के छींटे मारूँ?", ["SUNIYE! Aankhein KHOLIYE!", "PAANI ke chheente maaroon?"], "wife screaming")]),
+    dict(kind="choice", hold=2.8, a=("PAANI KE CHHEENTE", "hilaao, uthaao"), b=("SEENE PE CPR", "zor se, tez, beech mein"),
+         lines=[("narr", "", "और अब न होश, न साँस। आप पानी के छींटे मारते... या सीने पर सी पी आर करते?",
+                 ["Na HOSH, na SAANS.", "PAANI ke chheente... ya seene pe CPR?"], ASK)]),
+    dict(kind="story", layers=close("beta", "worried", "flat-night:blur", {"pose": "clasp"}), cam=(1.0, 1.06, 0.5, 0.5),
+         fx=[("siren", 3.0, -8)], chips=[("CPR · 100-120 PER MINUTE · 5 CM GEHRA", YEL, "#111", 0)],
+         lines=[("beta", "Rahul", "सीने के बीच, दोनों हाथ, ज़ोर से और तेज़! एक, दो, तीन, चार, पाँच, छह... मम्मी, गिनती मत रुकने देना!",
+                 ["Seene ke BEECH, dono haath, ZOR se aur TEZ!", "Ek, do, teen, chaar, paanch, chhah... GINTI mat rukne dena!"], "teenager pushing hard, breathless, counting")]),
+    dict(kind="story", layers=[("bg", "hospital"),
+                               ("actor", "doctor", 700, 600, 0.62, "happy", (1, 0.2), {"pose": "open"}),
+                               ("actor", "mummy", 940, 600, 0.62, "sad", (-1, 0.2), {"pose": "clasp"}),
+                               ("actor", "beta", 1160, 610, 0.6, "worried", (-1, 0.2))],
+         cam=(1.0, 1.04, 0.5, 0.5), chips=[("ICU · STENT LAGA · KHATRE SE BAAHAR", "white", "#111", 0)],
+         lines=[("doctor", "Doctor", "हार्ट अटैक था। जल्दी एक सौ आठ, और एम्बुलेंस आने तक सी पी आर, इसीलिए पापा आज ज़िंदा हैं। सी पी आर के बिना हर मिनट उम्मीद घटती है।",
+                 ["HEART ATTACK tha. Jaldi 108 aur CPR, isliye Papa aaj ZINDA hain.", "CPR ke bina har MINUTE umeed ghat-ti hai."], "doctor, serious and kind"),
+                ("doctor", "Doctor", "सीने का दर्द, ख़ासकर पसीने के साथ, कभी गैस समझकर मत टालिए।",
+                 ["SEENE ka dard, khaaskar PASEENE ke saath,", "kabhi GAS samajh ke mat taaliye."], "doctor, firm")]),
+    dict(kind="story", layers=[("bg", "street-day"),
+                               ("actor", "papa", 700, 620, 0.62, "happy", (1, 0.2), {"pose": "open", "walk": True, "move": (60, 0)}),
+                               ("actor", "mummy", 940, 620, 0.62, "happy", (1, 0.2), {"walk": True, "move": (60, 0)}),
+                               ("actor", "beta", 1180, 630, 0.6, "happy", (-1, 0.2))],
+         cam=(1.0, 1.04, 0.5, 0.6), chips=[("EK MAHINE BAAD · SUBAH KI SAIR", "white", "#111", 0)],
+         lines=[("papa", "Papa", "अब रोज़ सैर, कम तेल, और दवाई टाइम पे। और पूरा परिवार सी पी आर सीखेगा!", ["Ab roz SAIR, kam TEL, dawai TIME pe.", "Aur poora PARIVAR CPR seekhega!"], "father, grateful, cheerful"),
+                ("beta", "Rahul", "रविवार को कैम्प है, सब चल रहे हो!", ["RAVIVAAR ko camp hai,", "SAB chal rahe ho!"], "teenager, proud")]),
+    dict(kind="steps", steps_title="DIL KA DAURA: YAAD RAKHO",
+         steps=["SEENE MEIN DABAAV + PASEENA = 108", "BAAYAN HAATH, JABDA, PEETH MEIN DARD", "GAS SAMAJH KE MAT TAALO",
+                "BAITHAAO, CHALNA NAHI, KAPDE DHEELE", "NA HOSH, NA SAANS? TURANT CPR", "100-120 / MIN · BEECH MEIN · ZOR SE"],
+         lines=[("narr", "", "सीने में दबाव या दर्द हो, और साथ में पसीना, साँस फूलना, या बाएँ हाथ, जबड़े या पीठ में दर्द, तो इसे गैस समझकर मत टालो, तुरंत एक सौ आठ बुलाओ। व्यक्ति को आराम से बिठाओ, चलने मत दो, कपड़े ढीले करो। एम्बुलेंस वाले डॉक्टर की सलाह मानो। और अगर व्यक्ति गिर जाए, न होश हो, न साँस, तो तुरंत सीने के बीच में ज़ोर से और तेज़ सी पी आर शुरू करो, एक मिनट में सौ से एक सौ बीस बार, मदद आने तक।",
+                 ["Seene mein DABAAV + paseena = 108.", "Baayan HAATH, JABDA, PEETH mein dard.", "GAS samajh ke mat TAALO.",
+                  "Baithaao, CHALNA nahi, kapde DHEELE.", "Na hosh, na saans? Turant CPR.", "100-120 / min, BEECH mein, ZOR se."], None)]),
+    dict(kind="outro", layers=ghar(("actor", "papa", 420, 610, 0.6, "happy", (1, 0.2), {"pose": "open"}),
+                                   ("actor", "mummy", 620, 610, 0.6, "happy", (1, 0.2)),
+                                   ("actor", "beta", 820, 620, 0.58, "happy", (1, 0.2), {"pose": "stop"}),
+                                   ("actor", "kaka", 1020, 610, 0.6, "happy", (1, 0.2)), bg="flat-night"),
+         cam=(1.04, 1.0, 0.45, 0.6), outro_title=[("CPR AATA HAI?", "white", 110), ("SHARE KARO", YEL, 130)],
+         lines=[("narr", "", "आपके घर में किसी को सी पी आर आता है? ये वीडियो पूरे परिवार को दिखाओ, और कमेंट में बताओ।",
+                 ["Ghar mein kisi ko CPR aata hai?", "Ye video poore PARIVAR ko dikhao, aur COMMENT karo."], None)]),
+], seo=dict(
+    title="Papa Ko 'Gas' Ka Dard... Ya Heart Attack? 😨❤️ | Raat Ki Kahaani",
+    description=("खाने के बाद पापा को सीने में जलन: 'गैस है, सोडा पीकर सो जाता हूँ।' फिर पसीना, बाएँ हाथ में भारीपन, साँस फूलना… "
+                 "और फिर वो गिर पड़े। आप क्या करते?\n\n"
+                 "✅ दिल के दौरे के संकेत और क्या करें:\n"
+                 "1. सीने में दबाव / दर्द + पसीना, साँस फूलना, बाएँ हाथ / जबड़े / पीठ में दर्द — तुरंत 108\n"
+                 "2. गैस समझकर मत टालो\n"
+                 "3. आराम से बिठाओ, चलने मत दो, कपड़े ढीले करो; एम्बुलेंस डॉक्टर की सलाह मानो\n"
+                 "4. गिर जाए, न होश न साँस: तुरंत CPR\n"
+                 "5. सीने के बीच, ज़ोर से, एक मिनट में 100-120 बार, मदद आने तक\n"
+                 "6. परिवार में सबको CPR सिखाओ\n\n"
+                 "🎭 कहानी और किरदार काल्पनिक हैं; सुरक्षा सलाह असली है।\n"
+                 "🌙 Raat Ki Kahaani — har kahaani mein ek sabak. Subscribe karein!\n\n"
+                 "#hindistory #animatedstory #raatkikahaani #heartattack #cpr #2danimation"),
+    tags=["heart attack symptoms", "raat ki kahani", "hindi animated story", "cpr hindi", "chest pain not gas",
+          "108 ambulance", "first aid hindi", "family story hindi", "suspense story hindi", "moral story hindi"]))
+
+STORIES.append(DIL)
+
+
+# --------------------------------------------------------------------------- RK-35  live current in rainwater near a pole (storyboard: storyboards/rk35_baarish_mein_khamba.md)
+def gali_paani(*actors, sparks=False, level=1000):
+    """street in the rain, ankle-deep water drawn over the actors' feet, an electric pole on the right."""
+    return [("bg", "street-day"), ("prop", "khamba", 1500, 1000, 1.0, {"sparks": sparks}), *actors, ("water", level, level, (0, 1920))]
+
+
+KHAMBA = dict(slug="rk35_baarish_mein_khamba", thumb=dict(scene=1, face=("dost", "shock", 1660, 600, 1.0),
+                                                        text=[("BAARISH KA PAANI", "white", 130), ("KHAMBE MEIN CURRENT!", RED, 110)]),
+              scenes=[
+    dict(kind="story", layers=gali_paani(("actor", "beta", 700, 640, 0.6, "happy", (1, 0.2), {"walk": True, "move": (80, 0)}),
+                                         ("actor", "dost", 940, 640, 0.6, "happy", (1, 0.2), {"pose": "open", "walk": True, "move": (80, 0)})),
+         rain="all", tint=(20, 30, 60, 0.25), cam=(1.0, 1.05, 0.5, 0.6), chips=[("SHAAM 6 BAJE · GALI MEIN PAANI", "white", "#111", 0)],
+         title=[("SHAAM 6 BAJE", "white", 110), ("PEHLI BAARISH!", YEL, 110)],
+         lines=[("dost", "Aman", "वाह, पहली बारिश! चल, पानी में छप-छप करते घर चलते हैं!", ["Waah, PEHLI baarish!", "Chal, paani mein CHHAP-CHHAP karte ghar chalte hain!"], "teen boy, delighted"),
+                ("beta", "Rahul", "रुक, आगे खंभे के पास पानी ज़्यादा है, फिसल जाएगा।", ["Ruk, aage KHAMBE ke paas paani zyada hai,", "PHISAL jaayega."], "teenager, a bit careful")]),
+    dict(kind="story", layers=gali_paani(("actor", "dost", 1350, 650, 0.6, "shock", (1, 0.2), {"pose": "point", "dir": 1, "rot": -6}),
+                                         ("actor", "beta", 1000, 640, 0.6, "shock", (1, 0.2), {"pose": "point", "dir": 1}), sparks=True),
+         rain="all", tint=(20, 30, 60, 0.25), shake=(7, 1.4), red=True, cam=(1.04, 1.12, 0.65, 0.6), chips=[("KHAMBA PAKDA · HAATH CHIPAK GAYA", RED, "white", 0)],
+         lines=[("dost", "Aman", "आ... आ... आ... हाथ... छूट नहीं रहा...!", ["Aa... aa... aa...", "HAATH... chhoot nahi raha...!"], "teen boy being shocked, jerky, strained voice"),
+                ("beta", "Rahul", "अमन! अमन!", ["AMAN!", "AMAN!"], "teenager screaming")]),
+    dict(kind="choice", hold=2.8, a=("HAATH PAKAD KE KHEENCHO", "dost hai, jaldi"), b=("CHHOONA NAHI", "sookhi lakdi, bijli band"),
+         lines=[("narr", "", "आप क्या करते? दोस्त का हाथ पकड़कर खींचते... या उसे छुए बिना सूखी लकड़ी से हटाते?",
+                 ["Aap kya karte?", "HAATH pakad ke kheenchte... ya CHHOONA nahi, sookhi LAKDI?"], ASK)]),
+    dict(kind="story", layers=gali_paani(("actor", "dost", 1350, 650, 0.6, "shock", (1, 0.2), {"pose": "point", "dir": 1, "rot": -6}),
+                                         ("prop", "stick", 1240, 600, 1.6, {}),
+                                         ("actor", "beta", 1060, 640, 0.6, "worried", (1, 0.2), {"pose": "point", "dir": 1}),
+                                         ("actor", "papa", 560, 620, 0.62, "worried", (1, 0.2), {"pose": "phone"}), sparks=True),
+         rain="all", tint=(20, 30, 60, 0.25), cam=(1.0, 1.06, 0.6, 0.6), chips=[("SOOKHI LAKDI · CHAPPAL · 'MAIN BAND KARO!'", YEL, "#111", 0)],
+         lines=[("beta", "Rahul", "कोई छूना मत, पानी में भी करंट है! दुकान वाले भैया, मेन स्विच बंद करो! मैं सूखी लकड़ी से हाथ हटाता हूँ!",
+                 ["Koi CHHOONA mat, paani mein bhi CURRENT hai!", "Bhaiya, MAIN SWITCH band karo! Main sookhi LAKDI se hataata hoon!"], "teenager shouting orders, fast"),
+                ("papa", "Dukaan wale uncle", "बंद कर दिया! और बिजली दफ़्तर को उन्नीस सौ बारह पे फ़ोन कर रहा हूँ!", ["BAND kar diya!", "Aur bijli daftar ko 1912 pe phone kar raha hoon!"], "shopkeeper, loud, quick")]),
+    dict(kind="story", layers=gali_paani(("actor", "dost", 1100, 720, 0.6, "sad", (1, 0.2), {"rot": 70, "still": True}),
+                                         ("actor", "beta", 860, 640, 0.6, "worried", (1, 0.2), {"pose": "phone"})),
+         rain="all", tint=(20, 30, 60, 0.25), cam=(1.0, 1.06, 0.55, 0.6), chips=[("SAANS CHAL RAHI · 108", YEL, "#111", 0)],
+         lines=[("beta", "Rahul", "एक सौ आठ? मेरे दोस्त को करंट लगा है, होश में है, साँस चल रही है, हाथ जल गया है। पता: गली नंबर तीन, पानी की टंकी के पास।",
+                 ["108? Dost ko CURRENT laga hai, hosh mein hai, SAANS chal rahi hai.", "Haath JAL gaya hai. Gali number teen, tanki ke paas."], "teenager on phone, steady")]),
+    dict(kind="choice", hold=2.8, a=("THEEK LAG RAHA, GHAR JAO", "doctor ki kya zaroorat"), b=("HOSPITAL MEIN JAANCH", "dil aur andar ki chot"),
+         lines=[("narr", "", "अगर अमन ठीक लगता? घर भेज देते... या फिर भी अस्पताल में जाँच कराते?",
+                 ["Agar Aman THEEK lagta?", "GHAR bhejte... ya HOSPITAL mein jaanch?"], ASK)]),
+    dict(kind="story", layers=[("bg", "hospital"),
+                               ("actor", "doctor", 700, 600, 0.62, "happy", (1, 0.2), {"pose": "open"}),
+                               ("actor", "dost", 940, 610, 0.6, "sad", (-1, 0.2), {"pose": "clasp"}),
+                               ("actor", "beta", 1160, 610, 0.6, "happy", (-1, 0.2))],
+         cam=(1.0, 1.04, 0.5, 0.5), chips=[("ECG · HAATH KI PATTI · 1 RAAT NIGRAANI", "white", "#111", 0)],
+         lines=[("doctor", "Doctor", "करंट बाहर से छोटा घाव दिखाता है, पर अंदर दिल की धड़कन बिगाड़ सकता है। इसलिए आज रात यहीं रखेंगे।",
+                 ["CURRENT bahar se chhota ghaav dikhaata hai,", "par andar DIL ki dhadkan bigaad sakta hai. Aaj raat YAHIN."], "doctor, calm and serious"),
+                ("doctor", "Doctor", "और राहुल, तुमने उसे छुआ नहीं, ये बहुत समझदारी थी। वरना आज दो मरीज़ होते।",
+                 ["Aur Rahul, tumne use CHHUA nahi, bahut SAMAJHDAARI.", "Warna aaj DO mareez hote."], "doctor, approving")]),
+    dict(kind="story", layers=[("bg", "street-day"), ("prop", "khamba", 1500, 1000, 1.0, {}),
+                               ("actor", "beta", 700, 630, 0.6, "happy", (1, 0.2), {"pose": "point", "dir": 1}),
+                               ("actor", "dost", 940, 630, 0.6, "happy", (1, 0.2)),
+                               ("actor", "police", 1180, 620, 0.62, "happy", (-1, 0.2), {"pose": "open"})],
+         cam=(1.0, 1.04, 0.55, 0.6), chips=[("AGLE DIN · LINEMAN NE TAAR THEEK KIYA", "white", "#111", 0)],
+         lines=[("dost", "Aman", "अब बारिश में खंभे, तार, ट्रांसफ़ॉर्मर से दस क़दम दूर!", ["Ab BAARISH mein khambe, TAAR, transformer se", "DAS kadam door!"], "teen boy, bandaged hand, cheerful"),
+                ("police", "Lineman", "और कहीं तार लटका दिखे, तो छूना नहीं, उन्नीस सौ बारह पर फ़ोन।", ["Aur kahin TAAR latka dikhe, to CHHOONA nahi,", "1912 par PHONE."], "electricity lineman, friendly")]),
+    dict(kind="steps", steps_title="BAARISH + BIJLI: YAAD RAKHO",
+         steps=["KHAMBE, TAAR, TRANSFORMER SE DOOR", "PAANI BHARI GALI MEIN SAMBHAL KE", "KARANT LAGE? CHHOONA NAHI",
+                "MAIN SWITCH BAND · SOOKHI LAKDI", "108 · BAAD MEIN BHI HOSPITAL", "LATAKTA TAAR? 1912"],
+         lines=[("narr", "", "बारिश में बिजली के खंभे, लटकते तार और ट्रांसफ़ॉर्मर से दूर रहो, और पानी भरी गली में संभलकर चलो, खंभे को सहारे के लिए मत पकड़ो। किसी को करंट लगे, तो उसे हाथ से मत छुओ। पहले मेन स्विच बंद करवाओ, या सूखी लकड़ी, प्लास्टिक से उसे दूर करो। फिर एक सौ आठ बुलाओ, और ठीक लगे तब भी अस्पताल में जाँच कराओ। लटकता तार दिखे, तो बिजली विभाग को उन्नीस सौ बारह पर बताओ।",
+                 ["Khambe, TAAR, transformer se DOOR.", "Paani bhari gali mein SAMBHAL ke.", "Current lage? CHHOONA nahi.",
+                  "MAIN switch band, sookhi LAKDI.", "108, baad mein bhi HOSPITAL.", "Latakta taar? 1912."], None)]),
+    dict(kind="outro", layers=[("bg", "street-day"),
+                               ("actor", "papa", 420, 620, 0.6, "happy", (1, 0.2), {"pose": "open"}),
+                               ("actor", "beta", 620, 630, 0.58, "happy", (1, 0.2)),
+                               ("actor", "dost", 820, 630, 0.58, "happy", (1, 0.2), {"pose": "stop"}),
+                               ("actor", "beti", 1000, 690, 0.48, "happy", (1, 0.2))],
+         cam=(1.04, 1.0, 0.45, 0.6), outro_title=[("BAARISH AANE WAALI HAI", "white", 90), ("SHARE KARO", YEL, 130)],
+         lines=[("narr", "", "आपकी गली में भी बारिश में पानी भरता है? ये वीडियो बच्चों और दोस्तों को ज़रूर भेजो, और कमेंट में बताओ।",
+                 ["Aapki GALI mein bhi baarish mein paani bharta hai?", "Ye video BACHCHON aur DOSTON ko bhejo."], None)]),
+], seo=dict(
+    title="Baarish Ka Paani Aur Khambe Mein Current! Haath Pakdoge? 😱⚡ | Raat Ki Kahaani",
+    description=("पहली बारिश, गली में पानी, और अमन ने सहारे के लिए बिजली का खंभा पकड़ लिया… हाथ चिपक गया। "
+                 "राहुल उसे खींचने ही वाला था। आप क्या करते?\n\n"
+                 "✅ बारिश और बिजली:\n"
+                 "1. खंभे, लटकते तार, ट्रांसफ़ॉर्मर से दूर रहो; खंभे को सहारे के लिए मत पकड़ो\n"
+                 "2. पानी भरी गली में संभलकर चलो\n"
+                 "3. किसी को करंट लगे: उसे हाथ से मत छुओ\n"
+                 "4. मेन स्विच बंद करवाओ, या सूखी लकड़ी / प्लास्टिक से दूर करो\n"
+                 "5. 108 बुलाओ; ठीक लगे तब भी अस्पताल में जाँच\n"
+                 "6. लटकता तार दिखे: बिजली हेल्पलाइन 1912\n\n"
+                 "🎭 कहानी और किरदार काल्पनिक हैं; सुरक्षा सलाह असली है।\n"
+                 "🌙 Raat Ki Kahaani — har kahaani mein ek sabak. Subscribe karein!\n\n"
+                 "#hindistory #animatedstory #raatkikahaani #electricshock #monsoonsafety #2danimation"),
+    tags=["electric shock first aid", "raat ki kahani", "hindi animated story", "monsoon safety", "current in water",
+          "1912 helpline", "electric pole rain", "safety tips hindi", "suspense story hindi", "moral story hindi"]))
+
+STORIES.append(KHAMBA)

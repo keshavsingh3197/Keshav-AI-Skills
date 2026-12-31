@@ -1,10 +1,10 @@
 # KESHAV ANIM FF — production tracker
 
-_Updated 2026-12-31 16:39 IST by `tracker.py`. Source of truth for what is made, what is left and what is scheduled._
+_Updated 2026-12-31 16:43 IST by `tracker.py`. Source of truth for what is made, what is left and what is scheduled._
 
 ## At a glance
 
-- **21:00 Raat Ki Kahaani:** 4 scheduled (up to 2027-01-05), 29 still to finish.
+- **21:00 Raat Ki Kahaani:** 4 scheduled (up to 2027-01-05), 31 still to finish.
 - **12:30 POV Safety shorts:** 16 scheduled (up to 2027-01-17).
 - **19:00 Viral 2D Comedy:** made in AnimStudio, scheduled up to 2027-02-20 (EP-53).
 - **Sound folders still empty:** alarm_bell, brakes, cough, crash, crowd, door_open, fire, glass, horn, hospital, lift_ding, lift_hum, night, office, phone_ring, river, siren, splash, traffic, wind (see `sfx/NEEDED.md`).
@@ -42,6 +42,8 @@ _Updated 2026-12-31 16:39 IST by `tracker.py`. Source of truth for what is made,
 | RK-31 | Raat 11 Baje Auto Ne Raasta Badla! 😨🛺 Chup Rahogi Ya...? | storyboard + scenes | voices + render | 2027-02-01 21:00 |
 | RK-32 | Mummy Bachao! Awaaz Bete Ki, Par Beta Nahi? 😱📞 | storyboard + scenes | voices + render | 2027-02-02 21:00 |
 | RK-33 | Dadaji Ke Gale Mein Atka Nivala! Paani Pilaoge? 😨🍽️ | storyboard + scenes | voices + render | 2027-02-03 21:00 |
+| RK-34 | Papa Ko 'Gas' Ka Dard... Ya Heart Attack? 😨❤️ | storyboard + scenes | voices + render | 2027-02-04 21:00 |
+| RK-35 | Baarish Ka Paani Aur Khambe Mein Current! Haath Pakdoge? 😱⚡ | storyboard + scenes | voices + render | 2027-02-05 21:00 |
 
 ## Raat Ki Kahaani (long, 16:9, 21:00 IST)
 
@@ -80,6 +82,8 @@ _Updated 2026-12-31 16:39 IST by `tracker.py`. Source of truth for what is made,
 | RK-31 | `rk31_raat_ka_auto` | Raat 11 Baje Auto Ne Raasta Badla! 😨🛺 Chup Rahogi Ya...? | 14 | gemini-3.8-flash-lite-tts | storyboard + scenes |  | 2027-02-01 21:00 |
 | RK-32 | `rk32_mummy_main_musibat_mein` | Mummy Bachao! Awaaz Bete Ki, Par Beta Nahi? 😱📞 | 14 | gemini-3.8-flash-lite-tts | storyboard + scenes |  | 2027-02-02 21:00 |
 | RK-33 | `rk33_gale_mein_atka_nivala` | Dadaji Ke Gale Mein Atka Nivala! Paani Pilaoge? 😨🍽️ | 14 | gemini-3.8-flash-lite-tts | storyboard + scenes |  | 2027-02-03 21:00 |
+| RK-34 | `rk34_gas_ka_dard_ya_dil` | Papa Ko 'Gas' Ka Dard... Ya Heart Attack? 😨❤️ | 16 | gemini-3.8-flash-lite-tts | storyboard + scenes |  | 2027-02-04 21:00 |
+| RK-35 | `rk35_baarish_mein_khamba` | Baarish Ka Paani Aur Khambe Mein Current! Haath Pakdoge? 😱⚡ | 15 | gemini-3.8-flash-lite-tts | storyboard + scenes |  | 2027-02-05 21:00 |
 
 ## POV Safety (shorts, 9:16, 12:30 IST)
 

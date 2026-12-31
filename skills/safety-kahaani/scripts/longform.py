@@ -1128,12 +1128,31 @@ def dinner_table(d, cx, by, s, t, w=900):
         d.ellipse((px + 18 * s, top - 18 * s, px + 52 * s, top + 2 * s), fill="#e0b020", outline="#7a5a10", width=2)  # dal
     d.rounded_rectangle((cx + w / 2 * s - 90 * s, top - 90 * s, cx + w / 2 * s - 40 * s, top), int(10 * s), fill="#c8ccd2", outline="#555", width=3)  # jug
 
+def khamba(d, cx, by, s, t, sparks=False):
+    """A concrete electric pole with a cross-arm and wires; sparks=True flickers blue-white sparks at its base."""
+    d.rectangle((cx - 16 * s, by - 760 * s, cx + 16 * s, by), fill="#8d8d8d", outline="#333", width=max(2, int(4 * s)))
+    d.rectangle((cx - 120 * s, by - 720 * s, cx + 120 * s, by - 700 * s), fill="#555", outline="#222", width=3)
+    for k in (-100, 0, 100):
+        d.ellipse((cx + k * s - 8 * s, by - 735 * s, cx + k * s + 8 * s, by - 719 * s), fill="#d8d8d8")
+        d.line([(cx + k * s, by - 727 * s), (cx + k * s - 900 * s, by - 690 * s)], fill="#1a1a1a", width=max(2, int(3 * s)))
+        d.line([(cx + k * s, by - 727 * s), (cx + k * s + 900 * s, by - 700 * s)], fill="#1a1a1a", width=max(2, int(3 * s)))
+    d.rectangle((cx - 40 * s, by - 380 * s, cx + 40 * s, by - 300 * s), fill="#c9c9c9", outline="#333", width=3)  # junction box
+    d.line([(cx + 30 * s, by - 300 * s), (cx + 60 * s, by - 40 * s)], fill="#222", width=max(2, int(4 * s)))  # loose earth wire
+    if sparks and int(t * 8) % 2 == 0:
+        rnd = random.Random(int(t * 8))
+        for _ in range(7):
+            a = rnd.uniform(0, math.pi)
+            r = rnd.uniform(20, 70) * s
+            x0, y0 = cx + 60 * s, by - 40 * s
+            d.line([(x0, y0), (x0 + r * math.cos(a), y0 - r * math.sin(a))], fill=(200, 230, 255, 240), width=max(2, int(4 * s)))
+        d.ellipse((cx + 60 * s - 40 * s, by - 80 * s, cx + 60 * s + 40 * s, by), fill=(170, 210, 255, 90))
+
 
 LPROPS = {"car": car_side, "torch": torch, "gps": gps_phone, "rope": lambda d, x, y, s, t, **o: rope(d, x, y, o["x1"], o["y1"], s, t),
           "flames": flames, "truck": fire_truck, "dupatta": dupatta, "phonelight": phone_light,
           "towels": lambda d, x, y, s, t, **o: towels(d, x, y, s, t, o["x1"]),
           "glare": glare, "barrier": barrier, "stick": stick, "bottle": bottle, "peephole": peephole_ring, "balloons": balloons, "angithi": angithi, "lorry": lorry, "bucket": bucket_rod, "puppy": puppy, "kite": kite, "iron_rod": iron_rod,
-          "stool": stool, "shuttle": shuttle, "pills": pills, "earbuds": earbuds, "heater": heater, "gas_smell": gas_smell, "snake": snake, "balti": balti, "auto": auto, "dinner_table": dinner_table}
+          "stool": stool, "shuttle": shuttle, "pills": pills, "earbuds": earbuds, "heater": heater, "gas_smell": gas_smell, "snake": snake, "balti": balti, "auto": auto, "dinner_table": dinner_table, "khamba": khamba}
 
 
 # =========================================================================== overlays
