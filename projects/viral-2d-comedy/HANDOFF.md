@@ -28,7 +28,7 @@ dashboard (pick "Viral 2D comedy shorts"). How to make episodes: [`skills/viral-
 4. **Skip personal events and vlogs** (the creator's family function, chief-guest visits, etc.). If one slipped in,
    move it to `_skipped/` and renumber (done for the old EP-121/123).
 5. **Sound effects on every episode, real recordings only.** Comedy sounds (boing, slap, audience laugh, ba-dum-tss,
-   record scratch, pop, slide whistle, sad trombone, gasp, phone ring) are real CC0 Freesound recordings in
+   record scratch, pop, slide whistle, sad trombone, gasp, phone ring, firecracker, fireworks) are real CC0 Freesound recordings in
    `skills/viral-2d-comedy/assets/sfx/` (credited in its `CREDITS.txt`), plus whooshes from `skills/rangmanch/assets`.
    Never synthesise sounds (the owner finds them weird). A missing file is re-downloaded automatically by
    `scripts/fetch_sfx.py` after it confirms CC0 on the source page.
@@ -42,9 +42,9 @@ dashboard (pick "Viral 2D comedy shorts"). How to make episodes: [`skills/viral-
 
 ## Where it stands
 
-See `TRACKER.md` for live numbers. Last update 2026-12-31: EP-01–72 are on YouTube (to 2027-03-11); **EP-73–206 are
-rendered, have sound effects, have schedule scripts, and wait for upload** (2027-03-12 → 2027-07-23). The next batch
-is EP-207 from 2027-07-24. Source pool: 2 reserve clips left (see `source_pool/skipped.md`); `rem_dur.txt` now has
+See `TRACKER.md` for live numbers. Last update 2026-12-31: EP-01–72 are on YouTube (to 2027-03-11); **EP-73–213 are
+rendered, have sound effects, have schedule scripts, and wait for upload** (2027-03-12 → 2027-07-30). The next batch
+is EP-214 from 2027-07-31. Source pool: 2 reserve clips left (EP-207–213 used 4 of the 27–90 s clips; most of the rest were songs, alcohol or too thin) (see `source_pool/skipped.md`); `rem_dur.txt` now has
 lengths for all unused clips (`scripts/measure_pool.py` fills any gap). Of 321 unused: 144 are "( part - N )" series
 parts (skipped); of the standalone ones, **22 are 27–90 s: use those first** (e.g. B1MQm_ZBgYM 85 s, SXPXfRivWQQ 72 s,
 sM9hisQE24k 61 s), then 39 of 20–26 s.

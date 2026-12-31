@@ -19,5 +19,7 @@ badum_tss.ogg        punchline sting (first 2.4 s)              "Ba-dum tss"    
 record_scratch.ogg   sudden stop / shock (first 2.0 s)          "Gramophone record scratch skip screech"   TRP             https://freesound.org/people/TRP/sounds/573940/
 sad_trombone.ogg     failure, sad reveal (first 4.5 s)          "wah wah sad trombone.wav"                 kirbydx         https://freesound.org/people/kirbydx/sounds/175409/
 gasp_crowd.ogg       crowd gasp on a shock line                 "Crowd Gasping In Surprise, Voiced 02"     ShangusBurger   https://freesound.org/people/ShangusBurger/sounds/764102/
+cracker_bang.ogg     Diwali cracker bang / rocket               "firecracker"                              grobbd          https://freesound.org/people/grobbd/sounds/263536/
+fireworks_bed.ogg    festival background (Diwali, New Year)     "New Years Eve in Peru: fireworks, ..."    felix.blume     https://freesound.org/people/felix.blume/sounds/140350/
 
 Note: fetch_sfx.py re-downloads a missing file but does not redo the trims above; re-trim by hand if one is re-fetched.

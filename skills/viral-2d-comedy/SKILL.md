@@ -28,13 +28,15 @@ Run everything with `PYTHONIOENCODING=utf-8` (Hindi text). `S=skills/viral-2d-co
    (`rem_dur.txt` has lengths; `python -X utf8 $S/measure_pool.py` measures any unused clip it lacks, in throttled
    chunks, resumable). Never reuse an id: that is the "never recreate" rule. Titles with "( part - N )" are series
    parts: skip them (standalone Shorts only). Check past titles for near-copies of the same joke before picking.
-2. **Captions:** `yt-dlp --write-auto-sub --sub-lang hi-orig --skip-download --sub-format vtt -o "<cand>/%(id)s" -- <id>`
-   (sleep ~9 s between ids or YouTube answers HTTP 429). `python $S/vttdump.py <cand>` prints them. Read, and drop
-   unusable ones (see rules). Add every id you looked at, used or skipped, to `source_pool/used_ids.txt`, and the reason for each skip to `source_pool/skipped.md`.
-3. **Audio:** into `$EP/ep<N>_<slug>_<id>/source/`: `yt-dlp -f "bestaudio[ext=m4a]/bestaudio" -o original_audio.%(ext)s -- <id>`,
-   copy the vtt there as `subs.hi-orig.vtt`, then
-   `python <AnimStudio>/.agent/skills/viral-2d-comedy-factory/scripts/prep_episode_audio.py <epDir>` (writes
-   `audio/audio_env.json` with `duration`). `python $S/dedupe.py <epDirs>` prints clean timed transcripts.
+2. **Captions:** `python -X utf8 $S/get_sources.py captions <cand_dir> <id> <id> ...` (waits between ids so YouTube
+   doesn't answer HTTP 429, skips ids already fetched, lists ids with no Hindi captions; can take ~1–2 min per id).
+   `python $S/vttdump.py <cand_dir>` prints them. Read, and drop unusable ones (see rules). Add every id you looked at,
+   used or skipped, to `source_pool/used_ids.txt`, and the reason for each skip to `source_pool/skipped.md`.
+3. **Audio:** `python -X utf8 $S/get_sources.py audio <cand_dir> <n>:<slug>:<id> ...` creates
+   `$EP/ep<n>_<slug>_<id>/source/`, downloads the audio, copies the vtt, runs the factory's `prep_episode_audio.py`
+   (writes `audio/audio_env.json` with `duration`) and prints the length. It refuses a number already taken by another
+   folder. Don't write shell `while read` loops around yt-dlp: it eats the loop's input (garbled two folder names once).
+   `python $S/dedupe.py <epDirs>` prints clean timed transcripts.
 4. **Spec:** write `specs/batch<K>_specs.json` (copy the shape of the last batch). Per episode: `dir, n, slug, banner,
    base, scene, cast{id:[name, role, badge, color, look]}, captions[[s,e,speaker,text]], stickers, acts[{t, who[[id,
    mood, speakMood, gesture, speakGesture]], z?, p?, shake?, speedlines?, hearts?, stk?}], thumb{lines[3], badge,
@@ -43,7 +45,10 @@ Run everything with `PYTHONIOENCODING=utf-8` (Hindi text). `S=skills/viral-2d-co
    top of the automatic ones (kinds = `add_sfx.py` `FILES`, e.g. `phone` for a call, `trombone` for a let-down,
    `gasp`, `slide_up`/`slide_down`); `build_plan.py` writes them to `storyboard/sfx_extra.json`, `validate.py` checks
    them. Don't stack one on an automatic cue at the same moment (shake → scratch, speedlines → boing). Actors in 1- and
-   2-person acts are drawn larger automatically (`ACTOR_SCALE` in `build_plan.py`); 3-person acts keep the old size. No flag emojis (🇮🇳) in on-screen text: the renderer draws them as letters ("IN"); they are fine in title/desc. Moods/gestures allowed: see `scripts/validate.py`.
+   2-person acts are drawn larger automatically (`ACTOR_SCALE` in `build_plan.py`); 3-person acts keep the old size. An act
+   may set `"bg": "<scene path>"` to change place mid-story (e.g. lane → home); use it in long (40 s+) episodes so they
+   don't sit on one background. `validate.py` checks the scene files exist. Festival sounds: `fireworks` (bed, keep it
+   around −27 dB), `cracker` (single bang). No flag emojis (🇮🇳) in on-screen text: the renderer draws them as letters ("IN"); they are fine in title/desc. Moods/gestures allowed: see `scripts/validate.py`.
 5. `python $S/validate.py batch<K>_specs.json` must print OK for all 7, then `python $S/build_plan.py specs/batch<K>_specs.json`.
 6. **Render** (background, ~1 min each): `powershell -File $S/render_checked.ps1 -Dirs <dir1>,<dir2>,...`. It re-renders
    up to 3× if a video comes out shorter than the audio. Every line must say `OK`.

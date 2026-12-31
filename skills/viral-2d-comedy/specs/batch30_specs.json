@@ -1,0 +1,2546 @@
+[
+ {
+  "dir": "ep207_diwali_patakhe_B1MQm_ZBgYM",
+  "n": 207,
+  "slug": "ep207_diwali_patakhe",
+  "banner": "₹20,000 के पटाखे… फिर पढ़ाई! 🧨📚",
+  "base": "Ep207_ViralSquad_Diwali_Patakhe_Toon2D",
+  "scene": "scenes/expansion/place - Village Chowk Tea Stall.png",
+  "cast": {
+   "naveen": [
+    "Papa Naveen",
+    "raccoon",
+    "दिलदार पापा नवीन",
+    "#dc2626",
+    "red kurta, gold chain"
+   ],
+   "golu": [
+    "Golu",
+    "scholar",
+    "बेटा गोलू",
+    "#16a34a",
+    "green t-shirt, shorts"
+   ],
+   "bhai": [
+    "Gyani Babu",
+    "elder",
+    "ज्ञानी बाबू",
+    "#64748b",
+    "grey kurta, spectacles"
+   ],
+   "dukandar": [
+    "Dukandar",
+    "elder",
+    "पटाखे वाले भैया",
+    "#ea580c",
+    "orange vest, apron"
+   ]
+  },
+  "captions": [
+   [
+    0.3,
+    5.3,
+    "naveen",
+    "आजा मेरे बेटा, आजा! तुझे पटाखे दिलवाता हूं! 🎆"
+   ],
+   [
+    5.4,
+    8.0,
+    "naveen",
+    "दुकानदार भाई, कट्टा भर दे मेरे लाल का! 🧨"
+   ],
+   [
+    8.1,
+    9.1,
+    "golu",
+    "ये वाले लूंगा पापा! 👉"
+   ],
+   [
+    9.2,
+    13.1,
+    "naveen",
+    "अरे मेरे बेटा, जो तेरा मन करे वो ले ले — भर ले कट्टा! 😎"
+   ],
+   [
+    13.2,
+    14.6,
+    "bhai",
+    "भाई साहब… सुनो! ✋"
+   ],
+   [
+    14.7,
+    19.7,
+    "bhai",
+    "लड़के को इतने पटाखे दिला रहे हो — जल-वल गया तो ज़िंदगी खराब हो जाएगी! ⚠️"
+   ],
+   [
+    19.8,
+    26.4,
+    "naveen",
+    "ओहो! तो अब तुम बताओगे हमें ज़िंदगी खराब हो जाएगी? चलो हटो, ज्ञानी बाबू! 😤"
+   ],
+   [
+    26.5,
+    32.3,
+    "naveen",
+    "मेरे बाप ने मेरे सपने पूरे ना किए… पर मैं अपने लाल के सारे सपने पूरे करूंगा! 💪"
+   ],
+   [
+    32.4,
+    37.0,
+    "naveen",
+    "इतने पटाखे फोड़ेगा मेरा लाल, जितने कोई ना फोड़े! 🎇"
+   ],
+   [
+    37.1,
+    42.0,
+    "naveen",
+    "तू परे को चल! हां बेटा, बता — कौन से पटाखे लेने हैं? 😎"
+   ],
+   [
+    42.1,
+    44.4,
+    "naveen",
+    "तेरा बाप दिलवाएगा! 💸"
+   ],
+   [
+    44.5,
+    46.2,
+    "golu",
+    "ये रॉकेट भी ले लो पापा — रॉकेट! 🚀"
+   ],
+   [
+    46.3,
+    49.8,
+    "naveen",
+    "अरे मेरा बेटा रॉकेट लेगा! ले, रॉकेट ले! 🚀"
+   ],
+   [
+    49.9,
+    52.3,
+    "golu",
+    "अब चकरी! चकरी! 🌀"
+   ],
+   [
+    52.4,
+    55.8,
+    "naveen",
+    "चकरी लेगा? ले बेटा, चकरी भी ले! 🌀"
+   ],
+   [
+    55.9,
+    58.0,
+    "naveen",
+    "हां दुकानदार भाई, बता — कितने रुपये हुए? 💰"
+   ],
+   [
+    58.1,
+    62.9,
+    "dukandar",
+    "20,000 हो गए भैया… पूरे 20,000! 🧾"
+   ],
+   [
+    63.0,
+    68.3,
+    "naveen",
+    "ए भाई! तेरे तो पेपर चल रहे हैं! मेरा तो ध्यान ही ना गया! 😳"
+   ],
+   [
+    68.4,
+    69.8,
+    "golu",
+    "पापा, मैं पटाखे फोड़ूंगा! 🧨"
+   ],
+   [
+    69.9,
+    75.5,
+    "naveen",
+    "ना! पटाखे फोड़ेगा तो पढ़ेगा कौन? तू तो मुझे लुटवा देगा! 😤"
+   ],
+   [
+    75.6,
+    80.4,
+    "naveen",
+    "ए भाई, ये दुकान बंद कर! चल घर को — पढ़ाई कर! 📚"
+   ],
+   [
+    80.5,
+    84.7,
+    "outro",
+    "हाहाहा!! ₹20,000 का बिल देखते ही पापा मास्टर बन गए!! 😂📚"
+   ]
+  ],
+  "stickers": [
+   [
+    "stk_katta",
+    "कट्टा भर पटाखे! 🧨",
+    "#dc2626",
+    "#ffffff"
+   ],
+   [
+    "stk_warn",
+    "सावधान! ⚠️",
+    "#f59e0b",
+    "#111827"
+   ],
+   [
+    "stk_sapne",
+    "पापा के सपने 💪",
+    "#7c3aed",
+    "#ffffff"
+   ],
+   [
+    "stk_most",
+    "सबसे ज़्यादा पटाखे! 🎇",
+    "#db2777",
+    "#ffffff"
+   ],
+   [
+    "stk_rocket",
+    "रॉकेट 🚀 + चकरी 🌀",
+    "#2563eb",
+    "#ffffff"
+   ],
+   [
+    "stk_bill",
+    "बिल: ₹20,000 🧾",
+    "#111827",
+    "#fde047"
+   ],
+   [
+    "stk_paper",
+    "पेपर चल रहे हैं! 📄",
+    "#dc2626",
+    "#ffffff"
+   ]
+  ],
+  "acts": [
+   {
+    "t": [
+     0.0,
+     13.2
+    ],
+    "who": [
+     [
+      "naveen",
+      "happy",
+      "happy",
+      "explain",
+      "explain"
+     ],
+     [
+      "golu",
+      "happy",
+      "happy",
+      "point",
+      "point"
+     ],
+     [
+      "dukandar",
+      "happy",
+      "happy",
+      "nod",
+      "nod"
+     ]
+    ],
+    "stk": [
+     [
+      "stk_katta",
+      5.5,
+      12.9
+     ]
+    ]
+   },
+   {
+    "t": [
+     13.2,
+     19.8
+    ],
+    "who": [
+     [
+      "bhai",
+      "neutral",
+      "neutral",
+      "explain",
+      "explain"
+     ],
+     [
+      "naveen",
+      "neutral",
+      "neutral",
+      "think",
+      "think"
+     ]
+    ],
+    "z": [
+     1.03,
+     1.1
+    ],
+    "stk": [
+     [
+      "stk_warn",
+      15.0,
+      19.5
+     ]
+    ]
+   },
+   {
+    "t": [
+     19.8,
+     32.4
+    ],
+    "who": [
+     [
+      "naveen",
+      "angry",
+      "angry",
+      "hands-on-hips",
+      "point"
+     ],
+     [
+      "bhai",
+      "shock",
+      "shock",
+      "cower",
+      "cower"
+     ]
+    ],
+    "z": [
+     1.04,
+     1.13
+    ],
+    "shake": [
+     20.0,
+     20.8
+    ],
+    "stk": [
+     [
+      "stk_sapne",
+      27.0,
+      32.2
+     ]
+    ]
+   },
+   {
+    "t": [
+     32.4,
+     44.5
+    ],
+    "who": [
+     [
+      "naveen",
+      "happy",
+      "happy",
+      "explain",
+      "explain"
+     ],
+     [
+      "golu",
+      "happy",
+      "happy",
+      "clap",
+      "clap"
+     ],
+     [
+      "dukandar",
+      "happy",
+      "happy",
+      "nod",
+      "nod"
+     ]
+    ],
+    "p": [
+     0.06,
+     -0.06
+    ],
+    "stk": [
+     [
+      "stk_most",
+      33.0,
+      36.8
+     ]
+    ]
+   },
+   {
+    "t": [
+     44.5,
+     55.9
+    ],
+    "who": [
+     [
+      "naveen",
+      "laugh",
+      "happy",
+      "explain",
+      "explain"
+     ],
+     [
+      "golu",
+      "happy",
+      "happy",
+      "point",
+      "point"
+     ]
+    ],
+    "z": [
+     1.04,
+     1.12
+    ],
+    "hearts": true,
+    "stk": [
+     [
+      "stk_rocket",
+      46.5,
+      55.6
+     ]
+    ]
+   },
+   {
+    "t": [
+     55.9,
+     63.0
+    ],
+    "who": [
+     [
+      "naveen",
+      "neutral",
+      "surprised",
+      "think",
+      "think"
+     ],
+     [
+      "dukandar",
+      "happy",
+      "happy",
+      "explain",
+      "explain"
+     ]
+    ],
+    "z": [
+     1.05,
+     1.13
+    ],
+    "stk": [
+     [
+      "stk_bill",
+      58.3,
+      62.8
+     ]
+    ]
+   },
+   {
+    "t": [
+     63.0,
+     75.6
+    ],
+    "who": [
+     [
+      "naveen",
+      "shock",
+      "angry",
+      "facepalm",
+      "point"
+     ],
+     [
+      "golu",
+      "sad",
+      "sad",
+      "plead",
+      "plead"
+     ]
+    ],
+    "z": [
+     1.05,
+     1.14
+    ],
+    "shake": [
+     63.1,
+     63.9
+    ],
+    "stk": [
+     [
+      "stk_paper",
+      63.6,
+      68.2
+     ]
+    ]
+   },
+   {
+    "t": [
+     75.6,
+     80.5
+    ],
+    "who": [
+     [
+      "naveen",
+      "angry",
+      "angry",
+      "point",
+      "point"
+     ],
+     [
+      "golu",
+      "sad",
+      "sad",
+      "cower",
+      "cower"
+     ],
+     [
+      "dukandar",
+      "shock",
+      "shock",
+      "facepalm",
+      "facepalm"
+     ]
+    ]
+   },
+   {
+    "t": [
+     80.5,
+     84.753
+    ],
+    "who": [
+     [
+      "naveen",
+      "angry",
+      "angry",
+      "hands-on-hips",
+      "hands-on-hips"
+     ],
+     [
+      "golu",
+      "sad",
+      "sad",
+      "facepalm",
+      "facepalm"
+     ]
+    ],
+    "speedlines": true
+   }
+  ],
+  "sfx": [
+   [
+    "fireworks",
+    0.0,
+    12.5,
+    -27
+   ],
+   [
+    "cracker",
+    47.0,
+    1.2,
+    -17
+   ],
+   [
+    "cracker",
+    53.2,
+    1.2,
+    -18
+   ],
+   [
+    "trombone",
+    58.4,
+    2.4,
+    -14
+   ]
+  ],
+  "thumb": {
+   "lines": [
+    "₹20,000 के",
+    "पटाखे! 🧨",
+    "फिर पढ़ाई? 📚"
+   ],
+   "badge": "पापा का यू-टर्न! 😂",
+   "actors": [
+    [
+     "naveen",
+     "shock",
+     "facepalm"
+    ],
+    [
+     "golu",
+     "happy",
+     "point"
+    ]
+   ]
+  },
+  "title": "₹20,000 Ke Patakhe, Phir Padhai! 😂🧨 | Viral 2D Comedy EP-207 #shorts #funny",
+  "desc": "दिलदार पापा बेटे को कट्टा भर पटाखे दिला रहे थे — रॉकेट, चकरी, सब! 🧨🚀\nफिर बिल आया ₹20,000 का… और याद आया कि बेटे के तो पेपर चल रहे हैं! 📚😂\n\n⏱️ Comedy Beats:\n0:00 कट्टा भर पटाखे 🧨\n0:13 ज्ञानी बाबू की सलाह ⚠️\n0:26 पापा के सपने 💪\n0:44 रॉकेट + चकरी 🚀\n0:58 ₹20,000 का बिल 🧾\n1:03 पढ़ेगा कौन? 📚\n1:20 हाहाहा 😂\n\n🎨 Viral Squad 2D Comedy Series ({TAG}) — Subscribe for Daily Viral Comedy Shorts!\n\n#shorts #funny #comedy #2danimation #desicomedy #naveencomedy #diwali #patakhe #indiananimation #hindicomedy #viral",
+  "tags": [
+   "diwali comedy hindi",
+   "patakhe comedy",
+   "papa beta comedy",
+   "desi 2d comedy shorts",
+   "hindi cartoon comedy",
+   "funny hindi animation",
+   "viral comedy animation 2027"
+  ]
+ },
+ {
+  "dir": "ep208_rakhi_scooty_plot__SIBplVRMuU",
+  "n": 208,
+  "slug": "ep208_rakhi_scooty_plot",
+  "banner": "बहन को स्कूटी, बुआ को प्लॉट! 🪢😂",
+  "base": "Ep208_ViralSquad_Rakhi_Scooty_Plot_Toon2D",
+  "scene": "scenes/ep01_jijaji/place - House Aangan Courtyard.png",
+  "cast": {
+   "naveen": [
+    "Naveen",
+    "raccoon",
+    "घबराया नवीन",
+    "#0891b2",
+    "blue shirt, jeans"
+   ],
+   "papa": [
+    "Papa",
+    "elder",
+    "कमाऊ पापा",
+    "#b45309",
+    "white kurta, cap"
+   ]
+  },
+  "captions": [
+   [
+    0.24,
+    2.1,
+    "naveen",
+    "पापा! पापा! 😰"
+   ],
+   [
+    2.16,
+    3.7,
+    "papa",
+    "हां भैया? 🤔"
+   ],
+   [
+    3.76,
+    4.98,
+    "papa",
+    "ये क्या है? 😳"
+   ],
+   [
+    5.04,
+    7.85,
+    "papa",
+    "अरे, क्या हुआ? ऐसे हांफ क्यों रहा है? 😟"
+   ],
+   [
+    7.92,
+    8.98,
+    "naveen",
+    "पापा… बहन! 😨"
+   ],
+   [
+    9.04,
+    10.35,
+    "papa",
+    "क्या हुआ बहन को?! 😱"
+   ],
+   [
+    10.4,
+    13.3,
+    "naveen",
+    "अरे पापा, कुछ ना हुआ — बहन राखी बांधने आई है! 🪢"
+   ],
+   [
+    13.36,
+    17.1,
+    "papa",
+    "अरे नालायक! तूने तो हमें डरा ही दिया! बंधवा ले राखी! 😤"
+   ],
+   [
+    17.2,
+    20.9,
+    "naveen",
+    "पापा बात ये है… वो राखी के नाम पे स्कूटी मांग रही है! 🛵"
+   ],
+   [
+    20.96,
+    24.5,
+    "papa",
+    "अरे महीने के ₹1 लाख कमा रहा है! दिला दे स्कूटी! 💸"
+   ],
+   [
+    24.64,
+    27.9,
+    "naveen",
+    "स्कूटी तो मैंने बुक कर दी, पापा… 🛵✅"
+   ],
+   [
+    28.0,
+    31.75,
+    "naveen",
+    "पर साथ में बुआ भी आई है — तुम्हारी राखी के नाम पे 300 गज का प्लॉट मांग रही है! 🏠"
+   ],
+   [
+    31.84,
+    35.0,
+    "papa",
+    "अरे भैया! जल्दी चल अस्पताल — मेरा हार्ट अटैक आ गया! 🏥😵"
+   ],
+   [
+    35.1,
+    37.6,
+    "outro",
+    "हाहाहा!! बहन को स्कूटी, बुआ को प्लॉट!! 😂🪢"
+   ]
+  ],
+  "stickers": [
+   [
+    "stk_rakhi",
+    "राखी आई है! 🪢",
+    "#db2777",
+    "#ffffff"
+   ],
+   [
+    "stk_scooty",
+    "राखी = स्कूटी 🛵",
+    "#2563eb",
+    "#ffffff"
+   ],
+   [
+    "stk_lakh",
+    "₹1 लाख महीना 💸",
+    "#16a34a",
+    "#ffffff"
+   ],
+   [
+    "stk_plot",
+    "बुआ: 300 गज प्लॉट! 🏠",
+    "#dc2626",
+    "#ffffff"
+   ]
+  ],
+  "acts": [
+   {
+    "t": [
+     0.0,
+     7.92
+    ],
+    "who": [
+     [
+      "naveen",
+      "shock",
+      "shock",
+      "plead",
+      "plead"
+     ],
+     [
+      "papa",
+      "surprised",
+      "surprised",
+      "think",
+      "think"
+     ]
+    ]
+   },
+   {
+    "t": [
+     7.92,
+     13.36
+    ],
+    "who": [
+     [
+      "naveen",
+      "awkward",
+      "happy",
+      "explain",
+      "explain"
+     ],
+     [
+      "papa",
+      "shock",
+      "shock",
+      "facepalm",
+      "facepalm"
+     ]
+    ],
+    "z": [
+     1.04,
+     1.11
+    ],
+    "shake": [
+     9.1,
+     9.8
+    ],
+    "stk": [
+     [
+      "stk_rakhi",
+      10.6,
+      13.2
+     ]
+    ]
+   },
+   {
+    "t": [
+     13.36,
+     20.96
+    ],
+    "who": [
+     [
+      "naveen",
+      "awkward",
+      "awkward",
+      "shrug",
+      "explain"
+     ],
+     [
+      "papa",
+      "angry",
+      "angry",
+      "point",
+      "point"
+     ]
+    ],
+    "stk": [
+     [
+      "stk_scooty",
+      17.5,
+      20.8
+     ]
+    ]
+   },
+   {
+    "t": [
+     20.96,
+     28.0
+    ],
+    "who": [
+     [
+      "naveen",
+      "happy",
+      "happy",
+      "nod",
+      "nod"
+     ],
+     [
+      "papa",
+      "happy",
+      "happy",
+      "explain",
+      "explain"
+     ]
+    ],
+    "z": [
+     1.03,
+     1.1
+    ],
+    "stk": [
+     [
+      "stk_lakh",
+      21.2,
+      24.4
+     ]
+    ]
+   },
+   {
+    "t": [
+     28.0,
+     31.84
+    ],
+    "who": [
+     [
+      "naveen",
+      "awkward",
+      "awkward",
+      "explain",
+      "explain"
+     ],
+     [
+      "papa",
+      "shock",
+      "shock",
+      "facepalm",
+      "facepalm"
+     ]
+    ],
+    "z": [
+     1.05,
+     1.14
+    ],
+    "stk": [
+     [
+      "stk_plot",
+      28.3,
+      31.7
+     ]
+    ]
+   },
+   {
+    "t": [
+     31.84,
+     35.1
+    ],
+    "who": [
+     [
+      "naveen",
+      "shock",
+      "shock",
+      "cower",
+      "cower"
+     ],
+     [
+      "papa",
+      "sad",
+      "sad",
+      "plead",
+      "plead"
+     ]
+    ],
+    "z": [
+     1.07,
+     1.16
+    ]
+   },
+   {
+    "t": [
+     35.1,
+     37.686
+    ],
+    "who": [
+     [
+      "naveen",
+      "laugh",
+      "laugh",
+      "laugh",
+      "laugh"
+     ],
+     [
+      "papa",
+      "sad",
+      "sad",
+      "facepalm",
+      "facepalm"
+     ]
+    ],
+    "speedlines": true
+   }
+  ],
+  "sfx": [
+   [
+    "slide_down",
+    28.2,
+    1.5,
+    -15
+   ],
+   [
+    "gasp",
+    31.9,
+    1.5,
+    -16
+   ]
+  ],
+  "thumb": {
+   "lines": [
+    "राखी पे",
+    "बुआ ने मांगा",
+    "प्लॉट! 🏠"
+   ],
+   "badge": "पापा को हार्ट अटैक! 😵",
+   "actors": [
+    [
+     "papa",
+     "shock",
+     "facepalm"
+    ],
+    [
+     "naveen",
+     "awkward",
+     "explain"
+    ]
+   ]
+  },
+  "title": "Rakhi Pe Behen Ko Scooty, Bua Ko Plot! 😂🪢 | Viral 2D Comedy EP-208 #shorts #funny",
+  "desc": "बहन राखी बांधने आई और मांगी स्कूटी — पापा बोले, दिला दे! 🛵\nपर साथ में बुआ भी आई है… और उन्हें चाहिए 300 गज का प्लॉट! 🏠😵😂\n\n⏱️ Comedy Beats:\n0:00 पापा! पापा! 😰\n0:10 राखी आई है 🪢\n0:17 स्कूटी चाहिए 🛵\n0:28 बुआ का प्लॉट 🏠\n0:31 हार्ट अटैक 😵\n0:35 हाहाहा 😂\n\n🎨 Viral Squad 2D Comedy Series ({TAG}) — Subscribe for Daily Viral Comedy Shorts!\n\n#shorts #funny #comedy #2danimation #desicomedy #naveencomedy #rakhi #rakshabandhan #indiananimation #hindicomedy #viral",
+  "tags": [
+   "rakhi comedy hindi",
+   "raksha bandhan comedy",
+   "bua comedy",
+   "desi 2d comedy shorts",
+   "hindi cartoon comedy",
+   "funny hindi animation",
+   "viral comedy animation 2027"
+  ]
+ },
+ {
+  "dir": "ep209_holi_tika_pehchana_dGsS1D-yZUE",
+  "n": 209,
+  "slug": "ep209_holi_tika_pehchana",
+  "banner": "बस टीका लगाया… पापा ने ना पहचाना! 🎨😂",
+  "base": "Ep209_ViralSquad_Holi_Tika_Toon2D",
+  "scene": "scenes/ep01_jijaji/place - Village Gali.png",
+  "cast": {
+   "naveen": [
+    "Naveen",
+    "raccoon",
+    "शरीफ़ नवीन",
+    "#0891b2",
+    "white kurta pyjama"
+   ],
+   "bhola": [
+    "Bhola",
+    "scholar",
+    "होली वाला भोला",
+    "#db2777",
+    "pink t-shirt, colour packet"
+   ],
+   "pappu": [
+    "Pappu",
+    "scholar",
+    "पप्पू",
+    "#16a34a",
+    "green t-shirt, pichkari"
+   ],
+   "papa": [
+    "Papa",
+    "elder",
+    "सख्त पापा",
+    "#b45309",
+    "white kurta, cap"
+   ]
+  },
+  "captions": [
+   [
+    1.52,
+    2.5,
+    "bhola",
+    "यही है ना नवीन का घर? 🏠"
+   ],
+   [
+    2.56,
+    3.3,
+    "pappu",
+    "हां भैया, यही है! 👍"
+   ],
+   [
+    3.36,
+    7.2,
+    "bhola",
+    "तुम एक काम करो — छुप जाओ! 🤫"
+   ],
+   [
+    7.36,
+    9.6,
+    "bhola",
+    "अरे नवीन! 👋"
+   ],
+   [
+    9.68,
+    13.2,
+    "bhola",
+    "सब लोग होली खेल रहे हैं — तू क्यों ना खेल रहा? 🎨"
+   ],
+   [
+    13.28,
+    17.1,
+    "naveen",
+    "अजी ना, मेरे पापा ने होली खेलने को मना कर रखा है! 🙅"
+   ],
+   [
+    17.2,
+    19.2,
+    "bhola",
+    "अरे यार, कम से कम टीका तो लगवा ले! 🔴"
+   ],
+   [
+    19.28,
+    25.6,
+    "naveen",
+    "ना जी! पिछली बार टीके के चक्कर में इतना रंग लगाया… मेरे पापा ने भी ना पहचाना मुझे! 😩"
+   ],
+   [
+    25.68,
+    28.6,
+    "bhola",
+    "ठीक है भैया, जब भरोसा ही ना तो कोई बात ना! 😔"
+   ],
+   [
+    28.72,
+    32.0,
+    "naveen",
+    "रुक जा! चल लगा ले… पर टीका-टीका ही लगाइयो, बस! ☝️"
+   ],
+   [
+    44.64,
+    46.4,
+    "naveen",
+    "पापा! 😭"
+   ],
+   [
+    46.56,
+    49.0,
+    "papa",
+    "कौन है रे ये? यहां क्यों रो रहा है? 🤨"
+   ],
+   [
+    49.12,
+    52.5,
+    "papa",
+    "भाग जा भिखारी यहां से! 👋"
+   ],
+   [
+    52.64,
+    55.0,
+    "papa",
+    "पता ना कहां-कहां से आ जाते हैं! 😤"
+   ],
+   [
+    55.1,
+    58.9,
+    "outro",
+    "हाहाहा!! टीका लगवाया… पापा ने ही ना पहचाना!! 😂🎨"
+   ]
+  ],
+  "stickers": [
+   [
+    "stk_holi",
+    "होली है! 🎨",
+    "#db2777",
+    "#ffffff"
+   ],
+   [
+    "stk_pehchana",
+    "पापा ने भी ना पहचाना! 😩",
+    "#7c3aed",
+    "#ffffff"
+   ],
+   [
+    "stk_rang",
+    "टीका? पूरा रंग! 🌈",
+    "#16a34a",
+    "#ffffff"
+   ],
+   [
+    "stk_ghar",
+    "घर वापसी… 😭",
+    "#0891b2",
+    "#ffffff"
+   ],
+   [
+    "stk_bhikhari",
+    "भिखारी?! ये तो नवीन है! 😂",
+    "#dc2626",
+    "#ffffff"
+   ]
+  ],
+  "acts": [
+   {
+    "t": [
+     0.0,
+     7.36
+    ],
+    "who": [
+     [
+      "bhola",
+      "happy",
+      "happy",
+      "gossip-point",
+      "gossip-point"
+     ],
+     [
+      "pappu",
+      "happy",
+      "happy",
+      "nod",
+      "nod"
+     ]
+    ],
+    "stk": [
+     [
+      "stk_holi",
+      0.5,
+      7.0
+     ]
+    ]
+   },
+   {
+    "t": [
+     7.36,
+     17.2
+    ],
+    "who": [
+     [
+      "bhola",
+      "happy",
+      "happy",
+      "wave",
+      "explain"
+     ],
+     [
+      "naveen",
+      "neutral",
+      "awkward",
+      "think",
+      "explain"
+     ]
+    ],
+    "z": [
+     1.03,
+     1.1
+    ]
+   },
+   {
+    "t": [
+     17.2,
+     28.72
+    ],
+    "who": [
+     [
+      "bhola",
+      "happy",
+      "happy",
+      "explain",
+      "explain"
+     ],
+     [
+      "naveen",
+      "sad",
+      "sad",
+      "plead",
+      "explain"
+     ]
+    ],
+    "z": [
+     1.04,
+     1.12
+    ],
+    "stk": [
+     [
+      "stk_pehchana",
+      20.0,
+      25.5
+     ]
+    ]
+   },
+   {
+    "t": [
+     28.72,
+     32.0
+    ],
+    "who": [
+     [
+      "bhola",
+      "happy",
+      "happy",
+      "nod",
+      "nod"
+     ],
+     [
+      "naveen",
+      "awkward",
+      "awkward",
+      "explain",
+      "explain"
+     ]
+    ]
+   },
+   {
+    "t": [
+     32.0,
+     38.0
+    ],
+    "who": [
+     [
+      "bhola",
+      "laugh",
+      "laugh",
+      "slap-swing",
+      "slap-swing"
+     ],
+     [
+      "naveen",
+      "shock",
+      "shock",
+      "cower",
+      "cower"
+     ],
+     [
+      "pappu",
+      "laugh",
+      "laugh",
+      "laugh",
+      "laugh"
+     ]
+    ],
+    "speedlines": true,
+    "stk": [
+     [
+      "stk_rang",
+      32.5,
+      37.8
+     ]
+    ]
+   },
+   {
+    "t": [
+     38.0,
+     44.64
+    ],
+    "bg": "scenes/ep01_jijaji/place - House Aangan Courtyard.png",
+    "who": [
+     [
+      "naveen",
+      "sad",
+      "sad",
+      "cower",
+      "cower"
+     ]
+    ],
+    "p": [
+     -0.08,
+     0.06
+    ],
+    "stk": [
+     [
+      "stk_ghar",
+      38.6,
+      44.2
+     ]
+    ]
+   },
+   {
+    "t": [
+     44.64,
+     55.1
+    ],
+    "bg": "scenes/ep01_jijaji/place - House Aangan Courtyard.png",
+    "who": [
+     [
+      "papa",
+      "angry",
+      "angry",
+      "hands-on-hips",
+      "point"
+     ],
+     [
+      "naveen",
+      "sad",
+      "sad",
+      "plead",
+      "plead"
+     ]
+    ],
+    "z": [
+     1.04,
+     1.13
+    ],
+    "stk": [
+     [
+      "stk_bhikhari",
+      49.4,
+      54.8
+     ]
+    ]
+   },
+   {
+    "t": [
+     55.1,
+     58.955
+    ],
+    "bg": "scenes/ep01_jijaji/place - House Aangan Courtyard.png",
+    "who": [
+     [
+      "papa",
+      "angry",
+      "angry",
+      "point",
+      "point"
+     ],
+     [
+      "naveen",
+      "sad",
+      "sad",
+      "facepalm",
+      "facepalm"
+     ]
+    ],
+    "speedlines": true
+   }
+  ],
+  "sfx": [
+   [
+    "gasp",
+    49.2,
+    1.5,
+    -17
+   ],
+   [
+    "trombone",
+    52.7,
+    2.2,
+    -15
+   ]
+  ],
+  "thumb": {
+   "lines": [
+    "बस टीका",
+    "लगाया…",
+    "पापा ने ना पहचाना!"
+   ],
+   "badge": "भाग जा भिखारी! 😂",
+   "actors": [
+    [
+     "papa",
+     "angry",
+     "point"
+    ],
+    [
+     "naveen",
+     "sad",
+     "plead"
+    ]
+   ]
+  },
+  "title": "Bas Tika Lagaya, Papa Ne Na Pehchana! 😂🎨 | Viral 2D Comedy EP-209 #shorts #funny",
+  "desc": "नवीन होली नहीं खेलता — पापा ने मना किया है! 🙅\nदोस्त बोले बस टीका… और फिर इतना रंग कि पापा ने ही भिखारी समझ के भगा दिया! 🎨😂\n\n⏱️ Comedy Beats:\n0:00 छुप जाओ 🤫\n0:13 पापा ने मना किया 🙅\n0:28 बस टीका ☝️\n0:32 पूरा रंग 🌈\n0:44 पापा! 😭\n0:49 भाग जा भिखारी 👋\n0:55 हाहाहा 😂\n\n🎨 Viral Squad 2D Comedy Series ({TAG}) — Subscribe for Daily Viral Comedy Shorts!\n\n#shorts #funny #comedy #2danimation #desicomedy #naveencomedy #holi #holicomedy #indiananimation #hindicomedy #viral",
+  "tags": [
+   "holi comedy hindi",
+   "holi tika comedy",
+   "papa beta comedy",
+   "desi 2d comedy shorts",
+   "hindi cartoon comedy",
+   "funny hindi animation",
+   "viral comedy animation 2027"
+  ]
+ },
+ {
+  "dir": "ep210_diwali_rasgulle_An6huXlWPv0",
+  "n": 210,
+  "slug": "ep210_diwali_rasgulle",
+  "banner": "सड़े रसगुल्ले… अपने ही डिब्बे के! 🍬😂",
+  "base": "Ep210_ViralSquad_Diwali_Rasgulle_Toon2D",
+  "scene": "scenes/expansion/place - Desi Charpai Room.png",
+  "cast": {
+   "naveen": [
+    "Naveen",
+    "raccoon",
+    "नवीन",
+    "#dc2626",
+    "red kurta, gift box"
+   ],
+   "tau": [
+    "Tau",
+    "elder",
+    "ताऊ जी",
+    "#b45309",
+    "white kurta, turban"
+   ],
+   "mummy": [
+    "Mummy",
+    "woman",
+    "मम्मी जी",
+    "#7c3aed",
+    "purple saree, bindi"
+   ]
+  },
+  "captions": [
+   [
+    0.96,
+    5.1,
+    "naveen",
+    "हैप्पी दिवाली ताऊ जी! 🪔🎁"
+   ],
+   [
+    5.2,
+    8.5,
+    "tau",
+    "हैप्पी दिवाली भैया! आ जाओ, चाय पी के जइयो! ☕"
+   ],
+   [
+    16.8,
+    19.8,
+    "naveen",
+    "मम्मी! देख, ताऊ कैसे रसगुल्ले लाके धर गए हैं! 😒"
+   ],
+   [
+    19.9,
+    22.6,
+    "naveen",
+    "बिल्कुल सड़े हुए हैं — बदबू आ रही है इनमें से! 🤢"
+   ],
+   [
+    22.72,
+    24.6,
+    "mummy",
+    "क्या बात कर रहे हो भैया? 🤨"
+   ],
+   [
+    24.7,
+    27.0,
+    "naveen",
+    "ताऊ, बुरा ना मानो तो एक बात बोलूं? 🙏"
+   ],
+   [
+    27.0,
+    28.2,
+    "tau",
+    "हां भैया, बता! 🙂"
+   ],
+   [
+    28.3,
+    31.4,
+    "naveen",
+    "बिल्कुल सड़े रसगुल्ले ले आए! कहां से लाए हो इन्हें? 🤢"
+   ],
+   [
+    31.52,
+    35.5,
+    "tau",
+    "मैं तो भैया… तुम्हारे ही डिब्बे में से ले आया! 🎁😇"
+   ],
+   [
+    35.6,
+    44.9,
+    "outro",
+    "हाहाहा!! दिवाली का डिब्बा घूम-फिर के घर वापस!! 😂🍬"
+   ]
+  ],
+  "stickers": [
+   [
+    "stk_gift",
+    "दिवाली का डिब्बा 🎁",
+    "#dc2626",
+    "#ffffff"
+   ],
+   [
+    "stk_shaam",
+    "शाम को… ताऊ का तोहफ़ा 🍬",
+    "#f59e0b",
+    "#111827"
+   ],
+   [
+    "stk_sade",
+    "सड़े रसगुल्ले! 🤢",
+    "#16a34a",
+    "#ffffff"
+   ],
+   [
+    "stk_dibba",
+    "तुम्हारे ही डिब्बे से! 🎁",
+    "#7c3aed",
+    "#ffffff"
+   ]
+  ],
+  "acts": [
+   {
+    "t": [
+     0.0,
+     11.36
+    ],
+    "bg": "scenes/ep01_jijaji/place - Village Gali Mid.png",
+    "who": [
+     [
+      "naveen",
+      "happy",
+      "happy",
+      "wave",
+      "wave"
+     ],
+     [
+      "tau",
+      "happy",
+      "happy",
+      "wave",
+      "explain"
+     ]
+    ],
+    "stk": [
+     [
+      "stk_gift",
+      1.5,
+      8.0
+     ]
+    ]
+   },
+   {
+    "t": [
+     11.36,
+     16.8
+    ],
+    "who": [
+     [
+      "naveen",
+      "neutral",
+      "neutral",
+      "think",
+      "think"
+     ],
+     [
+      "mummy",
+      "neutral",
+      "neutral",
+      "nod",
+      "nod"
+     ]
+    ],
+    "p": [
+     -0.08,
+     0.06
+    ],
+    "stk": [
+     [
+      "stk_shaam",
+      11.8,
+      16.5
+     ]
+    ]
+   },
+   {
+    "t": [
+     16.8,
+     22.72
+    ],
+    "who": [
+     [
+      "naveen",
+      "angry",
+      "angry",
+      "gossip-point",
+      "explain"
+     ],
+     [
+      "mummy",
+      "surprised",
+      "surprised",
+      "think",
+      "think"
+     ]
+    ],
+    "z": [
+     1.03,
+     1.11
+    ],
+    "stk": [
+     [
+      "stk_sade",
+      20.0,
+      22.5
+     ]
+    ]
+   },
+   {
+    "t": [
+     22.72,
+     31.52
+    ],
+    "who": [
+     [
+      "naveen",
+      "awkward",
+      "angry",
+      "explain",
+      "explain"
+     ],
+     [
+      "mummy",
+      "surprised",
+      "surprised",
+      "think",
+      "explain"
+     ],
+     [
+      "tau",
+      "happy",
+      "happy",
+      "nod",
+      "nod"
+     ]
+    ]
+   },
+   {
+    "t": [
+     31.52,
+     35.6
+    ],
+    "who": [
+     [
+      "naveen",
+      "shock",
+      "shock",
+      "facepalm",
+      "facepalm"
+     ],
+     [
+      "mummy",
+      "shock",
+      "shock",
+      "facepalm",
+      "facepalm"
+     ],
+     [
+      "tau",
+      "happy",
+      "happy",
+      "explain",
+      "explain"
+     ]
+    ],
+    "z": [
+     1.05,
+     1.13
+    ],
+    "shake": [
+     32.0,
+     32.8
+    ],
+    "stk": [
+     [
+      "stk_dibba",
+      32.2,
+      35.4
+     ]
+    ]
+   },
+   {
+    "t": [
+     35.6,
+     45.023
+    ],
+    "who": [
+     [
+      "naveen",
+      "awkward",
+      "awkward",
+      "facepalm",
+      "facepalm"
+     ],
+     [
+      "tau",
+      "laugh",
+      "laugh",
+      "laugh",
+      "laugh"
+     ]
+    ],
+    "speedlines": true
+   }
+  ],
+  "sfx": [
+   [
+    "fireworks",
+    0.0,
+    10.5,
+    -27
+   ],
+   [
+    "cracker",
+    12.0,
+    1.2,
+    -19
+   ]
+  ],
+  "thumb": {
+   "lines": [
+    "सड़े रसगुल्ले",
+    "कहां से लाए?",
+    "अपने ही डिब्बे से! 🎁"
+   ],
+   "badge": "ताऊ का दिवाली गिफ़्ट 😇",
+   "actors": [
+    [
+     "naveen",
+     "shock",
+     "facepalm"
+    ],
+    [
+     "tau",
+     "happy",
+     "explain"
+    ]
+   ]
+  },
+  "title": "Sade Rasgulle, Apne Hi Dibbe Ke! 😂🍬 | Viral 2D Comedy EP-210 #shorts #funny",
+  "desc": "दिवाली पर ताऊ जी रसगुल्ले लाए — नवीन बोला, ये तो सड़े हुए हैं! 🤢\nताऊ: भैया, तुम्हारे ही डिब्बे में से लाया हूं! 🎁😂\n\n⏱️ Comedy Beats:\n0:00 हैप्पी दिवाली 🪔\n0:11 ताऊ का तोहफ़ा 🍬\n0:16 सड़े रसगुल्ले 🤢\n0:31 तुम्हारे ही डिब्बे से 🎁\n0:35 हाहाहा 😂\n\n🎨 Viral Squad 2D Comedy Series ({TAG}) — Subscribe for Daily Viral Comedy Shorts!\n\n#shorts #funny #comedy #2danimation #desicomedy #naveencomedy #diwali #rasgulla #indiananimation #hindicomedy #viral",
+  "tags": [
+   "diwali comedy hindi",
+   "rasgulla comedy",
+   "tau comedy",
+   "desi 2d comedy shorts",
+   "hindi cartoon comedy",
+   "funny hindi animation",
+   "viral comedy animation 2027"
+  ]
+ },
+ {
+  "dir": "ep211_doctor_pehla_operation_gXM02UIgbmc",
+  "n": 211,
+  "slug": "ep211_doctor_pehla_operation",
+  "banner": "डॉक्टर का पहला ऑपरेशन! 🩺🌼",
+  "base": "Ep211_ViralSquad_Doctor_Operation_Toon2D",
+  "scene": "scenes/expansion/place - Boss Office Cabin.png",
+  "cast": {
+   "naveen": [
+    "Dr Naveen",
+    "raccoon",
+    "डॉक्टर नवीन",
+    "#2563eb",
+    "white coat, stethoscope"
+   ],
+   "mareez": [
+    "Mareez",
+    "elder",
+    "मरीज़ ताऊ",
+    "#64748b",
+    "hospital gown, flower garland"
+   ]
+  },
+  "captions": [
+   [
+    1.52,
+    3.6,
+    "naveen",
+    "हां जी, ऑपरेशन के लिए तैयार हो? 🩺"
+   ],
+   [
+    3.68,
+    7.0,
+    "mareez",
+    "हां जी तैयार हूं… पर डॉक्टर साहब, ये माला किस लिए? 🌼"
+   ],
+   [
+    7.12,
+    9.8,
+    "naveen",
+    "अजी बात ये है… ये मेरा पहला ऑपरेशन है! 😅"
+   ],
+   [
+    9.92,
+    15.0,
+    "naveen",
+    "अगर सही हुआ तो माला मेरे लिए… और अगर गलत हुआ तो तुम्हारे लिए! 🌼😬"
+   ],
+   [
+    15.1,
+    20.8,
+    "outro",
+    "हाहाहा!! पहला ऑपरेशन, एक माला — दो काम!! 😂🌼"
+   ]
+  ],
+  "stickers": [
+   [
+    "stk_mala",
+    "ये माला किसलिए? 🌼",
+    "#f59e0b",
+    "#111827"
+   ],
+   [
+    "stk_first",
+    "पहला ऑपरेशन! 😅",
+    "#2563eb",
+    "#ffffff"
+   ],
+   [
+    "stk_dono",
+    "सही = मेरे लिए 🎉 गलत = तुम्हारे लिए 😵",
+    "#dc2626",
+    "#ffffff"
+   ]
+  ],
+  "acts": [
+   {
+    "t": [
+     0.0,
+     7.12
+    ],
+    "who": [
+     [
+      "naveen",
+      "happy",
+      "happy",
+      "explain",
+      "explain"
+     ],
+     [
+      "mareez",
+      "neutral",
+      "surprised",
+      "think",
+      "think"
+     ]
+    ],
+    "stk": [
+     [
+      "stk_mala",
+      4.5,
+      7.0
+     ]
+    ]
+   },
+   {
+    "t": [
+     7.12,
+     9.92
+    ],
+    "who": [
+     [
+      "naveen",
+      "awkward",
+      "awkward",
+      "shrug",
+      "shrug"
+     ],
+     [
+      "mareez",
+      "surprised",
+      "surprised",
+      "think",
+      "think"
+     ]
+    ],
+    "z": [
+     1.04,
+     1.1
+    ],
+    "stk": [
+     [
+      "stk_first",
+      7.4,
+      9.8
+     ]
+    ]
+   },
+   {
+    "t": [
+     9.92,
+     15.1
+    ],
+    "who": [
+     [
+      "naveen",
+      "happy",
+      "happy",
+      "gossip-point",
+      "explain"
+     ],
+     [
+      "mareez",
+      "shock",
+      "shock",
+      "cower",
+      "cower"
+     ]
+    ],
+    "z": [
+     1.05,
+     1.14
+    ],
+    "shake": [
+     12.9,
+     13.7
+    ],
+    "stk": [
+     [
+      "stk_dono",
+      10.4,
+      15.0
+     ]
+    ]
+   },
+   {
+    "t": [
+     15.1,
+     20.852
+    ],
+    "who": [
+     [
+      "naveen",
+      "laugh",
+      "laugh",
+      "laugh",
+      "laugh"
+     ],
+     [
+      "mareez",
+      "shock",
+      "shock",
+      "facepalm",
+      "facepalm"
+     ]
+    ],
+    "speedlines": true
+   }
+  ],
+  "sfx": [
+   [
+    "gasp",
+    13.9,
+    1.2,
+    -17
+   ]
+  ],
+  "thumb": {
+   "lines": [
+    "पहला ऑपरेशन",
+    "और माला",
+    "किसके लिए? 🌼"
+   ],
+   "badge": "सही हुआ तो मेरे लिए! 😬",
+   "actors": [
+    [
+     "naveen",
+     "happy",
+     "gossip-point"
+    ],
+    [
+     "mareez",
+     "shock",
+     "cower"
+    ]
+   ]
+  },
+  "title": "Doctor Ka Pehla Operation Aur Mala! 😂🌼 | Viral 2D Comedy EP-211 #shorts #funny",
+  "desc": "मरीज़ ऑपरेशन के लिए तैयार — पर ये माला किस लिए? 🌼\nडॉक्टर: पहला ऑपरेशन है… सही हुआ तो मेरे लिए, गलत हुआ तो तुम्हारे लिए! 😬😂\n\n⏱️ Comedy Beats:\n0:00 ऑपरेशन के लिए तैयार? 🩺\n0:07 पहला ऑपरेशन 😅\n0:09 माला किसके लिए 🌼\n0:15 हाहाहा 😂\n\n🎨 Viral Squad 2D Comedy Series ({TAG}) — Subscribe for Daily Viral Comedy Shorts!\n\n#shorts #funny #comedy #2danimation #desicomedy #naveencomedy #doctor #operation #indiananimation #hindicomedy #viral",
+  "tags": [
+   "doctor patient comedy hindi",
+   "operation comedy",
+   "doctor jokes hindi",
+   "desi 2d comedy shorts",
+   "hindi cartoon comedy",
+   "funny hindi animation",
+   "viral comedy animation 2027"
+  ]
+ },
+ {
+  "dir": "ep212_amma_kaan_ka_fark_hej-wqBnONY",
+  "n": 212,
+  "slug": "ep212_amma_kaan_ka_fark",
+  "banner": "मर्द और औरत में अंतर? अम्मा से सुनो! 👂😂",
+  "base": "Ep212_ViralSquad_Amma_Kaan_Toon2D",
+  "scene": "scenes/ep01_jijaji/place - Village Gali Mid.png",
+  "cast": {
+   "naveen": [
+    "Naveen",
+    "raccoon",
+    "जिज्ञासु नवीन",
+    "#16a34a",
+    "green kurta, jeans"
+   ],
+   "amma": [
+    "Amma",
+    "woman",
+    "चतुर अम्मा",
+    "#ea580c",
+    "orange saree, white hair bun"
+   ]
+  },
+  "captions": [
+   [
+    1.52,
+    4.5,
+    "naveen",
+    "ए अम्मा, मर्द और औरत में क्या अंतर होवे? 🤔"
+   ],
+   [
+    4.56,
+    7.4,
+    "amma",
+    "भैया, मर्द एक कान से सुने… दूसरे से निकाल देवे! 👂"
+   ],
+   [
+    7.44,
+    8.2,
+    "naveen",
+    "और औरत? 🤨"
+   ],
+   [
+    8.24,
+    10.35,
+    "amma",
+    "औरत भैया… दोनों कानों से सुने… 👂👂"
+   ],
+   [
+    10.4,
+    13.5,
+    "amma",
+    "और मुंह से निकाल देवे है! 🗣️😂"
+   ],
+   [
+    13.6,
+    20.8,
+    "outro",
+    "हाहाहा!! अम्मा ने खुद ही राज़ खोल दिया!! 😂👂"
+   ]
+  ],
+  "stickers": [
+   [
+    "stk_q",
+    "मर्द vs औरत? 🤔",
+    "#2563eb",
+    "#ffffff"
+   ],
+   [
+    "stk_ear",
+    "एक कान से अंदर, दूसरे से बाहर 👂",
+    "#16a34a",
+    "#ffffff"
+   ],
+   [
+    "stk_muh",
+    "मुंह से बाहर! 🗣️",
+    "#dc2626",
+    "#ffffff"
+   ]
+  ],
+  "acts": [
+   {
+    "t": [
+     0.0,
+     4.56
+    ],
+    "who": [
+     [
+      "naveen",
+      "neutral",
+      "neutral",
+      "think",
+      "explain"
+     ],
+     [
+      "amma",
+      "neutral",
+      "neutral",
+      "nod",
+      "nod"
+     ]
+    ],
+    "stk": [
+     [
+      "stk_q",
+      1.8,
+      4.4
+     ]
+    ]
+   },
+   {
+    "t": [
+     4.56,
+     8.24
+    ],
+    "who": [
+     [
+      "naveen",
+      "neutral",
+      "surprised",
+      "nod",
+      "think"
+     ],
+     [
+      "amma",
+      "happy",
+      "happy",
+      "explain",
+      "explain"
+     ]
+    ],
+    "z": [
+     1.03,
+     1.1
+    ],
+    "stk": [
+     [
+      "stk_ear",
+      5.0,
+      8.0
+     ]
+    ]
+   },
+   {
+    "t": [
+     8.24,
+     13.6
+    ],
+    "who": [
+     [
+      "naveen",
+      "surprised",
+      "surprised",
+      "think",
+      "think"
+     ],
+     [
+      "amma",
+      "laugh",
+      "laugh",
+      "gossip-point",
+      "gossip-point"
+     ]
+    ],
+    "z": [
+     1.05,
+     1.13
+    ],
+    "stk": [
+     [
+      "stk_muh",
+      10.6,
+      13.4
+     ]
+    ]
+   },
+   {
+    "t": [
+     13.6,
+     20.852
+    ],
+    "who": [
+     [
+      "naveen",
+      "laugh",
+      "laugh",
+      "laugh",
+      "laugh"
+     ],
+     [
+      "amma",
+      "laugh",
+      "laugh",
+      "clap",
+      "clap"
+     ]
+    ],
+    "speedlines": true
+   }
+  ],
+  "sfx": [
+   [
+    "slide_up",
+    10.4,
+    1.2,
+    -16
+   ]
+  ],
+  "thumb": {
+   "lines": [
+    "मर्द और औरत",
+    "में अंतर?",
+    "अम्मा बताएंगी 👂"
+   ],
+   "badge": "मुंह से निकाल देवे! 🗣️😂",
+   "actors": [
+    [
+     "amma",
+     "laugh",
+     "gossip-point"
+    ],
+    [
+     "naveen",
+     "surprised",
+     "think"
+    ]
+   ]
+  },
+  "title": "Mard Aur Aurat Mein Antar? Amma Ka Jawab! 😂👂 | Viral 2D Comedy EP-212 #shorts #funny",
+  "desc": "नवीन ने पूछा — अम्मा, मर्द और औरत में क्या अंतर? 🤔\nअम्मा का जवाब सुनके हंसी नहीं रुकेगी! 👂🗣️😂\n\n⏱️ Comedy Beats:\n0:00 सवाल 🤔\n0:04 एक कान से 👂\n0:08 दोनों कानों से 👂👂\n0:10 मुंह से बाहर 🗣️\n0:13 हाहाहा 😂\n\n🎨 Viral Squad 2D Comedy Series ({TAG}) — Subscribe for Daily Viral Comedy Shorts!\n\n#shorts #funny #comedy #2danimation #desicomedy #naveencomedy #amma #desijokes #indiananimation #hindicomedy #viral",
+  "tags": [
+   "amma comedy hindi",
+   "desi jokes hindi",
+   "mard aurat joke",
+   "desi 2d comedy shorts",
+   "hindi cartoon comedy",
+   "funny hindi animation",
+   "viral comedy animation 2027"
+  ]
+ },
+ {
+  "dir": "ep213_pasand_ki_shaadi_dSIDWeOTZjs",
+  "n": 213,
+  "slug": "ep213_pasand_ki_shaadi",
+  "banner": "मम्मी की एक चीख, पापा का यू-टर्न! 💍😂",
+  "base": "Ep213_ViralSquad_Pasand_Ki_Shaadi_Toon2D",
+  "scene": "scenes/expansion/place - Desi Charpai Room.png",
+  "cast": {
+   "naveen": [
+    "Naveen",
+    "raccoon",
+    "ज़िद्दी नवीन",
+    "#dc2626",
+    "red shirt, jeans"
+   ],
+   "papa": [
+    "Papa",
+    "elder",
+    "रौबदार पापा",
+    "#b45309",
+    "white kurta, moustache"
+   ],
+   "mummy": [
+    "Mummy",
+    "woman",
+    "असली बॉस मम्मी",
+    "#db2777",
+    "pink saree, bindi, rolling pin"
+   ]
+  },
+  "captions": [
+   [
+    0.4,
+    4.2,
+    "naveen",
+    "पापा, शादी करूंगा तो इसी से करूंगा — ना तो शादी ही ना करूं! 💍😤"
+   ],
+   [
+    4.32,
+    8.3,
+    "papa",
+    "नालायक! ज़मीन से बेदखल कर दूंगा! जहां मैं चाहूंगा वहीं होगी तेरी शादी! 😠"
+   ],
+   [
+    11.79,
+    13.2,
+    "papa",
+    "पूरी ज़िंदगी तो तुझे ही काटनी है… 😅"
+   ],
+   [
+    13.28,
+    17.5,
+    "papa",
+    "मेरा क्या है? मैं तो आज नहीं तो कल ऊपर चला जाऊंगा! 🙏"
+   ],
+   [
+    17.6,
+    23.55,
+    "outro",
+    "हाहाहा!! मम्मी की एक चीख — पापा का पूरा यू-टर्न!! 😂💍"
+   ]
+  ],
+  "stickers": [
+   [
+    "stk_zid",
+    "ज़िद: इसी से शादी! 💍",
+    "#dc2626",
+    "#ffffff"
+   ],
+   [
+    "stk_bedakhal",
+    "ज़मीन से बेदखल! 📜",
+    "#111827",
+    "#fde047"
+   ],
+   [
+    "stk_mummy",
+    "मम्मी की एंट्री! 😤",
+    "#db2777",
+    "#ffffff"
+   ],
+   [
+    "stk_uturn",
+    "पापा का यू-टर्न 🔄",
+    "#16a34a",
+    "#ffffff"
+   ]
+  ],
+  "acts": [
+   {
+    "t": [
+     0.0,
+     4.32
+    ],
+    "who": [
+     [
+      "naveen",
+      "angry",
+      "angry",
+      "hands-on-hips",
+      "explain"
+     ],
+     [
+      "papa",
+      "neutral",
+      "neutral",
+      "think",
+      "think"
+     ]
+    ],
+    "stk": [
+     [
+      "stk_zid",
+      0.8,
+      4.2
+     ]
+    ]
+   },
+   {
+    "t": [
+     4.32,
+     9.82
+    ],
+    "who": [
+     [
+      "naveen",
+      "shock",
+      "shock",
+      "cower",
+      "cower"
+     ],
+     [
+      "papa",
+      "angry",
+      "angry",
+      "point",
+      "point"
+     ]
+    ],
+    "z": [
+     1.04,
+     1.12
+    ],
+    "stk": [
+     [
+      "stk_bedakhal",
+      5.0,
+      9.6
+     ]
+    ]
+   },
+   {
+    "t": [
+     9.82,
+     11.79
+    ],
+    "who": [
+     [
+      "naveen",
+      "surprised",
+      "surprised",
+      "think",
+      "think"
+     ],
+     [
+      "papa",
+      "shock",
+      "shock",
+      "cower",
+      "cower"
+     ],
+     [
+      "mummy",
+      "angry",
+      "angry",
+      "point",
+      "point"
+     ]
+    ],
+    "shake": [
+     9.9,
+     10.7
+    ],
+    "stk": [
+     [
+      "stk_mummy",
+      10.0,
+      11.7
+     ]
+    ]
+   },
+   {
+    "t": [
+     11.79,
+     17.6
+    ],
+    "who": [
+     [
+      "naveen",
+      "happy",
+      "happy",
+      "nod",
+      "nod"
+     ],
+     [
+      "papa",
+      "awkward",
+      "awkward",
+      "plead",
+      "explain"
+     ],
+     [
+      "mummy",
+      "angry",
+      "angry",
+      "hands-on-hips",
+      "hands-on-hips"
+     ]
+    ],
+    "z": [
+     1.04,
+     1.12
+    ],
+    "stk": [
+     [
+      "stk_uturn",
+      12.5,
+      17.4
+     ]
+    ]
+   },
+   {
+    "t": [
+     17.6,
+     23.615
+    ],
+    "who": [
+     [
+      "naveen",
+      "laugh",
+      "laugh",
+      "laugh",
+      "laugh"
+     ],
+     [
+      "papa",
+      "awkward",
+      "awkward",
+      "facepalm",
+      "facepalm"
+     ],
+     [
+      "mummy",
+      "happy",
+      "happy",
+      "clap",
+      "clap"
+     ]
+    ],
+    "speedlines": true
+   }
+  ],
+  "sfx": [
+   [
+    "slide_down",
+    12.0,
+    1.5,
+    -15
+   ]
+  ],
+  "thumb": {
+   "lines": [
+    "पसंद की शादी?",
+    "पापा: बेदखल!",
+    "फिर मम्मी आईं 😤"
+   ],
+   "badge": "पापा का यू-टर्न! 🔄😂",
+   "actors": [
+    [
+     "papa",
+     "awkward",
+     "plead"
+    ],
+    [
+     "mummy",
+     "angry",
+     "point"
+    ]
+   ]
+  },
+  "title": "Pasand Ki Shaadi, Papa Ka U-Turn! 😂💍 | Viral 2D Comedy EP-213 #shorts #funny",
+  "desc": "नवीन: शादी करूंगा तो इसी से! पापा: ज़मीन से बेदखल कर दूंगा! 😠\nफिर मम्मी की एक चीख… और पापा का पूरा यू-टर्न! 🔄😂\n\n⏱️ Comedy Beats:\n0:00 इसी से शादी 💍\n0:04 बेदखल कर दूंगा 😠\n0:09 मम्मी की एंट्री 😤\n0:11 पापा का यू-टर्न 🔄\n0:17 हाहाहा 😂\n\n🎨 Viral Squad 2D Comedy Series ({TAG}) — Subscribe for Daily Viral Comedy Shorts!\n\n#shorts #funny #comedy #2danimation #desicomedy #naveencomedy #shaadi #papa #indiananimation #hindicomedy #viral",
+  "tags": [
+   "shaadi comedy hindi",
+   "love marriage comedy",
+   "papa mummy comedy",
+   "desi 2d comedy shorts",
+   "hindi cartoon comedy",
+   "funny hindi animation",
+   "viral comedy animation 2027"
+  ]
+ }
+]

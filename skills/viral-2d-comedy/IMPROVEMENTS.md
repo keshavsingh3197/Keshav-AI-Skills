@@ -3,6 +3,35 @@
 Owner's rule: every batch must improve something in how the videos are made. Read this before a batch; add a dated
 line after it (newest first). Say what changed, where, and why.
 
+## 2026-12-31 (EP-207 to EP-213)
+
+Video
+- **Scene changes inside an episode.** Spec acts may set `"bg": "<scene path>"`; `build_plan.py` adds it to the
+  plan's scenes (the renderer already loads every scene listed) and `validate.py` checks the file exists. First uses:
+  EP-209 cuts from the lane (Holi colour) to home (papa doesn't recognise him), EP-210 from tau's lane to the family
+  room. Needed now that the batch uses long clips (38–85 s) that would otherwise sit on one background.
+- **Longer stories, more beats.** First batch built from the 27–90 s pool that `measure_pool.py` found: EP-207 is
+  85 s with 9 acts and 7 stickers, so a sticker or act change lands every 5–12 s.
+
+Generation / process
+- **`scripts/get_sources.py` replaces the hand-written caption and audio loops.** A shell `while read` loop around
+  yt-dlp let yt-dlp swallow the loop's input and created two folders with garbled names (`ep8_…`, `epdiwali_…`,
+  deleted and redone). The script closes stdin for every child, resumes caption downloads, refuses an episode number
+  already used by another folder or an id already in `used_ids.txt`, and prints each duration.
+- **Validator checks the main scene and act scenes exist** (a typo used to surface only as a render error).
+- **Render failures say why.** `render_checked.ps1` threw away the renderer's output, so EP-208/209 failed 3× with
+  only "no HD video". It now keeps `verify/render_log_try<N>.txt`, prints the error line, and waits 20 s before a retry.
+  Cause this time: headless Chrome competing with other renders on the computer (37 Chrome processes); both rendered
+  on a later try.
+- **A re-render is no longer undone by the next mix.** `add_sfx.py` always mixed from its first clean copy in
+  `verify/nosfx/`, so re-rendering an already-mixed episode and mixing again silently put the old picture back. A video
+  newer than the last mix (`verify/sfx_cues.json`) now replaces the clean copy.
+
+Sound
+- **Festival sounds downloaded:** `cracker_bang.ogg` (grobbd, "firecracker") and `fireworks_bed.ogg` (felix.blume,
+  real New Year fireworks and crackers), both CC0 on Freesound, fetched by `fetch_sfx.py` from their `CREDITS.txt` rows.
+  Used as a quiet bed under the Diwali openings (EP-207, 210) and on the rocket/chakri purchases.
+
 ## 2026-12-31 (EP-200 to EP-206)
 
 Video
@@ -58,4 +87,6 @@ Sound
 - Remix EP-73–199 with the clean-punchline rule (`add_sfx.py` mixes from `verify/nosfx/`, so it is safe to rerun).
 - Loud sources (EP-204 mean −4.8 dB) lose ~1.7 dB to the limiter: normalise the voice track before mixing.
 - Bigger figures in 3-person acts would need wider slots or a two-row layout.
-- A classroom background scene for teacher/student clips (now the courtyard stands in).
+- A classroom background scene for teacher/student clips (now the courtyard stands in), and a shop/market scene.
+- A colour-covered look for a character after Holi (the cast look can't change mid-episode yet).
+- `fireworks_bed.ogg` is 30 s; a looping option in `add_sfx.py` would let it run under a whole long episode.

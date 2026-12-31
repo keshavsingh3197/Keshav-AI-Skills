@@ -43,5 +43,15 @@ All of these are also in `used_ids.txt`. Reason kept so nobody re-checks them.
 | EQASwpsM6uI | near-copy of EP-86 (grain for ice cream) |
 | 8y2_en3pc8s, C6LwiSxh7aQ, d8DlPPtyBtM, eiqYtUObgD8, kSQa5zjJszI, krNQZYR58Eo, QjnAaysvKt8 | too little speech / unclear joke |
 | mP6rWsIdfhE, zfxZTIveeGQ, TYJpxn4Bha0, PnktyoQvkLo | no Hindi captions available |
+| SXPXfRivWQQ, bQ__W-iurPM, oBvqJOgr1Rw, 2I7H-XzU6Zc | songs / music, almost no dialogue |
+| sM9hisQE24k | no Hindi captions available |
+| G5TpQU7uuUY, Zl5yHkMuuU0 | bed-wetting is the joke |
+| W_j4WITWnb8 | dung in the mouth |
+| eX34kyOiUfo, 4qlpJq70el4 | built around alcohol |
+| iFpkhRkvNBY, 44eXCE-i1D0 | ganja / bhang is the joke |
+| eXL3eaULQAw | alcohol and cigarettes shopping list |
+| lfpOH74N60w | nephew wants to colour his young chachi |
+| 75wCldiiQ4c | near-copy of EP-86 (ice cream barter) |
+| MBHePuS17Ac, u6d1NM-hHII, 9l0wl7mP6Xk, Q7QZl4liUds, Jokp_5ykU64, mI61fruZrE4, xapwihNwgy0 | too little speech / unclear joke |
 
-Still usable if the pool runs dry: dSIDWeOTZjs (marry my choice, slur to soften; close to EP-201, space it out), 2QiMwqTuZlA (RCB vs CSK fan, abusive last word to soften, thin). (Reserves used in EP-200–206: OegALaGFhg4, cC4c0SrcjwU, FFIRVGWUjgo, yqshT2TvjAA.) (Reserves used in EP-193–199: 3MmtvDPFQGE, SNlcqq4lznU, YaccToHV7Qw, bi9-9SCQgkg, wxYF5dBN2k8, z0_0dez1JNo, glksB7ifNcI.) Next: unused clips of 22–24 s (about 40 measured) and 190 unmeasured.
+Still usable if the pool runs dry: 2QiMwqTuZlA (RCB vs CSK fan, abusive last word to soften, thin), lC2vBxXjUWs (Holi: bhabhi opens the door for 'just a tilak'; too close to EP-209, use much later). dSIDWeOTZjs was used as EP-213. (Reserves used in EP-200–206: OegALaGFhg4, cC4c0SrcjwU, FFIRVGWUjgo, yqshT2TvjAA.) (Reserves used in EP-193–199: 3MmtvDPFQGE, SNlcqq4lznU, YaccToHV7Qw, bi9-9SCQgkg, wxYF5dBN2k8, z0_0dez1JNo, glksB7ifNcI.) Next: unused clips of 22–24 s (about 40 measured) and 190 unmeasured.

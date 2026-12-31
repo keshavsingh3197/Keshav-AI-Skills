@@ -25,7 +25,13 @@ def build(spec):
         else:
             caps.append({"start": s, "end": e, "speaker": who, "badge": badges[who], "color": colors[who], "text": text})
     acts = []
+    scenes = {"main": spec["scene"], "outro": OUTRO}
     for a in spec["acts"]:
+        # optional per-act scene change ("bg": "<scene path>"), so long stories move between places
+        bg = "main"
+        if a.get("bg") and a["bg"] != spec["scene"]:
+            bg = next((k for k, v in scenes.items() if v == a["bg"]), None) or f"s{len(scenes)}"
+            scenes[bg] = a["bg"]
         ids = a["who"]; slots = SLOTS3 if len(ids) == 3 else SLOTS2 if len(ids) == 2 else [(540, 1465)]
         actors = []
         for (aid, mood, smood, gest, sgest), (x, y) in zip(ids, slots):
@@ -36,7 +42,7 @@ def build(spec):
             turn = 0.85 if x < 540 else -0.85
             if len(ids) == 1: turn = 0.0
             actors.append({"id": aid, "x": x, "y": y, "h": h, "turn": turn, "mood": mood, "speakMood": smood, "gesture": gest, "speakGesture": sgest})
-        act = {"start": a["t"][0], "end": a["t"][1], "bg": "main", "zoom0": a.get("z", [1.02, 1.11])[0], "zoom1": a.get("z", [1.02, 1.11])[1],
+        act = {"start": a["t"][0], "end": a["t"][1], "bg": bg, "zoom0": a.get("z", [1.02, 1.11])[0], "zoom1": a.get("z", [1.02, 1.11])[1],
                "pan0": a.get("p", [-0.05, 0.05])[0], "pan1": a.get("p", [-0.05, 0.05])[1], "actors": actors}
         for k in ("shake", "speedlines", "hearts"):
             if k in a: act[k] = a[k]
@@ -54,7 +60,7 @@ def build(spec):
     plan = {
         "ep_dir": os.path.join(ROOT, d), "slug": spec["slug"], "ep_tag": tag,
         "top_banner_text": spec["banner"], "output_base_name": spec["base"],
-        "scenes": {"main": spec["scene"], "outro": OUTRO},
+        "scenes": scenes,
         "cast": {k: {"name": v[0], "role": v[1], "look": v[4]} for k, v in cast.items()},
         "captions": caps,
         "stickers": spec["stickers"],

@@ -11,9 +11,18 @@ foreach ($d in $Dirs) {
   $want = [double](python -c "import json,sys;print(json.load(open(sys.argv[1]))['duration'])" $env_json)
   if ($want -le 0) { "FAIL $d  audio duration unknown"; continue }
   for ($try = 1; $try -le 3; $try++) {
-    python ".agent\skills\viral-2d-comedy-factory\scripts\render_viral_episode.py" "$root\$d\storyboard\episode_plan.json" 2>&1 | Out-Null
+    # Keep each try's output: a failure used to print only "no HD video" and hide the reason.
+    $log = "$root\$d\verify\render_log_try$try.txt"
+    New-Item -ItemType Directory -Force "$root\$d\verify" | Out-Null
+    python ".agent\skills\viral-2d-comedy-factory\scripts\render_viral_episode.py" "$root\$d\storyboard\episode_plan.json" *> $log
     $f = Get-ChildItem "$root\$d\render\*_HD.mp4" -ErrorAction SilentlyContinue | Select-Object -First 1
-    if (-not $f) { "SHORT $d  no HD video (try $try)"; continue }
+    if (-not $f) {
+      $why = Select-String -Path $log -Pattern '^\w*(Error|Exception):' | Where-Object { $_.Line -notmatch 'ConnectionReset' } | Select-Object -Last 1
+      "SHORT $d  no HD video (try $try): $($why.Line)  [log: $log]"
+      # Usually headless Chrome competing with another render on this computer: wait, then retry.
+      Start-Sleep -Seconds 20
+      continue
+    }
     $got = [double](ffprobe -v error -show_entries format=duration -of csv=p=0 $f.FullName)
     if ($got -ge $want - 1.0) { "OK   $d  $got s (try $try)"; break }
     "SHORT $d  $got of $want s (try $try)"
