@@ -1,0 +1,1442 @@
+{
+ "title": "Hanuman and the ring of Ram (example film)",
+ "format": "9x16",
+ "fps": 30,
+ "duration": 48.46,
+ "captions": {
+  "mode": "hindi",
+  "cards": [
+   {
+    "start": 1.05,
+    "end": 2.536,
+    "words": [
+     {
+      "w": "स्वयं",
+      "start": 1.05,
+      "end": 1.488,
+      "accent": false
+     },
+     {
+      "w": "यमराज",
+      "start": 1.488,
+      "end": 2.058,
+      "accent": true
+     },
+     {
+      "w": "भी",
+      "start": 2.058,
+      "end": 2.285,
+      "accent": false
+     },
+     {
+      "w": "श्री",
+      "start": 2.285,
+      "end": 2.616,
+      "accent": false
+     }
+    ],
+    "pos": "base"
+   },
+   {
+    "start": 2.616,
+    "end": 3.625,
+    "words": [
+     {
+      "w": "राम",
+      "start": 2.616,
+      "end": 2.935,
+      "accent": true
+     },
+     {
+      "w": "के",
+      "start": 2.948,
+      "end": 3.121,
+      "accent": false
+     },
+     {
+      "w": "द्वार",
+      "start": 3.121,
+      "end": 3.466,
+      "accent": false
+     },
+     {
+      "w": "पर",
+      "start": 3.466,
+      "end": 3.705,
+      "accent": false
+     }
+    ],
+    "pos": "base"
+   },
+   {
+    "start": 3.705,
+    "end": 4.576,
+    "words": [
+     {
+      "w": "रुक",
+      "start": 3.705,
+      "end": 3.917,
+      "accent": false
+     },
+     {
+      "w": "गए",
+      "start": 3.917,
+      "end": 4.276,
+      "accent": false
+     }
+    ],
+    "pos": "base"
+   },
+   {
+    "start": 4.696,
+    "end": 5.466,
+    "words": [
+     {
+      "w": "यह",
+      "start": 4.696,
+      "end": 4.961,
+      "accent": false
+     },
+     {
+      "w": "रामायण",
+      "start": 4.961,
+      "end": 5.518,
+      "accent": true
+     }
+    ],
+    "pos": "base"
+   },
+   {
+    "start": 5.546,
+    "end": 7.138,
+    "words": [
+     {
+      "w": "परंपरा",
+      "start": 5.546,
+      "end": 6.156,
+      "accent": false
+     },
+     {
+      "w": "की",
+      "start": 6.156,
+      "end": 6.382,
+      "accent": false
+     },
+     {
+      "w": "एक",
+      "start": 6.448,
+      "end": 6.701,
+      "accent": false
+     },
+     {
+      "w": "प्रसिद्ध",
+      "start": 6.701,
+      "end": 7.165,
+      "accent": false
+     }
+    ],
+    "pos": "base"
+   },
+   {
+    "start": 7.218,
+    "end": 8.554,
+    "words": [
+     {
+      "w": "लोककथा",
+      "start": 7.218,
+      "end": 7.895,
+      "accent": true
+     },
+     {
+      "w": "है",
+      "start": 7.895,
+      "end": 8.254,
+      "accent": false
+     }
+    ],
+    "pos": "base"
+   },
+   {
+    "start": 8.674,
+    "end": 10.214,
+    "words": [
+     {
+      "w": "अंतिम",
+      "start": 8.674,
+      "end": 9.072,
+      "accent": false
+     },
+     {
+      "w": "समय",
+      "start": 9.072,
+      "end": 9.444,
+      "accent": false
+     },
+     {
+      "w": "में",
+      "start": 9.47,
+      "end": 9.656,
+      "accent": false
+     },
+     {
+      "w": "यमराज",
+      "start": 9.656,
+      "end": 10.227,
+      "accent": true
+     }
+    ],
+    "pos": "base"
+   },
+   {
+    "start": 10.294,
+    "end": 12.293,
+    "words": [
+     {
+      "w": "अयोध्या",
+      "start": 10.294,
+      "end": 10.878,
+      "accent": true
+     },
+     {
+      "w": "के",
+      "start": 10.891,
+      "end": 11.077,
+      "accent": false
+     },
+     {
+      "w": "महल",
+      "start": 11.077,
+      "end": 11.395,
+      "accent": false
+     },
+     {
+      "w": "पहुँचे",
+      "start": 11.409,
+      "end": 11.993,
+      "accent": false
+     }
+    ],
+    "pos": "base"
+   },
+   {
+    "start": 12.413,
+    "end": 13.089,
+    "words": [
+     {
+      "w": "पर",
+      "start": 12.413,
+      "end": 12.585,
+      "accent": false
+     },
+     {
+      "w": "द्वार",
+      "start": 12.585,
+      "end": 12.944,
+      "accent": false
+     },
+     {
+      "w": "पर",
+      "start": 12.944,
+      "end": 13.169,
+      "accent": false
+     }
+    ],
+    "pos": "base"
+   },
+   {
+    "start": 13.169,
+    "end": 14.616,
+    "words": [
+     {
+      "w": "हनुमान",
+      "start": 13.169,
+      "end": 13.793,
+      "accent": true
+     },
+     {
+      "w": "जी",
+      "start": 13.793,
+      "end": 14.02,
+      "accent": false
+     },
+     {
+      "w": "थे",
+      "start": 14.046,
+      "end": 14.364,
+      "accent": false
+     }
+    ],
+    "pos": "base"
+   },
+   {
+    "start": 14.696,
+    "end": 15.997,
+    "words": [
+     {
+      "w": "इसलिए",
+      "start": 14.696,
+      "end": 15.174,
+      "accent": false
+     },
+     {
+      "w": "वे",
+      "start": 15.174,
+      "end": 15.4,
+      "accent": false
+     },
+     {
+      "w": "अंदर",
+      "start": 15.453,
+      "end": 15.891,
+      "accent": false
+     },
+     {
+      "w": "न",
+      "start": 15.891,
+      "end": 16.077,
+      "accent": false
+     }
+    ],
+    "pos": "base"
+   },
+   {
+    "start": 16.077,
+    "end": 17.014,
+    "words": [
+     {
+      "w": "जा",
+      "start": 16.077,
+      "end": 16.263,
+      "accent": false
+     },
+     {
+      "w": "सके",
+      "start": 16.263,
+      "end": 16.714,
+      "accent": false
+     }
+    ],
+    "pos": "base"
+   },
+   {
+    "start": 17.134,
+    "end": 18.156,
+    "words": [
+     {
+      "w": "तब",
+      "start": 17.134,
+      "end": 17.359,
+      "accent": false
+     },
+     {
+      "w": "श्री",
+      "start": 17.359,
+      "end": 17.678,
+      "accent": false
+     },
+     {
+      "w": "राम",
+      "start": 17.678,
+      "end": 18.01,
+      "accent": true
+     },
+     {
+      "w": "ने",
+      "start": 18.01,
+      "end": 18.209,
+      "accent": false
+     }
+    ],
+    "pos": "base"
+   },
+   {
+    "start": 18.236,
+    "end": 19.218,
+    "words": [
+     {
+      "w": "अपनी",
+      "start": 18.236,
+      "end": 18.674,
+      "accent": false
+     },
+     {
+      "w": "अंगूठी",
+      "start": 18.674,
+      "end": 19.298,
+      "accent": true
+     }
+    ],
+    "pos": "base"
+   },
+   {
+    "start": 19.298,
+    "end": 20.373,
+    "words": [
+     {
+      "w": "फ़र्श",
+      "start": 19.298,
+      "end": 19.683,
+      "accent": false
+     },
+     {
+      "w": "की",
+      "start": 19.683,
+      "end": 19.855,
+      "accent": false
+     },
+     {
+      "w": "दरार",
+      "start": 19.869,
+      "end": 20.28,
+      "accent": true
+     },
+     {
+      "w": "में",
+      "start": 20.28,
+      "end": 20.453,
+      "accent": false
+     }
+    ],
+    "pos": "base"
+   },
+   {
+    "start": 20.453,
+    "end": 21.363,
+    "words": [
+     {
+      "w": "गिरा",
+      "start": 20.453,
+      "end": 20.744,
+      "accent": false
+     },
+     {
+      "w": "दी",
+      "start": 20.744,
+      "end": 21.063,
+      "accent": false
+     }
+    ],
+    "pos": "base"
+   },
+   {
+    "start": 21.983,
+    "end": 23.243,
+    "words": [
+     {
+      "w": "और",
+      "start": 21.983,
+      "end": 22.142,
+      "accent": false
+     },
+     {
+      "w": "हनुमान",
+      "start": 22.182,
+      "end": 22.806,
+      "accent": true
+     },
+     {
+      "w": "जी",
+      "start": 22.806,
+      "end": 23.019,
+      "accent": false
+     },
+     {
+      "w": "से",
+      "start": 23.032,
+      "end": 23.284,
+      "accent": false
+     }
+    ],
+    "pos": "base"
+   },
+   {
+    "start": 23.323,
+    "end": 24.885,
+    "words": [
+     {
+      "w": "उसे",
+      "start": 23.323,
+      "end": 23.642,
+      "accent": false
+     },
+     {
+      "w": "लाने",
+      "start": 23.642,
+      "end": 24.001,
+      "accent": false
+     },
+     {
+      "w": "को",
+      "start": 24.001,
+      "end": 24.174,
+      "accent": false
+     },
+     {
+      "w": "कहा",
+      "start": 24.174,
+      "end": 24.585,
+      "accent": false
+     }
+    ],
+    "pos": "base"
+   },
+   {
+    "start": 25.255,
+    "end": 26.861,
+    "words": [
+     {
+      "w": "हनुमान",
+      "start": 25.255,
+      "end": 25.878,
+      "accent": true
+     },
+     {
+      "w": "जी",
+      "start": 25.878,
+      "end": 26.118,
+      "accent": false
+     },
+     {
+      "w": "सूक्ष्म",
+      "start": 26.118,
+      "end": 26.662,
+      "accent": false
+     },
+     {
+      "w": "रूप",
+      "start": 26.662,
+      "end": 26.941,
+      "accent": false
+     }
+    ],
+    "pos": "base"
+   },
+   {
+    "start": 26.941,
+    "end": 28.268,
+    "words": [
+     {
+      "w": "धरकर",
+      "start": 26.941,
+      "end": 27.459,
+      "accent": false
+     },
+     {
+      "w": "पाताल",
+      "start": 27.459,
+      "end": 28.03,
+      "accent": true
+     },
+     {
+      "w": "लोक",
+      "start": 28.03,
+      "end": 28.348,
+      "accent": false
+     }
+    ],
+    "pos": "base"
+   },
+   {
+    "start": 28.348,
+    "end": 29.405,
+    "words": [
+     {
+      "w": "पहुँच",
+      "start": 28.348,
+      "end": 28.719,
+      "accent": false
+     },
+     {
+      "w": "गए",
+      "start": 28.733,
+      "end": 29.105,
+      "accent": false
+     }
+    ],
+    "pos": "base"
+   },
+   {
+    "start": 29.525,
+    "end": 30.932,
+    "words": [
+     {
+      "w": "लेकिन",
+      "start": 29.525,
+      "end": 29.989,
+      "accent": false
+     },
+     {
+      "w": "वहाँ",
+      "start": 30.016,
+      "end": 30.361,
+      "accent": false
+     },
+     {
+      "w": "नागराज",
+      "start": 30.361,
+      "end": 31.012,
+      "accent": false
+     }
+    ],
+    "pos": "base"
+   },
+   {
+    "start": 31.012,
+    "end": 31.741,
+    "words": [
+     {
+      "w": "वासुकी",
+      "start": 31.012,
+      "end": 31.556,
+      "accent": true
+     },
+     {
+      "w": "ने",
+      "start": 31.583,
+      "end": 31.795,
+      "accent": false
+     }
+    ],
+    "pos": "base"
+   },
+   {
+    "start": 31.821,
+    "end": 33.834,
+    "words": [
+     {
+      "w": "उन्हें",
+      "start": 31.821,
+      "end": 32.193,
+      "accent": false
+     },
+     {
+      "w": "एक",
+      "start": 32.286,
+      "end": 32.538,
+      "accent": false
+     },
+     {
+      "w": "थाली",
+      "start": 32.538,
+      "end": 32.936,
+      "accent": true
+     },
+     {
+      "w": "दिखाई",
+      "start": 32.963,
+      "end": 33.534,
+      "accent": false
+     }
+    ],
+    "pos": "base"
+   },
+   {
+    "start": 33.954,
+    "end": 34.272,
+    "words": [
+     {
+      "w": "उस",
+      "start": 33.954,
+      "end": 34.1,
+      "accent": false
+     },
+     {
+      "w": "पर",
+      "start": 34.153,
+      "end": 34.352,
+      "accent": false
+     }
+    ],
+    "pos": "base"
+   },
+   {
+    "start": 34.352,
+    "end": 35.998,
+    "words": [
+     {
+      "w": "हज़ारों",
+      "start": 34.352,
+      "end": 34.936,
+      "accent": true
+     },
+     {
+      "w": "एक",
+      "start": 35.003,
+      "end": 35.255,
+      "accent": false
+     },
+     {
+      "w": "जैसी",
+      "start": 35.255,
+      "end": 35.746,
+      "accent": false
+     },
+     {
+      "w": "राम",
+      "start": 35.746,
+      "end": 36.078,
+      "accent": true
+     }
+    ],
+    "pos": "base"
+   },
+   {
+    "start": 36.078,
+    "end": 37.931,
+    "words": [
+     {
+      "w": "अंगूठियाँ",
+      "start": 36.078,
+      "end": 36.768,
+      "accent": true
+     },
+     {
+      "w": "रखी",
+      "start": 36.768,
+      "end": 37.113,
+      "accent": false
+     },
+     {
+      "w": "थीं",
+      "start": 37.206,
+      "end": 37.631,
+      "accent": false
+     }
+    ],
+    "pos": "base"
+   },
+   {
+    "start": 38.051,
+    "end": 39.112,
+    "words": [
+     {
+      "w": "हर",
+      "start": 38.051,
+      "end": 38.289,
+      "accent": false
+     },
+     {
+      "w": "युग",
+      "start": 38.303,
+      "end": 38.582,
+      "accent": true
+     },
+     {
+      "w": "में",
+      "start": 38.582,
+      "end": 38.781,
+      "accent": false
+     },
+     {
+      "w": "यही",
+      "start": 38.781,
+      "end": 39.14,
+      "accent": false
+     }
+    ],
+    "pos": "base"
+   },
+   {
+    "start": 39.192,
+    "end": 41.165,
+    "words": [
+     {
+      "w": "लीला",
+      "start": 39.192,
+      "end": 39.564,
+      "accent": true
+     },
+     {
+      "w": "दोहराई",
+      "start": 39.564,
+      "end": 40.108,
+      "accent": false
+     },
+     {
+      "w": "जाती",
+      "start": 40.122,
+      "end": 40.533,
+      "accent": false
+     },
+     {
+      "w": "है",
+      "start": 40.533,
+      "end": 40.865,
+      "accent": false
+     }
+    ],
+    "pos": "base"
+   },
+   {
+    "start": 41.285,
+    "end": 42.187,
+    "words": [
+     {
+      "w": "समय",
+      "start": 41.285,
+      "end": 41.696,
+      "accent": false
+     },
+     {
+      "w": "का",
+      "start": 41.696,
+      "end": 41.882,
+      "accent": false
+     },
+     {
+      "w": "चक्र",
+      "start": 41.895,
+      "end": 42.267,
+      "accent": true
+     }
+    ],
+    "pos": "base"
+   },
+   {
+    "start": 42.267,
+    "end": 43.05,
+    "words": [
+     {
+      "w": "अटल",
+      "start": 42.267,
+      "end": 42.625,
+      "accent": true
+     },
+     {
+      "w": "है",
+      "start": 42.625,
+      "end": 42.918,
+      "accent": false
+     }
+    ],
+    "pos": "base"
+   },
+   {
+    "start": 43.13,
+    "end": 44.192,
+    "words": [
+     {
+      "w": "यही",
+      "start": 43.13,
+      "end": 43.476,
+      "accent": false
+     },
+     {
+      "w": "श्री",
+      "start": 43.476,
+      "end": 43.793,
+      "accent": false
+     },
+     {
+      "w": "राम",
+      "start": 43.793,
+      "end": 44.086,
+      "accent": true
+     },
+     {
+      "w": "का",
+      "start": 44.099,
+      "end": 44.272,
+      "accent": false
+     }
+    ],
+    "pos": "base"
+   },
+   {
+    "start": 44.272,
+    "end": 45.462,
+    "words": [
+     {
+      "w": "संदेश",
+      "start": 44.272,
+      "end": 44.843,
+      "accent": true
+     },
+     {
+      "w": "था",
+      "start": 44.843,
+      "end": 45.162,
+      "accent": false
+     }
+    ],
+    "pos": "base"
+   }
+  ]
+ },
+ "end": {
+  "type": "curtain_close",
+  "cta": "your_handle",
+  "at": 45.71
+ },
+ "shots": [
+  {
+   "id": "s01",
+   "start": 0,
+   "end": 4.38,
+   "board": 3.15,
+   "sky": "ayodhya",
+   "transition_in": "curtain_open",
+   "camera": {
+    "move": "push",
+    "amount": 0.05,
+    "focus": [
+     0.55,
+     0.6
+    ]
+   },
+   "set": [
+    {
+     "piece": "palace_gate"
+    }
+   ],
+   "cast": [
+    {
+     "id": "yama",
+     "type": "yama",
+     "rides": "buffalo",
+     "x": -0.1,
+     "facing": "right",
+     "actions": [
+      {
+       "t": 0.2,
+       "do": "walk",
+       "to": 0.27,
+       "dur": 2.6
+      }
+     ]
+    },
+    {
+     "id": "han",
+     "type": "hanuman",
+     "x": 0.79,
+     "facing": "left",
+     "actions": [
+      {
+       "t": 3.41,
+       "do": "raise_arm",
+       "dur": 0.8
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "start": 4.38,
+   "end": 8.35,
+   "board": 2.86,
+   "sky": "court",
+   "transition_in": "glide",
+   "camera": {
+    "move": "push",
+    "amount": 0.06,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "set": [
+    {
+     "piece": "folk_box",
+     "at": 0.75
+    }
+   ],
+   "cast": [
+    {
+     "id": "han",
+     "type": "hanuman",
+     "opts": {
+      "held": "none"
+     },
+     "x": 0.49,
+     "facing": "right",
+     "actions": [
+      {
+       "t": 0,
+       "do": "pranam"
+      },
+      {
+       "t": 2.84,
+       "do": "nod",
+       "dur": 1.1,
+       "times": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "start": 8.35,
+   "end": 12.09,
+   "board": 2.69,
+   "sky": "bhor",
+   "transition_in": "glide",
+   "camera": {
+    "move": "push",
+    "amount": 0.05,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "set": [
+    {
+     "piece": "ayodhya",
+     "time": "sun"
+    }
+   ],
+   "cast": [
+    {
+     "id": "yama",
+     "type": "yama",
+     "rides": "buffalo",
+     "x": -0.12,
+     "facing": "right",
+     "actions": [
+      {
+       "t": 0.1,
+       "do": "walk",
+       "to": 0.4,
+       "dur": 3.3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "start": 12.09,
+   "end": 16.81,
+   "board": 3.4,
+   "sky": "ayodhya",
+   "transition_in": "glide",
+   "camera": {
+    "move": "push",
+    "amount": 0.06,
+    "focus": [
+     0.6,
+     0.6
+    ]
+   },
+   "set": [
+    {
+     "piece": "palace_gate"
+    }
+   ],
+   "cast": [
+    {
+     "id": "yama",
+     "type": "yama",
+     "rides": "buffalo",
+     "x": 0.245,
+     "facing": "right",
+     "actions": [
+      {
+       "t": 2.13,
+       "do": "startle"
+      }
+     ]
+    },
+    {
+     "id": "han",
+     "type": "hanuman",
+     "x": 0.755,
+     "facing": "left",
+     "actions": [
+      {
+       "t": 1.03,
+       "do": "plant"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "start": 16.81,
+   "end": 21.66,
+   "board": 3.49,
+   "sky": "court",
+   "transition_in": "glide",
+   "camera": {
+    "move": "push",
+    "amount": 0.05,
+    "focus": [
+     0.6,
+     0.7
+    ]
+   },
+   "set": [
+    {
+     "piece": "ram_court",
+     "name": "अयोध्या महल"
+    },
+    {
+     "piece": "floor_crack",
+     "x": 0.565,
+     "y": 0.7,
+     "scale": 0.82
+    },
+    {
+     "piece": "crack_light",
+     "x": 0.565,
+     "y": 0.704,
+     "at": 3.56,
+     "w": 150
+    }
+   ],
+   "cast": [
+    {
+     "id": "ram",
+     "type": "ram",
+     "opts": {
+      "held": "ring",
+      "quiver": false,
+      "halo": false
+     },
+     "x": 0.3,
+     "facing": "right",
+     "actions": [
+      {
+       "t": 2.31,
+       "do": "drop_ring",
+       "dur": 1.35
+      }
+     ]
+    },
+    {
+     "id": "han",
+     "type": "hanuman",
+     "opts": {
+      "held": "none"
+     },
+     "x": 0.845,
+     "facing": "left",
+     "actions": [
+      {
+       "t": 0,
+       "do": "pranam"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "start": 21.66,
+   "end": 24.93,
+   "board": 2.35,
+   "sky": "court",
+   "transition_in": "dissolve",
+   "camera": {
+    "move": "push",
+    "amount": 0.05,
+    "focus": [
+     0.5,
+     0.7
+    ]
+   },
+   "set": [
+    {
+     "piece": "ram_court"
+    },
+    {
+     "piece": "floor_crack",
+     "x": 0.5,
+     "y": 0.712,
+     "scale": 0.86
+    },
+    {
+     "piece": "crack_light",
+     "x": 0.5,
+     "y": 0.716,
+     "at": -1,
+     "w": 170
+    }
+   ],
+   "cast": [
+    {
+     "id": "ram",
+     "type": "ram",
+     "opts": {
+      "held": "none",
+      "quiver": false,
+      "halo": false
+     },
+     "x": 0.225,
+     "facing": "right",
+     "actions": [
+      {
+       "t": 0.55,
+       "do": "offer",
+       "dur": 1.2
+      },
+      {
+       "t": 0.6,
+       "do": "speak",
+       "dur": 2
+      }
+     ]
+    },
+    {
+     "id": "han",
+     "type": "hanuman",
+     "opts": {
+      "held": "none"
+     },
+     "x": 0.82,
+     "facing": "left",
+     "actions": [
+      {
+       "t": 0,
+       "do": "pranam"
+      },
+      {
+       "t": 0.1,
+       "do": "kneel",
+       "dur": 0.9
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "start": 24.93,
+   "end": 29.2,
+   "board": 3.07,
+   "sky": "naglok",
+   "transition_in": "slit",
+   "camera": {
+    "move": "sink",
+    "amount": 0.05
+   },
+   "set": [
+    {
+     "piece": "patal_shaft",
+     "name": "पाताल लोक"
+    },
+    {
+     "piece": "falling_ring",
+     "x0": 500,
+     "y0": 560,
+     "x1": 548,
+     "y1": 1090,
+     "at": 0.2,
+     "dur": 3.6,
+     "R": 30
+    }
+   ],
+   "cast": [
+    {
+     "id": "han",
+     "type": "hanuman",
+     "opts": {
+      "pose": "fly",
+      "flyAngle": 118
+     },
+     "x": 0.53,
+     "y": 0.2,
+     "facing": "right",
+     "scale": 0.5,
+     "actions": [
+      {
+       "t": 0.1,
+       "do": "fly",
+       "to": 0.56,
+       "y": 0.47,
+       "dur": 3.9
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "start": 29.2,
+   "end": 33.63,
+   "board": 3.19,
+   "sky": "naglok",
+   "transition_in": "glide",
+   "camera": {
+    "move": "push",
+    "amount": 0.05,
+    "focus": [
+     0.6,
+     0.5
+    ]
+   },
+   "set": [
+    {
+     "piece": "vasuki_court",
+     "at": 2.74
+    }
+   ],
+   "cast": [
+    {
+     "id": "han",
+     "type": "hanuman",
+     "x": 0.165,
+     "facing": "right",
+     "actions": [
+      {
+       "t": 3.34,
+       "do": "raise_arm",
+       "dur": 0.9
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s09",
+   "start": 33.63,
+   "end": 37.73,
+   "board": 2.95,
+   "sky": "naglok",
+   "transition_in": "dissolve",
+   "camera": {
+    "move": "push",
+    "amount": 0.06,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "set": [
+    {
+     "piece": "ring_mountain"
+    }
+   ],
+   "cast": [
+    {
+     "id": "han",
+     "type": "hanuman",
+     "x": 0.118,
+     "facing": "right",
+     "actions": [
+      {
+       "t": 0.72,
+       "do": "raise_arm",
+       "dur": 0.9
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "start": 37.73,
+   "end": 40.96,
+   "board": 2.33,
+   "sky": "naglok",
+   "transition_in": "glide",
+   "camera": {
+    "move": "push",
+    "amount": 0.05,
+    "focus": [
+     0.5,
+     0.4
+    ]
+   },
+   "set": [
+    {
+     "piece": "yuga_wheel"
+    }
+   ],
+   "cast": [
+    {
+     "id": "han",
+     "type": "hanuman",
+     "opts": {
+      "held": "none"
+     },
+     "x": 0.5,
+     "facing": "right",
+     "actions": [
+      {
+       "t": 0,
+       "do": "pranam"
+      },
+      {
+       "t": 1.46,
+       "do": "nod",
+       "dur": 1.2,
+       "times": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s11",
+   "start": 40.96,
+   "end": 48.46,
+   "board": 5.4,
+   "sky": "bhor",
+   "transition_in": "glide",
+   "camera": {
+    "move": "push",
+    "amount": 0.05,
+    "focus": [
+     0.5,
+     0.55
+    ]
+   },
+   "set": [
+    {
+     "piece": "palace_gate",
+     "time": "sun",
+     "petals": 44
+    }
+   ],
+   "cast": [
+    {
+     "id": "han",
+     "type": "hanuman",
+     "opts": {
+      "held": "none"
+     },
+     "x": 0.27,
+     "facing": "right",
+     "actions": [
+      {
+       "t": 0,
+       "do": "pranam"
+      },
+      {
+       "t": 0.7,
+       "do": "kneel",
+       "dur": 1
+      },
+      {
+       "t": 2.17,
+       "do": "nod",
+       "dur": 1.2,
+       "times": 1
+      }
+     ]
+    },
+    {
+     "id": "ram",
+     "type": "ram",
+     "opts": {
+      "held": "none",
+      "quiver": false,
+      "halo": false
+     },
+     "x": 0.745,
+     "facing": "left",
+     "actions": [
+      {
+       "t": 1.6,
+       "do": "bless",
+       "dur": 1.2
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

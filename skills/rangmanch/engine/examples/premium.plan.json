@@ -1,0 +1,609 @@
+{
+ "title": "the premium 9:16 stages: only x is given, the stage places the feet and the size",
+ "format": "9x16",
+ "fps": 30,
+ "duration": 48,
+ "captions": {
+  "mode": "none",
+  "cards": []
+ },
+ "shots": [
+  {
+   "id": "p01",
+   "start": 0,
+   "end": 3,
+   "board": 2.4,
+   "label": "palace_gate",
+   "sky": "ayodhya",
+   "transition_in": "curtain_open",
+   "set": [
+    {
+     "piece": "palace_gate"
+    }
+   ],
+   "camera": {
+    "move": "none"
+   },
+   "cast": [
+    {
+     "id": "yama",
+     "type": "yama",
+     "x": 0.27,
+     "facing": "right",
+     "rides": "buffalo"
+    },
+    {
+     "id": "han",
+     "type": "hanuman",
+     "x": 0.79,
+     "facing": "left",
+     "actions": [
+      {
+       "t": 0.8,
+       "do": "plant"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p02",
+   "start": 3,
+   "end": 6,
+   "board": 2.4,
+   "label": "folk_box",
+   "sky": "court",
+   "transition_in": "glide",
+   "set": [
+    {
+     "piece": "folk_box"
+    }
+   ],
+   "camera": {
+    "move": "none"
+   },
+   "cast": [
+    {
+     "id": "han",
+     "type": "hanuman",
+     "x": 0.49,
+     "facing": "right",
+     "opts": {
+      "held": "none"
+     },
+     "actions": [
+      {
+       "t": 0,
+       "do": "pranam"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p03",
+   "start": 6,
+   "end": 9,
+   "board": 2.4,
+   "label": "ayodhya",
+   "sky": "bhor",
+   "transition_in": "cut",
+   "set": [
+    {
+     "piece": "ayodhya",
+     "time": "sun"
+    }
+   ],
+   "camera": {
+    "move": "none"
+   },
+   "cast": [
+    {
+     "id": "ram",
+     "type": "ram",
+     "x": 0.3,
+     "facing": "right"
+    },
+    {
+     "id": "lak",
+     "type": "lakshman",
+     "x": 0.68,
+     "facing": "left"
+    }
+   ]
+  },
+  {
+   "id": "p04",
+   "start": 9,
+   "end": 12,
+   "board": 2.4,
+   "label": "ram_court",
+   "sky": "court",
+   "transition_in": "glide",
+   "set": [
+    {
+     "piece": "ram_court",
+     "name": "AYODHYA"
+    }
+   ],
+   "camera": {
+    "move": "none"
+   },
+   "cast": [
+    {
+     "id": "ram",
+     "type": "ram",
+     "x": 0.3,
+     "facing": "right",
+     "opts": {
+      "held": "none",
+      "quiver": false
+     },
+     "actions": [
+      {
+       "t": 0.5,
+       "do": "offer"
+      }
+     ]
+    },
+    {
+     "id": "han",
+     "type": "hanuman",
+     "x": 0.8,
+     "facing": "left",
+     "opts": {
+      "held": "none"
+     },
+     "actions": [
+      {
+       "t": 0,
+       "do": "pranam"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p05",
+   "start": 12,
+   "end": 15,
+   "board": 2.4,
+   "label": "patal_shaft",
+   "sky": "naglok",
+   "transition_in": "cut",
+   "set": [
+    {
+     "piece": "patal_shaft"
+    }
+   ],
+   "camera": {
+    "move": "none"
+   },
+   "cast": [
+    {
+     "id": "han",
+     "type": "hanuman",
+     "x": 0.55,
+     "facing": "right",
+     "opts": {
+      "pose": "fly",
+      "flyAngle": 118
+     }
+    }
+   ]
+  },
+  {
+   "id": "p06",
+   "start": 15,
+   "end": 18,
+   "board": 2.4,
+   "label": "vasuki_court",
+   "sky": "naglok",
+   "transition_in": "glide",
+   "set": [
+    {
+     "piece": "vasuki_court",
+     "at": 0.5
+    }
+   ],
+   "camera": {
+    "move": "none"
+   },
+   "cast": [
+    {
+     "id": "han",
+     "type": "hanuman",
+     "x": 0.165,
+     "facing": "right",
+     "opts": {
+      "held": "gada",
+      "pose": "stand"
+     }
+    }
+   ]
+  },
+  {
+   "id": "p07",
+   "start": 18,
+   "end": 21,
+   "board": 2.4,
+   "label": "ring_mountain",
+   "sky": "naglok",
+   "transition_in": "cut",
+   "set": [
+    {
+     "piece": "ring_mountain"
+    }
+   ],
+   "camera": {
+    "move": "none"
+   },
+   "cast": [
+    {
+     "id": "han",
+     "type": "hanuman",
+     "x": 0.118,
+     "facing": "right",
+     "actions": [
+      {
+       "t": 0.5,
+       "do": "raise_arm"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p08",
+   "start": 21,
+   "end": 24,
+   "board": 2.4,
+   "label": "yuga_wheel",
+   "sky": "naglok",
+   "transition_in": "glide",
+   "set": [
+    {
+     "piece": "yuga_wheel"
+    }
+   ],
+   "camera": {
+    "move": "none"
+   },
+   "cast": [
+    {
+     "id": "han",
+     "type": "hanuman",
+     "x": 0.5,
+     "facing": "right",
+     "opts": {
+      "held": "none"
+     },
+     "actions": [
+      {
+       "t": 0,
+       "do": "pranam"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p09",
+   "start": 24,
+   "end": 27,
+   "board": 2.4,
+   "label": "river_morning",
+   "sky": "subah",
+   "transition_in": "cut",
+   "set": [
+    {
+     "piece": "river_morning"
+    }
+   ],
+   "camera": {
+    "move": "none"
+   },
+   "cast": [
+    {
+     "id": "sik",
+     "type": "sikandar",
+     "x": 0.35,
+     "facing": "right",
+     "rides": "horse"
+    }
+   ]
+  },
+  {
+   "id": "p10",
+   "start": 27,
+   "end": 30,
+   "board": 2.4,
+   "label": "river_armies",
+   "sky": "jhelum",
+   "transition_in": "glide",
+   "set": [
+    {
+     "piece": "river_armies"
+    }
+   ],
+   "camera": {
+    "move": "none"
+   },
+   "cast": [
+    {
+     "id": "sik",
+     "type": "sikandar",
+     "x": 0.24,
+     "facing": "right",
+     "rides": null
+    },
+    {
+     "id": "por",
+     "type": "porus",
+     "x": 0.74,
+     "facing": "left"
+    }
+   ]
+  },
+  {
+   "id": "p11",
+   "start": 30,
+   "end": 33,
+   "board": 2.4,
+   "label": "storm_boat",
+   "sky": "toofan",
+   "transition_in": "cut",
+   "set": [
+    {
+     "piece": "storm_boat",
+     "flash": [
+      1.4
+     ]
+    }
+   ],
+   "camera": {
+    "move": "none"
+   },
+   "cast": [
+    {
+     "id": "w1",
+     "type": "warrior",
+     "x": 0.2,
+     "facing": "right",
+     "opts": {
+      "held": "spear"
+     },
+     "actions": [
+      {
+       "t": 0,
+       "do": "boat"
+      }
+     ]
+    },
+    {
+     "id": "sik",
+     "type": "sikandar",
+     "x": 0.5,
+     "facing": "right",
+     "rides": null,
+     "actions": [
+      {
+       "t": 0,
+       "do": "boat"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p12",
+   "start": 33,
+   "end": 36,
+   "board": 2.4,
+   "label": "battlefield",
+   "sky": "maidan",
+   "transition_in": "glide",
+   "set": [
+    {
+     "piece": "battlefield"
+    }
+   ],
+   "camera": {
+    "move": "none"
+   },
+   "cast": [
+    {
+     "id": "sik",
+     "type": "sikandar",
+     "x": 0.25,
+     "facing": "right",
+     "rides": "horse",
+     "opts": {
+      "held": "sword"
+     },
+     "actions": [
+      {
+       "t": 0.3,
+       "do": "charge",
+       "cut": 1.6
+      }
+     ]
+    },
+    {
+     "id": "por",
+     "type": "porus",
+     "x": 0.77,
+     "facing": "left",
+     "rides": "elephant",
+     "opts": {
+      "held": "spear"
+     }
+    }
+   ]
+  },
+  {
+   "id": "p13",
+   "start": 36,
+   "end": 39,
+   "board": 2.4,
+   "label": "evening_field",
+   "sky": "sanjh",
+   "transition_in": "cut",
+   "set": [
+    {
+     "piece": "evening_field"
+    }
+   ],
+   "camera": {
+    "move": "none"
+   },
+   "cast": [
+    {
+     "id": "por",
+     "type": "porus",
+     "x": 0.5,
+     "facing": "right",
+     "rides": null,
+     "opts": {
+      "held": "spear"
+     },
+     "actions": [
+      {
+       "t": 3,
+       "do": "stagger"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p14",
+   "start": 39,
+   "end": 42,
+   "board": 2.4,
+   "label": "royal_tent",
+   "sky": "shivir",
+   "transition_in": "glide",
+   "set": [
+    {
+     "piece": "royal_tent"
+    }
+   ],
+   "camera": {
+    "move": "none"
+   },
+   "cast": [
+    {
+     "id": "por",
+     "type": "porus",
+     "x": 0.25,
+     "facing": "right",
+     "rides": null,
+     "opts": {
+      "held": "none"
+     }
+    },
+    {
+     "id": "sik",
+     "type": "sikandar",
+     "x": 0.77,
+     "facing": "left",
+     "rides": null,
+     "opts": {
+      "held": "none"
+     },
+     "actions": [
+      {
+       "t": 0.4,
+       "do": "point"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p15",
+   "start": 42,
+   "end": 45,
+   "board": 2.4,
+   "label": "arch_hall",
+   "sky": "shivir",
+   "transition_in": "cut",
+   "set": [
+    {
+     "piece": "arch_hall"
+    }
+   ],
+   "camera": {
+    "move": "none"
+   },
+   "cast": [
+    {
+     "id": "por",
+     "type": "porus",
+     "x": 0.5,
+     "facing": "right",
+     "rides": null,
+     "opts": {
+      "held": "none"
+     },
+     "actions": [
+      {
+       "t": 0.4,
+       "do": "point"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p16",
+   "start": 45,
+   "end": 48,
+   "board": 2.4,
+   "label": "festival_hall",
+   "sky": "naya_din",
+   "transition_in": "glide",
+   "set": [
+    {
+     "piece": "festival_hall",
+     "at": 0.4
+    }
+   ],
+   "camera": {
+    "move": "none"
+   },
+   "cast": [
+    {
+     "id": "sik",
+     "type": "sikandar",
+     "x": 0.2,
+     "facing": "right",
+     "rides": null,
+     "opts": {
+      "held": "none"
+     }
+    },
+    {
+     "id": "por",
+     "type": "porus",
+     "x": 0.8,
+     "facing": "left",
+     "rides": null,
+     "opts": {
+      "held": "none"
+     },
+     "actions": [
+      {
+       "t": 0,
+       "do": "pranam"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "end": {
+  "type": "none"
+ }
+}

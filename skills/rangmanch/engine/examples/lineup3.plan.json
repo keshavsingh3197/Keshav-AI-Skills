@@ -1,0 +1,212 @@
+{
+ "title": "pack 3 line-up",
+ "format": "9x16",
+ "fps": 30,
+ "duration": 16,
+ "captions": {
+  "mode": "none",
+  "cards": []
+ },
+ "shots": [
+  {
+   "id": "c1",
+   "start": 0,
+   "end": 2,
+   "board": 1,
+   "label": "arjun + karna",
+   "sky": "bhor",
+   "transition_in": "curtain_open",
+   "camera": {
+    "move": "none"
+   },
+   "set": [],
+   "cast": [
+    {
+     "id": "arjun",
+     "type": "arjun",
+     "x": 0.27,
+     "facing": "right",
+     "y": 0.76,
+     "scale": 1.12
+    },
+    {
+     "id": "karna",
+     "type": "karna",
+     "x": 0.74,
+     "facing": "left",
+     "y": 0.76,
+     "scale": 1.12
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "start": 2,
+   "end": 4,
+   "board": 1,
+   "label": "durga on her lion",
+   "sky": "bhor",
+   "transition_in": "cut",
+   "camera": {
+    "move": "none"
+   },
+   "set": [],
+   "cast": [
+    {
+     "id": "durgar",
+     "type": "durga",
+     "x": 0.5,
+     "facing": "right",
+     "y": 0.76,
+     "scale": 1.05,
+     "rides": "sher"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "start": 4,
+   "end": 6,
+   "board": 1,
+   "label": "durga",
+   "sky": "bhor",
+   "transition_in": "cut",
+   "camera": {
+    "move": "none"
+   },
+   "set": [],
+   "cast": [
+    {
+     "id": "durga",
+     "type": "durga",
+     "x": 0.5,
+     "facing": "right",
+     "y": 0.76,
+     "scale": 1.4
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "start": 6,
+   "end": 8,
+   "board": 1,
+   "label": "narasimha + prahlad",
+   "sky": "bhor",
+   "transition_in": "cut",
+   "camera": {
+    "move": "none"
+   },
+   "set": [],
+   "cast": [
+    {
+     "id": "narasimha",
+     "type": "narasimha",
+     "x": 0.27,
+     "facing": "right",
+     "y": 0.76,
+     "scale": 1.12
+    },
+    {
+     "id": "prahlad",
+     "type": "prahlad",
+     "x": 0.74,
+     "facing": "left",
+     "y": 0.76,
+     "scale": 1.12
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "start": 8,
+   "end": 10,
+   "board": 1,
+   "label": "hiranyakashipu + mahishasur",
+   "sky": "bhor",
+   "transition_in": "cut",
+   "camera": {
+    "move": "none"
+   },
+   "set": [],
+   "cast": [
+    {
+     "id": "hiranyakashipu",
+     "type": "hiranyakashipu",
+     "x": 0.27,
+     "facing": "right",
+     "y": 0.76,
+     "scale": 1.12
+    },
+    {
+     "id": "mahishasur",
+     "type": "mahishasur",
+     "x": 0.74,
+     "facing": "left",
+     "y": 0.76,
+     "scale": 1.12
+    }
+   ]
+  },
+  {
+   "id": "s0",
+   "start": 10,
+   "end": 13,
+   "board": 1,
+   "label": "rath",
+   "sky": "kurukshetra",
+   "transition_in": "cut",
+   "set": [
+    {
+     "piece": "kurukshetra"
+    }
+   ],
+   "camera": {
+    "move": "none"
+   },
+   "cast": [
+    {
+     "id": "arjun0",
+     "type": "arjun",
+     "x": 0.5,
+     "facing": "right",
+     "rides": "rath"
+    }
+   ]
+  },
+  {
+   "id": "s1",
+   "start": 13,
+   "end": 16,
+   "board": 1.5,
+   "label": "karna_rath",
+   "sky": "kurukshetra",
+   "transition_in": "cut",
+   "set": [
+    {
+     "piece": "kurukshetra",
+     "arrows": true
+    }
+   ],
+   "camera": {
+    "move": "none"
+   },
+   "cast": [
+    {
+     "id": "karna1",
+     "type": "karna",
+     "x": 0.5,
+     "facing": "left",
+     "rides": "rath",
+     "mount_opts": {
+      "driver": "charioteer",
+      "flag": "sun"
+     }
+    }
+   ]
+  }
+ ],
+ "end": {
+  "type": "none"
+ }
+}

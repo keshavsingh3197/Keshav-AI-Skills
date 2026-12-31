@@ -1,0 +1,17 @@
+# build output and scratch
+_site/
+dist/
+_tmp/
+# dependencies and environments
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.pyc
+# renders and local-only media inside skills
+skills/**/out/
+skills/**/renders/
+*.log
+.env
+.DS_Store
+Thumbs.db

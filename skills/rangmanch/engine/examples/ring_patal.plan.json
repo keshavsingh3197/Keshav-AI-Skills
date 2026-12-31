@@ -1,0 +1,564 @@
+{
+ "title": "Example: the ring that fell to Patal (made-up timing, no voice)",
+ "format": "9x16",
+ "fps": 30,
+ "duration": 18.6,
+ "captions": {
+  "mode": "hindi",
+  "cards": [
+   {
+    "start": 0.2,
+    "end": 1.5,
+    "words": [
+     {
+      "w": "द्वार",
+      "start": 0.25,
+      "end": 0.52,
+      "accent": false
+     },
+     {
+      "w": "पर",
+      "start": 0.55,
+      "end": 0.82,
+      "accent": false
+     },
+     {
+      "w": "हनुमान",
+      "start": 0.85,
+      "end": 1.12,
+      "accent": true
+     },
+     {
+      "w": "जी",
+      "start": 1.15,
+      "end": 1.42,
+      "accent": false
+     }
+    ]
+   },
+   {
+    "start": 1.6,
+    "end": 2.9,
+    "words": [
+     {
+      "w": "और",
+      "start": 1.65,
+      "end": 2.02,
+      "accent": false
+     },
+     {
+      "w": "यमराज",
+      "start": 2.05,
+      "end": 2.42,
+      "accent": true
+     },
+     {
+      "w": "आए",
+      "start": 2.45,
+      "end": 2.82,
+      "accent": false
+     }
+    ]
+   },
+   {
+    "start": 3.2,
+    "end": 4.5,
+    "words": [
+     {
+      "w": "एक",
+      "start": 3.25,
+      "end": 3.52,
+      "accent": false
+     },
+     {
+      "w": "अद्भुत",
+      "start": 3.55,
+      "end": 3.82,
+      "accent": false
+     },
+     {
+      "w": "लीला",
+      "start": 3.85,
+      "end": 4.12,
+      "accent": true
+     },
+     {
+      "w": "रची",
+      "start": 4.15,
+      "end": 4.42,
+      "accent": false
+     }
+    ]
+   },
+   {
+    "start": 4.6,
+    "end": 5.9,
+    "words": [
+     {
+      "w": "श्री",
+      "start": 4.65,
+      "end": 5.02,
+      "accent": false
+     },
+     {
+      "w": "राम",
+      "start": 5.05,
+      "end": 5.42,
+      "accent": true
+     },
+     {
+      "w": "ने",
+      "start": 5.45,
+      "end": 5.82,
+      "accent": false
+     }
+    ]
+   },
+   {
+    "start": 6.2,
+    "end": 7.4,
+    "words": [
+     {
+      "w": "उन्होंने",
+      "start": 6.25,
+      "end": 6.587,
+      "accent": false
+     },
+     {
+      "w": "अपनी",
+      "start": 6.617,
+      "end": 6.953,
+      "accent": false
+     },
+     {
+      "w": "अंगूठी",
+      "start": 6.983,
+      "end": 7.32,
+      "accent": true
+     }
+    ]
+   },
+   {
+    "start": 7.5,
+    "end": 8.9,
+    "words": [
+     {
+      "w": "फ़र्श",
+      "start": 7.55,
+      "end": 7.845,
+      "accent": false
+     },
+     {
+      "w": "की",
+      "start": 7.875,
+      "end": 8.17,
+      "accent": false
+     },
+     {
+      "w": "दरार",
+      "start": 8.2,
+      "end": 8.495,
+      "accent": true
+     },
+     {
+      "w": "में",
+      "start": 8.525,
+      "end": 8.82,
+      "accent": false
+     }
+    ]
+   },
+   {
+    "start": 9.2,
+    "end": 10.5,
+    "words": [
+     {
+      "w": "और",
+      "start": 9.25,
+      "end": 9.52,
+      "accent": false
+     },
+     {
+      "w": "हनुमान",
+      "start": 9.55,
+      "end": 9.82,
+      "accent": true
+     },
+     {
+      "w": "जी",
+      "start": 9.85,
+      "end": 10.12,
+      "accent": false
+     },
+     {
+      "w": "को",
+      "start": 10.15,
+      "end": 10.42,
+      "accent": false
+     }
+    ]
+   },
+   {
+    "start": 10.6,
+    "end": 11.9,
+    "words": [
+     {
+      "w": "पाताल",
+      "start": 10.65,
+      "end": 11.02,
+      "accent": true
+     },
+     {
+      "w": "लोक",
+      "start": 11.05,
+      "end": 11.42,
+      "accent": false
+     },
+     {
+      "w": "भेजा",
+      "start": 11.45,
+      "end": 11.82,
+      "accent": false
+     }
+    ]
+   },
+   {
+    "start": 12.2,
+    "end": 13.5,
+    "words": [
+     {
+      "w": "वहाँ",
+      "start": 12.25,
+      "end": 12.62,
+      "accent": false
+     },
+     {
+      "w": "हज़ारों",
+      "start": 12.65,
+      "end": 13.02,
+      "accent": false
+     },
+     {
+      "w": "अंगूठियाँ",
+      "start": 13.05,
+      "end": 13.42,
+      "accent": true
+     }
+    ]
+   },
+   {
+    "start": 13.6,
+    "end": 14.9,
+    "words": [
+     {
+      "w": "चमक",
+      "start": 13.65,
+      "end": 14.02,
+      "accent": true
+     },
+     {
+      "w": "रही",
+      "start": 14.05,
+      "end": 14.42,
+      "accent": false
+     },
+     {
+      "w": "थीं",
+      "start": 14.45,
+      "end": 14.82,
+      "accent": false
+     }
+    ]
+   },
+   {
+    "start": 15.2,
+    "end": 16,
+    "words": [
+     {
+      "w": "जहाँ",
+      "start": 15.25,
+      "end": 15.453,
+      "accent": false
+     },
+     {
+      "w": "भक्ति",
+      "start": 15.483,
+      "end": 15.687,
+      "accent": true
+     },
+     {
+      "w": "है",
+      "start": 15.717,
+      "end": 15.92,
+      "accent": false
+     }
+    ]
+   }
+  ]
+ },
+ "shots": [
+  {
+   "id": "door",
+   "start": 0,
+   "end": 3,
+   "transition_in": "curtain_open",
+   "camera": {
+    "move": "push",
+    "amount": 0.03
+   },
+   "sky": "night",
+   "set": [
+    {
+     "piece": "palace_door"
+    }
+   ],
+   "title": {
+    "hindi": "राम का द्वार",
+    "x": 0.5,
+    "y": 0.08,
+    "scale": 0.8
+   },
+   "cast": [
+    {
+     "id": "hanuman",
+     "type": "hanuman",
+     "x": 0.35,
+     "facing": "right",
+     "actions": [
+      {
+       "t": 0.3,
+       "do": "raise_arm"
+      },
+      {
+       "t": 1.6,
+       "do": "lower_arm"
+      }
+     ]
+    },
+    {
+     "id": "yama",
+     "type": "yama",
+     "rides": "buffalo",
+     "x": 0.76,
+     "facing": "left",
+     "scale": 0.8,
+     "actions": [
+      {
+       "t": 0.4,
+       "do": "point"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "court",
+   "start": 3,
+   "end": 6,
+   "transition_in": "dissolve",
+   "camera": {
+    "move": "push",
+    "amount": 0.03
+   },
+   "sky": "ember",
+   "set": [
+    {
+     "piece": "lanka_hall"
+    }
+   ],
+   "cast": [
+    {
+     "id": "ram",
+     "type": "ram",
+     "x": 0.5,
+     "facing": "right",
+     "actions": [
+      {
+       "t": 0.3,
+       "do": "raise_arm"
+      },
+      {
+       "t": 1.6,
+       "do": "point"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ring_falls",
+   "start": 6,
+   "end": 9,
+   "transition_in": "cut",
+   "camera": {
+    "move": "push",
+    "amount": 0.03
+   },
+   "sky": "ember",
+   "set": [
+    {
+     "piece": "lanka_hall"
+    },
+    {
+     "piece": "floor_crack",
+     "x": 0.52
+    }
+   ],
+   "cast": [
+    {
+     "id": "ram",
+     "type": "ram",
+     "x": 0.3,
+     "facing": "right",
+     "opts": {
+      "held": "ring"
+     },
+     "actions": [
+      {
+       "t": 0.8,
+       "do": "drop_ring"
+      }
+     ]
+    },
+    {
+     "id": "hanuman",
+     "type": "hanuman",
+     "x": 0.72,
+     "facing": "left",
+     "actions": [
+      {
+       "t": 1.6,
+       "do": "bow",
+       "dur": 0.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "patal",
+   "start": 9,
+   "end": 12,
+   "transition_in": "slit",
+   "camera": {
+    "move": "push",
+    "amount": 0.03
+   },
+   "sky": "patal",
+   "set": [
+    {
+     "piece": "patal"
+    }
+   ],
+   "title": {
+    "hindi": "पाताल लोक",
+    "x": 0.5,
+    "y": 0.08,
+    "scale": 0.8
+   },
+   "cast": [
+    {
+     "id": "hanuman",
+     "type": "hanuman",
+     "opts": {
+      "pose": "fly"
+     },
+     "x": 0.75,
+     "y": 0.62,
+     "facing": "left",
+     "actions": [
+      {
+       "t": 0,
+       "do": "fly",
+       "to": 0.35,
+       "y": 0.66,
+       "dur": 3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ring_heap",
+   "start": 12,
+   "end": 15,
+   "transition_in": "cut",
+   "camera": {
+    "move": "push",
+    "amount": 0.03
+   },
+   "sky": "patal",
+   "set": [
+    {
+     "piece": "patal"
+    },
+    {
+     "piece": "ring_heap",
+     "x": 0.64
+    }
+   ],
+   "cast": [
+    {
+     "id": "hanuman",
+     "type": "hanuman",
+     "opts": {
+      "pose": "stand"
+     },
+     "x": 0.28,
+     "facing": "right",
+     "actions": [
+      {
+       "t": 0.4,
+       "do": "point"
+      },
+      {
+       "t": 1.7,
+       "do": "bow"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bow",
+   "start": 15,
+   "end": 18.6,
+   "transition_in": "dissolve",
+   "camera": {
+    "move": "push",
+    "amount": 0.03
+   },
+   "sky": "night",
+   "set": [
+    {
+     "piece": "palace_door"
+    }
+   ],
+   "cast": [
+    {
+     "id": "hanuman",
+     "type": "hanuman",
+     "opts": {
+      "pose": "stand"
+     },
+     "x": 0.5,
+     "facing": "right",
+     "actions": [
+      {
+       "t": 0.2,
+       "do": "nod"
+      },
+      {
+       "t": 0.8,
+       "do": "kneel"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "end": {
+  "type": "curtain_close",
+  "cta": "रामकथा"
+ }
+}

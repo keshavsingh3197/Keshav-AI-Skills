@@ -1,0 +1,725 @@
+{
+ "title": "Narasimha and Prahlad (example film, after the Bhagavata Purana, book 7)",
+ "format": "9x16",
+ "fps": 30,
+ "duration": 33.4,
+ "captions": {
+  "mode": "hindi",
+  "cards": [
+   {
+    "start": 0.6,
+    "end": 2.81,
+    "words": [
+     {
+      "w": "एक",
+      "start": 0.6,
+      "end": 1.11
+     },
+     {
+      "w": "असुर",
+      "start": 1.17,
+      "end": 1.68,
+      "accent": true
+     },
+     {
+      "w": "राजा",
+      "start": 1.73,
+      "end": 2.24
+     },
+     {
+      "w": "था",
+      "start": 2.3,
+      "end": 2.81
+     }
+    ]
+   },
+   {
+    "start": 2.87,
+    "end": 3.94,
+    "words": [
+     {
+      "w": "नाम",
+      "start": 2.87,
+      "end": 3.38
+     },
+     {
+      "w": "हिरण्यकशिपु",
+      "start": 3.43,
+      "end": 3.94,
+      "accent": true
+     }
+    ]
+   },
+   {
+    "start": 4.7,
+    "end": 6.15,
+    "words": [
+     {
+      "w": "उसका",
+      "start": 4.7,
+      "end": 5.15
+     },
+     {
+      "w": "बेटा",
+      "start": 5.2,
+      "end": 5.65
+     },
+     {
+      "w": "प्रह्लाद",
+      "start": 5.7,
+      "end": 6.15,
+      "accent": true
+     }
+    ]
+   },
+   {
+    "start": 6.2,
+    "end": 8.15,
+    "words": [
+     {
+      "w": "विष्णु",
+      "start": 6.2,
+      "end": 6.65
+     },
+     {
+      "w": "का",
+      "start": 6.7,
+      "end": 7.15
+     },
+     {
+      "w": "भक्त",
+      "start": 7.2,
+      "end": 7.65,
+      "accent": true
+     },
+     {
+      "w": "था",
+      "start": 7.7,
+      "end": 8.15
+     }
+    ]
+   },
+   {
+    "start": 8.8,
+    "end": 9.8,
+    "words": [
+     {
+      "w": "राजा",
+      "start": 8.8,
+      "end": 9.11
+     },
+     {
+      "w": "ने",
+      "start": 9.15,
+      "end": 9.46
+     },
+     {
+      "w": "पूछा",
+      "start": 9.49,
+      "end": 9.8,
+      "accent": true
+     }
+    ]
+   },
+   {
+    "start": 9.84,
+    "end": 11.18,
+    "words": [
+     {
+      "w": "कहाँ",
+      "start": 9.84,
+      "end": 10.15
+     },
+     {
+      "w": "है",
+      "start": 10.18,
+      "end": 10.49
+     },
+     {
+      "w": "तेरा",
+      "start": 10.53,
+      "end": 10.84
+     },
+     {
+      "w": "विष्णु",
+      "start": 10.87,
+      "end": 11.18,
+      "accent": true
+     }
+    ]
+   },
+   {
+    "start": 11.22,
+    "end": 12.57,
+    "words": [
+     {
+      "w": "क्या",
+      "start": 11.22,
+      "end": 11.53
+     },
+     {
+      "w": "इस",
+      "start": 11.56,
+      "end": 11.87
+     },
+     {
+      "w": "खंभे",
+      "start": 11.91,
+      "end": 12.22,
+      "accent": true
+     },
+     {
+      "w": "में",
+      "start": 12.25,
+      "end": 12.57
+     }
+    ]
+   },
+   {
+    "start": 13.2,
+    "end": 14.61,
+    "words": [
+     {
+      "w": "प्रह्लाद",
+      "start": 13.2,
+      "end": 13.64
+     },
+     {
+      "w": "ने",
+      "start": 13.69,
+      "end": 14.12
+     },
+     {
+      "w": "कहा",
+      "start": 14.17,
+      "end": 14.61,
+      "accent": true
+     }
+    ]
+   },
+   {
+    "start": 14.66,
+    "end": 16.55,
+    "words": [
+     {
+      "w": "वे",
+      "start": 14.66,
+      "end": 15.09
+     },
+     {
+      "w": "हर",
+      "start": 15.14,
+      "end": 15.58,
+      "accent": true
+     },
+     {
+      "w": "जगह",
+      "start": 15.63,
+      "end": 16.07
+     },
+     {
+      "w": "हैं",
+      "start": 16.11,
+      "end": 16.55
+     }
+    ]
+   },
+   {
+    "start": 17.9,
+    "end": 19.85,
+    "words": [
+     {
+      "w": "और",
+      "start": 17.9,
+      "end": 18.35
+     },
+     {
+      "w": "खंभा",
+      "start": 18.4,
+      "end": 18.85
+     },
+     {
+      "w": "फट",
+      "start": 18.9,
+      "end": 19.35,
+      "accent": true
+     },
+     {
+      "w": "गया",
+      "start": 19.4,
+      "end": 19.85
+     }
+    ]
+   },
+   {
+    "start": 19.9,
+    "end": 21.35,
+    "words": [
+     {
+      "w": "आए",
+      "start": 19.9,
+      "end": 20.35
+     },
+     {
+      "w": "नरसिंह",
+      "start": 20.4,
+      "end": 20.85,
+      "accent": true
+     },
+     {
+      "w": "भगवान",
+      "start": 20.9,
+      "end": 21.35
+     }
+    ]
+   },
+   {
+    "start": 22.1,
+    "end": 23.79,
+    "words": [
+     {
+      "w": "असुर",
+      "start": 22.1,
+      "end": 22.62
+     },
+     {
+      "w": "का",
+      "start": 22.68,
+      "end": 23.21
+     },
+     {
+      "w": "अहंकार",
+      "start": 23.27,
+      "end": 23.79,
+      "accent": true
+     }
+    ]
+   },
+   {
+    "start": 23.85,
+    "end": 25.54,
+    "words": [
+     {
+      "w": "वहीं",
+      "start": 23.85,
+      "end": 24.37
+     },
+     {
+      "w": "समाप्त",
+      "start": 24.43,
+      "end": 24.96,
+      "accent": true
+     },
+     {
+      "w": "हुआ",
+      "start": 25.02,
+      "end": 25.54
+     }
+    ]
+   },
+   {
+    "start": 26.3,
+    "end": 28.58,
+    "words": [
+     {
+      "w": "और",
+      "start": 26.3,
+      "end": 26.83
+     },
+     {
+      "w": "प्रह्लाद",
+      "start": 26.89,
+      "end": 27.41,
+      "accent": true
+     },
+     {
+      "w": "को",
+      "start": 27.47,
+      "end": 28.0
+     },
+     {
+      "w": "मिला",
+      "start": 28.06,
+      "end": 28.58
+     }
+    ]
+   },
+   {
+    "start": 28.64,
+    "end": 30.34,
+    "words": [
+     {
+      "w": "प्रभु",
+      "start": 28.64,
+      "end": 29.17
+     },
+     {
+      "w": "का",
+      "start": 29.23,
+      "end": 29.76
+     },
+     {
+      "w": "आशीर्वाद",
+      "start": 29.81,
+      "end": 30.34,
+      "accent": true
+     }
+    ]
+   }
+  ]
+ },
+ "shots": [
+  {
+   "id": "s01",
+   "start": 0,
+   "end": 4.4,
+   "sky": "asur_hall",
+   "transition_in": "curtain_open",
+   "set": [
+    {
+     "piece": "asur_hall"
+    }
+   ],
+   "cast": [
+    {
+     "id": "king",
+     "type": "hiranyakashipu",
+     "x": -0.12,
+     "facing": "right",
+     "actions": [
+      {
+       "t": 0.3,
+       "do": "walk",
+       "to": 0.5,
+       "dur": 2.6
+      },
+      {
+       "t": 3.1,
+       "do": "plant"
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "move": "push",
+    "amount": 0.05,
+    "focus": [
+     0.5,
+     0.55
+    ]
+   }
+  },
+  {
+   "id": "s02",
+   "start": 4.4,
+   "end": 8.4,
+   "sky": "court",
+   "transition_in": "glide",
+   "set": [
+    {
+     "piece": "folk_box",
+     "at": 0.5
+    }
+   ],
+   "cast": [
+    {
+     "id": "prahlad",
+     "type": "prahlad",
+     "x": 0.49,
+     "facing": "right",
+     "actions": [
+      {
+       "t": 1.6,
+       "do": "nod",
+       "dur": 1.2,
+       "times": 1
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "move": "push",
+    "amount": 0.05,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  {
+   "id": "s03",
+   "start": 8.4,
+   "end": 12.9,
+   "sky": "asur_hall",
+   "transition_in": "glide",
+   "set": [
+    {
+     "piece": "asur_hall"
+    },
+    {
+     "piece": "pillar",
+     "x": 0.5
+    }
+   ],
+   "cast": [
+    {
+     "id": "king",
+     "type": "hiranyakashipu",
+     "x": 0.2,
+     "facing": "right",
+     "actions": [
+      {
+       "t": 0.5,
+       "do": "speak",
+       "dur": 1.8
+      },
+      {
+       "t": 2.7,
+       "do": "point",
+       "dur": 1
+      }
+     ]
+    },
+    {
+     "id": "prahlad",
+     "type": "prahlad",
+     "x": 0.82,
+     "facing": "left"
+    }
+   ],
+   "camera": {
+    "move": "push",
+    "amount": 0.05,
+    "focus": [
+     0.4,
+     0.55
+    ]
+   }
+  },
+  {
+   "id": "s04",
+   "start": 12.9,
+   "end": 16.8,
+   "sky": "asur_hall",
+   "transition_in": "dissolve",
+   "set": [
+    {
+     "piece": "asur_hall"
+    },
+    {
+     "piece": "pillar",
+     "x": 0.5
+    }
+   ],
+   "cast": [
+    {
+     "id": "prahlad",
+     "type": "prahlad",
+     "x": 0.8,
+     "facing": "left",
+     "actions": [
+      {
+       "t": 0.4,
+       "do": "speak",
+       "dur": 2
+      },
+      {
+       "t": 1.5,
+       "do": "raise_arm"
+      }
+     ]
+    },
+    {
+     "id": "king",
+     "type": "hiranyakashipu",
+     "x": 0.2,
+     "facing": "right",
+     "actions": [
+      {
+       "t": 2.4,
+       "do": "strike"
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "move": "push",
+    "amount": 0.05,
+    "focus": [
+     0.6,
+     0.55
+    ]
+   }
+  },
+  {
+   "id": "s05",
+   "start": 16.8,
+   "end": 21.8,
+   "sky": "asur_hall",
+   "transition_in": "slit",
+   "set": [
+    {
+     "piece": "asur_hall"
+    },
+    {
+     "piece": "pillar",
+     "x": 0.5,
+     "at": 1.4
+    }
+   ],
+   "cast": [
+    {
+     "id": "narasimha",
+     "type": "narasimha",
+     "x": 0.5,
+     "facing": "right",
+     "actions": [
+      {
+       "t": 1.5,
+       "do": "enter_fade"
+      },
+      {
+       "t": 2.6,
+       "do": "roar",
+       "dur": 1.6
+      }
+     ]
+    },
+    {
+     "id": "prahlad",
+     "type": "prahlad",
+     "x": 0.86,
+     "facing": "left",
+     "actions": [
+      {
+       "t": 3,
+       "do": "bow"
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "move": "push",
+    "amount": 0.05,
+    "focus": [
+     0.5,
+     0.55
+    ]
+   },
+   "sfx": [
+    {
+     "t": 1.6,
+     "kind": "conch"
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "start": 21.8,
+   "end": 26,
+   "sky": "asur_hall",
+   "transition_in": "dissolve",
+   "set": [
+    {
+     "piece": "asur_hall"
+    }
+   ],
+   "cast": [
+    {
+     "id": "narasimha",
+     "type": "narasimha",
+     "x": 0.28,
+     "facing": "right",
+     "actions": [
+      {
+       "t": 0.4,
+       "do": "raise_arm"
+      }
+     ]
+    },
+    {
+     "id": "king",
+     "type": "hiranyakashipu",
+     "x": 0.78,
+     "facing": "left",
+     "actions": [
+      {
+       "t": 0.7,
+       "do": "stagger"
+      },
+      {
+       "t": 2.4,
+       "do": "exit_fade"
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "move": "push",
+    "amount": 0.05,
+    "focus": [
+     0.45,
+     0.55
+    ]
+   }
+  },
+  {
+   "id": "s07",
+   "start": 26,
+   "end": 33.4,
+   "sky": "naya_din",
+   "transition_in": "glide",
+   "set": [
+    {
+     "piece": "festival_hall",
+     "at": 0.8
+    }
+   ],
+   "cast": [
+    {
+     "id": "narasimha",
+     "type": "narasimha",
+     "x": 0.28,
+     "facing": "right",
+     "actions": [
+      {
+       "t": 1.2,
+       "do": "bless"
+      }
+     ]
+    },
+    {
+     "id": "prahlad",
+     "type": "prahlad",
+     "x": 0.74,
+     "facing": "left",
+     "actions": [
+      {
+       "t": 2.2,
+       "do": "kneel",
+       "dur": 1
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "move": "push",
+    "amount": 0.05,
+    "focus": [
+     0.5,
+     0.55
+    ]
+   },
+   "sfx": [
+    {
+     "t": 1.3,
+     "kind": "bell"
+    }
+   ]
+  }
+ ],
+ "end": {
+  "type": "curtain_close",
+  "cta": "your_handle"
+ }
+}

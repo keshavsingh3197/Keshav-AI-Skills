@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; media-src 'self'; style-src 'self'; script-src 'self'; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Rangmanch · AI story films on a paper stage · Keshav AI Skills</title>
+<meta name="description" content="Rangmanch is an agent skill that writes, fact-checks, voices, storyboards, renders and mixes short story films in a hand-made paper-theatre style. Preview it and download it here.">
+<meta property="og:title" content="Rangmanch · AI story films on a paper stage">
+<meta property="og:description" content="One line in, a finished 9:16 or 16:9 story film out: script, fact check, voice, storyboard, render, sound, QA.">
+<meta property="og:image" content="media/rangmanch/preview-hanuman.jpg">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/css/site.css">
+<script src="assets/js/skill.js" defer></script>
+</head>
+<body>
+<a class="sr-only" href="#main">Skip to content</a>
+
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="./"><span class="brand-mark" aria-hidden="true">K</span>Keshav AI Skills</a>
+    <nav class="nav" aria-label="Page sections">
+      <a class="hide-sm" href="#abilities">What it does</a>
+      <a class="hide-sm" href="#workflow">Workflow</a>
+      <a class="hide-sm" href="#gallery">Gallery</a>
+      <a class="hide-sm" href="#explore">Explore</a>
+      <a href="#install">Install</a>
+      <a href="#download">Download</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <!-- hero -->
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <span class="eyebrow">Agent skill · Claude Code &amp; Antigravity</span>
+        <h1>Rangmanch <span class="deva" lang="hi">रंगमंच</span></h1>
+        <p class="lede">Type one line, get a finished <strong>story film</strong>. Rangmanch writes the script,
+          <strong>fact-checks every claim</strong>, voices it, times every word, plans every shot,
+          <strong>stops at a storyboard for your OK</strong>, then renders a hand-made paper-theatre film, mixes real
+          sound and hands you a scored MP4.</p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="downloads/rangmanch.zip" download data-dl-link="rangmanch">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 19h16"/></svg>
+            Download skill <small data-dl-size="rangmanch">.zip</small>
+          </a>
+          <a class="btn" href="#gallery">See the gallery</a>
+          <a class="btn" href="https://github.com/keshavsingh3197/Keshav-AI-Skills/tree/main/skills/rangmanch" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.56-.29-5.25-1.28-5.25-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.69 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5Z"/></svg>
+            Source
+          </a>
+        </div>
+        <div class="meta-row">
+          <span>9:16 · 16:9 · both</span><span>Urdu · Hindi · English voice</span><span>No video-model credits</span><span>Windows 11 first</span>
+        </div>
+      </div>
+
+      <div class="player">
+        <div class="phone">
+          <video id="preview" muted loop playsinline autoplay preload="metadata"
+                 poster="media/rangmanch/preview-hanuman.jpg" src="media/rangmanch/preview-hanuman.mp4"
+                 aria-label="Silent preview clip rendered by the Rangmanch engine"></video>
+        </div>
+        <div class="player-tabs" role="group" aria-label="Choose a preview clip">
+          <button class="chip" type="button" aria-pressed="true" data-clip="media/rangmanch/preview-hanuman">Ram's ring · mythology</button>
+          <button class="chip" type="button" aria-pressed="false" data-clip="media/rangmanch/preview-alexander">Porus · history</button>
+          <button class="chip" type="button" aria-pressed="false" id="playpause">Pause</button>
+        </div>
+        <p class="player-note">Straight from the engine, silent (the sound pass adds voice, effects and music).</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- stats -->
+  <div class="stats">
+    <div class="wrap">
+      <div class="stat"><b>18</b><span>painted full stages</span></div>
+      <div class="stat"><b data-count="people">120+</b><span>cast names</span></div>
+      <div class="stat"><b data-count="actions">38</b><span>puppet actions</span></div>
+      <div class="stat"><b data-count="sfx">35</b><span>real sound kinds</span></div>
+      <div class="stat"><b>5</b><span>caption scripts</span></div>
+      <div class="stat"><b>−14</b><span>LUFS master</span></div>
+    </div>
+  </div>
+
+  <!-- abilities -->
+  <section class="block" id="abilities">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">What it can do</span>
+        <h2>A whole small studio inside one skill</h2>
+        <p>Everything on screen is drawn in code, so there is no per-second video bill and every frame is repeatable.</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5V5a2 2 0 0 1 2-2h12v16H6a2 2 0 0 0-2 2Zm0 0A2 2 0 0 0 6 22h12"/><path d="M8 7h6M8 11h6"/></svg></div>
+          <h3>Writes the script</h3>
+          <p>A hook under 4 seconds, a fast story, a twist at 60-80 %, a one-line lesson and your call to action. You approve the final words.</p>
+        </article>
+        <article class="card">
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 12l2 2 4-4"/><path d="M12 3 4 6v6c0 5 3.4 8.3 8 9 4.6-.7 8-4 8-9V6l-8-3Z"/></svg></div>
+          <h3>Fact check &amp; Granth check</h3>
+          <p>Every claim gets a named source or is fixed or dropped before voicing. For mythology, each line names the telling it follows (Valmiki, Ramcharitmanas …).</p>
+        </article>
+        <article class="card">
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 10a7 7 0 0 0 14 0M12 17v5"/></svg></div>
+          <h3>Voice in three languages</h3>
+          <p>Your own recording (best), ElevenLabs only after you say yes, or a free edge-tts test voice. Urdu, Hindi or English, with name respellings for tricky places.</p>
+        </article>
+        <article class="card">
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7V5h16v2M9 20h6M12 5v15"/></svg></div>
+          <h3>Word-timed captions</h3>
+          <p>English small caps, Roman Urdu, Urdu Nastaliq, Hindi Devanagari or none. Hindi cards dodge the figures and carry one gold accent word.</p>
+        </article>
+        <article class="card">
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg></div>
+          <h3>Storyboard, then stop</h3>
+          <p>It renders a contact sheet and a shot list and waits. Nothing is rendered in full until you say OK, and any single shot can be redone.</p>
+        </article>
+        <article class="card">
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg></div>
+          <h3>Real sound, mastered</h3>
+          <p>Recorded CC0 effects and Indian instruments (tanpura, bansuri, sarangi, conch, bells, dhol, tabla) on every cue, music ducked 20-26 dB under the voice, mastered to −14 LUFS.</p>
+        </article>
+        <article class="card">
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l2.4 6.9H22l-6 4.6 2.3 7.2L12 16.3l-6.3 4.4L8 13.5 2 8.9h7.6L12 2Z"/></svg></div>
+          <h3>Respectful mythology</h3>
+          <p>Ram, Sita, Hanuman, Vishnu, Shiva, Krishna, Durga Maa, Narasimha, Arjun, Karna and more, with darshan poses. Deities can never fall or be played for laughs; the checker fails it.</p>
+        </article>
+        <article class="card">
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="2"/><rect x="8.5" y="2" width="7" height="20" rx="1.5" opacity=".6"/></svg></div>
+          <h3>9:16 and 16:9 from one plan</h3>
+          <p>Shorts, Reels and YouTube from the same plan. The engine re-lays the stage for each frame size. H.264 with BT.709 tags, about 28 MB for a 54 s film.</p>
+        </article>
+        <article class="card">
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18"/><path d="m7 14 4-4 3 3 5-6"/></svg></div>
+          <h3>Scored before hand-over</h3>
+          <p>A QA pass measures loudness, silent cues and music-under-voice on the exported MP4, and fails anything out of range. It never claims a film "sounds good".</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- workflow -->
+  <section class="block" id="workflow">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">How a film gets made</span>
+        <h2>Ten steps, with two hard stops</h2>
+        <p>The agent says which step it is on and what it needs from you next. Red steps are gates: it will not go past them on its own.</p>
+      </div>
+      <ol class="steps">
+        <li><b>Questions</b><span>All start questions in one message: story, language, captions, voice, format, length, music, handle.</span></li>
+        <li><b>Script</b><span>Hook, story, twist, lesson, CTA. About 2.1 words a second. You own the wording.</span></li>
+        <li class="gate"><span class="gate-tag">Gate</span><b>Fact check</b><span>A sourced row per claim; mythology names its telling. No voice before this.</span></li>
+        <li><b>Voice</b><span>Your recording, ElevenLabs after a yes, or a free test voice.</span></li>
+        <li><b>Word timing</b><span>Every word timed; captions built from your script, not from the speech-to-text guess.</span></li>
+        <li><b>Plan</b><span>plan.json anchored to spoken words, checked until it prints PASS.</span></li>
+        <li class="gate"><span class="gate-tag">Stop</span><b>Storyboard</b><span>Contact sheet + shot list. It waits for your OK.</span></li>
+        <li><b>Render</b><span>Silent film in 9:16 and/or 16:9, in the background.</span></li>
+        <li><b>Sound</b><span>Effects on every cue, ducked music, −14 LUFS / −1 dBTP master.</span></li>
+        <li><b>QA &amp; hand-over</b><span>A score, SOUND.md, credits and the MP4 paths.</span></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- gallery -->
+  <section class="block" id="gallery">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Preview</span>
+        <h2>Gallery</h2>
+        <p>Every image below was rendered by the engine in this skill from the example plans it ships with. Click any frame to enlarge it.</p>
+      </div>
+      <div class="filters" role="group" aria-label="Filter the gallery">
+        <button class="chip" type="button" aria-pressed="true" data-filter="all">All</button>
+        <button class="chip" type="button" aria-pressed="false" data-filter="stage">Painted stages</button>
+        <button class="chip" type="button" aria-pressed="false" data-filter="film">Film frames</button>
+        <button class="chip" type="button" aria-pressed="false" data-filter="cast">Cast sheets</button>
+      </div>
+      <div class="gallery" id="gallery-grid" data-src="data/rangmanch.gallery.json" aria-live="polite"></div>
+
+      <div class="two-col mt-40">
+        <div class="storyboard">
+          <h3>A real storyboard gate</h3>
+          <p class="muted">This is the sheet the agent shows before rendering: 13 shots of a 45-second film about Alexander and Porus at the Jhelum, with timestamps and captions in place.</p>
+          <button class="tile wide" type="button" data-lightbox data-full="media/rangmanch/storyboard-alexander.jpg" data-caption="Storyboard: Alexander and Porus (13 shots, 45.5 s)">
+            <img src="media/rangmanch/storyboard-alexander.jpg" alt="Storyboard contact sheet with 13 shots" loading="lazy">
+          </button>
+        </div>
+        <div class="storyboard">
+          <h3>Darshan, front-facing</h3>
+          <p class="muted">The one reverent hero frame of a film: Vishnu, Shiva or Krishna facing the viewer, never mirrored. Shown here in 16:9.</p>
+          <button class="tile wide" type="button" data-lightbox data-full="media/rangmanch/darshan_16x9.jpg" data-caption="Darshan poses in 16:9">
+            <img src="media/rangmanch/darshan_16x9.jpg" alt="Vishnu, Shiva and Krishna in front-facing darshan poses" loading="lazy">
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- explorer -->
+  <section class="block" id="explore">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Explore the engine</span>
+        <h2>Every name it knows</h2>
+        <p>The same list the skill's <code>catalog.py</code> prints and its plan checker accepts. Gold names are under the respect rules.</p>
+      </div>
+      <div class="explorer" data-src="data/rangmanch.catalog.json">
+        <div class="explorer-bar">
+          <div class="tabs" role="tablist" aria-label="Name groups" id="explorer-tabs"></div>
+          <label class="sr-only" for="explorer-search">Filter names</label>
+          <input class="search" id="explorer-search" type="search" placeholder="Filter, e.g. hanuman, rain, glide" autocomplete="off" maxlength="40">
+        </div>
+        <div class="names" id="explorer-names" role="tabpanel" aria-live="polite"></div>
+        <p class="explorer-foot" id="explorer-foot"></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- install -->
+  <section class="block" id="install">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Install</span>
+        <h2>Five minutes to your first storyboard</h2>
+        <p>Windows 11 first. The engine uses your installed Google Chrome; macOS and Linux Chrome or Chromium are found too.</p>
+      </div>
+      <div class="tabs mb-16" role="tablist" aria-label="Agent">
+        <button class="chip" role="tab" type="button" aria-selected="true" aria-controls="inst-claude" id="tab-claude">Claude Code</button>
+        <button class="chip" role="tab" type="button" aria-selected="false" aria-controls="inst-ag" id="tab-ag">Google Antigravity</button>
+      </div>
+
+      <div class="two-col">
+        <div>
+          <div class="install-step">
+            <h4>1 · Tools (once per computer)</h4>
+            <p>Node.js, ffmpeg and Python 3.10+. Skip what you already have.</p>
+            <div class="code"><pre>winget install OpenJS.NodeJS.LTS Gyan.FFmpeg Python.Python.3.12</pre><button class="copy" type="button">Copy</button></div>
+          </div>
+          <div class="install-step" id="inst-claude" role="tabpanel" aria-labelledby="tab-claude">
+            <h4>2 · Unzip into your skills folder</h4>
+            <p>Download the zip, then unzip it so the folder is <code>%USERPROFILE%\.claude\skills\rangmanch\</code>.</p>
+            <div class="code"><pre>Expand-Archive "$HOME\Downloads\rangmanch.zip" "$HOME\.claude\skills" -Force</pre><button class="copy" type="button">Copy</button></div>
+          </div>
+          <div class="install-step panel-hidden" id="inst-ag" role="tabpanel" aria-labelledby="tab-ag">
+            <h4>2 · Unzip into your workspace</h4>
+            <p>Antigravity reads <code>AGENTS.md</code>, which points to <code>SKILL.md</code>.</p>
+            <div class="code"><pre>Expand-Archive "$HOME\Downloads\rangmanch.zip" ".agents\skills" -Force</pre><button class="copy" type="button">Copy</button></div>
+          </div>
+        </div>
+        <div>
+          <div class="install-step">
+            <h4>3 · Check and install the rest</h4>
+            <p>Prints READY / MISSING for every part. <code>-Install</code> adds edge-tts + faster-whisper (~250 MB, in its own venv) and the engine's one npm package (~10 MB).</p>
+            <div class="code"><pre>powershell -ExecutionPolicy Bypass -File "$HOME\.claude\skills\rangmanch\scripts\setup.ps1" -Install</pre><button class="copy" type="button">Copy</button></div>
+          </div>
+          <div class="install-step">
+            <h4>4 · Ask for a film</h4>
+            <p>Then answer its one message of questions.</p>
+            <div class="code"><pre>make a rangmanch story about Alexander and Porus at the Jhelum</pre><button class="copy" type="button">Copy</button></div>
+          </div>
+        </div>
+      </div>
+      <p class="callout">Whisper models are never downloaded silently: Urdu and Hindi timing uses <code>large-v3-turbo</code> (1.6 GB) and the agent asks first. ElevenLabs credits are spent only after you say yes to a character count.</p>
+    </div>
+  </section>
+
+  <!-- download -->
+  <section class="block" id="download">
+    <div class="wrap">
+      <div class="download">
+        <div>
+          <span class="eyebrow">Download</span>
+          <h3>rangmanch.zip</h3>
+          <p class="muted mb-18">One folder, ready to drop into your skills directory. Built straight from the repository on every push.</p>
+          <a class="btn btn-primary" href="downloads/rangmanch.zip" download data-dl-link="rangmanch">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 19h16"/></svg>
+            Download <small data-dl-size="rangmanch">.zip</small>
+          </a>
+          <dl class="facts">
+            <dt>Files</dt><dd data-dl-files="rangmanch">…</dd>
+            <dt>SHA-256</dt><dd data-dl-sha="rangmanch">…</dd>
+            <dt>Built</dt><dd data-dl-built>…</dd>
+          </dl>
+          <div class="grid grid-2 mt-22">
+            <div>
+              <h4 class="h4">Inside</h4>
+              <ul class="list yes">
+                <li>The workflow (SKILL.md, AGENTS.md)</li>
+                <li>Render engine + figure library</li>
+                <li>10 pipeline scripts</li>
+                <li>CC0 sound effects &amp; instruments</li>
+                <li>OFL fonts (Urdu, Hindi, English)</li>
+                <li>Example plans &amp; stills</li>
+              </ul>
+            </div>
+            <div>
+              <h4 class="h4">Never inside</h4>
+              <ul class="list no">
+                <li>Music (bring your own licence)</li>
+                <li>node_modules, venvs, caches</li>
+                <li>Renders and recordings</li>
+                <li>Keys or tokens of any kind</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <pre class="tree" aria-label="Folder layout"><span class="d">rangmanch/</span>
+├─ SKILL.md            <span class="c">the workflow and its gates</span>
+├─ AGENTS.md           <span class="c">pointer for Antigravity</span>
+├─ README.md
+├─ <span class="d">references/</span>         <span class="c">script, plan, look, captions</span>
+├─ <span class="d">scripts/</span>
+│  ├─ setup.ps1        <span class="c">READY / MISSING check</span>
+│  ├─ catalog.py       <span class="c">every name the engine knows</span>
+│  ├─ voice_edge.py    <span class="c">free test voice</span>
+│  ├─ transcribe.py    <span class="c">word timing</span>
+│  ├─ make_cards.py    <span class="c">caption cards</span>
+│  ├─ check_plan.py    <span class="c">plan must PASS</span>
+│  ├─ sfx_cues.py      <span class="c">sound pass + master</span>
+│  ├─ music_pick.py
+│  └─ qa_score.py      <span class="c">final score</span>
+├─ <span class="d">engine/</span>             <span class="c">render.mjs, stage, fonts</span>
+│  ├─ <span class="d">lib/</span>             <span class="c">mythology + premium stages</span>
+│  └─ <span class="d">examples/</span>        <span class="c">plans and stills</span>
+├─ <span class="d">library/</span>            <span class="c">people, animals, props</span>
+└─ <span class="d">assets/</span>
+   ├─ <span class="d">sfx/</span>             <span class="c">CC0 effects</span>
+   └─ <span class="d">indian/</span>          <span class="c">CC0 instruments</span></pre>
+      </div>
+    </div>
+  </section>
+
+  <!-- credits -->
+  <section class="block" id="credits">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Credits &amp; limits</span>
+        <h2>Honest about what is in the box</h2>
+      </div>
+      <div class="grid grid-2">
+        <div class="card">
+          <h3>Credits</h3>
+          <ul class="list">
+            <li>Fonts: Cinzel, Cormorant Garamond, Noto Nastaliq Urdu, Tiro Devanagari Hindi, Yatra One, Poppins, all SIL OFL 1.1.</li>
+            <li>Sounds: real recordings under CC0 1.0, makers credited in <code>assets/*/CREDITS.txt</code>.</li>
+            <li>The Granth-check idea is credited to <code>i-amraj/mytho-animator-skill</code> (MIT).</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Known limits</h3>
+          <ul class="list">
+            <li>No bundled fire, sword or war-horn recording yet; close real stand-ins play, or add your own file.</li>
+            <li>edge-tts is a test voice; your own recording sounds best.</li>
+            <li>Mythology tellings differ; each film follows the one named in its Granth check.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<dialog class="lightbox" id="lightbox" aria-label="Image viewer">
+  <figure><img alt=""><figcaption></figcaption></figure>
+  <button class="lb-close" type="button" aria-label="Close">×</button>
+  <button class="lb-nav lb-prev" type="button" aria-label="Previous image">‹</button>
+  <button class="lb-nav lb-next" type="button" aria-label="Next image">›</button>
+</dialog>
+
+<footer>
+  <div class="wrap">
+    <span>Keshav AI Skills · Rangmanch</span>
+    <span><a href="./">All skills</a> · <a href="https://github.com/keshavsingh3197/Keshav-AI-Skills" rel="noopener">GitHub</a></span>
+  </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,400 @@
+{
+ "pack": "premium stages (18 full backgrounds) + character pack 3: Arjun, Karna, Durga Maa, Narasimha, Prahlad, Hiranyakashipu, Mahishasur, Porus, Sikandar, the war chariot",
+ "scripts": [
+  "lib/show.js",
+  "lib/show_cast.js",
+  "lib/show_court.js",
+  "lib/show_war.js",
+  "lib/show_war_v.js",
+  "lib/show_war_v2.js",
+  "lib/show_han_v.js",
+  "lib/premium.js",
+  "lib/myth4.js"
+ ],
+ "respect": {
+  "types": [
+   "arjun",
+   "karna",
+   "durga",
+   "narasimha",
+   "prahlad"
+  ],
+  "animal_types": [
+   "sher",
+   "durga_lion",
+   "simha",
+   "rath",
+   "ratha",
+   "chariot"
+  ],
+  "blocked_actions": [
+   "fall",
+   "trip",
+   "stagger"
+  ],
+  "note": "The slaying stories (Narasimha, Durga Maa, Karna) are told with light, the raised weapon and a fade: never a wound, never blood."
+ },
+ "stages": {
+  "palace_gate": {
+   "piece": "dwar_v",
+   "sky": [
+    "ayodhya",
+    "bhor",
+    "chandni"
+   ],
+   "formats": [
+    "9x16",
+    "16x9"
+   ],
+   "shows": "Ram's palace gate at night with a lit path (name, time: raat | moon | sun, petals)"
+  },
+  "ayodhya": {
+   "piece": "ayodhya_v",
+   "sky": [
+    "bhor",
+    "ayodhya"
+   ],
+   "formats": [
+    "9x16"
+   ],
+   "shows": "the city of Ayodhya with the river (time: sun)"
+  },
+  "ram_court": {
+   "piece": "sabha_v",
+   "sky": [
+    "court"
+   ],
+   "formats": [
+    "9x16",
+    "16x9"
+   ],
+   "shows": "Ram's throne hall with the great sun (name)"
+  },
+  "folk_box": {
+   "piece": "kaavad_v",
+   "sky": [
+    "court"
+   ],
+   "formats": [
+    "9x16"
+   ],
+   "shows": "a painted story box that opens (at = when it opens)"
+  },
+  "patal_shaft": {
+   "piece": "patal_v",
+   "sky": [
+    "naglok"
+   ],
+   "formats": [
+    "9x16"
+   ],
+   "shows": "the shaft down to Patal with a naga city below (name)"
+  },
+  "vasuki_court": {
+   "piece": "vasuki_v",
+   "sky": [
+    "naglok"
+   ],
+   "formats": [
+    "9x16"
+   ],
+   "shows": "Vasuki the serpent king behind a thali of rings (at = when he lights up)"
+  },
+  "ring_mountain": {
+   "piece": "rings_v",
+   "sky": [
+    "naglok"
+   ],
+   "formats": [
+    "9x16"
+   ],
+   "shows": "a mountain of rings"
+  },
+  "yuga_wheel": {
+   "piece": "yug_v",
+   "sky": [
+    "naglok"
+   ],
+   "formats": [
+    "9x16"
+   ],
+   "shows": "the great wheel of the four yugas"
+  },
+  "river_morning": {
+   "piece": "kinara_v",
+   "sky": [
+    "subah",
+    "bhor"
+   ],
+   "formats": [
+    "9x16"
+   ],
+   "shows": "a river bank with snow peaks and a morning sun"
+  },
+  "river_armies": {
+   "piece": "jhelum_v",
+   "sky": [
+    "jhelum"
+   ],
+   "formats": [
+    "9x16",
+    "16x9"
+   ],
+   "shows": "a wide river at sunset with two forts"
+  },
+  "storm_boat": {
+   "piece": "toofan_v",
+   "sky": [
+    "toofan"
+   ],
+   "formats": [
+    "9x16",
+    "16x9"
+   ],
+   "shows": "a boat in a night storm (flash: [seconds]); people stand in it with the boat act"
+  },
+  "battlefield": {
+   "piece": "maidan_v",
+   "sky": [
+    "maidan"
+   ],
+   "formats": [
+    "9x16"
+   ],
+   "shows": "two armies with spears and flying arrows (len)"
+  },
+  "evening_field": {
+   "piece": "sanjh_v",
+   "sky": [
+    "sanjh"
+   ],
+   "formats": [
+    "9x16"
+   ],
+   "shows": "the quiet field after a battle"
+  },
+  "royal_tent": {
+   "piece": "shahi_tent_v",
+   "sky": [
+    "shivir"
+   ],
+   "formats": [
+    "9x16",
+    "16x9"
+   ],
+   "shows": "a striped royal tent"
+  },
+  "arch_hall": {
+   "piece": "jawab_v",
+   "sky": [
+    "shivir"
+   ],
+   "formats": [
+    "9x16"
+   ],
+   "shows": "one great arch with the evening sun behind the speaker"
+  },
+  "festival_hall": {
+   "piece": "raj_v",
+   "sky": [
+    "naya_din"
+   ],
+   "formats": [
+    "9x16"
+   ],
+   "shows": "a palace yard with a flag that rises (at)"
+  },
+  "kurukshetra": {
+   "piece": "kurukshetra",
+   "sky": [
+    "kurukshetra",
+    "maidan",
+    "sanjh"
+   ],
+   "formats": [
+    "9x16",
+    "16x9"
+   ],
+   "shows": "the two armies of the Mahabharata face to face (calm: true = nobody moves; arrows: true; wheel: false)"
+  },
+  "asur_hall": {
+   "piece": "asur_hall",
+   "sky": [
+    "asur_hall"
+   ],
+   "formats": [
+    "9x16",
+    "16x9"
+   ],
+   "shows": "Hiranyakashipu's dark hall with fire bowls"
+  }
+ },
+ "rideable": [
+  "horse",
+  "elephant",
+  "camel",
+  "buffalo",
+  "bull",
+  "gajendra",
+  "gaja",
+  "mahisha",
+  "sher",
+  "durga_lion",
+  "simha",
+  "rath",
+  "ratha",
+  "chariot"
+ ],
+ "cast_types": {
+  "arjun": "silver scale armour with a lotus, ivory and blue dhoti, crown, quiver, the bow Gandiva (draw_bow, release); rides \"rath\"",
+  "karna": "the Sun's son: golden armour with a sun on it, big gold earrings, rays of the Sun behind the head, bow; rides \"rath\"",
+  "durga": "red sari, crown, third eye, eight arms (trishul, chakra, sword, conch, bow, lotus; her front hand blesses); rides \"sher\"",
+  "narasimha": "lion face with a three-row golden mane on a god's body, crown, four arms with chakra and conch; roar opens the mouth",
+  "prahlad": "a small boy with a topknot, tilak and garland, hands joined",
+  "hiranyakashipu": "asura king: plum armour, tall crown, moustache, mace on the shoulder",
+  "mahishasur": "buffalo-horned asura: green armour, wild hair, mace",
+  "porus": "Indian king: dark skin, full beard, crown, blue dhoti, red cloak",
+  "sikandar": "Alexander: bronze helmet with a red plume, white armour, red cloak"
+ },
+ "animal_types": {
+  "sher": "Durga Maa's lion in festival cloth (rides: \"sher\"; aliases durga_lion, simha)",
+  "rath": "a war chariot with two white horses, canopy and banner (rides: \"rath\"; mount_opts driver krishna | charioteer | none, flag hanuman | sun, color, coat; alias chariot)"
+ },
+ "actions_added": {
+  "plant": "steps forward and plants the weapon on the ground",
+  "pranam": "joined hands, a small bow of the head",
+  "offer": "opens the hand towards something",
+  "bless": "raises the open hand in blessing",
+  "startle": "a sudden step back",
+  "stagger": "sways, wounded or shocked, stays on his feet (never on a respect type)",
+  "charge": "leans in with the weapon (riders)",
+  "pound": "strikes the ground",
+  "boat": "sways with the storm_boat"
+ },
+ "names": {
+  "_about": "Machine-readable: names this pack adds (check_plan.py reads it).",
+  "people": [
+   "porus",
+   "sikandar",
+   "arjun",
+   "karna",
+   "durga",
+   "narasimha",
+   "prahlad",
+   "hiranyakashipu",
+   "mahishasur"
+  ],
+  "person_aliases": {
+   "arjuna": "arjun",
+   "karn": "karna",
+   "durga_maa": "durga",
+   "durga_ma": "durga",
+   "maa_durga": "durga",
+   "sherawali": "durga",
+   "narsimha": "narasimha",
+   "narasimh": "narasimha",
+   "narsingh": "narasimha",
+   "nrisimha": "narasimha",
+   "prahlada": "prahlad",
+   "prahalad": "prahlad",
+   "hiranyakashyap": "hiranyakashipu",
+   "hiranyakashyapu": "hiranyakashipu",
+   "hiranyakashyipu": "hiranyakashipu",
+   "mahishasura": "mahishasur",
+   "mahisasur": "mahishasur",
+   "buffalo_demon": "mahishasur"
+  },
+  "animals": [
+   "sher",
+   "durga_lion",
+   "simha",
+   "rath",
+   "ratha",
+   "chariot"
+  ],
+  "skies": [
+   "ayodhya",
+   "court",
+   "jhelum",
+   "toofan",
+   "shivir",
+   "subah",
+   "maidan",
+   "sanjh",
+   "naya_din",
+   "bhor",
+   "chandni",
+   "naglok",
+   "kurukshetra",
+   "asur_hall"
+  ],
+  "sky_aliases": [],
+  "pieces": [
+   "ram_dwar",
+   "ram_sabha",
+   "dust",
+   "crack_light",
+   "jhelum",
+   "toofan",
+   "shahi_tent",
+   "jhelum_v",
+   "toofan_v",
+   "shahi_tent_v",
+   "nameplate",
+   "kinara_v",
+   "maidan_v",
+   "sanjh_v",
+   "jawab_v",
+   "raj_v",
+   "dwar_v",
+   "kaavad_v",
+   "ayodhya_v",
+   "sabha_v",
+   "patal_v",
+   "fall_ring",
+   "vasuki_v",
+   "rings_v",
+   "yug_v",
+   "kurukshetra",
+   "asur_hall",
+   "pillar"
+  ],
+  "piece_aliases": [
+   "palace_gate",
+   "ayodhya",
+   "ram_court",
+   "folk_box",
+   "patal_shaft",
+   "vasuki_court",
+   "ring_mountain",
+   "yuga_wheel",
+   "river_morning",
+   "river_armies",
+   "storm_boat",
+   "battlefield",
+   "evening_field",
+   "royal_tent",
+   "arch_hall",
+   "festival_hall",
+   "falling_ring",
+   "kurukshetra_field",
+   "dharmakshetra",
+   "khamba",
+   "stambha",
+   "splitting_pillar",
+   "demon_hall",
+   "hiranya_hall"
+  ],
+  "actions": [
+   "plant",
+   "pranam",
+   "offer",
+   "bless",
+   "stagger",
+   "startle",
+   "charge",
+   "pound",
+   "boat"
+  ]
+ }
+}

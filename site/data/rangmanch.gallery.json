@@ -1,0 +1,200 @@
+{
+ "items": [
+  {
+   "kind": "stage",
+   "thumb": "media/rangmanch/stages/palace_gate.jpg",
+   "full": "media/rangmanch/stages/palace_gate@2x.jpg",
+   "caption": "palace gate"
+  },
+  {
+   "kind": "stage",
+   "thumb": "media/rangmanch/stages/folk_box.jpg",
+   "full": "media/rangmanch/stages/folk_box@2x.jpg",
+   "caption": "folk box"
+  },
+  {
+   "kind": "stage",
+   "thumb": "media/rangmanch/stages/ayodhya.jpg",
+   "full": "media/rangmanch/stages/ayodhya@2x.jpg",
+   "caption": "ayodhya"
+  },
+  {
+   "kind": "stage",
+   "thumb": "media/rangmanch/stages/ram_court.jpg",
+   "full": "media/rangmanch/stages/ram_court@2x.jpg",
+   "caption": "ram court"
+  },
+  {
+   "kind": "stage",
+   "thumb": "media/rangmanch/stages/patal_shaft.jpg",
+   "full": "media/rangmanch/stages/patal_shaft@2x.jpg",
+   "caption": "patal shaft"
+  },
+  {
+   "kind": "stage",
+   "thumb": "media/rangmanch/stages/vasuki_court.jpg",
+   "full": "media/rangmanch/stages/vasuki_court@2x.jpg",
+   "caption": "vasuki court"
+  },
+  {
+   "kind": "stage",
+   "thumb": "media/rangmanch/stages/ring_mountain.jpg",
+   "full": "media/rangmanch/stages/ring_mountain@2x.jpg",
+   "caption": "ring mountain"
+  },
+  {
+   "kind": "stage",
+   "thumb": "media/rangmanch/stages/yuga_wheel.jpg",
+   "full": "media/rangmanch/stages/yuga_wheel@2x.jpg",
+   "caption": "yuga wheel"
+  },
+  {
+   "kind": "stage",
+   "thumb": "media/rangmanch/stages/river_morning.jpg",
+   "full": "media/rangmanch/stages/river_morning@2x.jpg",
+   "caption": "river morning"
+  },
+  {
+   "kind": "stage",
+   "thumb": "media/rangmanch/stages/river_armies.jpg",
+   "full": "media/rangmanch/stages/river_armies@2x.jpg",
+   "caption": "river armies"
+  },
+  {
+   "kind": "stage",
+   "thumb": "media/rangmanch/stages/storm_boat.jpg",
+   "full": "media/rangmanch/stages/storm_boat@2x.jpg",
+   "caption": "storm boat"
+  },
+  {
+   "kind": "stage",
+   "thumb": "media/rangmanch/stages/battlefield.jpg",
+   "full": "media/rangmanch/stages/battlefield@2x.jpg",
+   "caption": "battlefield"
+  },
+  {
+   "kind": "stage",
+   "thumb": "media/rangmanch/stages/evening_field.jpg",
+   "full": "media/rangmanch/stages/evening_field@2x.jpg",
+   "caption": "evening field"
+  },
+  {
+   "kind": "stage",
+   "thumb": "media/rangmanch/stages/royal_tent.jpg",
+   "full": "media/rangmanch/stages/royal_tent@2x.jpg",
+   "caption": "royal tent"
+  },
+  {
+   "kind": "stage",
+   "thumb": "media/rangmanch/stages/arch_hall.jpg",
+   "full": "media/rangmanch/stages/arch_hall@2x.jpg",
+   "caption": "arch hall"
+  },
+  {
+   "kind": "stage",
+   "thumb": "media/rangmanch/stages/festival_hall.jpg",
+   "full": "media/rangmanch/stages/festival_hall@2x.jpg",
+   "caption": "festival hall"
+  },
+  {
+   "kind": "film",
+   "thumb": "media/rangmanch/film/hanstills-s01.jpg",
+   "full": "media/rangmanch/film/hanstills-s01@2x.jpg",
+   "caption": "Ram's ring · the palace gate"
+  },
+  {
+   "kind": "film",
+   "thumb": "media/rangmanch/film/hanstills-s03.jpg",
+   "full": "media/rangmanch/film/hanstills-s03@2x.jpg",
+   "caption": "Ram's ring · Ayodhya"
+  },
+  {
+   "kind": "film",
+   "thumb": "media/rangmanch/film/hanstills-s05.jpg",
+   "full": "media/rangmanch/film/hanstills-s05@2x.jpg",
+   "caption": "Ram's ring · Ram's court"
+  },
+  {
+   "kind": "film",
+   "thumb": "media/rangmanch/film/hanstills-s07.jpg",
+   "full": "media/rangmanch/film/hanstills-s07@2x.jpg",
+   "caption": "Ram's ring · down to Patal"
+  },
+  {
+   "kind": "film",
+   "thumb": "media/rangmanch/film/hanstills-s08.jpg",
+   "full": "media/rangmanch/film/hanstills-s08@2x.jpg",
+   "caption": "Ram's ring · Vasuki's court"
+  },
+  {
+   "kind": "film",
+   "thumb": "media/rangmanch/film/hanstills-s10.jpg",
+   "full": "media/rangmanch/film/hanstills-s10@2x.jpg",
+   "caption": "Ram's ring · the wheel of yugas"
+  },
+  {
+   "kind": "film",
+   "thumb": "media/rangmanch/film/alex-s02.jpg",
+   "full": "media/rangmanch/film/alex-s02@2x.jpg",
+   "caption": "Porus · Jhelum title plate"
+  },
+  {
+   "kind": "film",
+   "thumb": "media/rangmanch/film/alex-s05.jpg",
+   "full": "media/rangmanch/film/alex-s05@2x.jpg",
+   "caption": "Porus · night crossing in rain"
+  },
+  {
+   "kind": "film",
+   "thumb": "media/rangmanch/film/alex-s06.jpg",
+   "full": "media/rangmanch/film/alex-s06@2x.jpg",
+   "caption": "Porus · the battle"
+  },
+  {
+   "kind": "film",
+   "thumb": "media/rangmanch/film/alex-s12.jpg",
+   "full": "media/rangmanch/film/alex-s12@2x.jpg",
+   "caption": "Porus · a king's treatment"
+  },
+  {
+   "kind": "film",
+   "thumb": "media/rangmanch/film/nara-s01.jpg",
+   "full": "media/rangmanch/film/nara-s01@2x.jpg",
+   "caption": "Narasimha · the asura hall"
+  },
+  {
+   "kind": "film",
+   "thumb": "media/rangmanch/film/nara-s04.jpg",
+   "full": "media/rangmanch/film/nara-s04@2x.jpg",
+   "caption": "Narasimha · the pillar"
+  },
+  {
+   "kind": "cast",
+   "thumb": "media/rangmanch/cast/myth_pack1_sheet.jpg",
+   "full": "media/rangmanch/cast/myth_pack1_sheet.jpg",
+   "caption": "Cast sheet · the Ramayana",
+   "wide": true
+  },
+  {
+   "kind": "cast",
+   "thumb": "media/rangmanch/cast/myth_pack2_sheet.jpg",
+   "full": "media/rangmanch/cast/myth_pack2_sheet.jpg",
+   "caption": "Cast sheet · Kshir Sagar, Kailash and more",
+   "wide": true
+  },
+  {
+   "kind": "cast",
+   "thumb": "media/rangmanch/cast/myth_pack3_sheet.jpg",
+   "full": "media/rangmanch/cast/myth_pack3_sheet.jpg",
+   "caption": "Cast sheet · Mahabharata, Durga Maa, Narasimha",
+   "wide": true
+  },
+  {
+   "kind": "cast",
+   "thumb": "media/rangmanch/cast/kshir_sagar_9x16.jpg",
+   "full": "media/rangmanch/cast/kshir_sagar_9x16.jpg",
+   "caption": "Hindi captions with a gold accent word",
+   "wide": false
+  }
+ ]
+}
