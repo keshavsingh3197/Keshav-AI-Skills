@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31 12:33 IST",
+ "updated": "2026-12-31 12:55 IST",
  "raat_ki_kahaani": [
   {
    "n": "RK-01",
@@ -139,6 +139,28 @@
    "title": "Sankranti Pe Patang Taar Mein Atki: Lohe Ki Rod Se Nikaaloge? 😱🪁",
    "lines": 23,
    "planned": "2027-01-13T21:00:00+05:30",
+   "voice_model": "gemini-3.8-flash-lite-tts",
+   "status": "storyboard + scenes",
+   "video_id": null,
+   "next": "voices + render"
+  },
+  {
+   "n": "RK-14",
+   "slug": "rk14_digital_arrest",
+   "title": "Dadaji Ko Video Call Pe 'Digital Arrest' 😨📱 Paise Bhejoge?",
+   "lines": 17,
+   "planned": "2027-01-15T21:00:00+05:30",
+   "voice_model": "gemini-3.8-flash-lite-tts",
+   "status": "storyboard + scenes",
+   "video_id": null,
+   "next": "voices + render"
+  },
+  {
+   "n": "RK-15",
+   "slug": "rk15_sikka_gale_mein",
+   "title": "Gudiya Ne Sikka Nigal Liya 😱 Paani Pilaoge Ya Peeth Pe Thapki?",
+   "lines": 17,
+   "planned": "2027-01-16T21:00:00+05:30",
    "voice_model": "gemini-3.8-flash-lite-tts",
    "status": "storyboard + scenes",
    "video_id": null,

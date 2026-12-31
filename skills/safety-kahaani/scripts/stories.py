@@ -1646,3 +1646,184 @@ PATANG = dict(slug="rk13_patang_aur_taar", thumb=dict(scene=1, face=("beta", "sh
           "kite flying safety hindi", "thriller story hindi", "family story hindi", "electric wire safety", "moral story hindi"]))
 
 STORIES.append(PATANG)
+
+
+# --------------------------------------------------------------------------- RK-14  "digital arrest" video-call scam (storyboard: storyboards/rk14_digital_arrest.md)
+def ghar(*actors, bg="flat-day"):
+    return [("bg", bg), *actors]
+
+
+def call(mood="worried", opts=None):
+    return close("nakli", mood, "office-night:blur", {"pose": "point", **(opts or {})})
+
+
+DIGITAL = dict(slug="rk14_digital_arrest", thumb=dict(scene=1, face=("kaka", "shock", 1660, 600, 1.0),
+                                                      text=[("VIDEO CALL PE", "white", 130), ("ARREST?!", RED, 170)]),
+               scenes=[
+    dict(kind="story", layers=ghar(("actor", "kaka", 760, 600, 0.62, "worried", (1, 0.2), {"pose": "phone"})),
+         cam=(1.0, 1.06, 0.4, 0.5), chips=[("DOPAHAR 12:00 · DADAJI AKELE", "white", "#111", 0)], fx=[("phone_ring", 0.0)],
+         title=[("DOPAHAR 12:00", "white", 110), ("CBI KA VIDEO CALL...", RED, 100)],
+         lines=[("kaka", "Dadaji", "हैलो? वीडियो कॉल? कौन बोल रहे हैं?", ["Hello? VIDEO CALL?", "Kaun bol rahe hain?"], "old man answering a phone, puzzled"),
+                ("nakli", "Nakli officer", "मैं सीबीआई से इंस्पेक्टर राठौर। आपके आधार से एक पार्सल पकड़ा गया है, उसमें ड्रग्स हैं।",
+                 ["Main CBI se Inspector Rathore.", "Aapke AADHAAR se ek parcel pakda gaya hai... usmein DRUGS hain."], "fake officer, stern and official")]),
+    dict(kind="story", layers=call("worried"), cam=(1.0, 1.06, 0.5, 0.5), red=True, chips=[("NAKLI 'CBI' · NAKLI THANA", RED, "white", 0)],
+         lines=[("nakli", "Nakli officer", "आप डिजिटल अरेस्ट में हैं। कैमरा बंद मत करना, किसी को बताया तो सीधा जेल।",
+                 ["Aap DIGITAL ARREST mein hain.", "Camera band mat karna... kisi ko BATAYA to seedha JAIL."], "fake officer, threatening, slow")]),
+    dict(kind="story", layers=close("kaka", "shock", "flat-day:blur", {"pose": "phone"}), cam=(1.0, 1.08, 0.5, 0.5), shake=(4, 0.8),
+         lines=[("kaka", "Dadaji", "जेल? मैंने तो कभी कोई पार्सल नहीं भेजा... पैंतीस साल मास्टरी की है मैंने!",
+                 ["JAIL? Maine to kabhi koi parcel nahi bheja...", "...35 SAAL mastari ki hai maine!"], "retired teacher, frightened, voice shaking")]),
+    dict(kind="story", layers=call("happy", {"pose": "open"}), cam=(1.0, 1.06, 0.5, 0.5), chips=[("'VERIFICATION' KE NAAM PE", RED, "white", 0)],
+         lines=[("nakli", "Nakli officer", "घबराइए मत। अपनी एफ़डी के पैसे इस सरकारी खाते में डाल दीजिए, जाँच के बाद वापस मिल जाएँगे।",
+                 ["Ghabraaiye mat.", "Apni FD ke paise is SARKARI khaate mein daal dijiye... jaanch ke baad WAPAS mil jaayenge."], "fake officer, suddenly sweet and reassuring")]),
+    dict(kind="choice", hold=2.8, a=("PAISE BHEJ DO", "jail se bach jaoge"), b=("CALL KAATO", "ghar walon ko batao"),
+         lines=[("narr", "", "आप दादाजी की जगह होते तो क्या करते? पैसे भेजकर बात ख़त्म करते... या कॉल काटकर घर वालों को बताते?",
+                 ["Aap Dadaji ki jagah hote to?", "PAISE bhej ke baat khatam... ya CALL kaat ke ghar walon ko batate?"], ASK)]),
+    dict(kind="story", layers=ghar(("actor", "kaka", 640, 600, 0.62, "worried", (1, 0.2), {"pose": "phone"}),
+                                   ("actor", "beta", 1000, 610, 0.6, "shock", (-1, 0.2), {"pose": "stop", "move": (-100, 0, 0.0, 0.5), "walk": True})),
+         cam=(1.0, 1.06, 0.45, 0.5), chips=[("RAHUL COLLEGE SE LAUTA", "white", "#111", 0)],
+         lines=[("beta", "Rahul", "दादाजी, आप पसीने में क्यों हो? किससे बात कर रहे हो?", ["Dadaji, aap PASEENE mein kyon ho?", "Kisse baat kar rahe ho?"], "grandson, worried"),
+                ("nakli", "Nakli officer", "कौन आया? फ़ोन मत देना किसी को! वरना वारंट निकल जाएगा!", ["KAUN aaya?", "Phone mat dena kisi ko! Warna WARRANT nikal jayega!"], "fake officer, panicking, shouting")]),
+    dict(kind="story", layers=close("beta", "worried", "flat-day:blur", {"pose": "stop"}), cam=(1.0, 1.06, 0.5, 0.5), chips=[("'DIGITAL ARREST' JAISA KUCHH NAHI", YEL, "#111", 0)],
+         lines=[("beta", "Rahul", "दादाजी, कॉल काटो! पुलिस या सीबीआई कभी वीडियो कॉल पर गिरफ़्तार नहीं करती। डिजिटल अरेस्ट जैसा कुछ होता ही नहीं।",
+                 ["Dadaji, CALL KAATO!", "Police ya CBI kabhi video call pe GIRAFTAAR nahi karti. DIGITAL ARREST jaisa kuchh hota hi nahi."], "grandson, firm and fast"),
+                ("kaka", "Dadaji", "पर वो वर्दी में था... आईडी कार्ड भी दिखाया...", ["Par wo VARDI mein tha...", "...ID CARD bhi dikhaya..."], "old man, confused")]),
+    dict(kind="story", layers=ghar(("actor", "kaka", 640, 600, 0.62, "sad", (1, 0.2), {"pose": "clasp"}),
+                                   ("actor", "beta", 900, 610, 0.6, "worried", (-1, 0.2), {"pose": "phone"})),
+         cam=(1.0, 1.05, 0.45, 0.5), chips=[("1930 · CYBER HELPLINE", YEL, "#111", 0)],
+         lines=[("beta", "Rahul", "वर्दी और आईडी, सब नक़ली बनते हैं। मैं उन्नीस तीस पर शिकायत कर रहा हूँ।", ["VARDI aur ID, sab NAKLI bante hain.", "Main 1930 pe SHIKAYAT kar raha hoon."], "grandson, calm now"),
+                ("kaka", "Dadaji", "मैं तो एफ़डी तुड़वाने वाला था... बेटा, मुझे शर्म आ रही है।", ["Main to FD TUDWAANE wala tha...", "...beta, mujhe SHARAM aa rahi hai."], "old man, ashamed, emotional")]),
+    dict(kind="choice", hold=2.8, a=("CHUP RAHO", "sharam ki baat hai"), b=("SABKO BATAO", "doosre bhi bachein"),
+         lines=[("narr", "", "आप क्या करते? शर्म के मारे चुप रहते... या सबको बताते ताकि दूसरे भी बचें?",
+                 ["Aap kya karte?", "SHARAM ke maare chup... ya SABKO batate taaki doosre bhi bachein?"], ASK)]),
+    dict(kind="story", layers=ghar(("actor", "papa", 500, 590, 0.62, "worried", (1, 0.2), {"pose": "open"}),
+                                   ("actor", "kaka", 760, 600, 0.62, "sad", (1, 0.2)),
+                                   ("actor", "mummy", 1020, 590, 0.62, "worried", (-1, 0.2)),
+                                   ("actor", "beta", 1240, 610, 0.6, "happy", (-1, 0.2), {"pose": "phone"})), cam=(1.0, 1.04, 0.5, 0.5),
+         chips=[("SHAAM · PURA PARIVAAR", "white", "#111", 0)],
+         lines=[("papa", "Papa", "पापा, शर्म उनको आनी चाहिए जो बुज़ुर्गों को डराते हैं। आपने पैसे नहीं भेजे, यही जीत है।",
+                 ["Papa, SHARAM unko aani chahiye jo buzurgon ko daraate hain.", "Aapne paise NAHI bheje... yahi JEET hai."], "son speaking to his old father, warm"),
+                ("kaka", "Dadaji", "कल पार्क में सब बुज़ुर्गों को बताऊँगा। अब कोई मास्टरजी नहीं डरेगा।", ["Kal PARK mein sab buzurgon ko bataunga.", "Ab koi masterji NAHI darega."], "old man, smiling, proud again")]),
+    dict(kind="steps", steps_title="'DIGITAL ARREST' CALL: YAAD RAKHO",
+         steps=["DIGITAL ARREST JAISA KOI KAANOON NAHI", "VIDEO CALL PE ARREST NAHI HOTA", "'VERIFICATION' KE LIYE PAISA KABHI NAHI",
+                "CALL KAATO, GHAR WALON KO BATAO", "AADHAAR, OTP, BANK DETAIL MAT DO", "1930 · cybercrime.gov.in"],
+         lines=[("narr", "", "डिजिटल अरेस्ट जैसा कोई क़ानून नहीं है। पुलिस, सीबीआई या कोई भी एजेंसी वीडियो कॉल पर गिरफ़्तार नहीं करती, और जाँच के नाम पर कभी पैसे नहीं माँगती। कोई डराए, चुप रहने को कहे, तो तुरंत कॉल काटो और घर वालों को बताओ। आधार, ओटीपी या बैंक की जानकारी मत दो। शिकायत उन्नीस तीस पर या साइबर क्राइम डॉट जीओवी डॉट इन पर करो।",
+                 ["DIGITAL ARREST jaisa koi kaanoon NAHI.", "Police / CBI video call pe arrest NAHI karti.", "Jaanch ke naam pe PAISA kabhi nahi.",
+                  "Daraaye to CALL KAATO, ghar walon ko batao.", "AADHAAR, OTP, bank detail mat do.", "Shikayat: 1930 ya cybercrime.gov.in"], None)]),
+    dict(kind="outro", layers=ghar(("actor", "papa", 420, 590, 0.6, "happy", (1, 0.2), {"pose": "open"}),
+                                   ("actor", "kaka", 620, 600, 0.6, "happy", (1, 0.2)),
+                                   ("actor", "mummy", 820, 590, 0.6, "happy", (1, 0.2)),
+                                   ("actor", "beta", 1000, 610, 0.58, "happy", (1, 0.2), {"pose": "stop"})),
+         cam=(1.04, 1.0, 0.45, 0.5), outro_title=[("DADA-DADI KO DIKHAO", "white", 100), ("SHARE KARO", YEL, 130)],
+         lines=[("narr", "", "ये वीडियो अपने दादा-दादी और नाना-नानी को ज़रूर दिखाओ। आपके घर किसी को ऐसा कॉल आया है? कमेंट में बताओ।",
+                 ["Ye video apne DADA-DADI, NANA-NANI ko zaroor dikhao.", "Aapke ghar aisa CALL aaya hai? COMMENT karo."], None)]),
+], seo=dict(
+    title="Dadaji Ko Video Call Pe 'Digital Arrest' 😨📱 Paise Bhejoge? | Raat Ki Kahaani",
+    description=("दोपहर बारह बजे, दादाजी घर पर अकेले। वीडियो कॉल पर 'सीबीआई इंस्पेक्टर' कहता है कि उनके आधार से ड्रग्स का पार्सल पकड़ा गया है, "
+                 "वो 'डिजिटल अरेस्ट' में हैं, और बचना है तो एफ़डी के पैसे 'सरकारी खाते' में भेजो। आप क्या करते?\n\n"
+                 "✅ ऐसा कॉल आए तो:\n"
+                 "1. 'डिजिटल अरेस्ट' जैसा कोई क़ानून नहीं है\n"
+                 "2. पुलिस, सीबीआई, ईडी या कस्टम्स वीडियो कॉल पर गिरफ़्तार नहीं करते\n"
+                 "3. जाँच या 'वेरिफ़िकेशन' के नाम पर कोई एजेंसी पैसे नहीं माँगती\n"
+                 "4. कोई डराए या चुप रहने को कहे तो कॉल काटो और घर वालों को बताओ\n"
+                 "5. आधार, ओटीपी, बैंक या कार्ड की जानकारी मत दो\n"
+                 "6. शिकायत: 1930 (साइबर हेल्पलाइन) या cybercrime.gov.in — पैसे चले गए हों तो तुरंत, जितनी जल्दी उतना अच्छा\n\n"
+                 "🎭 कहानी और किरदार काल्पनिक हैं; सुरक्षा सलाह असली है।\n"
+                 "🌙 Raat Ki Kahaani — har kahaani mein ek sabak. Subscribe karein!\n\n"
+                 "#hindistory #animatedstory #raatkikahaani #digitalarrest #cyberfraud #2danimation"),
+    tags=["digital arrest scam", "raat ki kahani", "hindi animated story", "cyber fraud hindi", "1930 helpline",
+          "fake cbi call", "senior citizen fraud", "family story hindi", "suspense story hindi", "moral story hindi"]))
+
+STORIES.append(DIGITAL)
+
+
+# --------------------------------------------------------------------------- RK-15  child chokes on a coin (storyboard: storyboards/rk15_sikka_gale_mein.md)
+SIKKA = dict(slug="rk15_sikka_gale_mein", thumb=dict(scene=2, face=("mummy", "shock", 1660, 600, 1.0),
+                                                     text=[("SIKKA GALE MEIN", "white", 130), ("PAANI PILAOGE?", RED, 140)]),
+             scenes=[
+    dict(kind="story", layers=ghar(("actor", "beti", 700, 680, 0.5, "happy", (1, 0.2), {"pose": "open"}),
+                                   ("actor", "mummy", 1100, 590, 0.62, "happy", (-1, 0.2), {"pose": "phone"})),
+         cam=(1.0, 1.05, 0.45, 0.55), chips=[("SHAAM 5:00 · GULLAK KHULI", "white", "#111", 0)],
+         title=[("SHAAM 5:00", "white", 110), ("EK SIKKA...", YEL, 110)],
+         lines=[("beti", "Gudiya", "मम्मी, देखो! गुल्लक में पचास रुपये के सिक्के! मैं जादू दिखाऊँ? सिक्का ग़ायब!",
+                 ["Mummy, dekho! GULLAK mein pachaas rupaye ke sikke!", "Main JAADU dikhaun? Sikka GAAYAB!"], "little girl excited, playful"),
+                ("mummy", "Mummy", "हाँ हाँ, बस मुँह में मत डालना।", ["Haan haan...", "...bas MUNH mein mat daalna."], "mother distracted, looking at her phone")]),
+    dict(kind="story", layers=ghar(("actor", "beti", 760, 680, 0.5, "shock", (1, 0.2), {"pose": "clutch"}),
+                                   ("actor", "mummy", 1060, 590, 0.62, "shock", (-1, 0.2), {"pose": "cheeks"})),
+         red=True, shake=(6, 1.2), cam=(1.06, 1.14, 0.45, 0.6), chips=[("NA KHAANSI · NA AAWAAZ", RED, "white", 0)],
+         lines=[("mummy", "Mummy", "गुड़िया? गुड़िया! बोल क्यों नहीं रही? सिक्का निगल लिया?!", ["Gudiya? GUDIYA!", "Bol kyon nahi rahi? Sikka NIGAL liya?!"], "mother screaming in panic")]),
+    dict(kind="story", layers=ghar(("actor", "aurat", 500, 600, 0.6, "worried", (1, 0.2), {"pose": "point"}),
+                                   ("actor", "beti", 760, 680, 0.5, "shock", (1, 0.2), {"pose": "clutch"}),
+                                   ("actor", "mummy", 1060, 590, 0.62, "shock", (-1, 0.2), {"pose": "cheeks"})),
+         cam=(1.0, 1.06, 0.45, 0.55),
+         lines=[("aurat", "Padosan", "पानी पिलाओ! केला खिलाओ, नीचे चला जाएगा! या उँगली डालकर निकालो!",
+                 ["PAANI pilao! KELA khilao, neeche chala jayega!", "Ya UNGLI daal ke nikaalo!"], "neighbour woman, panicking, giving bad advice fast")]),
+    dict(kind="choice", hold=2.8, a=("PAANI / UNGLI", "jaldi neeche karo"), b=("PEETH PE 5 THAPKI", "phir pet pe dabao"),
+         lines=[("narr", "", "आप क्या करते? पानी पिलाते या उँगली डालते... या पीठ पर ज़ोर से पाँच थपकी देते?",
+                 ["Aap kya karte?", "PAANI pilaate ya UNGLI daalte... ya PEETH pe zor se paanch thapki?"], ASK)]),
+    dict(kind="story", layers=ghar(("actor", "beta", 640, 610, 0.62, "worried", (1, 0.2), {"pose": "stop", "move": (80, 0, 0.0, 0.4), "walk": True}),
+                                   ("actor", "beti", 900, 690, 0.5, "shock", (-1, 0.2), {"pose": "clutch", "rot": 20})),
+         cam=(1.04, 1.1, 0.5, 0.55), chips=[("AAGE JHUKAO · PEETH PE 5 THAPKI", YEL, "#111", 0)],
+         lines=[("beta", "Rahul", "पानी नहीं! वो साँस नहीं ले पा रही! आगे झुकाओ... कंधों के बीच ज़ोर से पाँच बार!",
+                 ["PAANI NAHI! Wo SAANS nahi le paa rahi!", "Aage JHUKAO... kandhon ke beech zor se PAANCH baar!"], "teenager, urgent, commanding"),
+                ("beta", "Rahul", "एक... दो... तीन... चार... पाँच!", ["EK... DO... TEEN... CHAAR... PAANCH!"], "teenager counting hard, out of breath")]),
+    dict(kind="story", layers=close("beta", "worried", "flat-day:blur", {"pose": "clasp"}), cam=(1.0, 1.08, 0.5, 0.5),
+         chips=[("NAABHI KE UPAR · ANDAR-UPAR DABAO", YEL, "#111", 0)],
+         lines=[("beta", "Rahul", "नहीं निकला... अब पीछे से पकड़कर, नाभि के ऊपर मुट्ठी, अंदर और ऊपर की तरफ़ झटका... मम्मी, एक सौ आठ लगाओ!",
+                 ["Nahi nikla... ab PEECHHE se pakad ke, NAABHI ke upar mutthi...", "...ANDAR aur UPAR jhatka... Mummy, 108 lagao!"], "teenager, focused, breathing hard")]),
+    dict(kind="story", layers=ghar(("actor", "beti", 760, 690, 0.5, "pain", (1, 0.2), {"pose": "clutch", "tear": True}),
+                                   ("actor", "beta", 1000, 610, 0.62, "worried", (-1, 0.2), {"pose": "open"}),
+                                   ("actor", "mummy", 1240, 590, 0.62, "sad", (-1, 0.2), {"pose": "phone", "tear": True})),
+         shake=(4, 0.5), cam=(1.0, 1.06, 0.5, 0.55), chips=[("SIKKA BAAHAR!", "white", "#2f9a4f", 0)],
+         lines=[("beti", "Gudiya", "*खाँसी* ...भैया... साँस आ गई...", ["*khaansi* ...Bhaiya...", "...SAANS aa gayi..."], "little girl coughing, crying, relieved"),
+                ("mummy", "Mummy", "मेरी बच्ची! भगवान का शुक्र है... एक सौ आठ, बच्ची ठीक है, पर हम अस्पताल आ रहे हैं।",
+                 ["Meri BACHCHI!", "108... bachchi theek hai, par hum HOSPITAL aa rahe hain."], "mother sobbing, on the phone")]),
+    dict(kind="choice", hold=2.8, a=("GHAR PE RAHO", "ab to theek hai"), b=("DOCTOR KO DIKHAO", "andar chot ho sakti hai"),
+         lines=[("narr", "", "सिक्का निकल गया। अब आप क्या करते? घर पर रहते... या फिर भी डॉक्टर को दिखाते?",
+                 ["Sikka nikal gaya. Ab?", "GHAR pe rehte... ya phir bhi DOCTOR ko dikhaate?"], ASK)]),
+    dict(kind="story", layers=[("bg", "hospital"),
+                               ("actor", "doctor", 700, 600, 0.62, "happy", (1, 0.2), {"pose": "open"}),
+                               ("actor", "beti", 940, 680, 0.5, "happy", (-1, 0.2)),
+                               ("actor", "mummy", 1160, 590, 0.62, "worried", (-1, 0.2))],
+         cam=(1.0, 1.04, 0.5, 0.5), chips=[("JAANCH · SAB THEEK", "white", "#111", 0)],
+         lines=[("doctor", "Doctor", "अच्छा किया दिखाने ले आए। गला ठीक है। पानी या केला देते तो सिक्का और अंदर फँस सकता था।",
+                 ["Achha kiya DIKHAANE le aaye. Gala theek hai.", "PAANI ya KELA dete to sikka aur ANDAR phans sakta tha."], "doctor, calm and serious"),
+                ("doctor", "Doctor", "और बटन वाली छोटी बैटरी तो सिक्के से भी ख़तरनाक है। पाँच साल से छोटे बच्चों से ये सब दूर रखो।",
+                 ["Aur BUTTON wali chhoti battery to sikke se bhi KHATARNAAK hai.", "5 saal se chhote bachchon se ye sab DOOR rakho."], "doctor, warning")]),
+    dict(kind="story", layers=ghar(("actor", "mummy", 600, 590, 0.62, "happy", (1, 0.2), {"pose": "point"}),
+                                   ("actor", "beti", 860, 680, 0.5, "happy", (-1, 0.2), {"pose": "open"}),
+                                   ("actor", "beta", 1100, 610, 0.6, "happy", (-1, 0.2))),
+         cam=(1.0, 1.04, 0.45, 0.5), chips=[("AGLE DIN", "white", "#111", 0)],
+         lines=[("mummy", "Mummy", "गुल्लक ऊपर अलमारी में, और मैं भी फ़ोन कम देखूँगी।", ["GULLAK upar almaari mein...", "...aur main bhi PHONE kam dekhungi."], "mother, smiling, a little guilty"),
+                ("beti", "Gudiya", "भैया, अब जादू सिर्फ़ ताश से!", ["Bhaiya, ab JAADU sirf TAASH se!"], "little girl giggling")]),
+    dict(kind="steps", steps_title="GALE MEIN KUCHH ATKE: YAAD RAKHO",
+         steps=["KHAANS RAHA HAI? KHAANSNE DO", "SAANS NAHI? PEETH PE 5 THAPKI", "PHIR 5 BAAR PET PE ANDAR-UPAR",
+                "PAANI, KELA, ANDHI UNGLI NAHI", "108 · NIKLE TO BHI DOCTOR", "SIKKE, BATTERY BACHCHON SE DOOR"],
+         lines=[("narr", "", "बच्चा ज़ोर से खाँस रहा हो तो खाँसने दो। आवाज़ न निकले, साँस न आए, तो उसे आगे झुकाकर कंधों के बीच पाँच बार ज़ोर से थपकी दो, फिर पीछे से पकड़कर नाभि के ऊपर पाँच बार अंदर और ऊपर की तरफ़ दबाओ, और बारी बारी करते रहो। एक साल से छोटे बच्चे के लिए तरीक़ा अलग है, सीख लो। पानी, केला या बिना देखे उँगली मत डालो। एक सौ आठ बुलाओ, और चीज़ निकल जाए तब भी डॉक्टर को दिखाओ। सिक्के, बटन बैटरी और छोटी चीज़ें बच्चों से दूर रखो।",
+                 ["Khaans raha hai? KHAANSNE do.", "Saans / aawaaz nahi? Aage JHUKAO, peeth pe 5 THAPKI.", "Phir 5 baar PET pe andar-upar.",
+                  "PAANI, KELA, andhi UNGLI nahi.", "108 bulao. Nikle to bhi DOCTOR.", "Sikke, BATTERY, chhoti cheezen DOOR."], None)]),
+    dict(kind="outro", layers=ghar(("actor", "papa", 420, 590, 0.6, "happy", (1, 0.2), {"pose": "open"}),
+                                   ("actor", "mummy", 620, 590, 0.6, "happy", (1, 0.2)),
+                                   ("actor", "beta", 820, 610, 0.58, "happy", (1, 0.2), {"pose": "stop"}),
+                                   ("actor", "beti", 1000, 680, 0.48, "happy", (1, 0.2))),
+         cam=(1.04, 1.0, 0.45, 0.5), outro_title=[("YE TARIKA SEEKHO", "white", 100), ("SHARE KARO", YEL, 130)],
+         lines=[("narr", "", "ये तरीक़ा हर माँ-बाप को आना चाहिए। वीडियो उन तक पहुँचाओ, और कमेंट में बताओ, आपने ये पहले सीखा था?",
+                 ["Ye tarika har MAA-BAAP ko aana chahiye.", "SHARE karo, aur COMMENT mein batao."], None)]),
+], seo=dict(
+    title="Gudiya Ne Sikka Nigal Liya 😱 Paani Pilaoge Ya Peeth Pe Thapki? | Raat Ki Kahaani",
+    description=("गुल्लक खुली, गुड़िया जादू दिखा रही थी… और सिक्का गले में अटक गया। न खाँसी, न आवाज़। पड़ोसन कहती हैं पानी पिलाओ, "
+                 "केला खिलाओ, उँगली डालो। आप क्या करते?\n\n"
+                 "✅ बच्चे (1 साल से बड़े) के गले में कुछ अटके तो:\n"
+                 "1. ज़ोर से खाँस रहा हो तो खाँसने दो, बीच में मत रोको\n"
+                 "2. आवाज़ / साँस न आए: आगे झुकाकर कंधों के बीच 5 ज़ोरदार थपकी\n"
+                 "3. फिर पीछे से पकड़कर नाभि के ऊपर 5 बार अंदर-ऊपर दबाव; बारी-बारी दोहराओ\n"
+                 "4. पानी, केला या बिना देखे उँगली मत डालो — चीज़ और अंदर जा सकती है\n"
+                 "5. 108 बुलाओ; बच्चा बेहोश हो तो CPR; चीज़ निकल जाए तब भी डॉक्टर को दिखाओ\n"
+                 "6. सिक्के, बटन बैटरी, मैग्नेट और छोटी चीज़ें 5 साल से छोटे बच्चों से दूर रखो\n"
+                 "ℹ️ 1 साल से छोटे बच्चे के लिए तरीक़ा अलग है — किसी प्रशिक्षित व्यक्ति या डॉक्टर से सीखें।\n\n"
+                 "🎭 कहानी और किरदार काल्पनिक हैं; सुरक्षा सलाह असली है।\n"
+                 "🌙 Raat Ki Kahaani — har kahaani mein ek sabak. Subscribe karein!\n\n"
+                 "#hindistory #animatedstory #raatkikahaani #firstaid #childsafety #2danimation"),
+    tags=["child choking first aid", "raat ki kahani", "hindi animated story", "sikka nigal liya", "choking first aid hindi",
+          "back blows abdominal thrust", "parenting tips hindi", "family story hindi", "thriller story hindi", "moral story hindi"]))
+
+STORIES.append(SIKKA)
