@@ -978,12 +978,42 @@ def pills(d, cx, cy, s, t, spilled=False):
             x, y = cx + rnd.uniform(-140, 40) * s, cy + rnd.uniform(50, 90) * s
             d.ellipse((x - 9 * s, y - 9 * s, x + 9 * s, y + 9 * s), fill=rnd.choice(["#f07ca8", "#f4f4f4"]), outline="#888", width=2)
 
+def earbuds(d, cx, cy, s, t, music=True, ear=60):
+    """White earphones: two buds at the ears (cx +/- ear*s, cy), wires joining at the chest and running to a phone;
+    music=True draws small notes floating up so it reads as 'loud music'."""
+    for ex in (cx - ear * s, cx + ear * s):
+        d.ellipse((ex - 12 * s, cy - 12 * s, ex + 12 * s, cy + 12 * s), fill="#f6f6f6", outline="#333", width=3)
+        d.line([(ex, cy + 10 * s), (cx, cy + 150 * s)], fill="#f0f0f0", width=max(2, int(4 * s)))
+    d.line([(cx, cy + 150 * s), (cx + 40 * s, cy + 260 * s)], fill="#f0f0f0", width=max(2, int(4 * s)))
+    d.rounded_rectangle((cx + 20 * s, cy + 250 * s, cx + 70 * s, cy + 330 * s), int(8 * s), fill="#1b1b1b", outline="#555", width=3)
+    if music:
+        for k in range(3):
+            ph = (t * 0.7 + k / 3) % 1.0
+            x, y = cx + 90 * s + 30 * s * math.sin(ph * 6 + k), cy - 30 * s - 160 * s * ph
+            d.ellipse((x - 10 * s, y - 7 * s, x + 10 * s, y + 7 * s), fill=(255, 220, 80, int(255 * (1 - ph))))
+            d.line([(x + 9 * s, y), (x + 9 * s, y - 34 * s)], fill=(255, 220, 80, int(255 * (1 - ph))), width=max(2, int(4 * s)))
+
+
+def heater(d, cx, by, s, t, on=True):
+    """A small rod room heater on the floor; on=True makes the two rods glow orange and flicker a little."""
+    d.rounded_rectangle((cx - 130 * s, by - 230 * s, cx + 130 * s, by - 20 * s), int(18 * s), fill="#d8d8d8", outline="#111", width=6)
+    d.rectangle((cx - 100 * s, by - 200 * s, cx + 100 * s, by - 60 * s), fill="#2a2a2a")
+    for k, y in enumerate((by - 165 * s, by - 105 * s)):
+        glow = 200 + int(40 * math.sin(t * 7 + k)) if on else 90
+        col = (255, glow - 60, 40) if on else (90, 90, 90)
+        d.rounded_rectangle((cx - 92 * s, y - 12 * s, cx + 92 * s, y + 12 * s), int(10 * s), fill=col)
+    for gx in range(-90, 100, 30):
+        d.line([(cx + gx * s, by - 200 * s), (cx + gx * s, by - 60 * s)], fill="#8a8a8a", width=max(1, int(3 * s)))
+    d.rectangle((cx - 110 * s, by - 20 * s, cx + 110 * s, by), fill="#555", outline="#111", width=4)
+    if on:
+        d.ellipse((cx - 260 * s, by - 340 * s, cx + 260 * s, by + 60 * s), fill=(255, 130, 40, 45))
+
 
 LPROPS = {"car": car_side, "torch": torch, "gps": gps_phone, "rope": lambda d, x, y, s, t, **o: rope(d, x, y, o["x1"], o["y1"], s, t),
           "flames": flames, "truck": fire_truck, "dupatta": dupatta, "phonelight": phone_light,
           "towels": lambda d, x, y, s, t, **o: towels(d, x, y, s, t, o["x1"]),
           "glare": glare, "barrier": barrier, "stick": stick, "bottle": bottle, "peephole": peephole_ring, "balloons": balloons, "angithi": angithi, "lorry": lorry, "bucket": bucket_rod, "puppy": puppy, "kite": kite, "iron_rod": iron_rod,
-          "stool": stool, "shuttle": shuttle, "pills": pills}
+          "stool": stool, "shuttle": shuttle, "pills": pills, "earbuds": earbuds, "heater": heater}
 
 
 # =========================================================================== overlays

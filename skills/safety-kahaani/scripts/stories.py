@@ -2345,3 +2345,173 @@ CHAKKAR = dict(slug="rk21_dadaji_ko_chakkar", thumb=dict(scene=2, face=("kaka", 
           "sugar patient care", "grandparents story", "family story hindi", "health awareness hindi", "moral story hindi"]))
 
 STORIES.append(CHAKKAR)
+
+
+# --------------------------------------------------------------------------- RK-22  earphones while crossing the road (storyboard: storyboards/rk22_kaan_mein_earphone.md)
+EARPHONE = dict(slug="rk22_kaan_mein_earphone", thumb=dict(scene=1, face=("beta", "shock", 1660, 600, 1.0),
+                                                         text=[("KAAN MEIN EARPHONE", "white", 110), ("SADAK PAR?", RED, 160)]),
+                scenes=[
+    dict(kind="story", layers=[("bg", "street-day"),
+                               ("actor", "beta", 760, 630, 0.6, "happy", (1, 0.2), {"pose": "open"}),
+                               ("prop", "earbuds", 760, 640, 1.0, {"ear": 92}),
+                               ("actor", "dost", 1020, 630, 0.6, "happy", (-1, 0.2), {"pose": "open"})],
+         cam=(1.0, 1.05, 0.5, 0.6), chips=[("SHAAM 6 BAJE · COACHING KE BAAHAR", "white", "#111", 0)],
+         title=[("SHAAM 6 BAJE", "white", 110), ("NAYA GAANA...", YEL, 110)],
+         lines=[("dost", "Aman", "रोहन, नया गाना सुना? फ़ुल वॉल्यूम पे सुन, मज़ा आ जाएगा!", ["Rohan, naya GAANA suna?", "FULL volume pe sun, maza aa jaayega!"], "teen friend, excited"),
+                ("beta", "Rohan", "ईयरफ़ोन लगा लिए! चल, सड़क पार करके चाय पीते हैं।", ["EARPHONE laga liye!", "Chal, SADAK paar karke chai peete hain."], "teenager, happy, a bit loud")]),
+    dict(kind="story", layers=[("bg", "street-day"),
+                               ("prop", "lorry", 1500, 980, 0.9, {"move": (-260, 0), "flip": True}),
+                               ("actor", "beta", 900, 660, 0.6, "happy", (1, 0.2), {}),
+                               ("prop", "earbuds", 900, 668, 1.0, {"ear": 90}),
+                               ("actor", "dost", 420, 630, 0.6, "shock", (1, 0.2), {"pose": "point", "dir": 1})],
+         shake=(5, 1.2), red=True, cam=(1.04, 1.1, 0.55, 0.6), chips=[("HORN... HORN... SUNAAI NAHI DIYA", RED, "white", 0)],
+         fx=[("horn", 0.2), ("horn", 1.0), ("brakes", 1.8)],
+         lines=[("dost", "Aman", "रोहन! ट्रक! रोहन, पीछे हट!", ["ROHAN! TRUCK!", "Rohan, PEECHHE hat!"], "friend screaming"),
+                ("beta", "Rohan", "आँ? क्या? कुछ बोला?", ["Aan? KYA?", "Kuchh bola?"], "teenager confused, can't hear")]),
+    dict(kind="story", layers=[("bg", "street-day"),
+                               ("prop", "lorry", 1300, 980, 0.9, {"flip": True}),
+                               ("actor", "dost", 760, 640, 0.6, "worried", (1, 0.2), {"pose": "clasp"}),
+                               ("actor", "beta", 960, 650, 0.6, "shock", (-1, 0.2), {"pose": "stop", "rot": -8})],
+         cam=(1.0, 1.06, 0.5, 0.55), chips=[("EK HAATH KI DOORI", YEL, "#111", 0)],
+         lines=[("dost", "Aman", "मैंने हाथ पकड़ के खींचा, वरना...! तुझे हॉर्न भी सुनाई नहीं दिया!", ["Maine HAATH pakad ke kheencha, warna...!", "Tujhe HORN bhi sunaai nahi diya!"], "friend shaken, angry and scared"),
+                ("beta", "Rohan", "मैं... मैंने तो दाएँ देखा था... फ़ोन में गाना बदल रहा था...", ["Main... maine to DAAYE dekha tha...", "...phone mein GAANA badal raha tha..."], "teenager shaking, scared")]),
+    dict(kind="choice", hold=2.8, a=("EK KAAN MEIN EARPHONE", "aadha sun lunga"), b=("DONO NIKAAL DO", "sadak par sirf sadak"),
+         lines=[("narr", "", "आप क्या करते? एक कान में ईयरफ़ोन रखकर सड़क पार करते... या दोनों निकाल देते?",
+                 ["Aap kya karte?", "EK kaan mein earphone... ya DONO nikaal dete?"], ASK)]),
+    dict(kind="story", layers=close("beta", "sad", "street-day:blur", {"pose": "clasp"}), cam=(1.0, 1.05, 0.5, 0.5),
+         lines=[("beta", "Rohan", "एक कान से भी पता नहीं चलता गाड़ी किधर से आ रही है। अब से सड़क पर ईयरफ़ोन जेब में।", ["Ek kaan se bhi pata nahi chalta gaadi KIDHAR se aa rahi hai.", "Ab se sadak par earphone JEB mein."], "teenager, quiet, learning")]),
+    dict(kind="story", layers=[("bg", "street-day"),
+                               ("actor", "police", 560, 620, 0.62, "happy", (1, 0.2), {"pose": "point", "dir": 1}),
+                               ("actor", "beta", 900, 640, 0.6, "worried", (-1, 0.2)),
+                               ("actor", "dost", 1120, 640, 0.6, "worried", (-1, 0.2))],
+         cam=(1.0, 1.05, 0.5, 0.55), chips=[("TRAFFIC POLICE · ZEBRA CROSSING", "white", "#111", 0)],
+         lines=[("police", "Havaldar", "बेटा, ट्रक वाले को तुम उसके शीशे में दिखते ही नहीं थे। बड़ी गाड़ी के ठीक आगे और पीछे ड्राइवर को कुछ नहीं दिखता।",
+                 ["Beta, truck wale ko tum uske SHEESHE mein dikhte hi nahi the.", "Badi gaadi ke theek AAGE aur PEECHHE driver ko kuchh nahi dikhta."], "traffic policeman, firm but kind"),
+                ("police", "Havaldar", "ज़ेबरा क्रॉसिंग से, रुककर, दाएँ, बाएँ, फिर दाएँ देखो। और फ़ोन जेब में।",
+                 ["ZEBRA crossing se, ruk kar, DAAYE, BAAYE, phir DAAYE dekho.", "Aur PHONE jeb mein."], "policeman, clear")]),
+    dict(kind="choice", hold=2.8, a=("BHAAG KE PAAR", "gaadi abhi door hai"), b=("RUKO, GUZARNE DO", "phir chalo, bhaago mat"),
+         lines=[("narr", "", "और अगर गाड़ी दूर दिखे? आप भागकर पार करते... या रुककर उसे जाने देते?",
+                 ["Aur agar gaadi DOOR dikhe?", "BHAAG ke paar... ya RUKO, guzarne do?"], ASK)]),
+    dict(kind="story", layers=[("bg", "street-day"),
+                               ("actor", "beta", 800, 640, 0.6, "happy", (1, 0.2), {"pose": "stop"}),
+                               ("actor", "dost", 1040, 640, 0.6, "happy", (-1, 0.2), {"pose": "open"}),
+                               ("actor", "beti", 1240, 690, 0.48, "happy", (-1, 0.2))],
+         cam=(1.0, 1.04, 0.5, 0.6), chips=[("AGLE DIN · EARPHONE JEB MEIN", "white", "#111", 0)],
+         lines=[("beti", "Chhoti", "भैया, आपके ईयरफ़ोन कहाँ गए?", ["Bhaiya, aapke EARPHONE kahan gaye?"], "little sister, curious"),
+                ("beta", "Rohan", "सड़क पर जेब में! पहले रुको, देखो, सुनो, फिर चलो। गाना चाय पर सुनेंगे!", ["Sadak par JEB mein! Ruko, DEKHO, SUNO, phir chalo.", "GAANA chai par sunenge!"], "teenager laughing, proud")]),
+    dict(kind="steps", steps_title="SADAK PAAR: YAAD RAKHO",
+         steps=["SADAK PAR EARPHONE NAHI", "FONE JEB MEIN, AANKH SADAK PAR", "ZEBRA CROSSING SE PAAR",
+                "RUKO · DAAYE · BAAYE · DAAYE", "GAADI DOOR? FIR BHI BHAAGO MAT", "TRUCK KE AAGE-PEECHHE MAT"],
+         lines=[("narr", "", "सड़क पर ईयरफ़ोन मत लगाओ, एक कान में भी नहीं, ताकि हॉर्न और गाड़ी की आवाज़ सुनाई दे। फ़ोन जेब में रखो और आँखें सड़क पर। ज़ेबरा क्रॉसिंग से पार करो। रुककर दाएँ, बाएँ, फिर दाएँ देखो। गाड़ी दूर दिखे तब भी भागो मत, उसे जाने दो। और ट्रक या बस के ठीक आगे या पीछे से कभी मत निकलो, ड्राइवर तुम्हें देख नहीं पाता।",
+                 ["Sadak par EARPHONE nahi.", "Phone JEB mein, aankh SADAK par.", "ZEBRA crossing se paar.",
+                  "Ruko, DAAYE, BAAYE, DAAYE.", "Gaadi door? Phir bhi BHAAGO mat.", "Truck ke AAGE-PEECHHE mat."], None)]),
+    dict(kind="outro", layers=[("bg", "street-day"),
+                               ("actor", "police", 420, 620, 0.6, "happy", (1, 0.2), {"pose": "open"}),
+                               ("actor", "beta", 640, 640, 0.58, "happy", (1, 0.2)),
+                               ("actor", "dost", 840, 640, 0.58, "happy", (1, 0.2), {"pose": "stop"}),
+                               ("actor", "beti", 1020, 690, 0.48, "happy", (1, 0.2))],
+         cam=(1.04, 1.0, 0.45, 0.6), outro_title=[("GHAR MEIN TEENAGER?", "white", 100), ("SHARE KARO", YEL, 130)],
+         lines=[("narr", "", "आपके घर में कोई ईयरफ़ोन लगाकर बाहर जाता है? ये वीडियो उसे ज़रूर दिखाओ, और कमेंट में बताओ।",
+                 ["Ghar mein koi EARPHONE laga ke bahar jaata hai?", "Ye video use zaroor DIKHAO, aur COMMENT karo."], None)]),
+], seo=dict(
+    title="Kaan Mein Earphone, Saamne Truck! 😱🎧 Sadak Par Ek Galti | Raat Ki Kahaani",
+    description=("कोचिंग के बाहर नया गाना, फ़ुल वॉल्यूम, और सड़क पार… पीछे से ट्रक का हॉर्न, पर रोहन को कुछ सुनाई नहीं दिया। "
+                 "दोस्त ने आखिरी पल में हाथ खींचा। आप क्या करते?\n\n"
+                 "✅ सड़क पार करते समय:\n"
+                 "1. सड़क पर ईयरफ़ोन मत लगाओ — एक कान में भी नहीं\n"
+                 "2. फ़ोन जेब में, आँखें सड़क पर\n"
+                 "3. ज़ेबरा क्रॉसिंग / सिग्नल से पार करो\n"
+                 "4. रुको, दाएँ-बाएँ-फिर दाएँ देखो, फिर चलो\n"
+                 "5. गाड़ी दूर दिखे तब भी भागकर पार मत करो\n"
+                 "6. ट्रक या बस के ठीक आगे-पीछे से मत निकलो, ड्राइवर को नहीं दिखता\n\n"
+                 "🎭 कहानी और किरदार काल्पनिक हैं; सुरक्षा सलाह असली है।\n"
+                 "🌙 Raat Ki Kahaani — har kahaani mein ek sabak. Subscribe karein!\n\n"
+                 "#hindistory #animatedstory #raatkikahaani #roadsafety #earphones #2danimation"),
+    tags=["road safety hindi", "raat ki kahani", "hindi animated story", "earphones road accident", "road crossing tips",
+          "teenager safety", "truck blind spot", "zebra crossing", "suspense story hindi", "moral story hindi"]))
+
+STORIES.append(EARPHONE)
+
+
+# --------------------------------------------------------------------------- RK-23  room heater and the quilt at night (storyboard: storyboards/rk23_heater_aur_rajai.md)
+def heater_room(*actors, on=True, fire=0):
+    """room-winter with the heater close to the bed; fire = 0 (none), 1 (quilt edge smouldering), 2 (flames)."""
+    lay = [("bg", "room-winter"), ("prop", "heater", 1300, 900, 0.8, {"on": on}), *actors]
+    if fire:
+        lay.insert(2, ("prop", "flames", 1180, 660, 0.45 if fire == 1 else 0.8, {}))
+    return lay
+
+
+HEATER = dict(slug="rk23_heater_aur_rajai", thumb=dict(scene=2, face=("mummy", "shock", 1660, 600, 1.0),
+                                                     text=[("HEATER KE PAAS", "white", 130), ("RAJAI?", RED, 170)]),
+              scenes=[
+    dict(kind="story", layers=heater_room(("actor", "beti", 800, 600, 0.5, "happy", (1, 0.2), {"rot": 80, "still": True}),
+                                          ("actor", "mummy", 440, 600, 0.62, "happy", (1, 0.2), {"pose": "open"})),
+         tint=COLD, cam=(1.0, 1.05, 0.5, 0.55), chips=[("RAAT 11 BAJE · KADAKTI THAND", "white", "#111", 0)],
+         title=[("RAAT 11 BAJE", "white", 110), ("HEATER CHALU...", YEL, 110)],
+         lines=[("beti", "Gudiya", "मम्मी, हीटर पास में रखो ना, बहुत ठंड है!", ["Mummy, HEATER paas mein rakho na,", "bahut THAND hai!"], "little girl in bed, shivering"),
+                ("mummy", "Mummy", "ठीक है, पलंग के पास रख दिया। रात भर चलने दो, सो जाओ।", ["Theek hai, PALANG ke paas rakh diya.", "RAAT bhar chalne do, so jao."], "mother, sleepy, loving")]),
+    dict(kind="story", layers=heater_room(("actor", "beti", 800, 600, 0.5, "sad", (1, 0.2), {"rot": 80, "still": True}), fire=1),
+         tint=COLD, cam=(1.05, 1.12, 0.7, 0.6), chips=[("RAAT 2 BAJE · RAJAI KHISAK GAYI", RED, "white", 0)],
+         lines=[("beti", "Gudiya", "खाँसी... ये जलने की बदबू कैसी? मम्मी... मम्मी!", ["...ye JALNE ki badboo kaisi?", "Mummy... MUMMY!"], "little girl coughing, frightened")]),
+    dict(kind="story", layers=heater_room(("actor", "mummy", 560, 600, 0.62, "shock", (1, 0.2), {"pose": "stop"}),
+                                          ("actor", "papa", 300, 600, 0.62, "shock", (1, 0.2)),
+                                          ("actor", "beti", 860, 660, 0.48, "shock", (-1, 0.2), {"pose": "clasp"}), fire=2),
+         shake=(5, 1.2), red=True, cam=(1.04, 1.1, 0.6, 0.55), chips=[("RAJAI KA KONA JAL RAHA HAI", RED, "white", 0)],
+         lines=[("mummy", "Mummy", "हे भगवान! रज़ाई जल रही है! पानी लाओ, जल्दी पानी डालो!", ["Hey bhagwan! RAJAI jal rahi hai!", "PAANI lao, jaldi paani daalo!"], "mother screaming"),
+                ("papa", "Papa", "रुको! हीटर चालू है, उसमें करंट है!", ["RUKO! HEATER chalu hai,", "usmein KARANT hai!"], "father, sharp, alert")]),
+    dict(kind="choice", hold=2.8, a=("TURANT PAANI DAALO", "aag bujhao"), b=("PEHLE PLUG / MAIN SWITCH", "phir kambal se dabao"),
+         lines=[("narr", "", "आप क्या करते? तुरंत पानी डालते... या पहले हीटर का बिजली बंद करते?",
+                 ["Aap kya karte?", "Turant PAANI... ya pehle BIJLI band?"], ASK)]),
+    dict(kind="story", layers=heater_room(("actor", "papa", 1100, 600, 0.62, "worried", (1, 0.2), {"pose": "point", "dir": 1}),
+                                          ("actor", "mummy", 600, 600, 0.62, "worried", (1, 0.2), {"pose": "clasp"}),
+                                          ("actor", "beti", 380, 660, 0.48, "worried", (1, 0.2)), on=False, fire=1),
+         cam=(1.0, 1.06, 0.6, 0.55), chips=[("PEHLE SWITCH · PHIR GEELA KAMBAL", YEL, "#111", 0)],
+         lines=[("papa", "Papa", "स्विच बंद, प्लग निकाला। अब मोटे गीले कंबल से दबाओ, हवा बंद तो आग बंद।",
+                 ["SWITCH band, PLUG nikala.", "Ab mote GEELE kambal se dabao, hawa band to aag band."], "father, fast and steady"),
+                ("mummy", "Mummy", "बुझ गई... गुड़िया, बाहर चलो, यहाँ धुआँ है।", ["Bujh gayi...", "Gudiya, BAAHAR chalo, yahan DHUAAN hai."], "mother, shaken, protective")]),
+    dict(kind="story", layers=close("papa", "sad", "room-winter:blur", {"pose": "open"}), cam=(1.0, 1.05, 0.5, 0.5),
+         lines=[("papa", "Papa", "हीटर को पलंग के इतने पास रख दिया था। सोते में रज़ाई खिसकी, और सीधे गरम रॉड पर।",
+                 ["HEATER ko palang ke itne PAAS rakh diya tha.", "Sote mein RAJAI khiski, aur seedhe garam ROD par."], "father, quiet, guilty")]),
+    dict(kind="choice", hold=2.8, a=("RAAT BHAR CHALAO", "thand bahut hai"), b=("SONE SE PEHLE BAND", "rajai, garam kapde"),
+         lines=[("narr", "", "और ठंडी रात में? आप हीटर रात भर चलाते... या सोने से पहले बंद कर देते?",
+                 ["Aur THANDI raat mein?", "Raat bhar CHALAO... ya sone se pehle BAND?"], ASK)]),
+    dict(kind="story", layers=[("bg", "room-winter"), ("prop", "heater", 1500, 900, 0.7, {"on": False}),
+                               ("actor", "papa", 500, 600, 0.62, "happy", (1, 0.2), {"pose": "open"}),
+                               ("actor", "mummy", 760, 600, 0.62, "happy", (1, 0.2)),
+                               ("actor", "beti", 1000, 680, 0.48, "happy", (-1, 0.2), {"pose": "point", "dir": 1})],
+         cam=(1.0, 1.04, 0.5, 0.6), chips=[("AGLI RAAT · 1 METER DOOR, SONE SE PEHLE BAND", "white", "#111", 0)],
+         lines=[("beti", "Gudiya", "हीटर एक मीटर दूर, और सोने से पहले बंद! मैंने दो रज़ाई ओढ़ ली!", ["Heater EK METER door, aur sone se pehle BAND!", "Maine DO rajai odh li!"], "little girl, proud"),
+                ("mummy", "Mummy", "और परदे, कपड़े सब हीटर से दूर। शाबाश!", ["Aur PARDE, KAPDE sab heater se door.", "SHAABASH!"], "mother, happy")]),
+    dict(kind="steps", steps_title="HEATER: YAAD RAKHO",
+         steps=["HEATER 1 METER DOOR", "SONE SE PEHLE BAND", "RAJAI, PARDE, KAPDE DOOR",
+                "AAG? PEHLE PLUG / SWITCH", "BIJLI KI AAG PE PAANI NAHI", "DHUAAN? SAB BAAHAR · 101"],
+         lines=[("narr", "", "हीटर को पलंग, रज़ाई, परदे और कपड़ों से कम से कम एक मीटर दूर रखो। सोने से पहले हीटर बंद करो, रात भर मत चलाओ। आग लगे तो पहले प्लग या मेन स्विच बंद करो, चालू बिजली की आग पर पानी मत डालो। छोटी आग को मोटे गीले कंबल से दबाओ। धुआँ ज़्यादा हो, तो सबको बाहर निकालो और एक सौ एक पर फ़ायर ब्रिगेड बुलाओ।",
+                 ["Heater 1 METER door.", "Sone se pehle BAND.", "Rajai, parde, kapde DOOR.",
+                  "Aag? Pehle PLUG / SWITCH.", "Bijli ki aag pe PAANI nahi.", "Dhuaan? Sab BAAHAR, 101."], None)]),
+    dict(kind="outro", layers=[("bg", "room-winter"),
+                               ("actor", "papa", 420, 610, 0.6, "happy", (1, 0.2), {"pose": "open"}),
+                               ("actor", "mummy", 640, 610, 0.6, "happy", (1, 0.2)),
+                               ("actor", "kaka", 860, 610, 0.6, "happy", (1, 0.2), {"pose": "stop"}),
+                               ("actor", "beti", 1040, 690, 0.48, "happy", (1, 0.2))],
+         cam=(1.04, 1.0, 0.45, 0.6), outro_title=[("GHAR MEIN HEATER?", "white", 100), ("SHARE KARO", YEL, 130)],
+         lines=[("narr", "", "आपके घर में रात को हीटर चलता है? ये वीडियो पूरे परिवार को दिखाओ, और कमेंट में बताओ।",
+                 ["Ghar mein raat ko HEATER chalta hai?", "Ye video poore PARIVAR ko dikhao, aur COMMENT karo."], None)]),
+], seo=dict(
+    title="Heater Ke Paas Rajai, Raat 2 Baje Aag! 🔥😨 Paani Daaloge? | Raat Ki Kahaani",
+    description=("कड़कती ठंड, हीटर पलंग के पास, रात भर चालू… रात दो बजे रज़ाई खिसकी और जलने लगी। "
+                 "मम्मी चिल्लाईं 'पानी डालो!' पर हीटर में करंट था। आप क्या करते?\n\n"
+                 "✅ रूम हीटर की सुरक्षा:\n"
+                 "1. हीटर को पलंग, रज़ाई, परदे और कपड़ों से कम से कम 1 मीटर दूर रखो\n"
+                 "2. सोने से पहले हीटर बंद करो\n"
+                 "3. आग लगे तो पहले प्लग / मेन स्विच बंद करो\n"
+                 "4. चालू बिजली की आग पर पानी मत डालो\n"
+                 "5. छोटी आग: मोटे गीले कंबल से दबाओ\n"
+                 "6. धुआँ ज़्यादा: सब बाहर, 101 फ़ायर ब्रिगेड\n\n"
+                 "🎭 कहानी और किरदार काल्पनिक हैं; सुरक्षा सलाह असली है।\n"
+                 "🌙 Raat Ki Kahaani — har kahaani mein ek sabak. Subscribe karein!\n\n"
+                 "#hindistory #animatedstory #raatkikahaani #firesafety #roomheater #2danimation"),
+    tags=["room heater safety", "raat ki kahani", "hindi animated story", "fire safety hindi", "winter safety tips",
+          "electric fire", "heater fire", "family story hindi", "suspense story hindi", "moral story hindi"]))
+
+STORIES.append(HEATER)

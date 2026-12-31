@@ -1,10 +1,10 @@
 # KESHAV ANIM FF — production tracker
 
-_Updated 2026-12-31 14:44 IST by `tracker.py`. Source of truth for what is made, what is left and what is scheduled._
+_Updated 2026-12-31 14:59 IST by `tracker.py`. Source of truth for what is made, what is left and what is scheduled._
 
 ## At a glance
 
-- **21:00 Raat Ki Kahaani:** 4 scheduled (up to 2027-01-05), 17 still to finish.
+- **21:00 Raat Ki Kahaani:** 4 scheduled (up to 2027-01-05), 19 still to finish.
 - **12:30 POV Safety shorts:** 16 scheduled (up to 2027-01-17).
 - **19:00 Viral 2D Comedy:** made in AnimStudio, scheduled up to 2027-02-20 (EP-53).
 - **Sound folders still empty:** alarm_bell, brakes, cough, crash, crowd, door_open, fire, glass, horn, hospital, lift_ding, lift_hum, night, office, phone_ring, river, siren, splash, traffic, wind (see `sfx/NEEDED.md`).
@@ -13,7 +13,7 @@ _Updated 2026-12-31 14:44 IST by `tracker.py`. Source of truth for what is made,
 
 | # | Story | Status | Next step | Planned slot |
 |---|---|---|---|---|
-| RK-05 | Shaam 6 Baje, Dost Nadi Mein Doob Raha Hai: Kood Ke Bachaoge? 😢🌊 | storyboard + scenes | voices + render | 2027-01-06 21:00 |
+| RK-05 | Shaam 6 Baje, Dost Nadi Mein Doob Raha Hai: Kood Ke Bachaoge? 😢🌊 | rendered | frames check + schedule | 2027-01-06 21:00 |
 | RK-06 | Raat 10:40, Lift Beech Mein Atak Gayi: Darwaza Kholke Koodoge? 😰🛗 | storyboard + scenes | voices + render | 2027-01-07 21:00 |
 | RK-07 | Mele Mein Gudiya Kho Gayi: Anjaan Uncle Ke Saath Jaayegi? 😢🎡 | storyboard + scenes | voices + render | 2027-01-08 21:00 |
 | RK-08 | Band Kamre Mein Angithi: Subah Uthoge? 😨🔥 | storyboard + scenes | voices + render | 2027-01-09 21:00 |
@@ -30,6 +30,8 @@ _Updated 2026-12-31 14:44 IST by `tracker.py`. Source of truth for what is made,
 | RK-19 | Dadaji Ki 'Meethi Goli' Kha Li 😨💊 Ulti Karwaoge Ya 108? | storyboard + scenes | voices + render | 2027-01-20 21:00 |
 | RK-20 | Like Karo, ₹150 Lo: Part-Time Job Ya Jaal? 😱📱 | storyboard + scenes | voices + render | 2027-01-21 21:00 |
 | RK-21 | Dadaji Ko Walk Pe Chakkar: Sugar Patient Ko Meetha Doge? 😨🍬 | storyboard + scenes | voices + render | 2027-01-22 21:00 |
+| RK-22 | Kaan Mein Earphone, Saamne Truck! 😱🎧 Sadak Par Ek Galti | storyboard + scenes | voices + render | 2027-01-23 21:00 |
+| RK-23 | Heater Ke Paas Rajai, Raat 2 Baje Aag! 🔥😨 Paani Daaloge? | storyboard + scenes | voices + render | 2027-01-24 21:00 |
 
 ## Raat Ki Kahaani (long, 16:9, 21:00 IST)
 
@@ -39,7 +41,7 @@ _Updated 2026-12-31 14:44 IST by `tracker.py`. Source of truth for what is made,
 | RK-02 | `rk02_aag_9th_floor` | Raat 2:15, 9th Floor Pe Aag: Lift Loge Ya Seedhi? 😱🔥 | 32 | gemini-3.8-flash-lite-tts | scheduled | kva7Qvewd3g | 2027-01-03 21:00 |
 | RK-03 | `rk03_highway_pe_madad` | Raat 1:10, Highway Pe Aurat Madad Maang Rahi Hai: Rukoge Ya Nahi? 😨🚗 | 28 | gemini-3.8-flash-lite-tts | scheduled | YOMmg5osuu0 | 2027-01-04 21:00 |
 | RK-04 | `rk04_darwaze_pe_dastak` | Raat 12:20, Darwaze Pe 'Bijli Wala': Khologe Ya Nahi? 😱🚪 | 25 | gemini-3.8-flash-lite-tts | scheduled | Dn-mkdEInak | 2027-01-05 21:00 |
-| RK-05 | `rk05_nadi_mein_dost` | Shaam 6 Baje, Dost Nadi Mein Doob Raha Hai: Kood Ke Bachaoge? 😢🌊 | 27 | gemini-3.8-flash-lite-tts | storyboard + scenes |  | 2027-01-06 21:00 |
+| RK-05 | `rk05_nadi_mein_dost` | Shaam 6 Baje, Dost Nadi Mein Doob Raha Hai: Kood Ke Bachaoge? 😢🌊 | 27 | gemini-3.8-flash-lite-tts | rendered |  | 2027-01-06 21:00 |
 | RK-06 | `rk06_lift_mein_band` | Raat 10:40, Lift Beech Mein Atak Gayi: Darwaza Kholke Koodoge? 😰🛗 | 21 | gemini-3.8-flash-lite-tts | storyboard + scenes |  | 2027-01-07 21:00 |
 | RK-07 | `rk07_mele_mein_gudiya` | Mele Mein Gudiya Kho Gayi: Anjaan Uncle Ke Saath Jaayegi? 😢🎡 | 23 | gemini-3.8-flash-lite-tts | storyboard + scenes |  | 2027-01-08 21:00 |
 | RK-08 | `rk08_angithi_wali_raat` | Band Kamre Mein Angithi: Subah Uthoge? 😨🔥 | 24 | gemini-3.8-flash-lite-tts | storyboard + scenes |  | 2027-01-09 21:00 |
@@ -56,6 +58,8 @@ _Updated 2026-12-31 14:44 IST by `tracker.py`. Source of truth for what is made,
 | RK-19 | `rk19_dadaji_ki_meethi_goli` | Dadaji Ki 'Meethi Goli' Kha Li 😨💊 Ulti Karwaoge Ya 108? | 16 | gemini-3.8-flash-lite-tts | storyboard + scenes |  | 2027-01-20 21:00 |
 | RK-20 | `rk20_like_karo_paise_kamao` | Like Karo, ₹150 Lo: Part-Time Job Ya Jaal? 😱📱 | 16 | gemini-3.8-flash-lite-tts | storyboard + scenes |  | 2027-01-21 21:00 |
 | RK-21 | `rk21_dadaji_ko_chakkar` | Dadaji Ko Walk Pe Chakkar: Sugar Patient Ko Meetha Doge? 😨🍬 | 16 | gemini-3.8-flash-lite-tts | storyboard + scenes |  | 2027-01-22 21:00 |
+| RK-22 | `rk22_kaan_mein_earphone` | Kaan Mein Earphone, Saamne Truck! 😱🎧 Sadak Par Ek Galti | 15 | gemini-3.8-flash-lite-tts | storyboard + scenes |  | 2027-01-23 21:00 |
+| RK-23 | `rk23_heater_aur_rajai` | Heater Ke Paas Rajai, Raat 2 Baje Aag! 🔥😨 Paani Daaloge? | 14 | gemini-3.8-flash-lite-tts | storyboard + scenes |  | 2027-01-24 21:00 |
 
 ## POV Safety (shorts, 9:16, 12:30 IST)
 

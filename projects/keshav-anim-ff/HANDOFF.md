@@ -2,6 +2,8 @@
 
 Read this first if you are picking this channel's work up on another computer, account or AI tool.
 Live state: [`TRACKER.md`](TRACKER.md) / [`tracker.json`](tracker.json), or the site's `tracker.html` page.
+**Day by day:** [`DAILY_RUN.md`](DAILY_RUN.md) lists what to check, schedule and render each day. No timers run;
+after 13:30 IST run `python daily.py` in the studio folder (also in `skills/safety-kahaani/scripts/`).
 
 ## What this project is
 
