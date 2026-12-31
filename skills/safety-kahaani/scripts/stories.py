@@ -2681,3 +2681,168 @@ QR = dict(slug="rk25_qr_scan_karo_paise_lo", thumb=dict(scene=1, face=("papa", "
           "fake army buyer", "1930 helpline", "cyber fraud hindi", "suspense story hindi", "moral story hindi"]))
 
 STORIES.append(QR)
+
+
+# --------------------------------------------------------------------------- RK-26  snake bite on the way back from the field (storyboard: storyboards/rk26_khet_mein_saanp.md)
+SAANP = dict(slug="rk26_khet_mein_saanp", thumb=dict(scene=1, face=("kaka", "pain", 1660, 600, 1.0),
+                                                   text=[("SAANP NE KAATA!", "white", 130), ("KHOON CHOOSOGE?", RED, 140)]),
+             scenes=[
+    dict(kind="story", layers=[("bg", "khet-dusk"),
+                               ("actor", "kaka", 820, 640, 0.62, "happy", (1, 0.2), {"pose": "open", "walk": True, "move": (80, 0)}),
+                               ("actor", "beta", 1080, 650, 0.6, "happy", (-1, 0.2), {"walk": True, "move": (80, 0)})],
+         cam=(1.0, 1.05, 0.5, 0.6), chips=[("SHAAM 7 BAJE · KHET SE WAAPSI", "white", "#111", 0)],
+         title=[("SHAAM 7 BAJE", "white", 110), ("KHET KI PAGDANDI...", YEL, 110)],
+         lines=[("kaka", "Dadaji", "आज गेहूँ को पानी दे दिया। चप्पल तो खेत में ही छूट गई, चल नंगे पाँव ही सही।", ["Aaj GEHOON ko paani de diya.", "Chappal khet mein CHHOOT gayi, chal NANGE paon hi sahi."], "old farmer, content, tired"),
+                ("beta", "Rahul", "दादाजी, अँधेरा हो रहा है, टॉर्च जला लेता हूँ।", ["Dadaji, ANDHERA ho raha hai,", "TORCH jala leta hoon."], "grandson, careful")]),
+    dict(kind="story", layers=[("bg", "khet-dusk"), ("prop", "snake", 1360, 960, 1.6, {}),
+                               ("actor", "kaka", 880, 650, 0.62, "pain", (1, 0.2), {"pose": "clutch", "rot": 12}),
+                               ("actor", "beta", 1140, 650, 0.6, "shock", (-1, 0.2), {"pose": "stop"})],
+         shake=(5, 1.0), red=True, cam=(1.04, 1.1, 0.5, 0.6), chips=[("PAIR PAR DO DAANT KE NISHAAN", RED, "white", 0)],
+         lines=[("kaka", "Dadaji", "आह! पैर में कुछ चुभा! वो देख... साँप! भाग गया!", ["AAH! Pair mein kuchh CHUBHA!", "Wo dekh... SAANP! Bhaag gaya!"], "old man crying out in pain"),
+                ("beta", "Rahul", "दादाजी, हिलो मत! बैठ जाओ!", ["Dadaji, HILO mat!", "BAITH jao!"], "grandson, scared but quick")]),
+    dict(kind="story", layers=[("bg", "khet-dusk"),
+                               ("actor", "aurat", 560, 640, 0.6, "worried", (1, 0.2), {"pose": "point", "dir": 1}),
+                               ("actor", "kaka", 880, 680, 0.62, "pain", (1, 0.2), {"pose": "clutch", "rot": 25}),
+                               ("actor", "beta", 1140, 650, 0.6, "worried", (-1, 0.2), {"pose": "clasp"})],
+         cam=(1.0, 1.06, 0.5, 0.6),
+         lines=[("aurat", "Padosan kaki", "रस्सी कसके बाँधो ऊपर! और ब्लेड से चीरकर ज़हर चूस लो, जल्दी!", ["RASSI kas ke baandho upar!", "Aur BLADE se cheer ke zeher CHOOS lo, jaldi!"], "village neighbour, panicking, sure of herself")]),
+    dict(kind="choice", hold=2.8, a=("RASSI + CHEER KE CHOOSO", "zeher nikaalo"), b=("HILNE MAT DO", "pair seedha, turant hospital"),
+         lines=[("narr", "", "आप क्या करते? रस्सी बाँधकर ज़हर चूसते... या पैर को हिलने न देकर सीधे अस्पताल?",
+                 ["Aap kya karte?", "RASSI aur CHOOSNA... ya HILNE mat do, seedha HOSPITAL?"], ASK)]),
+    dict(kind="story", layers=[("bg", "khet-dusk"),
+                               ("actor", "kaka", 820, 680, 0.62, "sad", (1, 0.2), {"pose": "clasp", "rot": 20}),
+                               ("actor", "beta", 1080, 650, 0.6, "worried", (-1, 0.2), {"pose": "phone"})],
+         cam=(1.0, 1.06, 0.5, 0.6), chips=[("108 · PAIR SEEDHA, LAKDI SE SAHAARA", YEL, "#111", 0)],
+         lines=[("beta", "Rahul", "नहीं काकी! चीरने-चूसने से ज़हर नहीं निकलता, घाव बिगड़ता है। कसी रस्सी से पैर ख़राब हो सकता है।",
+                 ["Nahi kaki! CHEERNE-CHOOSNE se zeher nahi nikalta.", "KASI rassi se pair KHARAB ho sakta hai."], "grandson, firm"),
+                ("beta", "Rahul", "दादाजी, घबराओ मत, हिलो मत। एक सौ आठ आ रही है। पैर को लकड़ी से सीधा बाँध दिया, ढीला।",
+                 ["Dadaji, GHABRAO mat, hilo mat. 108 aa rahi hai.", "Pair LAKDI se seedha baandh diya, DHEELA."], "grandson, calm and gentle")]),
+    dict(kind="choice", hold=2.8, a=("PEHLE GHAR KE NUSKHE", "jhaad-phoonk, jadi-booti"), b=("SEEDHA SARKAARI HOSPITAL", "anti-venom wahin"),
+         lines=[("narr", "", "और अस्पताल गाँव से दूर हो तो? पहले घर के नुस्ख़े... या सीधे सरकारी अस्पताल?",
+                 ["Aur hospital DOOR ho to?", "Pehle NUSKHE... ya seedha SARKAARI hospital?"], ASK)]),
+    dict(kind="story", layers=[("bg", "hospital"),
+                               ("actor", "doctor", 700, 600, 0.62, "happy", (1, 0.2), {"pose": "open"}),
+                               ("actor", "kaka", 940, 600, 0.62, "sad", (-1, 0.2), {"pose": "clasp"}),
+                               ("actor", "beta", 1160, 610, 0.6, "worried", (-1, 0.2))],
+         cam=(1.0, 1.04, 0.5, 0.5), chips=[("SARKAARI HOSPITAL · ANTI-VENOM (ASV)", "white", "#111", 0)],
+         lines=[("doctor", "Doctor", "बहुत अच्छा किया राहुल। ज़हरीला साँप था। एंटी-वेनम सही वक़्त पे लग गया, दादाजी ठीक हो जाएँगे।",
+                 ["Bahut ACHHA kiya Rahul. ZEHREELA saanp tha.", "ANTI-VENOM sahi waqt pe lag gaya, Dadaji theek ho jaayenge."], "doctor, relieved, kind"),
+                ("doctor", "Doctor", "साँप के ज़हर का इलाज सिर्फ़ एंटी-वेनम है, और ये सरकारी अस्पताल में मुफ़्त मिलता है। एक-एक मिनट क़ीमती है।",
+                 ["Zeher ka ilaaj sirf ANTI-VENOM hai,", "SARKAARI hospital mein MUFT. Ek-ek MINUTE keemti hai."], "doctor, clear")]),
+    dict(kind="story", layers=[("bg", "khet-dusk"),
+                               ("actor", "kaka", 760, 640, 0.62, "happy", (1, 0.2), {"pose": "open"}),
+                               ("actor", "beta", 1000, 650, 0.6, "happy", (-1, 0.2)),
+                               ("actor", "beti", 1200, 690, 0.5, "happy", (-1, 0.2), {"pose": "point", "dir": -1})],
+         cam=(1.0, 1.04, 0.5, 0.6), chips=[("EK HAFTE BAAD · JOOTE + TORCH", "white", "#111", 0)],
+         lines=[("beti", "Gudiya", "दादाजी, अब खेत में जूते और टॉर्च! और डंडे से ठक-ठक करके चलना!", ["Dadaji, ab khet mein JOOTE aur TORCH!", "Aur DANDE se thak-thak karke chalna!"], "little girl, bossy and proud"),
+                ("kaka", "Dadaji", "हाँ मेरी डॉक्टर! अब नंगे पाँव कभी नहीं।", ["Haan meri DOCTOR!", "Ab NANGE paon kabhi nahi."], "old man laughing")]),
+    dict(kind="steps", steps_title="SAANP KAATE TO: YAAD RAKHO",
+         steps=["GHABRAO MAT, HILO MAT", "PAIR / HAATH SEEDHA, DHEELA SAHAARA", "CHEERNA, CHOOSNA, KASI RASSI NAHI",
+                "ANGOOTHI, CHOODI UTAARO", "TURANT 108 · SARKAARI HOSPITAL", "RAAT KO JOOTE + TORCH"],
+         lines=[("narr", "", "साँप काटे, तो घबराओ मत और कटे हुए हिस्से को हिलने मत दो। उसे सीधा रखकर लकड़ी से ढीला सहारा दो। घाव को चीरना, चूसना, बर्फ़ लगाना या कसकर रस्सी बाँधना नहीं। अँगूठी, चूड़ी या पायल उतार दो, सूजन आ सकती है। तुरंत एक सौ आठ बुलाओ और सीधे सरकारी अस्पताल जाओ, वहाँ एंटी-वेनम मुफ़्त है। और रात को खेत में जूते पहनो और टॉर्च रखो।",
+                 ["Ghabrao mat, HILO mat.", "Pair / haath SEEDHA, dheela sahaara.", "Cheerna, choosna, KASI RASSI nahi.",
+                  "ANGOOTHI, choodi utaaro.", "Turant 108, SARKAARI hospital.", "Raat ko JOOTE + TORCH."], None)]),
+    dict(kind="outro", layers=[("bg", "khet-dusk"),
+                               ("actor", "papa", 420, 630, 0.6, "happy", (1, 0.2), {"pose": "open"}),
+                               ("actor", "kaka", 620, 630, 0.6, "happy", (1, 0.2)),
+                               ("actor", "beta", 820, 640, 0.58, "happy", (1, 0.2), {"pose": "stop"}),
+                               ("actor", "beti", 1000, 690, 0.48, "happy", (1, 0.2))],
+         cam=(1.04, 1.0, 0.45, 0.6), outro_title=[("GAON MEIN RISHTEDAAR?", "white", 100), ("SHARE KARO", YEL, 130)],
+         lines=[("narr", "", "आपके गाँव में कोई खेत में काम करता है? ये वीडियो उन्हें ज़रूर भेजो, और कमेंट में बताओ।",
+                 ["Gaon mein koi KHET mein kaam karta hai?", "Ye video unhe zaroor BHEJO, aur COMMENT karo."], None)]),
+], seo=dict(
+    title="Khet Mein Saanp Ne Kaata! Zeher Chooso Ya Hospital? 😱🐍 | Raat Ki Kahaani",
+    description=("शाम सात बजे, खेत से नंगे पाँव वापसी… दादाजी के पैर में साँप ने काट लिया। "
+                 "पड़ोस की काकी चिल्लाईं 'रस्सी बाँधो, चीरकर ज़हर चूसो!' आप क्या करते?\n\n"
+                 "✅ साँप काटे तो:\n"
+                 "1. घबराओ मत, कटे हुए हिस्से को हिलने मत दो\n"
+                 "2. हाथ / पैर सीधा रखो, लकड़ी से ढीला सहारा दो\n"
+                 "3. घाव चीरना, चूसना, बर्फ़, कसी रस्सी — कुछ नहीं\n"
+                 "4. अँगूठी, चूड़ी, पायल उतारो\n"
+                 "5. तुरंत 108, सीधे सरकारी अस्पताल — एंटी-वेनम (ASV) मुफ़्त\n"
+                 "6. रात को खेत में जूते और टॉर्च\n\n"
+                 "🎭 कहानी और किरदार काल्पनिक हैं; सुरक्षा सलाह असली है।\n"
+                 "🌙 Raat Ki Kahaani — har kahaani mein ek sabak. Subscribe karein!\n\n"
+                 "#hindistory #animatedstory #raatkikahaani #snakebite #firstaid #2danimation"),
+    tags=["snake bite first aid", "raat ki kahani", "hindi animated story", "saanp kaate to kya kare", "anti venom",
+          "village story hindi", "108 ambulance", "farmer safety", "suspense story hindi", "moral story hindi"]))
+
+STORIES.append(SAANP)
+
+
+# --------------------------------------------------------------------------- RK-27  "electricity will be cut tonight" SMS scam (storyboard: storyboards/rk27_aaj_raat_bijli_kategi.md)
+BIJLI = dict(slug="rk27_aaj_raat_bijli_kategi", thumb=dict(scene=1, face=("papa", "shock", 1660, 600, 1.0),
+                                                         text=[("AAJ RAAT 9:30", "white", 140), ("BIJLI KATEGI?", RED, 150)]),
+             scenes=[
+    dict(kind="story", layers=ghar(("actor", "papa", 600, 600, 0.62, "worried", (1, 0.2), {"pose": "phone"}),
+                                   ("actor", "mummy", 900, 600, 0.62, "worried", (-1, 0.2)), bg="flat-night"),
+         cam=(1.0, 1.05, 0.45, 0.55), chips=[("SMS: 'BILL UPDATE NAHI, AAJ 9:30 BIJLI KATEGI'", RED, "white", 0)],
+         title=[("RAAT 8 BAJE", "white", 110), ("EK SMS...", YEL, 110)],
+         lines=[("papa", "Papa", "ये देखो मैसेज! पिछले महीने का बिल अपडेट नहीं हुआ, आज रात साढ़े नौ बजे बिजली कट जाएगी। ऑफ़िसर का नंबर दिया है।",
+                 ["Ye dekho MESSAGE! Bill UPDATE nahi hua,", "aaj raat 9:30 BIJLI kat jaayegi. OFFICER ka number diya hai."], "father worried, reading phone"),
+                ("mummy", "Mummy", "पर बिल तो भर दिया था! कल बच्चों का पेपर है, बिजली गई तो?", ["Par BILL to bhar diya tha!", "Kal bachchon ka PAPER hai, bijli gayi to?"], "mother anxious")]),
+    dict(kind="story", layers=call("happy"), cam=(1.0, 1.05, 0.5, 0.5), chips=[("'BIJLI OFFICER' · PERSONAL MOBILE", RED, "white", 0)],
+         lines=[("nakli", "Officer", "जी, आपका कनेक्शन आज कटेगा। रोकना है तो प्ले स्टोर से ये सपोर्ट ऐप डाउनलोड कीजिए, मैं आपका बिल अपडेट कर दूँगा। बस दस रुपये लगेंगे।",
+                 ["Ji, aapka connection aaj KATEGA.", "Ye SUPPORT APP download kijiye, main bill update kar dunga. Bas DAS rupaye."], "smooth official-sounding caller, hurried")]),
+    dict(kind="story", layers=ghar(("actor", "papa", 600, 600, 0.62, "worried", (1, 0.2), {"pose": "phone"}),
+                                   ("actor", "beta", 880, 610, 0.6, "shock", (-1, 0.2), {"pose": "stop"}), bg="flat-night"),
+         cam=(1.04, 1.1, 0.4, 0.55), chips=[("APP = AAPKA PHONE UNKE HAATH", YEL, "#111", 0)],
+         lines=[("beta", "Rahul", "पापा रुको! ये स्क्रीन शेयर करने वाला ऐप है। डाउनलोड किया तो आपका पूरा फ़ोन, बैंक, ओ टी पी सब उनके हाथ में!",
+                 ["Papa RUKO! Ye SCREEN SHARE wala app hai.", "Download kiya to poora PHONE, BANK, OTP sab unke haath!"], "teenager, urgent")]),
+    dict(kind="choice", hold=2.8, a=("APP DAALO, 10 RS BHARO", "bijli na kate"), b=("CALL KAATO", "khud official app par check"),
+         lines=[("narr", "", "आप क्या करते? ऐप डालकर दस रुपये भरते... या कॉल काटकर ख़ुद बिजली विभाग का बिल चेक करते?",
+                 ["Aap kya karte?", "APP daal ke 10 rupaye... ya CALL kaat ke khud CHECK?"], ASK)]),
+    dict(kind="story", layers=ghar(("actor", "beta", 760, 610, 0.6, "happy", (1, 0.2), {"pose": "phone"}),
+                                   ("actor", "papa", 1040, 600, 0.62, "worried", (-1, 0.2)),
+                                   ("actor", "mummy", 1260, 600, 0.62, "worried", (-1, 0.2)), bg="flat-night"),
+         cam=(1.0, 1.06, 0.5, 0.55), chips=[("OFFICIAL APP: BILL PAID · KOI BAAKI NAHI", "white", "#111", 0)],
+         lines=[("beta", "Rahul", "बिजली विभाग की असली ऐप में देखा: बिल भरा हुआ है, कुछ बाक़ी नहीं! बिजली विभाग कभी किसी पर्सनल नंबर से ऐसा मैसेज नहीं भेजता।",
+                 ["ASLI app mein dekha: bill BHARA hua hai!", "Bijli vibhag kabhi PERSONAL number se aisa message nahi bhejta."], "teenager, relieved, confident"),
+                ("papa", "Papa", "और मैं डर के मारे ऐप डालने वाला था...", ["Aur main DARR ke maare", "app daalne wala tha..."], "father, embarrassed")]),
+    dict(kind="choice", hold=2.8, a=("CHUP RAHO, SHARM AAYEGI", "kisi ko mat batao"), b=("TURANT 1930", "net band, bank ko call"),
+         lines=[("narr", "", "और अगर ऐप डाल दिया होता, और पैसे कट जाते? आप चुप रहते... या तुरंत एक नौ तीन शून्य पर कॉल करते?",
+                 ["Aur agar paise KAT jaate?", "CHUP rehte... ya TURANT 1930?"], ASK)]),
+    dict(kind="story", layers=ghar(("actor", "kaka", 600, 600, 0.62, "happy", (1, 0.2), {"pose": "point", "dir": 1}),
+                                   ("actor", "papa", 860, 600, 0.62, "happy", (-1, 0.2)),
+                                   ("actor", "beta", 1080, 610, 0.6, "happy", (-1, 0.2)), bg="flat-night"),
+         cam=(1.0, 1.04, 0.5, 0.55), chips=[("PAISE KATE? NET BAND · BANK · 1930", YEL, "#111", 0)],
+         lines=[("kaka", "Dadaji", "हमारे शर्मा जी के साथ यही हुआ था। उन्होंने तुरंत नेट बंद किया, बैंक को फ़ोन किया, उन्नीस सौ तीस पर शिकायत की, आधे पैसे बच गए।",
+                 ["SHARMA ji ke saath yahi hua tha. Turant NET band,", "BANK ko phone, 1930 par shikayat... aadhe paise BACH gaye."], "grandfather, wise, calm"),
+                ("beta", "Rahul", "जितनी जल्दी शिकायत, उतने ज़्यादा पैसे रुकते हैं। शर्म नहीं, जल्दी!", ["Jitni JALDI shikayat, utne zyada paise RUKTE hain.", "SHARM nahi, JALDI!"], "teenager, firm")]),
+    dict(kind="story", layers=ghar(("actor", "mummy", 600, 600, 0.62, "happy", (1, 0.2), {"pose": "open"}),
+                                   ("actor", "beti", 860, 680, 0.5, "happy", (-1, 0.2), {"pose": "point", "dir": -1}),
+                                   ("actor", "papa", 1080, 600, 0.62, "happy", (-1, 0.2)), bg="flat-night"),
+         cam=(1.0, 1.04, 0.5, 0.55), chips=[("RAAT 9:30 · BIJLI CHALU HAI!", "white", "#111", 0)],
+         lines=[("beti", "Gudiya", "साढ़े नौ बज गए! बिजली तो गई ही नहीं!", ["9:30 baj gaye!", "Bijli to gayi hi NAHI!"], "little girl, laughing"),
+                ("papa", "Papa", "और वो नंबर ब्लॉक, मैसेज रिपोर्ट। चलो, अब पढ़ाई!", ["Aur wo number BLOCK, message REPORT.", "Chalo, ab PADHAAI!"], "father, cheerful")]),
+    dict(kind="steps", steps_title="BIJLI BILL SCAM: YAAD RAKHO",
+         steps=["PERSONAL NUMBER SE 'BIJLI KATEGI'? SCAM", "BILL SIRF OFFICIAL APP / OFFICE SE", "CALL PE KOI APP NAHI DAALNA",
+                "OTP, PIN, SCREEN KISI KO NAHI", "PAISE KATE? NET BAND · BANK · 1930", "NUMBER BLOCK + REPORT"],
+         lines=[("narr", "", "बिजली विभाग किसी पर्सनल मोबाइल नंबर से 'आज रात बिजली कटेगी' वाला मैसेज नहीं भेजता। बिल हमेशा बिजली विभाग की असली ऐप, वेबसाइट या दफ़्तर से ही चेक करो और भरो। फ़ोन पर किसी के कहने पर कोई ऐप मत डालो, और ओ टी पी, पिन या स्क्रीन किसी को मत दिखाओ। पैसे कट जाएँ, तो तुरंत नेट बंद करो, बैंक को फ़ोन करो और उन्नीस सौ तीस पर शिकायत करो।",
+                 ["Personal number se 'bijli KATEGI'? SCAM.", "Bill sirf OFFICIAL app / office se.", "Call pe koi APP nahi daalna.",
+                  "OTP, PIN, SCREEN kisi ko NAHI.", "Paise kate? NET band, BANK, 1930.", "Number BLOCK + REPORT."], None)]),
+    dict(kind="outro", layers=ghar(("actor", "papa", 420, 610, 0.6, "happy", (1, 0.2), {"pose": "open"}),
+                                   ("actor", "mummy", 620, 610, 0.6, "happy", (1, 0.2)),
+                                   ("actor", "kaka", 820, 610, 0.6, "happy", (1, 0.2), {"pose": "stop"}),
+                                   ("actor", "beti", 1000, 680, 0.5, "happy", (1, 0.2)), bg="flat-night"),
+         cam=(1.04, 1.0, 0.45, 0.6), outro_title=[("AISA SMS AAYA HAI?", "white", 100), ("SHARE KARO", YEL, 130)],
+         lines=[("narr", "", "आपको भी कभी ऐसा मैसेज आया है? ये वीडियो घर के बड़ों को ज़रूर दिखाओ, और कमेंट में बताओ।",
+                 ["Aapko bhi kabhi aisa MESSAGE aaya hai?", "Ye video ghar ke BADON ko dikhao, aur COMMENT karo."], None)]),
+], seo=dict(
+    title="'Aaj Raat 9:30 Bijli Kategi' SMS! Officer Ka Number? 😨⚡ | Raat Ki Kahaani",
+    description=("रात आठ बजे एक मैसेज: 'बिल अपडेट नहीं हुआ, आज रात 9:30 बिजली कटेगी, ऑफ़िसर को कॉल करें।' "
+                 "ऑफ़िसर ने कहा 'ये सपोर्ट ऐप डाउनलोड करो, बस दस रुपये लगेंगे।' आप क्या करते?\n\n"
+                 "✅ बिजली बिल स्कैम से बचो:\n"
+                 "1. बिजली विभाग पर्सनल मोबाइल नंबर से 'बिजली कटेगी' मैसेज नहीं भेजता\n"
+                 "2. बिल सिर्फ़ असली ऐप / वेबसाइट / दफ़्तर से चेक करो और भरो\n"
+                 "3. फ़ोन पर किसी के कहने पर कोई ऐप (स्क्रीन शेयर) मत डालो\n"
+                 "4. OTP, PIN, स्क्रीन किसी को नहीं\n"
+                 "5. पैसे कटे: तुरंत नेट बंद, बैंक को फ़ोन, 1930 / cybercrime.gov.in\n"
+                 "6. नंबर ब्लॉक करो, मैसेज रिपोर्ट करो\n\n"
+                 "🎭 कहानी और किरदार काल्पनिक हैं; सुरक्षा सलाह असली है।\n"
+                 "🌙 Raat Ki Kahaani — har kahaani mein ek sabak. Subscribe karein!\n\n"
+                 "#hindistory #animatedstory #raatkikahaani #electricitybillscam #cyberfraud #2danimation"),
+    tags=["electricity bill scam", "raat ki kahani", "hindi animated story", "bijli bill sms fraud", "screen share app scam",
+          "1930 helpline", "cyber fraud hindi", "family story hindi", "suspense story hindi", "moral story hindi"]))
+
+STORIES.append(BIJLI)

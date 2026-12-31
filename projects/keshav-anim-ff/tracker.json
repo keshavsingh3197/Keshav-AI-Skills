@@ -1,6 +1,6 @@
 {
  "schema": "keshav-tracker/1",
- "updated": "2026-12-31 15:30 IST",
+ "updated": "2026-12-31 15:39 IST",
  "project": {
   "name": "Safety stories",
   "skill": "safety-kahaani",
@@ -301,6 +301,28 @@
    "title": "Paise Lene Ke Liye PIN Daalo? 😨📱 QR Code Scam",
    "lines": 13,
    "planned": "2027-01-26T21:00:00+05:30",
+   "voice_model": "gemini-3.8-flash-lite-tts",
+   "status": "storyboard + scenes",
+   "video_id": null,
+   "next": "voices + render"
+  },
+  {
+   "n": "RK-26",
+   "slug": "rk26_khet_mein_saanp",
+   "title": "Khet Mein Saanp Ne Kaata! Zeher Chooso Ya Hospital? 😱🐍",
+   "lines": 15,
+   "planned": "2027-01-27T21:00:00+05:30",
+   "voice_model": "gemini-3.8-flash-lite-tts",
+   "status": "storyboard + scenes",
+   "video_id": null,
+   "next": "voices + render"
+  },
+  {
+   "n": "RK-27",
+   "slug": "rk27_aaj_raat_bijli_kategi",
+   "title": "'Aaj Raat 9:30 Bijli Kategi' SMS! Officer Ka Number? 😨⚡",
+   "lines": 14,
+   "planned": "2027-01-28T21:00:00+05:30",
    "voice_model": "gemini-3.8-flash-lite-tts",
    "status": "storyboard + scenes",
    "video_id": null,

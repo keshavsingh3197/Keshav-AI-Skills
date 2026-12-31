@@ -681,7 +681,7 @@ _BG = {"cabin": bg_car_cabin, "road-night": bg_road_night, "village-night": bg_v
        "lift-dark": bg_lift_inside, "lift-lit": lambda: bg_lift_inside(False), "corridor7": lambda: bg_corridor("7", "702"),
        "mela": bg_mela, "mela-desk": lambda: bg_mela(True),
        "room-winter": bg_room_winter, "hospital": bg_hospital, "expressway": bg_expressway,
-       "bathroom": bg_bathroom, "kitchen": lambda: bg_kitchen(), "kitchen-night": lambda: bg_kitchen(True), "flat-day": lambda: bg_flat_night(2, 0, "504", day=True),
+       "bathroom": bg_bathroom, "kitchen": lambda: bg_kitchen(), "khet-dusk": lambda: bg_khet(True), "khet-night": lambda: bg_khet(False), "kitchen-night": lambda: bg_kitchen(True), "flat-day": lambda: bg_flat_night(2, 0, "504", day=True),
        "rooftop": bg_rooftop, "street-day": lambda: bg_street_fire(True, burnt=False),
        "balcony-day": bg_balcony_day, "highway-dark": bg_highway_dark, "chowki": bg_chowki, "chowki-dawn": lambda: bg_chowki(True)}
 _FG = {"front-seats": fg_front_seats, "dash": fg_dash, "balcony-rail": fg_balcony_rail, "bushes": fg_bushes, "rail-near": fg_rail_near}
@@ -1048,12 +1048,46 @@ def gas_smell(d, cx, cy, s, t, k=1.0):
         pts = [(x0 + j * 12 * s, y + 14 * s * math.sin(j * 0.9 + t * 3 + i)) for j in range(9)]
         d.line(pts, fill=(170, 230, 160, int(200 * k * (1 - ph))), width=max(2, int(6 * s)))
 
+def bg_khet(dusk=True):
+    """Village edge at dusk: orange sky, tree line, a mud hut with a lantern on the left, green field and a footpath."""
+    im = Image.new("RGB", (LW, LH))
+    d = ImageDraw.Draw(im)
+    for y in range(620):
+        k = y / 620
+        c = (int(240 - 120 * k), int(150 - 60 * k), int(80 + 20 * k)) if dusk else (int(20 + 10 * k), int(26 + 14 * k), int(55 + 20 * k))
+        d.line([(0, y), (LW, y)], fill=c)
+    _trees(d, 640, "#2a2416" if dusk else "#070c18", seed=7, n=20, hmin=160, hmax=320)
+    d.rectangle((0, 620, LW, LH), fill="#4f6b2a" if dusk else "#16200f")  # field
+    for x in range(-200, LW + 200, 90):
+        d.line([(x, 640), (x - 160, LH)], fill="#5d7a33" if dusk else "#1c2a14", width=6)  # crop rows
+    d.polygon([(860, 620), (1060, 620), (1300, LH), (560, LH)], fill="#7a6040" if dusk else "#3a3326")  # footpath
+    d.rectangle((100, 420, 520, 760), fill="#9a6a3e", outline="#3b2a1a", width=8)  # mud hut
+    d.polygon([(70, 430), (310, 280), (550, 430)], fill="#8a7a3a", outline="#3b2a1a")  # thatch
+    d.rectangle((260, 560, 360, 760), fill="#3b2a1a")  # door
+    d.rectangle((424, 488, 436, 500), fill="#3b2a1a")  # lantern hook
+    d.rounded_rectangle((412, 500, 448, 548), 8, fill="#ffd36a", outline="#3b2a1a", width=4)  # lantern
+    return im
+
+
+def snake(d, cx, by, s, t, gone=False):
+    """A brown-and-black snake gliding along the ground (cx, by); gone=True draws only its tail leaving to the right."""
+    n = 6 if gone else 22
+    off = 300 * s if gone else 0
+    pts = [(cx + off + i * 18 * s, by - 14 * s * math.sin(i * 0.7 - t * 4)) for i in range(n)]
+    for i in range(len(pts) - 1):
+        w = max(3, int((16 - 0.4 * i) * s))
+        d.line([pts[i], pts[i + 1]], fill="#5a3d1e" if i % 3 else "#1d140a", width=w)
+    if not gone:
+        hx, hy = pts[0]
+        d.ellipse((hx - 18 * s, hy - 12 * s, hx + 10 * s, hy + 12 * s), fill="#5a3d1e", outline="#1d140a", width=3)
+        d.line([(hx - 18 * s, hy), (hx - 34 * s, hy - 4 * s)], fill="#d22", width=max(2, int(3 * s)))
+
 
 LPROPS = {"car": car_side, "torch": torch, "gps": gps_phone, "rope": lambda d, x, y, s, t, **o: rope(d, x, y, o["x1"], o["y1"], s, t),
           "flames": flames, "truck": fire_truck, "dupatta": dupatta, "phonelight": phone_light,
           "towels": lambda d, x, y, s, t, **o: towels(d, x, y, s, t, o["x1"]),
           "glare": glare, "barrier": barrier, "stick": stick, "bottle": bottle, "peephole": peephole_ring, "balloons": balloons, "angithi": angithi, "lorry": lorry, "bucket": bucket_rod, "puppy": puppy, "kite": kite, "iron_rod": iron_rod,
-          "stool": stool, "shuttle": shuttle, "pills": pills, "earbuds": earbuds, "heater": heater, "gas_smell": gas_smell}
+          "stool": stool, "shuttle": shuttle, "pills": pills, "earbuds": earbuds, "heater": heater, "gas_smell": gas_smell, "snake": snake}
 
 
 # =========================================================================== overlays
