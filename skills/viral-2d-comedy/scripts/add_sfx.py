@@ -8,7 +8,8 @@ Cues come from storyboard/episode_plan.json:
   speedlines act    -> swish_soft       (louder arm-move swish)
   shake + slap      -> chop + thud_soft (slap / hit)
   shake (no slap)   -> hit_low          (shock hit, trimmed)
-  outro act         -> gong             (punchline)
+  outro act         -> badum + laugh    (punchline; the act starting with it adds no whoosh/boing,
+                                         and story sounds are cut off before it)
 Optional storyboard/sfx_extra.json: [{"kind": "dhol"|"ghungroo"|"tabla"|<sfx name>, "t0": s, "t1": s, "gain": dB}]
 for beds such as a wedding dhol.
 
@@ -55,8 +56,15 @@ FILES = {
 def cues_for(plan, ep):
     cues = []  # (kind, start, trim_seconds, gain_db)
     acts = plan["acts"]
+    # The last story act starts with the outro, so its cut whoosh and speedline boing landed on top of the
+    # ba-dum-tss + laugh (4 sounds in 0.5 s). Keep the punchline clean: only the sting and the laugh there.
+    outro_t = min((float(a["start"]) for a in acts if a.get("bg") == "outro"), default=1e9)
     for i, a in enumerate(acts):
         s = float(a["start"])
+        if a.get("bg") != "outro" and abs(s - outro_t) < 0.35:
+            for st in a.get("stickers", []):
+                cues.append(("pop", float(st["t0"]), 0.15, -8))
+            continue
         if i > 0 and a.get("bg") != "outro":
             cues.append(("whoosh", max(0.0, s - 0.07), 0.3, -17))
         if a.get("bg") == "outro":
@@ -79,7 +87,11 @@ def cues_for(plan, ep):
     extra = os.path.join(ep, "storyboard", "sfx_extra.json")
     if os.path.exists(extra):
         for e in json.load(open(extra, encoding="utf-8")):
-            cues.append((e["kind"], float(e["t0"]), float(e["t1"]) - float(e["t0"]), float(e.get("gain", -24))))
+            t0, t1 = float(e["t0"]), float(e["t1"])
+            if t0 < outro_t:
+                t1 = min(t1, outro_t - 0.05)  # story sounds stop before the punchline sting
+            if t1 - t0 >= 0.2:
+                cues.append((e["kind"], t0, round(t1 - t0, 3), float(e.get("gain", -24))))
     return sorted(cues, key=lambda c: c[1])
 
 

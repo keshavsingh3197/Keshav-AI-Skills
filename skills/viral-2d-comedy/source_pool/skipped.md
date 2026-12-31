@@ -39,5 +39,9 @@ All of these are also in `used_ids.txt`. Reason kept so nobody re-checks them.
 | Wh_1cwwpMNI | no Hindi captions available |
 | HkYMCxSt5rw, RjnNO2me7iw, Z6c5pzLyzp8, gI-D4oPFu0s, sCXRIpl3ibQ | too little speech to make a story |
 | adr_ppqIrME (ep121 pille bachao), JydRYOkWtbE (chief guest) | creator's personal events (moved to `_skipped/`) |
+| 3nYxRDfz7Zw | innuendo is the joke |
+| EQASwpsM6uI | near-copy of EP-86 (grain for ice cream) |
+| 8y2_en3pc8s, C6LwiSxh7aQ, d8DlPPtyBtM, eiqYtUObgD8, kSQa5zjJszI, krNQZYR58Eo, QjnAaysvKt8 | too little speech / unclear joke |
+| mP6rWsIdfhE, zfxZTIveeGQ, TYJpxn4Bha0, PnktyoQvkLo | no Hindi captions available |
 
-Still usable if the pool runs dry: OegALaGFhg4 (two punctures in one spot), dSIDWeOTZjs (marry my choice, slur to soften), cC4c0SrcjwU (skip school, scrap-seller song), FFIRVGWUjgo (reel cheating, rename Manish), yqshT2TvjAA (chacha's love marriage). (Reserves used in EP-193–199: 3MmtvDPFQGE, SNlcqq4lznU, YaccToHV7Qw, bi9-9SCQgkg, wxYF5dBN2k8, z0_0dez1JNo, glksB7ifNcI.) Next: unused clips of 22–24 s (about 40 measured) and 190 unmeasured.
+Still usable if the pool runs dry: dSIDWeOTZjs (marry my choice, slur to soften; close to EP-201, space it out), 2QiMwqTuZlA (RCB vs CSK fan, abusive last word to soften, thin). (Reserves used in EP-200–206: OegALaGFhg4, cC4c0SrcjwU, FFIRVGWUjgo, yqshT2TvjAA.) (Reserves used in EP-193–199: 3MmtvDPFQGE, SNlcqq4lznU, YaccToHV7Qw, bi9-9SCQgkg, wxYF5dBN2k8, z0_0dez1JNo, glksB7ifNcI.) Next: unused clips of 22–24 s (about 40 measured) and 190 unmeasured.

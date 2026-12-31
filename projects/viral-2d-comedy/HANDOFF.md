@@ -33,17 +33,21 @@ dashboard (pick "Viral 2D comedy shorts"). How to make episodes: [`skills/viral-
    Never synthesise sounds (the owner finds them weird). A missing file is re-downloaded automatically by
    `scripts/fetch_sfx.py` after it confirms CC0 on the source page.
 6. **Check thumbnails and QA frames** of every batch before writing its schedule script.
-7. **Improve something every batch.** At least one concrete improvement to how the videos are made, logged with a
-   date in [`skills/viral-2d-comedy/IMPROVEMENTS.md`](../../skills/viral-2d-comedy/IMPROVEMENTS.md). Read it before a batch.
+7. **Improve every batch: video, generation and sound.** Learn from each batch and make the next better: look for
+   improvements in the video (frames), in how it is generated (scripts, checks, picking), and in the sound effects
+   (real downloaded CC0 only). Log each with a date in
+   [`skills/viral-2d-comedy/IMPROVEMENTS.md`](../../skills/viral-2d-comedy/IMPROVEMENTS.md). Read it before a batch.
 8. **Upload quota is used up, so keep everything local and keep creating.** Upload later, only with the owner's OK for
    that batch. Commit only when asked; work on a branch.
 
 ## Where it stands
 
-See `TRACKER.md` for live numbers. Last update 2026-12-31: EP-01–72 are on YouTube (to 2027-03-11); **EP-73–199 are
-rendered, have sound effects, have schedule scripts, and wait for upload** (2027-03-12 → 2027-07-16). The next batch
-is EP-200 from 2027-07-17. Source pool: 5 reserve clips left (see `source_pool/skipped.md`), about 40 unused clips of
-22–24 s, and ~190 never measured, so measure lengths (`yt-dlp --print duration`) before picking.
+See `TRACKER.md` for live numbers. Last update 2026-12-31: EP-01–72 are on YouTube (to 2027-03-11); **EP-73–206 are
+rendered, have sound effects, have schedule scripts, and wait for upload** (2027-03-12 → 2027-07-23). The next batch
+is EP-207 from 2027-07-24. Source pool: 2 reserve clips left (see `source_pool/skipped.md`); `rem_dur.txt` now has
+lengths for all unused clips (`scripts/measure_pool.py` fills any gap). Of 321 unused: 144 are "( part - N )" series
+parts (skipped); of the standalone ones, **22 are 27–90 s: use those first** (e.g. B1MQm_ZBgYM 85 s, SXPXfRivWQQ 72 s,
+sM9hisQE24k 61 s), then 39 of 20–26 s.
 
 ## Resume on a new computer
 

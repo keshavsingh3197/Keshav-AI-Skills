@@ -1,6 +1,6 @@
 {
  "schema": "keshav-tracker/1",
- "updated": "2026-12-31 16:56 IST",
+ "updated": "2026-12-31 17:50 IST",
  "project": {
   "name": "Viral 2D comedy shorts",
   "channel": {
@@ -24,21 +24,21 @@
   ]
  },
  "summary": {
-  "episodes": 199,
+  "episodes": 206,
   "scheduled": 72,
-  "rendered": 127,
-  "with_sound_effects": 127,
-  "last_planned": "2027-07-16 19:00",
+  "rendered": 134,
+  "with_sound_effects": 134,
+  "last_planned": "2027-07-23 19:00",
   "next_batch": {
-   "first_episode": "EP-200",
-   "first_publish": "2027-07-17 19:00 IST"
+   "first_episode": "EP-207",
+   "first_publish": "2027-07-24 19:00 IST"
   },
   "source_pool": {
    "source_shorts": 746,
-   "used_or_skipped": 405,
-   "left": 341,
-   "left_27s_or_more": 0,
-   "left_unknown_length": 190
+   "used_or_skipped": 425,
+   "left": 321,
+   "left_27s_or_more": 90,
+   "left_unknown_length": 100
   }
  },
  "comedy_shorts": [
@@ -2429,6 +2429,90 @@
    "status": "rendered",
    "video_id": null,
    "next": "upload: run tools/schedule_ep193_to_ep199.ps1 after the 13:30 IST quota reset, then add to channel_manifest.json"
+  },
+  {
+   "n": "EP-200",
+   "slug": "ep200_do_puncture_OegALaGFhg4",
+   "title": "Ek Hi Jagah Do Puncture! 😂🛞 | Viral 2D Comedy EP-200 #shorts #funny",
+   "source": "https://www.youtube.com/shorts/OegALaGFhg4",
+   "length": "25 s",
+   "sfx": true,
+   "planned": "2027-07-17T19:00:00+05:30",
+   "status": "rendered",
+   "video_id": null,
+   "next": "upload: run tools/schedule_ep200_to_ep206.ps1 after the 13:30 IST quota reset, then add to channel_manifest.json"
+  },
+  {
+   "n": "EP-201",
+   "slug": "ep201_chacha_bag_C-HnjXprfoE",
+   "title": "Chacha Ka Dharna, Bag Pehle Se Taiyaar! 😂🎒 | Viral 2D Comedy EP-201 #shorts #funny",
+   "source": "https://www.youtube.com/shorts/C-HnjXprfoE",
+   "length": "23 s",
+   "sfx": true,
+   "planned": "2027-07-18T19:00:00+05:30",
+   "status": "rendered",
+   "video_id": null,
+   "next": "upload: run tools/schedule_ep200_to_ep206.ps1 after the 13:30 IST quota reset, then add to channel_manifest.json"
+  },
+  {
+   "n": "EP-202",
+   "slug": "ep202_nadi_seb_vGssijOXWBY",
+   "title": "Nadi Mein Seb Ka Ped, Golu Bana Bandar! 😂🐒 | Viral 2D Comedy EP-202 #shorts #funny",
+   "source": "https://www.youtube.com/shorts/vGssijOXWBY",
+   "length": "22 s",
+   "sfx": true,
+   "planned": "2027-07-19T19:00:00+05:30",
+   "status": "rendered",
+   "video_id": null,
+   "next": "upload: run tools/schedule_ep200_to_ep206.ps1 after the 13:30 IST quota reset, then add to channel_manifest.json"
+  },
+  {
+   "n": "EP-203",
+   "slug": "ep203_reel_dhokha_FFIRVGWUjgo",
+   "title": "Reel Wali Ladki Kaun Hai?! 😂📱 | Viral 2D Comedy EP-203 #shorts #funny",
+   "source": "https://www.youtube.com/shorts/FFIRVGWUjgo",
+   "length": "24 s",
+   "sfx": true,
+   "planned": "2027-07-20T19:00:00+05:30",
+   "status": "rendered",
+   "video_id": null,
+   "next": "upload: run tools/schedule_ep200_to_ep206.ps1 after the 13:30 IST quota reset, then add to channel_manifest.json"
+  },
+  {
+   "n": "EP-204",
+   "slug": "ep204_school_kabadi_cC4c0SrcjwU",
+   "title": "School Chhoda, Pheri Wala Bana! 😂📢 | Viral 2D Comedy EP-204 #shorts #funny",
+   "source": "https://www.youtube.com/shorts/cC4c0SrcjwU",
+   "length": "23 s",
+   "sfx": true,
+   "planned": "2027-07-21T19:00:00+05:30",
+   "status": "rendered",
+   "video_id": null,
+   "next": "upload: run tools/schedule_ep200_to_ep206.ps1 after the 13:30 IST quota reset, then add to channel_manifest.json"
+  },
+  {
+   "n": "EP-205",
+   "slug": "ep205_chacha_love_marriage_yqshT2TvjAA",
+   "title": "Chacha Ko Chahiye Love Marriage! 😂😍 | Viral 2D Comedy EP-205 #shorts #funny",
+   "source": "https://www.youtube.com/shorts/yqshT2TvjAA",
+   "length": "24 s",
+   "sfx": true,
+   "planned": "2027-07-22T19:00:00+05:30",
+   "status": "rendered",
+   "video_id": null,
+   "next": "upload: run tools/schedule_ep200_to_ep206.ps1 after the 13:30 IST quota reset, then add to channel_manifest.json"
+  },
+  {
+   "n": "EP-206",
+   "slug": "ep206_fail_school_dekho_8hUNFui33Jc",
+   "title": "Fail Hua To School Ka Kasoor! 😂📄 | Viral 2D Comedy EP-206 #shorts #funny",
+   "source": "https://www.youtube.com/shorts/8hUNFui33Jc",
+   "length": "22 s",
+   "sfx": true,
+   "planned": "2027-07-23T19:00:00+05:30",
+   "status": "rendered",
+   "video_id": null,
+   "next": "upload: run tools/schedule_ep200_to_ep206.ps1 after the 13:30 IST quota reset, then add to channel_manifest.json"
   }
  ]
 }
