@@ -26,13 +26,28 @@ rain_and_wind.ogg          rain + wind bed; storm_wind falls back to rain   "Hea
 thunder_rumble.ogg         thunder on the storm word           "Thunder rumbling, underwater, outdoors" carroll27  https://freesound.org/people/carroll27/sounds/151854/
 thunder_storm.ogg          long thunder roll                   "Thunder Storm.wav"               beanogreen       https://freesound.org/people/beanogreen/sounds/613973/
 (The 7 files above were added 2026-12-04 from Freesound's HQ previews; CC0 checked on each page that day.)
+fire_crackle_ahriik.ogg    fire / yajna crackle bed            "fire ambience, flames, crackles, pops, burning" ahriik  https://freesound.org/people/ahriik/sounds/508110/
+wood_clack_thomasjaunism.ogg  wood clack                       "Wood block hit"                  thomasjaunism    https://freesound.org/people/thomasjaunism/sounds/218460/
+drums_low_pearcewilsonking.ogg low battle drums                 "War Drum Loop"                   PearceWilsonKing https://freesound.org/people/PearceWilsonKing/sounds/274223/
+rope_creak_jameswrowles.ogg rope creak (2.5 s cut from 26 s)    "hanging1.wav"                    jameswrowles     https://freesound.org/people/jameswrowles/sounds/274800/
+war_horn_adharca.ogg       distant war horn                     "war horn.wav"                    adharca          https://freesound.org/people/adharca/sounds/539956/
+sword_birdman.ogg          sword clash                          "Sword Clash.wav"                 Bird_man         https://freesound.org/people/Bird_man/sounds/275159/
+cloth_swish_owlstorm.ogg   cloth swish                          "Blanket Movement 6"              OwlStorm         https://freesound.org/people/OwlStorm/sounds/320144/
+water_flow_burghrecords.ogg river / stream bed                  "Stream, Running Water, Aviemore Scotland" BurghRecords https://freesound.org/people/BurghRecords/sounds/415151/
+birds_morning_keweldog.ogg morning birdsong bed                 "bird chirps5.wav"                keweldog         https://freesound.org/people/keweldog/sounds/184870/
+wind_crashoverride6.ogg    mountain wind bed                    "Wind Gust"                       crashoverride6   https://freesound.org/people/crashoverride6/sounds/146932/
+cow_moo_zozzy.ogg          a cow's moo                          "z-moo01.wav"                     Zozzy            https://freesound.org/people/Zozzy/sounds/59245/
+damru_pbimal.ogg           Shiva's damaru                       "One-Beat Damaru"                 pbimal           https://freesound.org/people/pbimal/sounds/813255/
+splash_petenice.ogg        water splash (low-fi original)       "SPLASH.wav"                      petenice         https://freesound.org/people/petenice/sounds/9508/
+(The 13 files above were added 2026-12-31 from Freesound's HQ previews; CC0 checked on each page that day.
+ Not added: 670316 wood knock is CC-BY-NC, not CC0. A crowd cheer (freesound 32260 / 365132, CC0) waits until someone
+ listens for spoken words.)
 
-Not bundled yet (no CC0 file in our libraries): wood clack, cloth swish, rope creak, real low drums, fire crackle, war horn, sword.
+Every kind in sfx_map.json now has a real file (2026-12-31). The fallbacks stay as backups.
 (Storm wind now falls back to the rain + wind bed.)
 Until a file is added, a kind plays its "fallback" from sfx_map.json, a real recording that is close (wood clack ->
 the ceramic clack above, a 55 ms clack like a wood hit; rope creak -> the clack, the sound of the puppet's own joints;
-drums -> the deep boom; sword -> the chop; cloth -> the swish). SOUND.md marks every stand-in. Fire has no stand-in:
-fire cues stay SILENT and qa_score.py FAILS until a fire file is added.
+drums -> the deep boom; sword -> the chop; cloth -> the swish). SOUND.md marks every stand-in. Fire now has its own file.
 
 CC0 files that fit these kinds (checked CC0 on Openverse, 2026-12-04; download only after the user says yes):
   wood_clack        freesound 218460 "Wood block hit" (thomasjaunism), 670316 "Wood Knock Clean Close" (Geoff-Bremner-Audio)

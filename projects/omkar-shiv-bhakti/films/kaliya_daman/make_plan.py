@@ -10,14 +10,15 @@ YAM = [{"piece": "river"}, {"piece": "reeds"}, {"piece": "banyan", "x": 0.1}]
 KAN = lambda x=0.5, acts=None, facing="right", **kw: c("kanha", "krishna", x, facing, {"held": "none"}, acts, **{"scale": 0.78, **kw})
 NAG = lambda x=0.6, acts=None, **kw: c("kaliya", "sheshnag5", x, "left", None, acts, **{"y": 0.82, "scale": 0.9 * K, **kw})
 GOPA = lambda i, x, acts=None, facing="right", **kw: c(i, "child", x, facing, {"costume": "dhoti", "headwear": "turban", "held": "staff", "color": "ochre"}, acts, **kw)
-YASH = lambda x=0.25, acts=None: c("yashoda", "woman", x, "right", {"color": "oxblood"}, acts)
+YASH = lambda x=0.25, acts=None: c("yashoda", "yashoda", x, "right", None, acts)
 NAGPATNI = lambda i, x, acts=None: c(i, "queen", x, "left", {"color": "teal", "held": "none"}, acts, scale=0.85)
 
 f.thumb("कालिय दमन")
 f.shot(1, sky="court" if not WIDE else "dawn", set=BOX, title={"hindi": "कालिय दमन"}, cast=[NAG(0.35, None, y=0.84), KAN(0.45, [{"t": 0.8, "do": "raise_arm"}], y=0.35)], camera=cam(0.5, 0.5, 0.04))
 f.shot(2, sky="storm", set=YAM + [{"piece": "smoke"}], cast=[NAG(0.55, [{"t": 0.8, "do": "rear"}])], transition="dissolve", camera=cam(0.55, 0.6, 0.06))
 f.shot(3, sky="storm", set=YAM + [{"piece": "smoke"}, {"piece": "birds", "count": 3}], cast=[NAG(0.62, [{"t": 1.4, "do": "rear"}])], camera=cam(0.55, 0.45))
-f.shot(4, sky="day", set=YAM, cast=[GOPA("g1", 0.3, [{"t": 0.4, "do": "kneel", "dur": 1}, {"t": 1.8, "do": "fall"}]), GOPA("g2", 0.48, [{"t": 1.0, "do": "fall"}])], camera=cam(0.4))
+f.shot(4, sky="day", set=YAM, cast=[GOPA("g1", 0.3, [{"t": 0.4, "do": "kneel", "dur": 1}, {"t": 1.8, "do": "fall"}]), GOPA("g2", 0.48, [{"t": 1.0, "do": "fall"}]),
+       c("gau1", "cow", 0.76, "left", {"coat": "white"}, None, scale=0.6)], camera=cam(0.45))
 f.shot(5, sky="day", set=YAM + [{"piece": "flowers", "count": 10}], cast=[GOPA("g1", 0.28, [{"t": 1.6, "do": "sit_up"}]),
        KAN(0.62, [{"t": 0.4, "do": "bless"}], "left")], camera=cam(0.5))
 f.shot(6, sky="day", set=YAM + [{"piece": "trees"}], cast=[KAN(0.4, [{"t": 0.4, "do": "raise_arm"}, {"t": 1.6, "do": "fly", "to": 0.62, "y": 0.86, "dur": 1.4}], y=0.42)],

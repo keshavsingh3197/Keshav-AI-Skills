@@ -1,0 +1,477 @@
+{
+ "_about": "How each devotional character must look and behave, as the granths describe them. scripts/check_canon.py reads this and checks a plan.json. A role is found by its cast id (the part before any _ suffix, or the whole id) or its type. 'types': the engine figures allowed for the role (the first is the true one). If none of them exists in this copy of the engine, the check WARNs (stand-in allowed, name it in shots.md) instead of failing. 'never': actions this role must never do. 'needs_any': at least one of these opts/keys must be set (e.g. a held item). Add a role here before using a new character; cite the granth in 'basis'. A 'child' type is allowed for Ram, Lakshman and Sita in birth and childhood scenes.",
+ "roles": {
+  "shiva": {
+   "ids": [
+    "shiva",
+    "mahadev",
+    "shankar",
+    "bholenath",
+    "shiv"
+   ],
+   "types": [
+    "shiva"
+   ],
+   "never": [
+    "fall",
+    "trip",
+    "stagger"
+   ],
+   "look": "ash-blue skin, jata with Ganga and crescent moon, third eye, serpent at the neck, tiger skin, trishul and damaru; rides Nandi; blesses with the open hand (abhaya) while the trishul stays still",
+   "basis": "Shiva Purana; Ramcharitmanas Bala 92-95 (the wedding procession)"
+  },
+  "kirata_shiva": {
+   "ids": [
+    "kirata_shiva",
+    "kirat_shiva",
+    "kirat"
+   ],
+   "types": [
+    "kirata_shiva"
+   ],
+   "never": [
+    "fall",
+    "trip",
+    "stagger"
+   ],
+   "look": "Shiva disguised as a Kirata hunter with a bow; Parvati beside him as a hunter-woman",
+   "basis": "Mahabharata, Vana Parva 39"
+  },
+  "vishnu": {
+   "ids": [
+    "vishnu",
+    "narayan",
+    "narayana",
+    "hari"
+   ],
+   "types": [
+    "vishnu"
+   ],
+   "never": [
+    "fall",
+    "trip",
+    "stagger"
+   ],
+   "look": "blue, four arms with shankha, chakra, gada and padma, yellow pitambar, vanamala, Kaustubha; Garuda or Shesha",
+   "basis": "Bhagavata 10.3.9-10, 3.28"
+  },
+  "krishna": {
+   "ids": [
+    "krishna",
+    "kanha",
+    "kanhaiya",
+    "krishna_d",
+    "lala"
+   ],
+   "types": [
+    "krishna",
+    "kanha"
+   ],
+   "never": [
+    "fall",
+    "trip",
+    "stagger"
+   ],
+   "look": "dark blue, peacock feather, flute, yellow pitambar, vanamala",
+   "basis": "Bhagavata 10.21.5, 10.23.22"
+  },
+  "ram": {
+   "ids": [
+    "ram",
+    "rama",
+    "shriram",
+    "ram_d"
+   ],
+   "types": [
+    "ram",
+    "ram_exile",
+    "rama",
+    "child"
+   ],
+   "never": [
+    "fall",
+    "trip",
+    "stagger"
+   ],
+   "look": "dark (shyam) skin, bow and quiver; royal dress in Ayodhya, bark cloth (valkal) and jata in exile",
+   "basis": "Valmiki Ayodhya 37, Ramcharitmanas"
+  },
+  "lakshman": {
+   "ids": [
+    "lakshman",
+    "laxman",
+    "lakshmana"
+   ],
+   "types": [
+    "lakshman",
+    "lakshman_exile",
+    "child"
+   ],
+   "never": [
+    "fall",
+    "trip",
+    "stagger"
+   ],
+   "look": "fair skin, bow; bark cloth in exile",
+   "basis": "Valmiki Ayodhya 37"
+  },
+  "sita": {
+   "ids": [
+    "sita",
+    "seeta",
+    "janaki"
+   ],
+   "types": [
+    "sita",
+    "child"
+   ],
+   "never": [
+    "fall",
+    "trip",
+    "stagger"
+   ],
+   "look": "fair, sari; simple dress in exile",
+   "basis": "Valmiki"
+  },
+  "hanuman": {
+   "ids": [
+    "hanuman",
+    "maruti",
+    "bajrang"
+   ],
+   "types": [
+    "hanuman"
+   ],
+   "never": [
+    "fall",
+    "trip",
+    "stagger"
+   ],
+   "look": "vanara, gada, saffron/red",
+   "basis": "Valmiki Sundara"
+  },
+  "brahma": {
+   "ids": [
+    "brahma",
+    "brahmaji",
+    "vidhata"
+   ],
+   "types": [
+    "brahma"
+   ],
+   "never": [
+    "fall",
+    "trip",
+    "stagger"
+   ],
+   "look": "four faces, golden-red, white beard, Veda and kamandalu, on a lotus or the hamsa",
+   "basis": "Bhagavata 3.8.15-16, 10.13.62 (descends from his swan)"
+  },
+  "narad": {
+   "ids": [
+    "narad",
+    "narada",
+    "devarshi"
+   ],
+   "types": [
+    "narad"
+   ],
+   "never": [
+    "fall",
+    "trip",
+    "stagger"
+   ],
+   "look": "devarshi with the veena (Mahati), shikha, chanting Narayana",
+   "basis": "Bhagavata 1.6.33"
+  },
+  "indra": {
+   "ids": [
+    "indra",
+    "devraj",
+    "shakra"
+   ],
+   "types": [
+    "indra"
+   ],
+   "never": [],
+   "look": "king of devas, crown, vajra, rides Airavata (white elephant)",
+   "basis": "Bhagavata 6.10.13-16"
+  },
+  "ganesha": {
+   "ids": [
+    "ganesha",
+    "ganesh",
+    "ganpati",
+    "vinayak",
+    "ganesh_d"
+   ],
+   "types": [
+    "ganesha"
+   ],
+   "never": [
+    "fall",
+    "trip",
+    "stagger"
+   ],
+   "look": "elephant head with one tusk (Ekadanta), modak, mouse vahana",
+   "basis": "Shiva Purana Kumara Khanda 17-18"
+  },
+  "parvati": {
+   "ids": [
+    "parvati",
+    "uma",
+    "gauri"
+   ],
+   "types": [
+    "parvati"
+   ],
+   "never": [
+    "fall",
+    "trip",
+    "stagger"
+   ],
+   "look": "green/red sari, crown, gentle",
+   "basis": "Shiva Purana"
+  },
+  "yama": {
+   "ids": [
+    "yama",
+    "yamraj",
+    "yamaraj"
+   ],
+   "types": [
+    "yama"
+   ],
+   "never": [
+    "fall",
+    "trip",
+    "stagger"
+   ],
+   "look": "dark skin, red garments, crown, danda/gada and pasha (noose), rides a buffalo",
+   "basis": "Mahabharata Vana 297 (Savitri)"
+  },
+  "kamdev": {
+   "ids": [
+    "kamdev",
+    "kama",
+    "madan"
+   ],
+   "types": [
+    "kamdev"
+   ],
+   "never": [],
+   "look": "youthful, sugarcane bow with a bee-string, five flower arrows",
+   "basis": "Ramcharitmanas Bala 84-87"
+  },
+  "balaram": {
+   "ids": [
+    "balaram",
+    "balarama",
+    "baldev",
+    "dau"
+   ],
+   "types": [
+    "balaram"
+   ],
+   "never": [
+    "fall",
+    "trip",
+    "stagger"
+   ],
+   "look": "fair skin, blue garments, plough (hala) and mace",
+   "basis": "Bhagavata 10.54"
+  },
+  "garuda": {
+   "ids": [
+    "garuda",
+    "garud"
+   ],
+   "types": [
+    "garuda"
+   ],
+   "never": [
+    "fall",
+    "trip",
+    "stagger"
+   ],
+   "look": "eagle-man, Vishnu's vahana",
+   "basis": "Bhagavata"
+  },
+  "durga": {
+   "ids": [
+    "durga",
+    "durga_maa"
+   ],
+   "types": [
+    "durga"
+   ],
+   "never": [
+    "fall",
+    "trip",
+    "stagger"
+   ],
+   "look": "eight arms with weapons, lion",
+   "basis": "Devi Mahatmya (Markandeya Purana 81-93)"
+  },
+  "lakshmi": {
+   "ids": [
+    "lakshmi",
+    "laxmi"
+   ],
+   "types": [
+    "lakshmi"
+   ],
+   "never": [
+    "fall",
+    "trip",
+    "stagger"
+   ],
+   "look": "on a lotus, red sari, gold",
+   "basis": "Bhagavata 8.8"
+  },
+  "sage": {
+   "ids": [
+    "valmiki",
+    "vashishtha",
+    "vishwamitra",
+    "dadhichi",
+    "agastya",
+    "durvasa",
+    "shuka",
+    "vyasa"
+   ],
+   "types": [
+    "sage",
+    "old_man",
+    "valmiki"
+   ],
+   "never": [
+    "fall",
+    "trip",
+    "stagger"
+   ],
+   "look": "rishi: jata, beard, saffron or white, kamandalu or staff",
+   "basis": "general"
+  },
+  "yamaduta": {
+   "ids": [
+    "yamaduta",
+    "yamdoot",
+    "yamdut",
+    "yd1",
+    "yd2",
+    "yd3"
+   ],
+   "types": [
+    "yamaduta",
+    "yama"
+   ],
+   "never": [],
+   "look": "Yama's messengers: dark, fierce, with nooses (Bhagavata 6.1.28-30); the Yama figure is an allowed stand-in",
+   "basis": "Bhagavata 6.1.28-30"
+  },
+  "yashoda": {
+   "ids": [
+    "yashoda",
+    "yashodha",
+    "yasoda",
+    "yash",
+    "maiya"
+   ],
+   "types": [
+    "yashoda"
+   ],
+   "never": [
+    "fall",
+    "trip",
+    "stagger"
+   ],
+   "look": "Krishna's mother: sari and veil",
+   "basis": "Bhagavata 10.9"
+  },
+  "rati": {
+   "ids": [
+    "rati"
+   ],
+   "types": [
+    "rati"
+   ],
+   "never": [],
+   "look": "Kamadeva's wife",
+   "basis": "Ramcharitmanas Bala 87"
+  },
+  "cow": {
+   "ids": [
+    "cow",
+    "gau",
+    "gai",
+    "gomata",
+    "kamadhenu",
+    "surabhi",
+    "dharti_cow",
+    "earth_cow"
+   ],
+   "types": [
+    "cow"
+   ],
+   "never": [
+    "fall",
+    "trip",
+    "stagger"
+   ],
+   "look": "cow: no hump, gentle (a bull is not a cow)",
+   "basis": "Bhagavata 4.17.13 (Earth as a cow), 10.13 (Vraja's cows)"
+  },
+  "calf": {
+   "ids": [
+    "calf",
+    "vatsa",
+    "bachhda",
+    "bachda",
+    "calves"
+   ],
+   "types": [
+    "calf"
+   ],
+   "never": [],
+   "look": "calf",
+   "basis": "Bhagavata 10.13, 4.18.12"
+  },
+  "airavata": {
+   "ids": [
+    "airavata",
+    "airavat"
+   ],
+   "types": [
+    "airavata"
+   ],
+   "never": [
+    "fall",
+    "trip",
+    "stagger"
+   ],
+   "look": "Indra's white elephant with four tusks",
+   "basis": "Bhagavata 8.8.4"
+  },
+  "muka": {
+   "ids": [
+    "muka",
+    "mooka",
+    "boar"
+   ],
+   "types": [
+    "boar"
+   ],
+   "never": [],
+   "look": "the danava Muka as a wild boar",
+   "basis": "Mahabharata Vana Parva 39"
+  }
+ },
+ "story_rules": [
+  "Every spoken line comes from a named granth (Valmiki Ramayana, Ramcharitmanas, Shrimad Bhagavata, Mahabharata, Shiva Purana, Devi Mahatmya, Upanishad...) with its place; the only exceptions are the opening hook (a summary of a sourced line), the closing teaching and the jaikara.",
+  "No invented dialogue, no invented events, no folk or TV-serial additions. A detail that is only temple or regional tradition (sthala purana) is left out, or the whole story is dropped if it has no granth chapter.",
+  "A line whose place is not yet re-read is marked *(verify)*; check_granth.py --publish fails while any remain.",
+  "Characters look as the granth says (roles above). A stand-in figure is allowed only when the engine has no true figure, and it is named in shots.md.",
+  "Violence is shown with restraint (cut-away, light, startle); deities, sages and vahanas never fall, trip or stagger."
+ ]
+}

@@ -1,0 +1,441 @@
+{
+ "title": "pack 5 line-up",
+ "format": "9x16",
+ "fps": 30,
+ "duration": 32.0,
+ "captions": {
+  "mode": "none",
+  "cards": []
+ },
+ "shots": [
+  {
+   "id": "brahma",
+   "start": 0.0,
+   "end": 2.0,
+   "board": 1.0,
+   "label": "Brahma",
+   "sky": "bhor",
+   "transition_in": "curtain_open",
+   "camera": {
+    "move": "none"
+   },
+   "set": [],
+   "cast": [
+    {
+     "id": "brahma_0",
+     "y": 0.76,
+     "x": 0.5,
+     "facing": "right",
+     "type": "brahma",
+     "scale": 1.12
+    }
+   ]
+  },
+  {
+   "id": "brahma_hamsa",
+   "start": 2.0,
+   "end": 4.0,
+   "board": 1.0,
+   "label": "Brahma on his hamsa",
+   "sky": "bhor",
+   "transition_in": "cut",
+   "camera": {
+    "move": "none"
+   },
+   "set": [],
+   "cast": [
+    {
+     "id": "brahma_hamsa_0",
+     "y": 0.76,
+     "x": 0.52,
+     "facing": "right",
+     "type": "brahma",
+     "rides": "hamsa"
+    }
+   ]
+  },
+  {
+   "id": "narad",
+   "start": 4.0,
+   "end": 6.0,
+   "board": 1.0,
+   "label": "Narad Muni",
+   "sky": "bhor",
+   "transition_in": "cut",
+   "camera": {
+    "move": "none"
+   },
+   "set": [],
+   "cast": [
+    {
+     "id": "narad_0",
+     "y": 0.76,
+     "x": 0.5,
+     "facing": "right",
+     "type": "narad",
+     "scale": 1.12
+    }
+   ]
+  },
+  {
+   "id": "indra",
+   "start": 6.0,
+   "end": 8.0,
+   "board": 1.0,
+   "label": "Indra",
+   "sky": "bhor",
+   "transition_in": "cut",
+   "camera": {
+    "move": "none"
+   },
+   "set": [],
+   "cast": [
+    {
+     "id": "indra_0",
+     "y": 0.76,
+     "x": 0.5,
+     "facing": "right",
+     "type": "indra",
+     "scale": 1.12
+    }
+   ]
+  },
+  {
+   "id": "indra_airavata",
+   "start": 8.0,
+   "end": 10.0,
+   "board": 1.0,
+   "label": "Indra on Airavata",
+   "sky": "bhor",
+   "transition_in": "cut",
+   "camera": {
+    "move": "none"
+   },
+   "set": [],
+   "cast": [
+    {
+     "id": "indra_airavata_0",
+     "y": 0.76,
+     "x": 0.5,
+     "facing": "right",
+     "type": "indra",
+     "rides": "airavata"
+    }
+   ]
+  },
+  {
+   "id": "kamdev_rati",
+   "start": 10.0,
+   "end": 12.0,
+   "board": 1.0,
+   "label": "Kamdev and Rati",
+   "sky": "bhor",
+   "transition_in": "cut",
+   "camera": {
+    "move": "none"
+   },
+   "set": [],
+   "cast": [
+    {
+     "id": "kamdev_rati_0",
+     "y": 0.76,
+     "x": 0.3,
+     "facing": "right",
+     "type": "kamdev"
+    },
+    {
+     "id": "kamdev_rati_1",
+     "y": 0.76,
+     "x": 0.72,
+     "facing": "left",
+     "type": "rati"
+    }
+   ]
+  },
+  {
+   "id": "balaram",
+   "start": 12.0,
+   "end": 14.0,
+   "board": 1.0,
+   "label": "Balaram",
+   "sky": "bhor",
+   "transition_in": "cut",
+   "camera": {
+    "move": "none"
+   },
+   "set": [],
+   "cast": [
+    {
+     "id": "balaram_0",
+     "y": 0.76,
+     "x": 0.5,
+     "facing": "right",
+     "type": "balaram",
+     "scale": 1.1
+    }
+   ]
+  },
+  {
+   "id": "yashoda",
+   "start": 14.0,
+   "end": 16.0,
+   "board": 1.0,
+   "label": "Yashoda",
+   "sky": "bhor",
+   "transition_in": "cut",
+   "camera": {
+    "move": "none"
+   },
+   "set": [],
+   "cast": [
+    {
+     "id": "yashoda_0",
+     "y": 0.76,
+     "x": 0.5,
+     "facing": "right",
+     "type": "yashoda",
+     "scale": 1.15
+    }
+   ]
+  },
+  {
+   "id": "kirata",
+   "start": 16.0,
+   "end": 18.0,
+   "board": 1.0,
+   "label": "Kirata and Shiva-Kirata",
+   "sky": "bhor",
+   "transition_in": "cut",
+   "camera": {
+    "move": "none"
+   },
+   "set": [],
+   "cast": [
+    {
+     "id": "kirata_0",
+     "y": 0.76,
+     "x": 0.28,
+     "facing": "right",
+     "type": "kirata"
+    },
+    {
+     "id": "kirata_1",
+     "y": 0.76,
+     "x": 0.72,
+     "facing": "left",
+     "type": "kirata_shiva"
+    }
+   ]
+  },
+  {
+   "id": "cow_calf",
+   "start": 18.0,
+   "end": 20.0,
+   "board": 1.0,
+   "label": "Cow and calf",
+   "sky": "bhor",
+   "transition_in": "cut",
+   "camera": {
+    "move": "none"
+   },
+   "set": [],
+   "cast": [
+    {
+     "id": "cow_calf_0",
+     "y": 0.76,
+     "x": 0.42,
+     "facing": "right",
+     "type": "cow",
+     "scale": 0.8
+    },
+    {
+     "id": "cow_calf_1",
+     "y": 0.76,
+     "x": 0.8,
+     "facing": "left",
+     "type": "calf",
+     "scale": 0.9
+    }
+   ]
+  },
+  {
+   "id": "cows",
+   "start": 20.0,
+   "end": 22.0,
+   "board": 1.0,
+   "label": "Brown and spotted cows",
+   "sky": "bhor",
+   "transition_in": "cut",
+   "camera": {
+    "move": "none"
+   },
+   "set": [],
+   "cast": [
+    {
+     "id": "cows_0",
+     "y": 0.72,
+     "x": 0.3,
+     "facing": "right",
+     "type": "cow",
+     "scale": 0.62,
+     "opts": {
+      "coat": "brown"
+     }
+    },
+    {
+     "id": "cows_1",
+     "y": 0.8,
+     "x": 0.72,
+     "facing": "left",
+     "type": "cow",
+     "scale": 0.62,
+     "opts": {
+      "coat": "spotted"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hamsa",
+   "start": 22.0,
+   "end": 24.0,
+   "board": 1.0,
+   "label": "Hamsa",
+   "sky": "bhor",
+   "transition_in": "cut",
+   "camera": {
+    "move": "none"
+   },
+   "set": [],
+   "cast": [
+    {
+     "id": "hamsa_0",
+     "y": 0.76,
+     "x": 0.48,
+     "facing": "right",
+     "type": "hamsa",
+     "scale": 0.9
+    }
+   ]
+  },
+  {
+   "id": "boar",
+   "start": 24.0,
+   "end": 26.0,
+   "board": 1.0,
+   "label": "Boar (demon boar)",
+   "sky": "bhor",
+   "transition_in": "cut",
+   "camera": {
+    "move": "none"
+   },
+   "set": [],
+   "cast": [
+    {
+     "id": "boar_0",
+     "y": 0.76,
+     "x": 0.5,
+     "facing": "right",
+     "type": "boar",
+     "scale": 1.1
+    }
+   ]
+  },
+  {
+   "id": "shivling",
+   "start": 26.0,
+   "end": 28.0,
+   "board": 1.0,
+   "label": "Shivling",
+   "sky": "bhor",
+   "transition_in": "cut",
+   "camera": {
+    "move": "none"
+   },
+   "set": [
+    {
+     "piece": "shivling",
+     "x": 0.6,
+     "y": 0.76
+    }
+   ],
+   "cast": [
+    {
+     "id": "shivling_0",
+     "y": 0.76,
+     "x": 0.22,
+     "facing": "right",
+     "type": "narad",
+     "scale": 0.9
+    }
+   ]
+  },
+  {
+   "id": "shivling_bare",
+   "start": 28.0,
+   "end": 30.0,
+   "board": 1.0,
+   "label": "Shivling, bare, glow",
+   "sky": "bhor",
+   "transition_in": "cut",
+   "camera": {
+    "move": "none"
+   },
+   "set": [
+    {
+     "piece": "shivling",
+     "x": 0.45,
+     "y": 0.76,
+     "scale": 1.3,
+     "offering": false,
+     "glow": true,
+     "spout": "left"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "elephants",
+   "start": 30.0,
+   "end": 32.0,
+   "board": 1.0,
+   "label": "Elephant tusks 2 / white",
+   "sky": "bhor",
+   "transition_in": "cut",
+   "camera": {
+    "move": "none"
+   },
+   "set": [],
+   "cast": [
+    {
+     "id": "elephants_0",
+     "y": 0.66,
+     "x": 0.5,
+     "facing": "right",
+     "type": "elephant",
+     "scale": 0.55,
+     "opts": {
+      "howdah": false,
+      "tusks": 2
+     }
+    },
+    {
+     "id": "elephants_1",
+     "y": 0.86,
+     "x": 0.5,
+     "facing": "right",
+     "type": "elephant",
+     "scale": 0.55,
+     "opts": {
+      "howdah": false,
+      "tone": "white",
+      "tusks": 0
+     }
+    }
+   ]
+  }
+ ],
+ "end": {
+  "type": "none"
+ }
+}

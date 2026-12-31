@@ -84,7 +84,8 @@ function resolveCast(c, shot) {
   let type = c.type || prev?.type || 'villager';
   if (!isPerson(type) && !ANIMALS[type]) { warn(`cast type "${type}" unknown; using villager`); type = 'villager'; }
   const opts = { ...(prev?.opts || {}), act: undefined, ...(c.opts || {}) };
-  const rides = c.rides !== undefined ? c.rides : prev?.rides;
+  // rides is a cast key; a plan that put it inside opts (an easy slip) is honoured too
+  const rides = c.rides !== undefined ? c.rides : (c.opts && c.opts.rides !== undefined ? c.opts.rides : prev?.rides);
   const mountOpts = { ...(prev?.mountOpts || {}), ...(c.mount_opts || {}) };
   if (!prev) CHAR[id] = { type, opts, rides, mountOpts };
   return { id, type, opts, rides: rides && ANIMALS[rides] ? rides : (rides ? (warn(`rides "${rides}" unknown; ignored`), null) : null), mountOpts };

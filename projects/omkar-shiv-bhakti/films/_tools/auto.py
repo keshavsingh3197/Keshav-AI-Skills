@@ -17,7 +17,7 @@ import time
 from datetime import datetime
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from paths import FILMS
+from paths import FILMS, SKILL
 T = f"{FILMS}/_tools"
 PY = [sys.executable, "-I", "-X", "utf8"]
 LOG = f"{FILMS}/_auto.log"
@@ -47,15 +47,15 @@ ACCENT = {
     "nachiketa": "नचिकेता यमराज आत्मा पिता वर मृत्यु ज्ञान",
     "jatayu": "जटायु रावण प्रभु सीता राम गिद्धराज नाम",
     "ashok_vatika": "हनुमान माता सीता मुद्रिका रावण राम प्रभु",
-    "draupadi_akshay_patra": "द्रौपदी कृष्ण पात्र दुर्वासा पत्ता प्रभु गोविंद",
+    "draupadi_akshay_patra": "द्रौपदी कृष्ण पात्र दुर्वासा कण प्रभु वासुदेव",
     "vibhishan_sharan": "विभीषण राम शरण रावण लंकेश प्रभु हनुमान",
     "savitri_satyavan": "सावित्री सत्यवान यमराज नारद प्राण धर्म वर",
-    "ganesh_lekhan": "गणेश व्यास महाभारत लेखनी श्लोक दाँत गीता",
+    "ganesh_lekhan": "गणेश व्यास महाभारत लेखनी श्लोक अंजन गीता",
     "ram_rajyabhishek": "राम अयोध्या भरत पादुका सीता हनुमान राज्याभिषेक",
     "ambarish": "अम्बरीष दुर्वासा चक्र सुदर्शन एकादशी प्रभु भक्त",
     "garud_amrit": "गरुड़ विनता अमृत नाग विष्णु कलश माँ",
     "shravan_kumar": "श्रवण दशरथ माता पिता जल बाण सरयू",
-    "nandi": "नन्दी शिलाद महादेव शिव पार्वती वाहन भक्ति",
+    "nandi": "नन्दी शिलाद महादेव शिव पार्वती गणों भक्ति",
     "karn_kavach": "कर्ण कवच कुंडल सूर्य इंद्र दान शक्ति",
     "valmiki_shloka": "वाल्मीकि नारद क्रौंच श्लोक ब्रह्मा राम रामायण",
     "harishchandra": "हरिश्चंद्र सत्य विश्वामित्र रानी रोहिताश्व काशी श्मशान",
@@ -66,11 +66,24 @@ ACCENT = {
     "hanuman_samudra_langhan": "हनुमान सागर सुरसा मैनाक लंका राम जामवंत",
     "rantidev": "रन्तिदेव अतिथि भोजन जल प्रभु दान भक्ति",
     "ravan_kailash": "रावण कैलाश महादेव नन्दी पार्वती अँगूठा स्तुति",
-    "vidur_bhoj": "कृष्ण विदुर दुर्योधन छिलके प्रेम भोजन भाव",
+    "vidur_bhoj": "कृष्ण विदुर दुर्योधन श्रद्धा प्रेम भोजन भाव",
     "lanka_dahan": "हनुमान लंका रावण पूँछ आग सीता विभीषण",
     "uddhav_gopi": "उद्धव गोपियाँ कृष्ण ब्रज प्रेम ज्ञान यशोदा",
     "angad_paon": "अंगद रावण राम पैर सभा मेघनाद चरण",
+    "ram_janm": "राम दशरथ कौशल्या यज्ञ खीर अयोध्या कृपाला",
+    "putana_moksha": "पूतना कृष्ण कंस गोकुल यशोदा विष माता",
+    "rukmini_vivah": "रुक्मिणी कृष्ण शिशुपाल रुक्मी अंबिका द्वारका संदेश",
+    "brahma_moh": "ब्रह्मा कन्हैया बछड़े ग्वाल माया विष्णु ब्रज",
+    "kirat_arjun": "किरात अर्जुन महादेव गांडीव सूअर माला पाशुपत",
+    "kamdev_dahan": "कामदेव महादेव समाधि तीसरा भस्म रति अनंग",
+    "ganesh_janm": "गणेश पार्वती महादेव द्वार त्रिशूल हाथी गणपति",
+    "narad_moh": "नारद नारायण माया स्वयंवर वानर शाप अभिमान",
+    "dadhichi": "दधीचि वृत्रासुर वज्र इंद्र हड्डियाँ दान देवता",
+    "prithu": "पृथु धरती पृथ्वी गाय अन्न बछड़ा प्रजा",
 }
+
+
+SKILL_CHECK_GRANTH = f"{SKILL}/scripts/check_granth.py"
 
 
 def log(msg):
@@ -113,6 +126,11 @@ def finish(slug):
     if "RESULT: OK board" not in out:
         fails = [l.strip() for l in out.splitlines() if "FAIL" in l and "RESULT" not in l]
         return stop(slug, "board check on real voice: " + "; ".join(fails[:3]))
+    # never publish a line whose granth place is still marked *(verify)*: hold the film until it is re-read
+    _, out = run(PY + [SKILL_CHECK_GRANTH, d, "--publish"])
+    if "GRANTH OK" not in out:
+        fails = [l.split(": ", 1)[-1] for l in out.splitlines() if l.startswith("FAIL")]
+        return stop(slug, "granth not verified (re-read these, update granth_check.md, then remove this entry): " + "; ".join(fails[:4]))
     _, out = run(PY + [f"{T}/katha.py", "film", slug], timeout=7200)
     log(f"  {result(out)}")
     if "RESULT: OK film" not in out:

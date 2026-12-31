@@ -6,23 +6,23 @@ Sources cited from the granth (Gita Press numbering) as known when writing, 2026
 
 | # | line | sense | granth, place |
 |---|---|---|---|
-| 1 | जब एक राजा ने, सत्य के लिए, अपना सब कुछ दे दिया। | A king gave up everything for truth | Markandeya 7-8 |
-| 2 | अयोध्या के राजा हरिश्चंद्र, सत्य के लिए, जगत में प्रसिद्ध थे। | King Harishchandra of Ayodhya was famed for truth | Markandeya 7 |
-| 3 | एक दिन, महर्षि विश्वामित्र आए, और दान में, पूरा राज्य माँग लिया। | Vishvamitra came and asked for the whole kingdom as a gift | Markandeya 7 |
-| 4 | राजा ने, बिना रुके, राज्य दान कर दिया। | The king gave it without a pause | Markandeya 7 |
-| 5 | फिर ऋषि बोले, अब इस दान की, दक्षिणा भी दो। | Then the sage asked for the dakshina of the gift | Markandeya 7 |
-| 6 | राजा के पास, अब, कुछ नहीं बचा था। | The king had nothing left | Markandeya 7 |
-| 7 | वे, रानी शैब्या और पुत्र रोहिताश्व के साथ, काशी चले गए। | He went to Kashi with Queen Shaibya and son Rohitashva | Markandeya 7 |
-| 8 | दक्षिणा चुकाने के लिए, रानी और पुत्र, एक ब्राह्मण के घर, सेवा को गए। | To pay it, queen and son went to serve in a brahmana's house | Markandeya 7-8 |
-| 9 | और राजा ने, स्वयं को, श्मशान के रक्षक के हाथ, बेच दिया। | And the king sold himself to the keeper of the cremation ground | Markandeya 8 |
-| 10 | राजा, श्मशान पर पहरा देने लगे, फिर भी, सत्य नहीं छोड़ा। | He kept watch there, yet never left the truth | Markandeya 8 |
-| 11 | एक दिन, बालक रोहिताश्व को, एक साँप ने डस लिया। | One day a snake bit the boy Rohitashva | Markandeya 8 |
-| 12 | रोती हुई रानी, पुत्र को लेकर, उसी श्मशान पर आईं। | The weeping queen brought her son to that same ground | Markandeya 8 |
-| 13 | राजा ने पत्नी को पहचाना, पर नियम था, कर लिए बिना, कोई संस्कार नहीं। | He knew her, but the rule was: no rite without the fee | Markandeya 8 |
-| 14 | रानी के पास, देने को, केवल अपने वस्त्र का, आधा आँचल था। | The queen had only half her garment to give | Markandeya 8 *(verify; widely told)* |
-| 15 | रानी ने आँचल बढ़ाया, और तभी, आकाश में प्रकाश फैल गया। | She held it out, and light filled the sky | Markandeya 8 |
-| 16 | धर्मराज, इंद्र, और सब देवता, प्रकट हुए। | Dharma, Indra and all the devas appeared | Markandeya 8 |
-| 17 | विश्वामित्र बोले, राजन, यह तुम्हारे सत्य की परीक्षा थी, तुम जीत गए। | Vishvamitra: this was the test of your truth; you have won | Markandeya 8 |
-| 18 | बालक रोहिताश्व, जैसे नींद से, जाग उठा। | The boy woke as from sleep | Markandeya 8 |
-| 19 | सत्यमेव जयते, सत्य की ही, सदा विजय होती है। | Truth alone wins | Mundaka Upanishad 3.1.6 |
+| 1 | जब एक राजा ने, सत्य के लिए, अपना सब कुछ दे दिया। | A king gave up everything for truth | Markandeya Purana, Pargiter tr., cantos VII-VIII |
+| 2 | अयोध्या के राजा हरिश्चंद्र, सत्य के लिए, जगत में प्रसिद्ध थे। | King Harishchandra of Ayodhya was famed for truth | Markandeya Purana, Pargiter canto VII vv.1-3 (righteous Rajarshi, 'brilliant in fame'); his city Ayodhya: canto VIII vv.249, 259-261; his truth praised by Dharma, VIII v.236 |
+| 3 | शिकार में, राजा से, विश्वामित्र रुष्ट हुए, और दान में, पूरा राज्य माँग लिया। | While the king hunted, Vishvamitra was angered and asked for the whole kingdom as a gift | Line rewritten 2026-12-31 to follow the text (the old line added: 'विश्वामित्र आए' (Vishvamitra came to him)).: Pargiter canto VII vv.4-31: the king, out hunting, came upon Vishvamitra and (possessed by Vighnaraja) angered him; to appease him he offered anything, and Vishvamitra asked the Rajasuya fee: the earth and the whole kingdom |
+| 4 | राजा ने, बिना रुके, राज्य दान कर दिया। | The king gave it without a pause | Pargiter canto VII v.29: 'unperturbed in countenance... replied, So be it!' |
+| 5 | फिर ऋषि बोले, अब इस दान की, दक्षिणा भी दो। | Then the sage asked for the dakshina of the gift | Pargiter canto VII vv.36-40: 'Where wilt thou go, without giving me the fee appertaining to the Raja-suya sacrifice?' |
+| 6 | राजा के पास, अब, कुछ नहीं बचा था। | The king had nothing left | Pargiter canto VII v.37: 'these our three bodies... are all that remain to me this day' |
+| 7 | वे, रानी शैब्या और पुत्र रोहिताश्व के साथ, काशी चले गए। | He went to Kashi with Queen Shaibya and son Rohitashva | Pargiter canto VII v.35 (with his wife Saivya and young son); canto VIII vv.3-4 (Benares); the son is named Rohitasva at VIII v.58 |
+| 8 | दक्षिणा चुकाने, रानी के कहने पर, राजा ने, रानी और पुत्र को, एक ब्राह्मण के हाथ, बेच दिया। | To pay the fee, at the queen's urging, the king sold queen and son to a brahman | Line rewritten 2026-12-31 to follow the text (the old line added: 'सेवा को गए' (went to serve)).: Pargiter canto VIII vv.24, 47-66: at the queen's own urging the king sold her as a slave-girl to an aged brahman, who dragged her off by the hair, then sold the boy to him too |
+| 9 | और राजा ने, स्वयं को, श्मशान के रक्षक के हाथ, बेच दिया। | And the king sold himself to the keeper of the cremation ground | Pargiter canto VIII vv.80-97: he offered himself for sale and was bought by a chandala (Pravira, 'gatherer of blankets from corpses'; Dharma in disguise, v.246) |
+| 10 | राजा, श्मशान पर पहरा देने लगे, फिर भी, सत्य नहीं छोड़ा। | He kept watch there, yet never left the truth | Pargiter canto VIII vv.101-127 (gatherer of shrouds at the Benares burning-ground for twelve months); Dharma praises his truth, v.236 |
+| 11 | एक दिन, बालक रोहिताश्व को, एक साँप ने डस लिया। | One day a snake bit the boy Rohitashva | Pargiter canto VIII vv.171-172: 'the boy had been bitten by a snake' |
+| 12 | रोती हुई रानी, पुत्र को लेकर, उसी श्मशान पर आईं। | The weeping queen brought her son to that same ground | Pargiter canto VIII vv.171-173 |
+| 13 | राजा, शव का वस्त्र लेने आए, और तभी, पत्नी और पुत्र को, पहचान लिया। | The king came to claim the dead man's cloth and recognised his wife and son | Markandeya Purana, Pargiter canto VIII vv.174-185: he hurried there 'thinking here will be a dead man's blanket', and recognised wife and son after her lament; Devi Bhagavata 7.25-27 not checked |
+| 14 | दोनों ने, बहुत विलाप किया, और पुत्र के साथ, चिता में, प्रवेश का निश्चय किया। | Both grieved and resolved to enter the pyre with their son | Pargiter canto VIII vv.186-229: both lament; v.223 'I will fall then with my son's body into the blazing fire'; v.228 the queen resolves the same |
+| 15 | राजा ने, चिता सजाई, और रानी के साथ, हाथ जोड़कर, श्री हरि का, ध्यान किया। | The king built the pyre and, with the queen, joined hands and meditated on Hari | Line rewritten 2026-12-31 to follow the text (the old line added: 'आकाश में, प्रकाश फैल गया' (light filled the sky)).: Pargiter canto VIII vv.229-231: the king heaped the pyre, laid his son on it and, with his wife, joined his hands thinking of 'Siva, Narayana Hari Vasudeva... Krishna'; then Indra and the gods came. No light is described |
+| 16 | धर्मराज, इंद्र, और सब देवता, प्रकट हुए। | Dharma, Indra and all the devas appeared | Pargiter canto VIII vv.231-235: 'Indra and all the gods, making Dharma their leader, assembled' (Vishvamitra too); 'धर्मराज' here means the god Dharma |
+| 17 | धर्मराज और इंद्र बोले, राजन, अपने सत्य से, तुमने, अक्षय लोक, जीत लिए हैं। | Dharma and Indra: by your truth you have won the imperishable worlds | Pargiter canto VIII v.236 (Dharma: 'gratified with thy patience, self-command, truth'); v.237 (Indra: 'the eternal worlds are won by thee and thy wife and son') |
+| 18 | बालक रोहिताश्व, जैसे नींद से, जाग उठा। | The boy woke as from sleep | Pargiter canto VIII vv.239-241: Indra's shower of nectar; 'the high-souled king's son arose... in perfect health' ('as from sleep' is narration) |
+| 19 | सत्यमेव जयते, सत्य की ही, सदा विजय होती है। | Truth alone wins | Mundaka Upanishad 3.1.6 'सत्यमेव जयते नानृतं' (sa.wikisource): matches |
 | 20 | ॐ नमो नारायणाय। | Om Namo Narayanaya | jaikara |

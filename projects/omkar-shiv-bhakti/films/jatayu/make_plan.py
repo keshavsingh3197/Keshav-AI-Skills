@@ -22,9 +22,9 @@ f.shot(3, sky="dusk", set=[{"piece": "clouds", "count": 3}, {"piece": "dust"}], 
        sfx=[{"t": 0.3, "kind": "sarangi"}], camera=cam(0.5, 0.45, 0.06, "push"))
 f.shot(4, sky="dusk", set=FOREST + [{"piece": "banyan", "x": 0.8}], cast=[JAT(0.6, [a(0.4, "turn"), a(1.4, "startle"), a(3.6, "flap")])], camera=cam(0.55))
 f.shot(5, sky="dusk", set=FOREST, cast=[JAT(0.65, [a(0.4, "flap"), a(2.0, "flap")]), RAVAN(0.3, [a(1.0, "startle"), a(3.6, "raise_arm")])], sfx=[{"t": 0.4, "kind": "cloth_swish"}], camera=cam(0.5))
-f.shot(6, sky="storm", set=FOREST + [{"piece": "dust"}], cast=[JAT(0.8, [a(0.4, "fly", to=0.5, y=0.42, dur=1.6)], fly=True), RAVAN(0.28, [a(1.8, "startle"), a(3.6, "raise_arm")])],
+f.shot(6, sky="storm", set=FOREST + [{"piece": "dust"}], cast=[JAT(0.85, [a(0.4, "fly", to=0.62, y=0.42, dur=1.6)], fly=True), RAVAN(0.45, [a(1.8, "startle"), a(2.4, "fall")])],
        sfx=[{"t": 0.4, "kind": "swish"}, {"t": 1.9, "kind": "clack"}], camera=cam(0.45))
-f.shot(7, sky="storm", set=FOREST + [{"piece": "dust"}, {"piece": "smoke"}], cast=[RAVAN(0.4, [a(0.6, "stagger"), a(2.6, "raise_arm")]), JAT(0.72, [a(1.4, "flap")], fly=True, y=0.45)],
+f.shot(7, sky="storm", set=FOREST + [{"piece": "dust"}], cast=[RAVAN(0.4, [a(0.6, "stagger"), a(2.6, "raise_arm")]), JAT(0.72, [a(1.4, "flap")], fly=True, y=0.45)],
        sfx=[{"t": 0.6, "kind": "thud"}], camera=cam(0.5))
 f.shot(8, sky="storm", set=FOREST + [{"piece": "lightning", "at": [1.4]}], cast=[RAVAN(0.35, [a(0.4, "raise_arm"), a(3.4, "exit_fade")], opts={"held": "chandrahas"}), JAT(0.68, [a(1.4, "startle")])],
        sfx=[{"t": 1.4, "kind": "sword"}, {"t": 1.4, "kind": "thunder"}], camera=cam(0.5))

@@ -10,8 +10,8 @@ TAMASA = [{"piece": "river", "y": 0.6}, {"piece": "hills"}, {"piece": "trees"}]
 ASHRAM = [{"piece": "parnakuti", "x": 0.85}, {"piece": "hills"}, {"piece": "trees"}]
 TREE = [{"piece": "river", "y": 0.6}, {"piece": "hills"}, {"piece": "tree", "x": 0.68}]
 VAL = lambda x=0.35, acts=None, facing="right", opts=None, **kw: c("valmiki", "valmiki", x, facing, {"eyes": "open", **(opts or {})}, acts, **kw)
-NARAD = lambda x=0.68, acts=None, facing="left", **kw: c("narad", "sage", x, facing, {"color": "white", "held": "none"}, acts, **kw)
-BRAHMA = lambda x=0.68, acts=None, facing="left", **kw: c("brahma", "sage", x, facing, {"color": "ochre", "headwear": "crown", "held": "none"}, acts, **kw)
+NARAD = lambda x=0.68, acts=None, facing="left", **kw: c("narad", "narad", x, facing, None, acts, **kw)
+BRAHMA = lambda x=0.68, acts=None, facing="left", rides=None, **kw: c("brahma", "brahma", x, facing, None, acts, rides=rides, **kw)
 KRAUNCH = lambda id_, x, acts=None, facing="left", **kw: c(id_, "crow", x, facing, None, acts, **{"y": 0.455, "scale": 0.9, **kw})
 RAM = lambda x=0.3, acts=None, facing="right", **kw: c("ram", "ram", x, facing, {"held": "none"}, acts, **kw)
 
@@ -27,10 +27,10 @@ f.shot(6, sky="dawn", set=[{"piece": "hills"}, {"piece": "sunrise", "x": 0.5, "y
        cast=[c("lakshman", "lakshman", 0.14, "right", {"held": "none"}, [a(1.8, "pranam")]), RAM(0.36, [a(0.4, "bless")], "right"), c("sita", "sita", 0.62, "left", None, [a(2.4, "pranam")]),
              c("hanuman", "hanuman", 0.85, "left", None, [a(1.2, "bow"), a(4.2, "raise_arm")])], camera=cam(0.5))
 f.shot(7, sky="day", set=TAMASA, cast=[NARAD(0.75, [a(0.4, "bless"), a(1.6, "exit_fade")]), VAL(0.25, [a(0.8, "pranam"), a(3.0, "walk", to=0.5, dur=2.6)])], camera=cam(0.5))
-f.shot(8, sky="day", set=TREE, cast=[KRAUNCH("kraunch_m", 0.645, [a(0.4, "flap")], "right"), KRAUNCH("kraunch_f", 0.705, [a(3.6, "flap")]),
+f.shot(8, sky="day", set=TAMASA, cast=[KRAUNCH("kraunch_m", 0.6, [a(0.4, "flap")], "right", y=0.74, scale=1.6), KRAUNCH("kraunch_f", 0.7, [a(3.6, "flap")], y=0.74, scale=1.6),
        VAL(0.15, [a(0.4, "walk", to=0.26, dur=1.6), a(4.0, "raise_arm")])], sfx=[{"t": 0.3, "kind": "bansuri"}], camera=cam(0.6, 0.45, 0.04, "push"))
-f.shot(9, sky="day", set=TREE, cast=[c("nishad", "archer", 0.14, "right", None, [a(0.4, "draw_bow", dur=1.4), a(2.0, "release")]),
-       KRAUNCH("kraunch_m", 0.645, [a(2.2, "exit_fade")], "right"), KRAUNCH("kraunch_f", 0.705, [a(2.4, "startle")])], sfx=[{"t": 2.0, "kind": "swish"}], camera=cam(0.5))
+f.shot(9, sky="day", set=TAMASA, cast=[c("nishad", "archer", 0.14, "right", None, [a(0.4, "draw_bow", dur=1.4), a(2.0, "release")]),
+       KRAUNCH("kraunch_m", 0.6, [a(2.2, "exit_fade")], "right", y=0.74, scale=1.6), KRAUNCH("kraunch_f", 0.7, [a(2.4, "startle")], y=0.74, scale=1.6)], sfx=[{"t": 2.0, "kind": "swish"}], camera=cam(0.5))
 f.shot(10, sky="dusk", set=TREE + [{"piece": "ground_mist"}], cast=[KRAUNCH("kraunch_f", 0.705, [a(0.4, "flap"), a(2.6, "flap")])], sfx=[{"t": 0.3, "kind": "sarangi"}],
        camera=cam(0.7, 0.42, 0.06, "push"))
 f.shot(11, sky="dusk", set=TREE, cast=[VAL(0.32, [a(0.4, "startle"), a(2.2, "close_eyes", dur=1.6), a(4.4, "raise_arm")]), KRAUNCH("kraunch_f", 0.705)],
@@ -39,7 +39,7 @@ f.shot(12, sky="sunrise", set=[{"piece": "river", "y": 0.6}, {"piece": "sunrise"
        cast=[VAL(0.45, [a(0.4, "raise_arm"), a(3.2, "bless")])], transition="slit", sfx=[{"t": 0.4, "kind": "bell"}], camera=cam(0.45, 0.45, 0.06, "push"), thumb=True)
 f.shot(13, sky="day", set=TAMASA, cast=[VAL(0.45, [a(0.4, "startle"), a(2.0, "speak", dur=2), a(4.2, "raise_arm")])], camera=cam(0.45))
 f.shot(14, sky="dawn", set=ASHRAM + [{"piece": "sunrise", "x": 0.62, "y": 0.36}], cast=[VAL(0.15, [a(0.3, "walk", to=0.34, dur=1.8), a(3.4, "bow")]),
-       BRAHMA(0.64, [a(1.6, "enter_fade")])], sfx=[{"t": 1.6, "kind": "conch"}], camera=cam(0.5))
+       BRAHMA(0.64, [a(1.6, "enter_fade")], rides="hamsa")], sfx=[{"t": 1.6, "kind": "conch"}], camera=cam(0.5))
 f.shot(15, sky="dawn", set=ASHRAM + [{"piece": "sunrise", "x": 0.62, "y": 0.36}, {"piece": "flowers", "count": 10}],
        cast=[BRAHMA(0.64, [a(0.4, "bless"), a(4.2, "raise_arm")]), VAL(0.34, [a(2.2, "pranam"), a(6.2, "bow")])], camera=cam(0.55))
 f.shot(16, sky="sunrise", set=[{"piece": "himalaya"}, {"piece": "river", "y": 0.6}, {"piece": "trees"}],

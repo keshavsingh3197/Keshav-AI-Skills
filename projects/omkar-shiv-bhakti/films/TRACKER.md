@@ -1,6 +1,6 @@
 # Bhakti Katha tracker — OMKAR SHIV Bhakti (@omkarshivbhakti)
 
-Updated 2026-12-31 16:13 IST by _tools/track.py. Voice 'estimate' = planned on estimated
+Updated 2026-12-31 17:54 IST by _tools/track.py. Voice 'estimate' = planned on estimated
 timing; the film is re-boarded on the real voice before rendering.
 
 | # | Film | Publish (07:00 IST) | Video | Audio | Voice timing | Board | File | Length | QA | Meta | YouTube | Next |
@@ -56,8 +56,18 @@ timing; the film is re-boarded on the real voice before rendering.
 | 49 | lanka_dahan | 2027-02-18 | draft (picture only) | PENDING: voice, music, sfx | estimate | yes (estimated) | - | - | - | - | - | voice (then final render + schedule, automatic) |
 | 50 | uddhav_gopi | 2027-02-19 | draft (picture only) | PENDING: voice, music, sfx | estimate | yes (estimated) | - | - | - | - | - | voice (then final render + schedule, automatic) |
 | 51 | angad_paon | 2027-02-20 | draft (picture only) | PENDING: voice, music, sfx | estimate | yes (estimated) | - | - | - | - | - | voice (then final render + schedule, automatic) |
+| 52 | ram_janm | 2027-02-21 | - | PENDING | estimate | yes (estimated) | - | - | - | - | - | voice |
+| 53 | putana_moksha | 2027-02-22 | - | PENDING | estimate | yes (estimated) | - | - | - | - | - | voice |
+| 54 | rukmini_vivah | 2027-02-23 | - | PENDING | estimate | yes (estimated) | - | - | - | - | - | voice |
+| 55 | brahma_moh | 2027-02-24 | - | PENDING | estimate | yes (estimated) | - | - | - | - | - | voice |
+| 56 | kirat_arjun | 2027-02-25 | - | PENDING | estimate | yes (estimated) | - | - | - | - | - | voice |
+| 57 | kamdev_dahan | 2027-02-26 | - | PENDING | estimate | yes (estimated) | - | - | - | - | - | voice |
+| 58 | ganesh_janm | 2027-02-27 | - | PENDING | estimate | yes (estimated) | - | - | - | - | - | voice |
+| 59 | narad_moh | 2027-02-28 | - | PENDING | estimate | yes (estimated) | - | - | - | - | - | voice |
+| 60 | dadhichi | 2027-03-01 | - | PENDING | estimate | yes (estimated) | - | - | - | - | - | voice |
+| 61 | prithu | 2027-03-02 | - | PENDING | estimate | yes (estimated) | - | - | - | - | - | voice |
 
-9 of 51 scheduled.
+9 of 61 scheduled.
 
 ## How it runs
 - Voices: `_tools/voice_queue.py` (Gemini lite, Orus), log `_voice_queue.log`; retries every 10 min while Google limits.

@@ -13,7 +13,7 @@ SAV = lambda x=0.45, acts=None, facing="right", opts=None, **kw: c("savitri", "w
 SATY = lambda x=0.6, acts=None, facing="left", opts=None, **kw: c("satyavan", "man", x, facing, {"color": "ochre", **(opts or {})}, acts, **kw)
 ASHVA = lambda x=0.3, acts=None, facing="right", **kw: c("ashvapati", "king", x, facing, {"color": "cream", "held": "none"}, acts, **kw)
 DYU = lambda x=0.3, acts=None, facing="right", **kw: c("dyumatsena", "oldman", x, facing, {"pose": "sit", "eyes": "closed"}, acts, **kw)
-NARAD = lambda x=0.6, acts=None, facing="left", **kw: c("narad", "sage", x, facing, None, acts, **kw)
+NARAD = lambda x=0.6, acts=None, facing="left", **kw: c("narad", "narad", x, facing, None, acts, **kw)
 YAMA = lambda x=0.7, acts=None, facing="left", **kw: c("yama", "yama", x, facing, {"held": "pasha"}, acts, **kw)
 
 f.thumb("सावित्री सत्यवान")
@@ -37,10 +37,10 @@ f.shot(13, sky="dusk", set=[{"piece": "hills"}, {"piece": "ground_mist"}], cast=
 f.shot(14, sky="dusk", set=[{"piece": "hills"}, {"piece": "ground_mist"}], cast=[SAV(0.4, [a(0.4, "speak", dur=2), a(1.4, "offer")]), YAMA(0.7, [a(3.4, "nod")])], camera=cam(0.5))
 f.shot(15, sky="dusk", set=[{"piece": "hills"}, {"piece": "ground_mist"}], cast=[YAMA(0.7, [a(0.4, "bless")]), SAV(0.4, [a(1.6, "pranam"), a(3.8, "bow")])], sfx=[{"t": 0.4, "kind": "bell"}], camera=cam(0.5))
 f.shot(16, sky="dusk", set=[{"piece": "hills"}, {"piece": "ground_mist"}], cast=[SAV(0.4, [a(0.4, "offer"), a(1.4, "speak", dur=2)]), YAMA(0.7, [a(3.4, "raise_arm")])], camera=cam(0.5))
-f.shot(17, sky="dawn", set=[{"piece": "sunrise", "x": 0.6, "y": 0.4}, {"piece": "flowers", "count": 18}], cast=[YAMA(0.68, [a(0.4, "bless"), a(2.6, "nod"), a(4.2, "raise_arm")]), SAV(0.38, [a(1.6, "pranam")])],
-       transition="slit", sfx=[{"t": 0.4, "kind": "conch"}], camera=cam(0.55, 0.5, 0.05), thumb=True)
+f.shot(17, sky="dusk", set=[{"piece": "hills"}, {"piece": "ground_mist"}], cast=[YAMA(0.68, [a(0.4, "bless"), a(5.4, "nod")]), SAV(0.38, [a(1.8, "speak", dur=2.4), a(2.6, "point", dur=1.4), a(4.4, "offer")])],
+       sfx=[{"t": 0.4, "kind": "bell"}], camera=cam(0.52, 0.5, 0.05), thumb=True)
 f.shot(18, sky="dawn", set=FOREST + [{"piece": "flowers", "count": 16}], cast=[SATY(0.5, [a(0.6, "sit_up", dur=1.2), a(2.6, "stand", dur=1)], opts={"pose": "lie", "held": "none"}),
-       SAV(0.3, [a(1.6, "raise_arm"), a(3.8, "pranam")], opts={"pose": "sit"})], sfx=[{"t": 0.6, "kind": "bell"}], camera=cam(0.45, 0.55, 0.05))
+       SAV(0.3, [a(1.6, "raise_arm"), a(3.8, "pranam")], opts={"pose": "sit"})], transition="slit", sfx=[{"t": 0.3, "kind": "conch"}, {"t": 2.6, "kind": "bell"}], camera=cam(0.45, 0.55, 0.05))
 f.shot(19, sky="sunrise", set=[{"piece": "sunrise", "x": 0.5, "y": 0.4}, {"piece": "banyan", "x": 0.82}, {"piece": "flowers", "count": 24}],
        cast=[SAV(0.38, [a(0.4, "raise_arm"), a(3.0, "pranam")]), SATY(0.56, [a(1.2, "pranam")])], transition="dissolve", camera=cam(0.5))
 f.shot(20, sky="sunrise", set=[{"piece": "sunrise", "x": 0.5, "y": 0.4}, {"piece": "banyan", "x": 0.82}, {"piece": "flowers", "count": 30}],

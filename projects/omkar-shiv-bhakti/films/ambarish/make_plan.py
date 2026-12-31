@@ -11,7 +11,7 @@ LAKE = [{"piece": "hills"}, {"piece": "river", "y": 0.62}, {"piece": "banyan", "
 AMB = lambda x=0.3, acts=None, facing="right", held="none", pose="stand", **kw: c("ambarish", "king", x, facing, {"color": "cream", "held": held, "pose": pose}, acts, **kw)
 DUR = lambda x=0.7, acts=None, facing="left", **kw: c("durvasa", "sage", x, facing, {"color": "ochre", "held": "staff"}, acts, **kw)
 VIP = lambda id_, x, acts=None, facing="left": c(id_, "sage", x, facing, {"color": "white", "held": "none"}, acts, scale=0.85)
-BRAHMA = lambda x=0.7, acts=None, facing="left", **kw: c("brahma", "sage", x, facing, {"color": "terracotta", "headwear": "crown", "held": "scroll"}, acts, **kw)
+BRAHMA = lambda x=0.7, acts=None, facing="left", **kw: c("brahma", "brahma", x, facing, None, acts, **kw)
 VISHNU = lambda x=0.5, acts=None, pose="darshan", facing="right", **kw: c("vishnu", "vishnu", x, facing, {"pose": pose}, acts, **kw)
 
 f.thumb("अम्बरीष और सुदर्शन")
