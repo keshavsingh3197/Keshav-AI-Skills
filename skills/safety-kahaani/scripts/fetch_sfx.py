@@ -43,10 +43,11 @@ KINDS = {
     "splash": dict(q=["water splash", "splash sound"], must=["splash"]),
     "cough": dict(q=["cough sound", "man coughing"], must=["cough"]),
     "phone_ring": dict(q=["telephone ringing", "phone ring"], must=["ring", "phone", "telephone"]),
-    "door_open": dict(q=["door opening", "door creak"], must=["door"]),
-    "lift_ding": dict(q=["elevator ding", "bell ding"], must=["ding", "elevator", "lift", "chime"]),
+    "door_open": dict(q=["door opening", "door creak"], must=["door"], avoid=["knock", "knocking"]),
+    "lift_ding": dict(q=["elevator ding", "bell ding"], must=["ding", "elevator", "lift", "chime"], avoid=["truck", "forklift"]),
     "alarm_bell": dict(q=["alarm bell", "fire alarm bell"], must=["alarm", "bell"]),
-    "traffic": dict(q=["city traffic ambience", "street traffic noise"], must=["traffic", "street", "road"], bed=True),
+    "traffic": dict(q=["city traffic ambience", "street traffic noise"], must=["traffic", "street", "road"], bed=True,
+                    avoid=["announcement", "please", "streetcar"]),
     "crowd": dict(q=["crowd ambience", "market crowd noise", "fair crowd"], must=["crowd", "market", "people", "bazaar"], bed=True),
     "fire": dict(q=["fire crackling", "burning fire sound"], must=["fire", "crackl", "burning", "flame"], bed=True),
     "night": dict(q=["night crickets", "crickets chirping night"], must=["cricket", "night"], bed=True),
@@ -54,7 +55,7 @@ KINDS = {
     "wind": dict(q=["wind blowing sound", "wind howling"], must=["wind"], bed=True),
     "office": dict(q=["office ambience", "keyboard typing office"], must=["office", "typing", "keyboard"], bed=True),
     "hospital": dict(q=["hospital ambience", "heart monitor beep"], must=["hospital", "monitor", "beep", "ecg"], bed=True),
-    "lift_hum": dict(q=["elevator hum", "machine hum"], must=["hum", "elevator", "lift"], bed=True),
+    "lift_hum": dict(q=["elevator hum", "machine hum"], must=["hum", "elevator", "lift"], bed=True, avoid=["truck", "shredder"]),
 }
 MAGIC = (b"OggS", b"RIFF", b"ID3", b"fLaC", b"\xff\xfb", b"\xff\xf3", b"\xff\xf2")
 
@@ -143,7 +144,13 @@ def candidates(kind):
         ii = p["imageinfo"][0]
         lic = ii.get("extmetadata", {}).get("LicenseShortName", {}).get("value", "")
         low = t.lower()
-        if not any(w in low for w in spec["must"]) or re.search(r"isrc|kevin macleod|song|music|remix", low):
+        words = re.findall(r"[a-z]+", low)
+        # whole-word match (stem-style: "cough" matches "coughing", but "bell" no longer matches "Campbell")
+        if not any(w.startswith(m) for w in words for m in spec["must"]):
+            continue
+        if any(w.startswith(a) for w in words for a in spec.get("avoid", []) + ["laugh", "announcement"] if a not in spec["must"]):
+            continue
+        if re.search(r"isrc|kevin macleod|song|music|remix", low):
             continue
         if not lic or not any(lic.lower().startswith(a) or a in lic.lower() for a in OK_LICENCES):
             continue

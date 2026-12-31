@@ -605,6 +605,18 @@ def person(d, style, cx, cy, s, t, talk=False, look=(1.0, 0.0), mood="worried", 
     d.ellipse(B(-175, 165, -95, 265), fill=st["sleeve"], outline=O, width=lw)
     d.ellipse(B(95, 165, 175, 265), fill=st["sleeve"], outline=O, width=lw)
     d.rectangle(B(-38, 110, 38, 185), fill=skin, outline=O, width=lw)
+    if st.get("coat"):  # doctor's coat: lapels and a pocket pen, reads as "doctor" even at thumbnail size
+        for sx in (-1, 1):
+            d.polygon([P(sx * 40, 175), P(sx * 120, 190), P(sx * 60, 420)], fill="#ffffff", outline=O, width=lw)
+        d.rectangle(B(70, 300, 130, 380), outline=O, width=max(2, lw // 2))
+        d.line([P(90, 290), P(90, 340)], fill="#2f6fd6", width=lw)
+    if st.get("stethoscope"):
+        tube = "#2b2f3a"
+        d.line([P(-40, 185), P(-75, 300), P(-30, 390)], fill=tube, width=lw + 2, joint="curve")
+        d.line([P(40, 185), P(75, 300), P(30, 390)], fill=tube, width=lw + 2, joint="curve")
+        d.line([P(-30, 390), P(0, 410), P(30, 390)], fill=tube, width=lw + 2, joint="curve")
+        d.line([P(0, 410), P(0, 470)], fill=tube, width=lw + 2)
+        d.ellipse(B(-26, 462, 26, 514), fill="#c9ced6", outline=O, width=lw)
     if not opts.get("still"):
         off[0] = 5 * math.sin(t * 1.3 + phase) + (6 * math.sin(t * 4.1) if talk else 0)
         off[1] = (5 * abs(math.sin(t * 6.5)) if talk else 0)

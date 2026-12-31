@@ -17,6 +17,7 @@ import numpy as np
 from PIL import Image, ImageDraw, ImageFilter
 
 import engine as E
+from storyboard import fit_captions
 
 LW, LH, FPS = 1920, 1080, E.FPS
 YEL = "#ffd23f"
@@ -48,7 +49,7 @@ E.STYLES.setdefault("sunny", dict(hair="short", outfit="tshirt", c1="#2f9a4f", c
 E.GEMINI_CAST.setdefault("doctor", ("Schedar", "Indian doctor in her forties, calm, clear, kind Hindi"))
 E.VOICES.setdefault("doctor", (E.SWARA, "-2Hz", "+4%"))
 E.STYLES.setdefault("doctor", dict(hair="bun", outfit="tshirt", c1="#f4f4f4", c2="#d9d9d9", sleeve="#f4f4f4", bindi=True,
-                                   earrings=False, skin="#a86a3d", voice="doctor"))
+                                   earrings=False, skin="#a86a3d", voice="doctor", coat=True, stethoscope=True))
 E.GEMINI_CAST.setdefault("operator", ("Achernar", "Indian 108 ambulance call-centre operator, calm, slow, clear instructions in Hindi"))
 E.VOICES.setdefault("operator", (E.SWARA, "-4Hz", "+0%"))
 E.STYLES.setdefault("police", dict(hair="short", outfit="tshirt", c1="#b59a5b", c2="#8c7640", sleeve="#b59a5b", bindi=False,
@@ -1334,7 +1335,7 @@ def render_frame(sc, t):
             big_title(im, sc.get("outro_title", [("AAP KYA KARTE?", "white", 110), ("COMMENT KARO", YEL, 120)]), 160,
                       E.ease_back(t / 0.5))
     elif kind == "choice":
-        im = Image.new("RGB", (LW, LH), "#14161c")
+        im = sc["backdrop"].copy() if sc.get("backdrop") is not None else Image.new("RGB", (LW, LH), "#14161c")
         d = ImageDraw.Draw(im)
         for i, (x0, col, lab, (txt, sub)) in enumerate([(120, "#c7362f", "A", sc["a"]), (1000, "#2f9a4f", "B", sc["b"])]):
             k = E.ease_back((t - 0.4 - i * 0.5) / 0.4)
@@ -1443,6 +1444,22 @@ def thumbnail(ep, path):
 
 
 # =========================================================================== render
+XFADE = 0.3  # seconds of cross-fade from one story scene into the next (a scene with cut=True keeps a hard cut)
+
+
+def add_backdrops(scenes):
+    """Give every choice scene a blurred, darkened frame of the story scene before it, so the question keeps its place."""
+    for i, s in enumerate(scenes):
+        if s["kind"] != "choice":
+            continue
+        prev = next((p for p in reversed(scenes[:i]) if p["kind"] in ("story", "outro")), None)
+        if prev is None:
+            continue
+        p = dict(prev, title=None, chips=[], lines=[], voice=[], dur=prev.get("dur", 4.0))
+        im = Image.fromarray(render_frame(p, p["dur"] * 0.8)).filter(ImageFilter.GaussianBlur(22))
+        s["backdrop"] = Image.blend(im, Image.new("RGB", im.size, "#0d0f14"), 0.55)
+
+
 def render_long(ep, stills=False):
     out = E.OUT / ep["slug"]
     out.mkdir(parents=True, exist_ok=True)
@@ -1450,6 +1467,8 @@ def render_long(ep, stills=False):
     if stills:  # layout check without voices: one frame per scene
         for i, s in enumerate(scenes):
             s.update(dur=4.0, voice=[], vo_end=2.0, hold=s.get("hold", 2.0), t0=0)
+        add_backdrops(scenes)
+        for i, s in enumerate(scenes):
             im = Image.fromarray(render_frame(s, 1.5 if s.get("kind") == "choice" else 2.5))
             if s.get("lines"):  # show the longest caption chunk too, so text overlaps show up in the layout check
                 ln = s["lines"][0]
@@ -1457,7 +1476,9 @@ def render_long(ep, stills=False):
             im.resize((960, 540)).save(out / f"still_{i:02d}.png")
         print(f"[{ep['slug']}] {len(scenes)} stills -> {out}")
         return
+    fit_captions(scenes)  # a caption that would wrap to two lines becomes two timed one-line captions
     total = E.build_timeline(scenes)
+    add_backdrops(scenes)
     print(f"[{ep['slug']}] {total:.1f}s ({total / 60:.1f} min), {len(scenes)} scenes")
 
     video = out / "video_noaudio.mp4"
@@ -1465,10 +1486,21 @@ def render_long(ep, stills=False):
                             "-r", str(FPS), "-i", "-", "-c:v", "libx264", "-preset", "medium", "-crf", "20",
                             "-pix_fmt", "yuv420p", str(video)], stdin=subprocess.PIPE)
     frames = int(total * FPS)
+    tails = {}  # index of a story scene -> its last frame, for the cross-fade into the next one
     for fi in range(frames):
         gt = fi / FPS
-        sc = next((s for s in scenes if s["t0"] <= gt < s["t0"] + s["dur"]), scenes[-1])
-        enc.stdin.write(render_frame(sc, gt - sc["t0"]).tobytes())
+        i = next((k for k, s in enumerate(scenes) if s["t0"] <= gt < s["t0"] + s["dur"]), len(scenes) - 1)
+        sc, lt = scenes[i], gt - scenes[i]["t0"]
+        frame = render_frame(sc, lt)
+        prev = scenes[i - 1] if i else None
+        if (prev and lt < XFADE and not sc.get("cut") and sc["kind"] in ("story", "outro")
+                and prev["kind"] in ("story", "outro")):
+            if i - 1 not in tails:
+                tails[i - 1] = render_frame(prev, prev["dur"] - 1 / FPS).astype(np.float32)
+            a = lt / XFADE
+            a = a * a * (3 - 2 * a)  # smoothstep
+            frame = (tails[i - 1] * (1 - a) + frame.astype(np.float32) * a).astype(np.uint8)
+        enc.stdin.write(frame.tobytes())
         if fi % (FPS * 30) == 0:
             print(f"  {gt / 60:.1f} / {total / 60:.1f} min", flush=True)
     enc.stdin.close()

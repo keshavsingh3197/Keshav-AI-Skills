@@ -20,7 +20,8 @@ Run everything in the studio folder (`pov-short-sample`).
    python daily.py --render 2
    ```
    If the voice limit runs out partway, finished lines are saved; run it again the next day.
-5. **Improve one thing** in the generator (start from today's QA sheets) and log it in
+5. **Improve every area**: one thing each in characters, visual style, sound, story/script, and screens/thumbnail
+   (start from today's QA sheets) and log each in
    `skills/safety-kahaani/references/improvements.md`. If a story needs a sound kind with no file:
    `python fetch_sfx.py --kind <kind>`.
 6. Update the tracker and commit it:

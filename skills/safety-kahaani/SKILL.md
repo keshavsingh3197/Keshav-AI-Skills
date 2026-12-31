@@ -24,6 +24,7 @@ description: >-
 | lite voices (main model out of quota) | set `POV_TTS_MODEL=gemini-3.8-flash-lite-tts` and `POV_TTS_LIMIT=400` first |
 | tracker | `python tracker.py --out <Keshav-AI-Skills>/projects/<channel>` then commit it |
 | what exists (read before a new idea) | `python storyboard.py --topics` (also `storyboards/TOPICS.txt`) |
+| script-craft check (before rendering) | `python storyboard.py --check [slug]` |
 | storyboard + uniqueness check + queue | `python storyboard.py <slug> --queue YYYY-MM-DD` (stops if the concept repeats a story) |
 | fill empty sound folders | `python fetch_sfx.py` (`--dry-run` to preview; Wikimedia Commons, free licences, credits kept) |
 | today's checks / renders | `python daily.py` / `python daily.py --render 2` |
@@ -49,10 +50,15 @@ description: >-
   <kind>` (Wikimedia Commons; public domain / CC0 / CC BY / CC BY-SA only, author and licence written to
   `sfx/CREDITS.md`). Listen to a new file before using it; CC BY files need the credit line in the video description.
   If nothing suitable is found the kind stays silent and `sfx/NEEDED.md` says what to add by hand.
-- **Improve the generator every run.** Each session that renders or writes stories also fixes or adds one thing in the
-  scripts (a layout bug seen in a QA sheet, a new prop or background, a clearer pose, a better check) and logs it in
-  `references/improvements.md` with the date. Check the latest QA sheets for problems first; fix the cause in code,
-  not by hand in one video.
+- **Improve every area, every batch.** Each session that renders or writes stories makes at least one improvement in
+  **each** of these areas and logs every one in `references/improvements.md` (date + area + why):
+  1. **Characters**: looks, faces, expressions, poses, clothes, age/role cues (e.g. stethoscope for a doctor).
+  2. **Visual style**: backgrounds, props, colours, lighting/time of day, camera moves, transitions.
+  3. **Sound**: fill an empty sound kind (`fetch_sfx.py`), better mixing/levels, a better-fitting recording.
+  4. **Story and script**: hook, tension, dialogue that sounds natural, the payoff, a new genre feel.
+  5. **Screens and packaging**: captions, choice screen, safety card, thumbnail, title/description.
+  Start from the latest QA sheets and the "Ideas waiting" list. Fix the cause in code or assets, never by hand in one
+  video. If an area truly has nothing to fix, write why in the log instead of skipping it silently.
 - **No upload without the owner's "schedule"**, every time. YouTube allows about 6 uploads a day (resets 13:30 IST).
 - Hands and poses: avoid `reach` (reads as hands-up); prefer point/open/stop/clasp/cheeks/phone/wheel.
 - After every render or upload, update the tracker so nothing is lost.

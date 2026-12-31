@@ -32,8 +32,8 @@ after 13:30 IST run `python daily.py` in the studio folder (also in `skills/safe
 5. **Storyboard and frame check before every render**, then look at `qa_sheet.png` and `thumb.jpg`.
 6. **Nothing is uploaded or scheduled without the owner's OK** for that batch.
 7. Safety advice must be correct and current (helplines: 112, 108, 101, 1930 cyber, 1912 electricity, 1906 LPG).
-8. **Improve the generator every run.** Fix or add one thing per session (start from the latest `qa_sheet.png`), fix
-   the cause in the scripts, and log it in
+8. **Improve every area, every batch:** characters, visual style, sound, story/script, and screens/thumbnail. At least
+   one improvement in each (start from the latest `qa_sheet.png`), fix the cause in the scripts or assets, and log it in
    [`skills/safety-kahaani/references/improvements.md`](../../skills/safety-kahaani/references/improvements.md).
 
 ## Resume on a new computer
@@ -68,6 +68,7 @@ dotnet run --no-build --project <cli csproj> -- schedule --channel <channel id> 
 python tracker.py --out <Keshav-AI-Skills>/projects/keshav-anim-ff
 python daily.py [--render 2]                   # today's checks / schedule commands / next renders
 python storyboard.py --topics                  # every story's concept (read before a new idea)
+python storyboard.py --check [slug]            # script-craft warnings (hook, narrator mid-story, long speech)
 python storyboard.py <slug> --queue YYYY-MM-DD # storyboard + uniqueness check + add to the 21:00 queue
 python fetch_sfx.py [--dry-run] [--kind horn]  # fill empty sound folders (Commons, credits kept)
 ```

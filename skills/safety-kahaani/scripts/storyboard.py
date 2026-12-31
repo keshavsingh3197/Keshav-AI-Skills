@@ -2,6 +2,7 @@
 
     python storyboard.py rk24_gas_ki_badboo [--queue 2027-01-25]
     python storyboard.py --topics            # list every story's concept (read this before inventing a new one)
+    python storyboard.py --check [slug]      # script-craft warnings (hook, narrator in story, caption length)
 
 Every story must be a new concept. Before writing, the story is compared with all others: its main topic (first SEO
 tag) must be new, and it may share at most one specific tag with any one story (tags used across the whole library, like
@@ -50,6 +51,78 @@ def clashes(st, all_stories):
     return out
 
 
+LINE_PX = 1500   # caption wrap width in longform.caption (Arial Black 44): one line reads in a glance, two do not
+MAX_CHUNKS = 4   # caption chunks in one story speech before it starts to sound like a lecture
+
+
+def _width():
+    """Pixel width of a caption line, measured with the renderer's font; falls back to ~27 px a character."""
+    try:
+        from PIL import ImageFont
+        f = ImageFont.truetype("ariblk.ttf", 44)
+        return f.getlength
+    except Exception:
+        return lambda text: 27 * len(text)
+
+
+def split_caption(prefix, chunk, width, limit=LINE_PX):
+    """Split a caption chunk that would wrap (prefix = 'Speaker: ') into one-line pieces, at the break nearest the middle:
+    after , ? ! ... first, else at a space. Timing stays right because the renderer times chunks by length."""
+    if width(prefix + chunk) <= limit or " " not in chunk.strip():
+        return [chunk]
+    words = chunk.split(" ")
+    mid = len(chunk) / 2
+    best = None
+    for k in range(1, len(words)):
+        left = " ".join(words[:k])
+        score = abs(len(left) - mid) - (25 if left.rstrip().endswith((",", "?", "!", "...", "…", ".")) else 0)
+        if best is None or score < best[0]:
+            best = (score, k)
+    k = best[1]
+    return (split_caption(prefix, " ".join(words[:k]), width, limit)
+            + split_caption(prefix, " ".join(words[k:]), width, limit))
+
+
+def fit_captions(scenes, width=None):
+    """Split every caption chunk that would wrap to two lines. Changes captions only; the spoken text is untouched."""
+    width = width or _width()
+    n = 0
+    for s in scenes:
+        new = []
+        for l in s.get("lines", []):
+            pre = (l[1] + ": ") if l[1] else ""
+            parts = [p for c in l[3] for p in split_caption(pre, c, width)]
+            n += len(parts) - len(l[3])
+            new.append(tuple(l[:3]) + (parts,) + tuple(l[4:]))
+        if new:
+            s["lines"] = new
+    return n
+
+
+def craft(st):
+    """Script problems that make a story weaker (dialogue-first series rules). Returns a list of warnings."""
+    out, scenes, width = [], st["scenes"], _width()
+    story = [s for s in scenes if s["kind"] == "story"]
+    first = next((s for s in scenes if s.get("lines")), None)
+    if not first or not first["lines"][0][1]:
+        out.append("hook: the first spoken line is the narrator; open on a character, mid-moment")
+    for i, s in enumerate(scenes, 1):
+        for l in s.get("lines", []):
+            if s["kind"] == "story" and not l[1] and s is not story[-1]:
+                out.append(f"scene {i}: narrator inside the story; show it with dialogue or a chip instead")
+            if s["kind"] == "story" and len(l[3]) > MAX_CHUNKS:
+                out.append(f"scene {i}: {l[1] or 'Narrator'} speaks {len(l[3])} chunks; split it or cut it")
+            pre = (l[1] + ": ") if l[1] else ""
+            for c in l[3]:
+                if any(width(pre + p) > LINE_PX for p in split_caption(pre, c, width)):
+                    out.append(f"scene {i}: caption still wraps after auto-split (one very long word?): {c!r}")
+    if not any(s["kind"] == "choice" for s in scenes):
+        out.append("no choice screen: viewers need a moment to decide")
+    if not any(s["kind"] == "steps" for s in scenes):
+        out.append("no lesson card")
+    return out
+
+
 def topics(all_stories):
     for st in all_stories:
         print(f'{st["slug"][:4].upper()}  {st["seo"]["tags"][0]:<30} {st["seo"]["title"].split(" | ")[0]}')
@@ -77,6 +150,7 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("slug", nargs="?")
     ap.add_argument("--topics", action="store_true", help="list every story's concept and exit")
+    ap.add_argument("--check", action="store_true", help="script-craft warnings for the slug, or every story")
     ap.add_argument("--allow-similar", action="store_true", help="owner agreed to a deliberate sequel")
     ap.add_argument("--queue", metavar="YYYY-MM-DD", help="add to longform_manifest.json at 21:00 IST on this date")
     a = ap.parse_args()
@@ -84,6 +158,16 @@ def main():
     import stories
     if a.topics:
         topics(stories.STORIES)
+        return
+    if a.check:
+        n = 0
+        for st in stories.STORIES:
+            if a.slug and st["slug"] != a.slug:
+                continue
+            for w in craft(st):
+                print(f'{st["slug"]}: {w}')
+                n += 1
+        print(f"{n} warning(s)")
         return
     if not a.slug:
         ap.error("give a slug, or --topics")
@@ -99,6 +183,8 @@ def main():
     with open(path, "w", encoding="utf-8") as f:
         f.write(markdown(st))
     print("storyboard ->", path)
+    for w in craft(st):
+        print("craft:", w)
     if a.queue:
         mp = os.path.join(HERE, "longform_manifest.json")
         m = json.load(open(mp, encoding="utf-8"))
