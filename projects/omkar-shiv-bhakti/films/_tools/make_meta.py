@@ -8,6 +8,7 @@ import json
 import os
 import subprocess
 
+import sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from paths import FILMS
 CREDIT = '🎵 Music: "Indian Meditations" by Ahjay Stelino (Mixkit)'
@@ -263,6 +264,76 @@ M = {
         src='महाभारत, वन पर्व, पतिव्रता माहात्म्य', jai='जय सती सावित्री 🙏',
         hash='#SavitriSatyavan #VatSavitri #Yamraj #Mahabharat #BhaktiKatha #HindiKatha',
         tags=['savitri satyavan katha', 'vat savitri katha', 'savitri yamraj', 'mahabharat katha hindi', 'pativrata katha', 'bhakti katha']),
+    "ganesh_lekhan": dict(
+        t='गणेश जी ने लिखा महाभारत 🙏 व्यास जी बोलते गए, लेखनी नहीं रुकी',
+        hook='महर्षि व्यास के मन में पूरी महाभारत थी, पर लिखे कौन? गणेश जी बोले — मेरी लेखनी एक क्षण नहीं रुकेगी। 🙏',
+        teach='यदिहास्ति तदन्यत्र, यन्नेहास्ति न तत्क्वचित्। धैर्य और लगन से हर बड़ा काम पूरा होता है।',
+        src='महाभारत, आदि पर्व, अध्याय 1 (गीता प्रेस); टूटे दाँत की बात कथा परंपरा से', jai='जय श्री गणेश 🙏',
+        hash='#Ganesh #Mahabharat #VedVyas #Ekadanta #BhaktiKatha #HindiKatha',
+        tags=['ganesh mahabharat katha', 'ganesh ji ne likha mahabharat', 'ved vyas ganesh', 'ekadanta katha', 'mahabharat katha hindi', 'bhakti katha']),
+    "ram_rajyabhishek": dict(
+        t='श्री राम राज्याभिषेक 🙏 चौदह वर्ष बाद अयोध्या लौटे प्रभु',
+        hook='लंका विजय के बाद पुष्पक विमान उतरा, भरत जी प्रभु के चरणों में झुके, और अयोध्या जय जयकार से गूँज उठी। 🙏',
+        teach='रामो विग्रहवान् धर्मः — जहाँ धर्म है, वहीं सच्चा राम राज्य है।',
+        src='वाल्मीकि रामायण, युद्ध काण्ड, सर्ग 125-128', jai='जय श्री राम 🙏',
+        hash='#RamRajyabhishek #JaiShriRam #Ayodhya #Ramayan #BhaktiKatha #HindiKatha',
+        tags=['ram rajyabhishek katha', 'ram ayodhya wapsi', 'bharat milap', 'ram rajya', 'ramayan katha hindi', 'bhakti katha', 'jai shri ram']),
+    "ambarish": dict(
+        t='भक्त अम्बरीष 🙏 जब सुदर्शन चक्र दुर्वासा ऋषि के पीछे दौड़ा',
+        hook='एकादशी का व्रत, दुर्वासा ऋषि का क्रोध, और भगवान का सुदर्शन चक्र — भक्त अम्बरीष की अद्भुत कथा। 🙏',
+        teach='अहं भक्तपराधीनः — भगवान अपने भक्तों के अधीन हैं। भक्त की विनम्रता ही उसकी रक्षा है।',
+        src='श्रीमद्भागवत महापुराण, स्कन्ध 9, अध्याय 4-5', jai='ॐ नमो नारायणाय 🙏',
+        hash='#Ambarish #SudarshanChakra #Durvasa #Ekadashi #Bhagavat #BhaktiKatha #HindiKatha',
+        tags=['ambarish katha', 'raja ambarish durvasa', 'sudarshan chakra katha', 'ekadashi katha', 'bhagwat katha hindi', 'bhakti katha']),
+    "garud_amrit": dict(
+        t='गरुड़ और अमृत कलश 🙏 माँ को मुक्त कराने स्वर्ग तक उड़े गरुड़',
+        hook='माँ विनता दासी बनीं, तो पुत्र गरुड़ अमृत लेने स्वर्ग तक उड़ चले — और एक बूँद भी नहीं पी। 🙏',
+        teach='माँ की सेवा और प्रभु की भक्ति, दोनों से गरुड़ महान बने।',
+        src='महाभारत, आदि पर्व, आस्तीक पर्व, अध्याय 16-34', jai='ॐ नमो नारायणाय 🙏',
+        hash='#Garuda #Amrit #Vishnu #Mahabharat #BhaktiKatha #HindiKatha',
+        tags=['garud amrit katha', 'garuda vinata katha', 'garud vishnu vahan', 'mahabharat katha hindi', 'bhakti katha']),
+    "shravan_kumar": dict(
+        t='श्रवण कुमार 🙏 माता पिता की सेवा की अमर कथा',
+        hook='सरयू किनारे एक रात, राजा दशरथ का एक बाण, और माता पिता के लिए जल भरने आया एक सेवक पुत्र। 🙏',
+        teach='मातृदेवो भव, पितृदेवो भव — माता पिता की सेवा ही सबसे बड़ी पूजा है।',
+        src='वाल्मीकि रामायण, अयोध्या काण्ड, सर्ग 63-64; श्रवण नाम और काँवर कथा परंपरा से', jai='जय श्री राम 🙏',
+        hash='#ShravanKumar #Dashrath #MataPita #Ramayan #BhaktiKatha #HindiKatha',
+        tags=['shravan kumar katha', 'shravan kumar dashrath', 'mata pita seva', 'ramayan katha hindi', 'bhakti katha']),
+    "nandi": dict(
+        t='नन्दी जी की भक्ति 🙏 कैसे बने महादेव के वाहन',
+        hook='देवताओं ने कहा, यह बालक अल्पायु है। नन्दी मुस्कुराए — जिसके रक्षक महादेव हों, उसे किसका डर? 🙏',
+        teach='सच्ची भक्ति मृत्यु के डर को भी मिटा देती है।',
+        src='शिव महापुराण, शतरुद्र संहिता', jai='हर हर महादेव 🙏',
+        hash='#Nandi #Mahadev #HarHarMahadev #ShivPuran #BhaktiKatha #HindiKatha',
+        tags=['nandi katha', 'nandi mahadev vahan', 'shiv puran katha hindi', 'har har mahadev', 'bhakti katha']),
+    "karn_kavach": dict(
+        t='दानवीर कर्ण 🙏 जब कर्ण ने इंद्र को कवच कुंडल दान कर दिए',
+        hook='सूर्य देव ने स्वप्न में चेताया, फिर भी कर्ण ने अपना व्रत नहीं तोड़ा — कवच और कुंडल भी दान कर दिए। 🙏',
+        teach='सच्चा दान बिना शर्त और बिना पछतावे के होता है।',
+        src='महाभारत, वन पर्व, कुण्डलाहरण पर्व, अध्याय 300-310', jai='जय श्री कृष्ण 🙏',
+        hash='#Karna #DanveerKarna #Mahabharat #BhaktiKatha #HindiKatha',
+        tags=['danveer karna katha', 'karna kavach kundal', 'karna indra', 'mahabharat katha hindi', 'bhakti katha']),
+    "valmiki_shloka": dict(
+        t='आदिकवि वाल्मीकि 🙏 जब करुणा से जन्मा संसार का पहला श्लोक',
+        hook='तमसा नदी के किनारे क्रौंच पक्षी का रोना सुनकर, ऋषि के मुख से अपने आप एक श्लोक निकला — और रामायण का जन्म हुआ। 🙏',
+        teach='जहाँ करुणा जागती है, वहीं से कविता जन्म लेती है।',
+        src='वाल्मीकि रामायण, बाल काण्ड, सर्ग 1-2', jai='जय श्री राम 🙏',
+        hash='#Valmiki #Ramayan #AdiKavi #JaiShriRam #BhaktiKatha #HindiKatha',
+        tags=['valmiki katha', 'ma nishada shloka', 'adikavi valmiki', 'ramayan ki rachna', 'ramayan katha hindi', 'bhakti katha']),
+    "harishchandra": dict(
+        t='सत्यवादी राजा हरिश्चंद्र 🙏 सत्य के लिए सब कुछ दे दिया',
+        hook='राज्य दान, काशी में बिकना, श्मशान पर पहरा — फिर भी राजा हरिश्चंद्र ने सत्य नहीं छोड़ा। 🙏',
+        teach='सत्यमेव जयते — सत्य की ही सदा विजय होती है।',
+        src='मार्कण्डेय पुराण, अध्याय 7-8', jai='ॐ नमो नारायणाय 🙏',
+        hash='#Harishchandra #SatyamevJayate #MarkandeyaPuran #BhaktiKatha #HindiKatha',
+        tags=['raja harishchandra katha', 'satyavadi harishchandra', 'harishchandra taramati', 'satya ki katha', 'bhakti katha']),
+    "lav_kush": dict(
+        t='लव कुश का रामायण गान 🙏 जब श्री राम की सभा में गूँजी उनकी अपनी कथा',
+        hook='दो ऋषि कुमार वीणा लेकर रामायण गाने आए, और स्वर्ण लेने से मना कर दिया। तब प्रभु ने जाना — ये माता सीता के पुत्र हैं। 🙏',
+        teach='जो कथा प्रेम से गाई जाए, वह स्वयं भगवान तक पहुँचती है।',
+        src='वाल्मीकि रामायण, उत्तर काण्ड, सर्ग 93-95', jai='जय सियाराम 🙏',
+        hash='#LavKush #Ramayan #Valmiki #JaiSiyaRam #BhaktiKatha #HindiKatha',
+        tags=['lav kush katha', 'lav kush ramayan gaan', 'lav kush ram', 'valmiki ramayan katha', 'bhakti katha', 'jai siyaram']),
 }
 
 

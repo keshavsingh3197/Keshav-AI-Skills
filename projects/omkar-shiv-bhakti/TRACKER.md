@@ -1,6 +1,6 @@
 # Bhakti Katha tracker — OMKAR SHIV Bhakti (@omkarshivbhakti)
 
-Updated 2026-12-31 14:34 IST by _tools/track.py. Voice 'estimate' = planned on estimated
+Updated 2026-12-31 15:16 IST by _tools/track.py. Voice 'estimate' = planned on estimated
 timing; the film is re-boarded on the real voice before rendering.
 
 | # | Film | Publish (07:00 IST) | Video | Audio | Voice timing | Board | File | Length | QA | Meta | YouTube | Next |
@@ -36,8 +36,18 @@ timing; the film is re-boarded on the real voice before rendering.
 | 29 | draupadi_akshay_patra | 2027-01-29 | draft (picture only) | PENDING: voice, music, sfx | estimate | yes (estimated) | - | - | - | - | - | voice (then final render + schedule, automatic) |
 | 30 | vibhishan_sharan | 2027-01-30 | draft (picture only) | PENDING: voice, music, sfx | estimate | yes (estimated) | - | - | - | - | - | voice (then final render + schedule, automatic) |
 | 31 | savitri_satyavan | 2027-01-31 | draft (picture only) | PENDING: voice, music, sfx | estimate | yes (estimated) | - | - | - | - | - | voice (then final render + schedule, automatic) |
+| 32 | ganesh_lekhan | 2027-02-01 | draft (picture only) | PENDING: voice, music, sfx | estimate | yes (estimated) | - | - | - | - | - | voice (then final render + schedule, automatic) |
+| 33 | ram_rajyabhishek | 2027-02-02 | draft (picture only) | PENDING: voice, music, sfx | estimate | yes (estimated) | - | - | - | - | - | voice (then final render + schedule, automatic) |
+| 34 | ambarish | 2027-02-03 | draft (picture only) | PENDING: voice, music, sfx | estimate | yes (estimated) | - | - | - | - | - | voice (then final render + schedule, automatic) |
+| 35 | garud_amrit | 2027-02-04 | draft (picture only) | PENDING: voice, music, sfx | estimate | yes (estimated) | - | - | - | - | - | voice (then final render + schedule, automatic) |
+| 36 | shravan_kumar | 2027-02-05 | draft (picture only) | PENDING: voice, music, sfx | estimate | yes (estimated) | - | - | - | - | - | voice (then final render + schedule, automatic) |
+| 37 | nandi | 2027-02-06 | draft (picture only) | PENDING: voice, music, sfx | estimate | yes (estimated) | - | - | - | - | - | voice (then final render + schedule, automatic) |
+| 38 | karn_kavach | 2027-02-07 | draft (picture only) | PENDING: voice, music, sfx | estimate | yes (estimated) | - | - | - | - | - | voice (then final render + schedule, automatic) |
+| 39 | valmiki_shloka | 2027-02-08 | draft (picture only) | PENDING: voice, music, sfx | estimate | yes (estimated) | - | - | - | - | - | voice (then final render + schedule, automatic) |
+| 40 | harishchandra | 2027-02-09 | draft (picture only) | PENDING: voice, music, sfx | estimate | yes (estimated) | - | - | - | - | - | voice (then final render + schedule, automatic) |
+| 41 | lav_kush | 2027-02-10 | draft (picture only) | PENDING: voice, music, sfx | estimate | yes (estimated) | - | - | - | - | - | voice (then final render + schedule, automatic) |
 
-9 of 31 scheduled.
+9 of 41 scheduled.
 
 ## How it runs
 - Voices: `_tools/voice_queue.py` (Gemini lite, Orus), log `_voice_queue.log`; retries every 10 min while Google limits.
