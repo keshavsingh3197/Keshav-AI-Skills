@@ -1,6 +1,12 @@
 """Write storyboards/<slug>.md from a story in stories.py, and optionally queue it in longform_manifest.json.
 
     python storyboard.py rk24_gas_ki_badboo [--queue 2027-01-25]
+    python storyboard.py --topics            # list every story's concept (read this before inventing a new one)
+
+Every story must be a new concept. Before writing, the story is compared with all others: its main topic (first SEO
+tag) must be new, and it may share at most one specific tag with any one story (tags used across the whole library, like
+'1930 helpline' or 'first aid hindi', do not count). A clash stops the command; --allow-similar overrides it only when
+the owner has agreed to a deliberate sequel.
 
 Standard library only (imports stories.py for the data)."""
 import argparse
@@ -16,6 +22,37 @@ def place(sc):
     if sc["kind"] in ("choice", "steps"):
         return sc["kind"]
     return next((l[1] for l in sc.get("layers", []) if l[0] == "bg"), "")
+
+
+GENERIC_AT = 3  # a tag used by this many stories or more says nothing about the concept
+
+
+def tag_use(all_stories):
+    use = {}
+    for st in all_stories:
+        for t in set(st["seo"]["tags"]):
+            use[t] = use.get(t, 0) + 1
+    return use
+
+
+def clashes(st, all_stories):
+    """Other stories this one repeats: same main topic, or two or more shared specific tags."""
+    use = tag_use(all_stories)
+    mine = {t for t in st["seo"]["tags"] if use.get(t, 0) < GENERIC_AT}
+    out = []
+    for o in all_stories:
+        if o["slug"] == st["slug"]:
+            continue
+        same_main = o["seo"]["tags"][0] == st["seo"]["tags"][0]
+        shared = sorted(mine & {t for t in o["seo"]["tags"] if use.get(t, 0) < GENERIC_AT})
+        if same_main or len(shared) >= 2:
+            out.append((o["slug"], "same main topic" if same_main else "shares " + ", ".join(shared)))
+    return out
+
+
+def topics(all_stories):
+    for st in all_stories:
+        print(f'{st["slug"][:4].upper()}  {st["seo"]["tags"][0]:<30} {st["seo"]["title"].split(" | ")[0]}')
 
 
 def markdown(st):
@@ -38,13 +75,25 @@ def markdown(st):
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__)
-    ap.add_argument("slug")
+    ap.add_argument("slug", nargs="?")
+    ap.add_argument("--topics", action="store_true", help="list every story's concept and exit")
+    ap.add_argument("--allow-similar", action="store_true", help="owner agreed to a deliberate sequel")
     ap.add_argument("--queue", metavar="YYYY-MM-DD", help="add to longform_manifest.json at 21:00 IST on this date")
     a = ap.parse_args()
+    sys.stdout.reconfigure(encoding="utf-8", errors="replace")  # titles carry emoji; Windows consoles default to cp1252
     import stories
+    if a.topics:
+        topics(stories.STORIES)
+        return
+    if not a.slug:
+        ap.error("give a slug, or --topics")
     st = next((s for s in stories.STORIES if s["slug"] == a.slug), None)
     if st is None:
         sys.exit(f"no story with slug {a.slug!r} in stories.py")
+    found = clashes(st, stories.STORIES)
+    if found and not a.allow_similar:
+        sys.exit("not a new concept; it repeats: " + "; ".join(f"{o} ({why})" for o, why in found)
+                 + "\nChange the story (python storyboard.py --topics lists what exists) or pass --allow-similar.")
     os.makedirs(os.path.join(HERE, "storyboards"), exist_ok=True)
     path = os.path.join(HERE, "storyboards", a.slug + ".md")
     with open(path, "w", encoding="utf-8") as f:

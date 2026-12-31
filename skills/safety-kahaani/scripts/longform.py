@@ -1341,19 +1341,20 @@ def render_frame(sc, t):
             if k <= 0:
                 continue
             off = (1 - k) * (-LW if i == 0 else LW)
-            d.rounded_rectangle((x0 + off, 400, x0 + 800 + off, 760), 36, fill=col, outline="#111", width=8)
-            d.ellipse((x0 + 40 + off, 500, x0 + 190 + off, 650), fill="white", outline="#111", width=6)
-            d.text((x0 + 115 + off, 575), lab, font=E.F("impact.ttf", 100), fill="#111", anchor="mm")
+            # cards sit at y 330-690 and the badge at y 785 so the narrator's caption (bottom ~200 px) never covers them
+            d.rounded_rectangle((x0 + off, 330, x0 + 800 + off, 690), 36, fill=col, outline="#111", width=8)
+            d.ellipse((x0 + 40 + off, 430, x0 + 190 + off, 580), fill="white", outline="#111", width=6)
+            d.text((x0 + 115 + off, 505), lab, font=E.F("impact.ttf", 100), fill="#111", anchor="mm")
             size = 84
             while E.F("impact.ttf", size).getlength(txt) > 560:
                 size -= 4
-            d.text((x0 + 220 + off, 500), txt, font=E.F("impact.ttf", size), fill="white", stroke_width=5, stroke_fill="#111")
-            d.text((x0 + 224 + off, 620), sub, font=E.F("ariblk.ttf", 38), fill="#ffe9e0")
+            d.text((x0 + 220 + off, 430), txt, font=E.F("impact.ttf", size), fill="white", stroke_width=5, stroke_fill="#111")
+            d.text((x0 + 224 + off, 550), sub, font=E.F("ariblk.ttf", 38), fill="#ffe9e0")
         cd = t - sc["vo_end"]
         label = "YA" if cd < 0 else str(max(1, 3 - int(cd / (sc["hold"] / 3))))
-        r = 80 + (8 * math.sin(cd * 12) if cd >= 0 else 0)
-        d.ellipse((960 - r, 880 - r, 960 + r, 880 + r), fill=YEL, outline="#111", width=8)
-        d.text((960, 880), label, font=E.F("impact.ttf", 90), fill="#111", anchor="mm")
+        r = 64 + (6 * math.sin(cd * 12) if cd >= 0 else 0)
+        d.ellipse((960 - r, 785 - r, 960 + r, 785 + r), fill=YEL, outline="#111", width=8)
+        d.text((960, 785), label, font=E.F("impact.ttf", 74), fill="#111", anchor="mm")
         im = camera(im, punch)
         big_title(im, [("AAP KYA KARTE?", YEL, 130)], 120, E.ease_back(t / 0.45))
     else:  # steps: narrated lesson card
@@ -1449,7 +1450,11 @@ def render_long(ep, stills=False):
     if stills:  # layout check without voices: one frame per scene
         for i, s in enumerate(scenes):
             s.update(dur=4.0, voice=[], vo_end=2.0, hold=s.get("hold", 2.0), t0=0)
-            Image.fromarray(render_frame(s, 2.5)).resize((960, 540)).save(out / f"still_{i:02d}.png")
+            im = Image.fromarray(render_frame(s, 1.5 if s.get("kind") == "choice" else 2.5))
+            if s.get("lines"):  # show the longest caption chunk too, so text overlaps show up in the layout check
+                ln = s["lines"][0]
+                caption(im, ln[1], max(ln[3], key=len))
+            im.resize((960, 540)).save(out / f"still_{i:02d}.png")
         print(f"[{ep['slug']}] {len(scenes)} stills -> {out}")
         return
     total = E.build_timeline(scenes)
