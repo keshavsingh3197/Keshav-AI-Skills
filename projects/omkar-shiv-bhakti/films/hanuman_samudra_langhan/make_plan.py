@@ -1,0 +1,70 @@
+import sys
+sys.path.insert(0, __import__("os").path.join(__import__("os").path.dirname(__import__("os").path.abspath(__file__)), "..", "_tools"))
+from kplan import Film, c, cam
+
+f = Film(__file__)
+WIDE = f.format == "16x9"
+a = lambda t, do, **k: {"t": t, "do": do, **k}
+BOX = [{"piece": "katha_box", "at": 0.5, "name": "हनुमान"}] if not WIDE else [{"piece": "sea"}, {"piece": "clouds", "count": 3}, {"piece": "birds", "count": 3, "x0": 0.1, "x1": 0.4, "y": 0.22}]
+SAGAR = [{"piece": "sea"}, {"piece": "clouds", "count": 3}]
+TAT = [{"piece": "sea"}, {"piece": "palm", "x": 0.08}, {"piece": "sunrise", "x": 0.84, "y": 0.34}]
+MAHENDRA = [{"piece": "mountain", "x": 0.5, "y": 0.64, "scale": 0.95, "tone": "#4b4b3e"}, {"piece": "sunrise", "x": 0.8, "y": 0.34}, {"piece": "clouds", "count": 2}]
+HAN = lambda x=0.5, acts=None, facing="right", fly=False, **kw: c("hanuman", "hanuman", x, facing, {"pose": "fly" if fly else "stand"}, acts, **kw)
+JAMB = lambda x=0.28, acts=None, facing="right", **kw: c("jambavan", "old_man", x, facing, {"color": "brown", "beard": "full", "held": "staff"}, acts, **kw)
+VAN = lambda id_, x, acts=None, facing="right", **kw: c(id_, "vanara", x, facing, {"held": "none"}, acts, **kw)
+MAIN = lambda x=0.68, acts=None, facing="left", **kw: c("mainak", "sage", x, facing, {"color": "sage", "held": "none"}, acts, **kw)
+SURASA = lambda x=0.7, acts=None, scale=1.5, **kw: c("surasa", "vasuki", x, "left", None, acts, y=0.84, scale=scale, **kw)
+SURASA_M = lambda x=0.7, acts=None, **kw: c("surasa_maa", "queen", x, "left", {"color": "teal", "headwear": "crown", "held": "none"}, acts, **kw)
+SIMHIKA = lambda x=0.68, acts=None, **kw: c("simhika", "demon", x, "left", {"color": "black", "held": "none"}, acts, **kw)
+RAMV = lambda x=0.66, acts=None, facing="left", **kw: c("ram", "ram_exile", x, facing, {"held": "none"}, acts, **kw)
+
+f.thumb("हनुमान जी की छलांग")
+f.shot(1, sky="sea" if WIDE else "court", set=BOX, title={"hindi": "हनुमान जी की छलांग"},
+       cast=[HAN(-0.1, [a(0.3, "fly", to=0.45, y=0.58, dur=4.4)], fly=True, y=0.6)], sfx=[{"t": 0.3, "kind": "swish"}], camera=cam(0.35, 0.5, 0.03, "pan_right"))
+f.shot(2, sky="day", set=TAT, cast=[VAN("van1", -0.1, [a(0.4, "walk", to=0.2, dur=2.2)]), VAN("van2", 0.1, [a(0.6, "walk", to=0.42, dur=2.4)]), VAN("van3", 0.32, [a(0.8, "walk", to=0.64, dur=2.4), a(4.0, "raise_arm")])],
+       transition="glide", sfx=[{"t": 0.3, "kind": "tabla"}], camera=cam(0.45, 0.5, 0.03, "pan_right"))
+f.shot(3, sky="dusk", set=TAT, cast=[VAN("van1", 0.2, [a(1.4, "raise_arm")]), VAN("van2", 0.42), VAN("van3", 0.64, [a(0.4, "point", dur=1.6)])], camera=cam(0.6))
+f.shot(4, sky="dusk", set=TAT, cast=[JAMB(0.28, [a(0.4, "raise_arm"), a(2.2, "point", dur=1.4), a(4.6, "offer")]), HAN(0.7, [a(3.2, "nod")], "left")],
+       transition="dissolve", sfx=[{"t": 0.3, "kind": "bell"}], camera=cam(0.45))
+f.shot(5, sky="sunrise", set=[{"piece": "sunrise", "x": 0.5, "y": 0.3}, {"piece": "sea"}, {"piece": "clouds", "count": 2}],
+       cast=[VAN("van1", 0.12, [a(1.6, "startle")]), HAN(0.5, [a(0.4, "raise_arm"), a(3.0, "plant")], scale=1.3), VAN("van3", 0.88, [a(2.0, "raise_arm")], "left")],
+       sfx=[{"t": 0.3, "kind": "conch"}], camera=cam(0.5, 0.45, 0.05), thumb=True)
+f.shot(6, sky="dawn", set=MAHENDRA, cast=[HAN(0.42, [a(0.4, "walk", to=0.5, dur=1.2), a(2.0, "pranam"), a(4.2, "bow")])], transition="dissolve",
+       sfx=[{"t": 2.0, "kind": "bell"}], camera=cam(0.5, 0.5, 0.05))
+f.shot(7, sky="day", set=MAHENDRA, cast=[HAN(0.3, [a(0.4, "fly", to=1.15, y=0.45, dur=4.2)], fly=True, y=0.6)], sfx=[{"t": 0.3, "kind": "swish"}],
+       camera=cam(0.5, 0.5, 0.03, "pan_right"))
+f.shot(8, sky="sea", set=SAGAR + [{"piece": "mountain", "x": 0.68, "y": 0.6, "scale": 1.15, "tone": "#3f5a33"}],
+       cast=[HAN(-0.1, [a(0.3, "fly", to=0.25, y=0.6, dur=2.0)], fly=True, y=0.6), MAIN(0.68, [a(1.0, "enter_fade"), a(3.4, "offer")])],
+       transition="glide", camera=cam(0.5))
+f.shot(9, sky="sea", set=SAGAR + [{"piece": "mountain", "x": 0.68, "y": 0.6, "scale": 1.15, "tone": "#3f5a33"}],
+       cast=[HAN(0.35, [a(0.4, "offer"), a(2.0, "pranam"), a(4.6, "raise_arm")]), MAIN(0.68, [a(3.0, "bow")])], camera=cam(0.45))
+f.shot(10, sky="sea", set=SAGAR, cast=[HAN(-0.1, [a(0.3, "fly", to=0.25, y=0.6, dur=2.0)], fly=True, y=0.6), SURASA(0.7, [a(1.2, "enter_rise")])],
+       transition="glide", sfx=[{"t": 1.0, "kind": "conch_dark"}], camera=cam(0.5))
+f.shot(11, sky="sea", set=SAGAR, cast=[HAN(0.25, None, fly=True, y=0.6), SURASA(0.7, [a(0.4, "roar")])], camera=cam(0.6))
+f.shot(12, upto="तो", sky="sea", set=SAGAR, cast=[HAN(0.2, [a(0.4, "raise_arm")], fly=True, y=0.6, scale=1.3), SURASA(0.72)], camera=cam(0.4))
+f.shot(12, sky="sea", set=SAGAR, cast=[HAN(0.2, None, fly=True, y=0.6, scale=1.3), SURASA(0.72, [a(0.3, "roar")], scale=1.95)], camera=cam(0.6))
+f.shot(13, sky="sea", set=SAGAR, cast=[SURASA(0.72, None, scale=1.95),
+       HAN(0.25, [a(0.4, "fly", to=0.62, y=0.6, dur=1.6), a(3.2, "fly", to=0.25, y=0.58, dur=1.8)], fly=True, y=0.6, scale=0.35)],
+       sfx=[{"t": 0.4, "kind": "swish"}, {"t": 3.2, "kind": "swish"}], camera=cam(0.5, 0.55, 0.05))
+f.shot(14, sky="sunrise", set=SAGAR + [{"piece": "flowers", "count": 14}],
+       cast=[HAN(0.3, [a(1.8, "pranam")]), SURASA(0.72, [a(0.4, "exit_fade")]), SURASA_M(0.72, [a(0.8, "enter_fade"), a(4.2, "bless")])],
+       transition="dissolve", sfx=[{"t": 0.6, "kind": "bell"}], camera=cam(0.55))
+f.shot(15, sky="storm", set=SAGAR + [{"piece": "lightning", "at": [3.8]}],
+       cast=[HAN(0.25, [a(5.0, "fly", to=0.75, y=0.55, dur=2.0)], fly=True, y=0.6), SIMHIKA(0.68, [a(0.4, "enter_rise"), a(4.0, "exit_fade")])],
+       sfx=[{"t": 0.3, "kind": "conch_dark"}, {"t": 3.8, "kind": "thunder"}], camera=cam(0.5))
+f.shot(16, sky="sunset", set=[{"piece": "sea"}, {"piece": "lanka", "x": 0.68, "scale": 0.8}, {"piece": "clouds", "count": 2}],
+       cast=[HAN(-0.1, [a(0.3, "fly", to=0.25, y=0.58, dur=2.4)], fly=True, y=0.6, scale=0.8)], transition="slit", sfx=[{"t": 0.3, "kind": "conch"}],
+       camera=cam(0.6, 0.5, 0.05))
+f.shot(17, sky="dusk", set=[{"piece": "hills"}, {"piece": "lanka", "x": 0.82, "scale": 0.5}],
+       cast=[HAN(0.15, [a(0.4, "fly", to=0.4, y=0.66, dur=2.2), a(2.8, "exit_fade")], fly=True, y=0.55), HAN(0.42, [a(2.9, "enter_fade")])],
+       camera=cam(0.45, 0.55, 0.05))
+f.shot(18, sky="night", set=[{"piece": "lanka", "x": 0.62, "scale": 0.8}, {"piece": "moon", "x": 0.2, "y": 0.2}],
+       cast=[HAN(0.1, [a(0.4, "walk", to=0.3, dur=3.0), a(4.2, "walk", to=0.44, dur=2.0)], scale=0.5)], transition="dissolve",
+       sfx=[{"t": 0.3, "kind": "drone_tanpura", "end": 6.0}], camera=cam(0.4, 0.6, 0.06))
+f.shot(19, sky="sunrise", set=[{"piece": "sunrise", "x": 0.5, "y": 0.34}, {"piece": "clouds", "count": 3}, {"piece": "flowers", "count": 14}],
+       cast=[HAN(0.5, [a(0.4, "raise_arm"), a(2.6, "pranam")])], transition="dissolve", sfx=[{"t": 0.3, "kind": "bansuri"}], camera=cam(0.5, 0.45, 0.05))
+f.shot(20, sky="sunrise", set=[{"piece": "sunrise", "x": 0.5, "y": 0.36}, {"piece": "hills"}, {"piece": "flowers", "count": 18}],
+       cast=[HAN(0.32, [a(0.4, "bow")]), RAMV(0.66, [a(2.0, "bless")])], camera=cam(0.5))
+f.shot(21, sky="sunrise", set=[{"piece": "sunrise", "x": 0.5, "y": 0.38}, {"piece": "flowers", "count": 28}, {"piece": "hills"}],
+       cast=[HAN(0.5, [a(0.4, "raise_arm")])], sfx=[{"t": 0.3, "kind": "conch"}], camera=cam(0.5))
+f.save("Hanuman Samudra Langhan")

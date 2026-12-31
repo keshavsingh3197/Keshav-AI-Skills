@@ -87,6 +87,15 @@ python -I -X utf8 _tools/auto.py > _auto.out 2>&1                     # finishes
 - `pillar` (`x`, `at`) splits with light: used as Ahalya's stone. A small `mountain` piece does not render in front.
 - `sheshnag5` facing left puts its hood about x+0.14; scale 1.35 makes a canopy.
 - `ravan` with `rides:"rath"` does not draw the chariot; `katha_box` works only in 9:16.
+- In 16:9 the title plate sits top-RIGHT on shot 1: keep figures clear of it.
+- `fire` / `bonfire` are tiny unless given `"scale"` (~2). Flying figures need `y` ≈ 0.6 or the top is cut.
+- `yuga_wheel`, `ayodhya`, `katha_box` stages are 9:16 only; `palace_gate` in 16:9 always shows night with a moon.
+- Ravan `pose: "sitg"` renders as a broken lean: use standing + `kneel`. Shiva's `bless` swings the trishul across the frame:
+  use his darshan pose to bless.
+- Vishnu reclining on Shesha: `sheshnag5` x .46 facing left, y .86, scale .9, layer 0, with `vishnu` pose recline at y .7.
+- `boy` is very small beside adults; use `man` for a youth. Ram/Lakshman bows cross neighbours: `held: "none"` when crowded.
+- Plans can be written by helpers in parallel (one per 3-4 films); board each with `_tools/board_est.py <slug>` and
+  look at every `out/storyboard.jpg` before drafting.
 - Every name the engine knows: `_catalog.txt`.
 
 ## Files
