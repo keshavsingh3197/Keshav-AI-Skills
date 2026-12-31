@@ -28,7 +28,7 @@ Run everything with `PYTHONIOENCODING=utf-8` (Hindi text). `S=skills/viral-2d-co
    (`rem_dur.txt` has lengths). Never reuse an id: that is the "never recreate" rule.
 2. **Captions:** `yt-dlp --write-auto-sub --sub-lang hi-orig --skip-download --sub-format vtt -o "<cand>/%(id)s" -- <id>`
    (sleep ~9 s between ids or YouTube answers HTTP 429). `python $S/vttdump.py <cand>` prints them. Read, and drop
-   unusable ones (see rules). Add every id you looked at, used or skipped, to `source_pool/used_ids.txt`.
+   unusable ones (see rules). Add every id you looked at, used or skipped, to `source_pool/used_ids.txt`, and the reason for each skip to `source_pool/skipped.md`.
 3. **Audio:** into `$EP/ep<N>_<slug>_<id>/source/`: `yt-dlp -f "bestaudio[ext=m4a]/bestaudio" -o original_audio.%(ext)s -- <id>`,
    copy the vtt there as `subs.hi-orig.vtt`, then
    `python <AnimStudio>/.agent/skills/viral-2d-comedy-factory/scripts/prep_episode_audio.py <epDir>` (writes

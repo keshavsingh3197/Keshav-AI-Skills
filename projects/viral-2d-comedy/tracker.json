@@ -1,6 +1,6 @@
 {
  "schema": "keshav-tracker/1",
- "updated": "2026-12-31 14:30 IST",
+ "updated": "2026-12-31 14:43 IST",
  "project": {
   "name": "Viral 2D comedy shorts",
   "channel": {
@@ -24,20 +24,20 @@
   ]
  },
  "summary": {
-  "episodes": 164,
+  "episodes": 171,
   "scheduled": 72,
-  "rendered": 92,
-  "with_sound_effects": 92,
-  "last_planned": "2027-06-11 19:00",
+  "rendered": 99,
+  "with_sound_effects": 99,
+  "last_planned": "2027-06-18 19:00",
   "next_batch": {
-   "first_episode": "EP-165",
-   "first_publish": "2027-06-12 19:00 IST"
+   "first_episode": "EP-172",
+   "first_publish": "2027-06-19 19:00 IST"
   },
   "source_pool": {
    "source_shorts": 746,
-   "used_or_skipped": 307,
-   "left": 439,
-   "left_27s_or_more": 58,
+   "used_or_skipped": 341,
+   "left": 405,
+   "left_27s_or_more": 24,
    "left_unknown_length": 190
   }
  },
@@ -2009,6 +2009,90 @@
    "status": "rendered",
    "video_id": null,
    "next": "upload: run tools/schedule_ep158_to_ep164.ps1 after the 13:30 IST quota reset, then add to channel_manifest.json"
+  },
+  {
+   "n": "EP-165",
+   "slug": "ep165_iphone_tankhwah_lXNC_Q1Gx2M",
+   "title": "6 Mahine Ki Tankhwah Ka iPhone… Gaya! 😂📱 | Viral 2D Comedy EP-165 #shorts #funny",
+   "source": "https://www.youtube.com/shorts/lXNC_Q1Gx2M",
+   "length": "30 s",
+   "sfx": true,
+   "planned": "2027-06-12T19:00:00+05:30",
+   "status": "rendered",
+   "video_id": null,
+   "next": "upload: run tools/schedule_ep165_to_ep171.ps1 after the 13:30 IST quota reset, then add to channel_manifest.json"
+  },
+  {
+   "n": "EP-166",
+   "slug": "ep166_shaadi_card_O7QsvujYrXk",
+   "title": "Pitai Bhi Hui… Aur Shaadi Ka Card Bhi! 😂💌 | Viral 2D Comedy EP-166 #shorts #funny",
+   "source": "https://www.youtube.com/shorts/O7QsvujYrXk",
+   "length": "35 s",
+   "sfx": true,
+   "planned": "2027-06-13T19:00:00+05:30",
+   "status": "rendered",
+   "video_id": null,
+   "next": "upload: run tools/schedule_ep165_to_ep171.ps1 after the 13:30 IST quota reset, then add to channel_manifest.json"
+  },
+  {
+   "n": "EP-167",
+   "slug": "ep167_bahu_darr_5sAZNpMX5qY",
+   "title": "Bahu Ko Dara Ke Rakhna Pade… Baap Re! 😂 | Viral 2D Comedy EP-167 #shorts #funny",
+   "source": "https://www.youtube.com/shorts/5sAZNpMX5qY",
+   "length": "32 s",
+   "sfx": true,
+   "planned": "2027-06-14T19:00:00+05:30",
+   "status": "rendered",
+   "video_id": null,
+   "next": "upload: run tools/schedule_ep165_to_ep171.ps1 after the 13:30 IST quota reset, then add to channel_manifest.json"
+  },
+  {
+   "n": "EP-168",
+   "slug": "ep168_mela_khilona_nOXIOyHT96c",
+   "title": "Mele Mein Khilona? Paisa Barbaad! 🥹❤️ | Viral 2D Comedy EP-168 #shorts #funny",
+   "source": "https://www.youtube.com/shorts/nOXIOyHT96c",
+   "length": "35 s",
+   "sfx": true,
+   "planned": "2027-06-15T19:00:00+05:30",
+   "status": "rendered",
+   "video_id": null,
+   "next": "upload: run tools/schedule_ep165_to_ep171.ps1 after the 13:30 IST quota reset, then add to channel_manifest.json"
+  },
+  {
+   "n": "EP-169",
+   "slug": "ep169_angootha_ration_2VIhx4xDcHU",
+   "title": "Ration Ka Angootha… Na Aa Raha! 😂👍 | Viral 2D Comedy EP-169 #shorts #funny",
+   "source": "https://www.youtube.com/shorts/2VIhx4xDcHU",
+   "length": "36 s",
+   "sfx": true,
+   "planned": "2027-06-16T19:00:00+05:30",
+   "status": "rendered",
+   "video_id": null,
+   "next": "upload: run tools/schedule_ep165_to_ep171.ps1 after the 13:30 IST quota reset, then add to channel_manifest.json"
+  },
+  {
+   "n": "EP-170",
+   "slug": "ep170_darzi_experience_rB6Rstp-YgE",
+   "title": "5 Saal Ka Experience… Naap Hi Chhota! 😂📏 | Viral 2D Comedy EP-170 #shorts #funny",
+   "source": "https://www.youtube.com/shorts/rB6Rstp-YgE",
+   "length": "29 s",
+   "sfx": true,
+   "planned": "2027-06-17T19:00:00+05:30",
+   "status": "rendered",
+   "video_id": null,
+   "next": "upload: run tools/schedule_ep165_to_ep171.ps1 after the 13:30 IST quota reset, then add to channel_manifest.json"
+  },
+  {
+   "n": "EP-171",
+   "slug": "ep171_shaitan_gaadi_QWs_7rVH7vQ",
+   "title": "Shaitan Ladka… Ek Raat Mein Theek! 😂🔧 | Viral 2D Comedy EP-171 #shorts #funny",
+   "source": "https://www.youtube.com/shorts/QWs_7rVH7vQ",
+   "length": "31 s",
+   "sfx": true,
+   "planned": "2027-06-18T19:00:00+05:30",
+   "status": "rendered",
+   "video_id": null,
+   "next": "upload: run tools/schedule_ep165_to_ep171.ps1 after the 13:30 IST quota reset, then add to channel_manifest.json"
   }
  ]
 }
