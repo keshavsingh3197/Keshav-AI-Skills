@@ -1,17 +1,17 @@
 # Tracker: Viral 2D comedy shorts (KESHAV ANIM FF, 19:00 IST)
 
-Generated 2026-12-31 14:43 IST by `skills/viral-2d-comedy/scripts/comedy_tracker.py`. Don't edit by hand.
+Generated 2026-12-31 15:30 IST by `skills/viral-2d-comedy/scripts/comedy_tracker.py`. Don't edit by hand.
 
 | | |
 |---|---|
-| Episodes made | 171 |
+| Episodes made | 178 |
 | On YouTube (scheduled/published) | 72 |
-| Rendered, waiting for upload | 99 |
+| Rendered, waiting for upload | 106 |
 | Not rendered yet | 0 |
-| With sound effects | 99 |
-| Last planned publish | 2027-06-18 19:00 IST |
-| Next batch starts | EP-172 on 2027-06-19 19:00 IST |
-| Source Shorts left unused | 405 of 746 (24 are 27 s or longer, 190 not measured) |
+| With sound effects | 106 |
+| Last planned publish | 2027-06-25 19:00 IST |
+| Next batch starts | EP-179 on 2027-06-26 19:00 IST |
+| Source Shorts left unused | 386 of 746 (6 are 27 s or longer, 190 not measured) |
 
 ## Upload queue (run in this order, one script per day after the quota reset)
 
@@ -32,6 +32,7 @@ Generated 2026-12-31 14:43 IST by `skills/viral-2d-comedy/scripts/comedy_tracker
 | `schedule_ep151_to_ep157.ps1` | EP-151 – EP-157 | 2027-05-29 → 2027-06-04 |
 | `schedule_ep158_to_ep164.ps1` | EP-158 – EP-164 | 2027-06-05 → 2027-06-11 |
 | `schedule_ep165_to_ep171.ps1` | EP-165 – EP-171 | 2027-06-12 → 2027-06-18 |
+| `schedule_ep172_to_ep178.ps1` | EP-172 – EP-178 | 2027-06-19 → 2027-06-25 |
 
 ## Still to finish
 
@@ -136,6 +137,13 @@ Generated 2026-12-31 14:43 IST by `skills/viral-2d-comedy/scripts/comedy_tracker
 | EP-169 | 2027-06-16 19:00 | rendered | Ration Ka Angootha… Na Aa Raha! 😂👍 / Viral 2D Comedy EP-169 #shorts #funny | upload: run tools/schedule_ep165_to_ep171.ps1 after the 13:30 IST quota reset, then add to channel_manifest.json |
 | EP-170 | 2027-06-17 19:00 | rendered | 5 Saal Ka Experience… Naap Hi Chhota! 😂📏 / Viral 2D Comedy EP-170 #shorts #funny | upload: run tools/schedule_ep165_to_ep171.ps1 after the 13:30 IST quota reset, then add to channel_manifest.json |
 | EP-171 | 2027-06-18 19:00 | rendered | Shaitan Ladka… Ek Raat Mein Theek! 😂🔧 / Viral 2D Comedy EP-171 #shorts #funny | upload: run tools/schedule_ep165_to_ep171.ps1 after the 13:30 IST quota reset, then add to channel_manifest.json |
+| EP-172 | 2027-06-19 19:00 | rendered | Income Tax Ka Call… Petrol Ke Liye! 😂⛽ / Viral 2D Comedy EP-172 #shorts #funny | upload: run tools/schedule_ep172_to_ep178.ps1 after the 13:30 IST quota reset, then add to channel_manifest.json |
+| EP-173 | 2027-06-20 19:00 | rendered | Jaan Bhi De Dungi… Par ₹5 Hi! 😂📲 / Viral 2D Comedy EP-173 #shorts #funny | upload: run tools/schedule_ep172_to_ep178.ps1 after the 13:30 IST quota reset, then add to channel_manifest.json |
+| EP-174 | 2027-06-21 19:00 | rendered | Padhai, Naukri, Paisa… Phir Aaram? Abhi Kar Raha Hoon! 😂 / Viral 2D Comedy EP-174 #shorts | upload: run tools/schedule_ep172_to_ep178.ps1 after the 13:30 IST quota reset, then add to channel_manifest.json |
+| EP-175 | 2027-06-22 19:00 | rendered | Papa Hi Bhagwan… Inaam ₹10! 😂🙏 / Viral 2D Comedy EP-175 #shorts #funny | upload: run tools/schedule_ep172_to_ep178.ps1 after the 13:30 IST quota reset, then add to channel_manifest.json |
+| EP-176 | 2027-06-23 19:00 | rendered | Pair Toote Hain… Par Hal Mere Kandhe Pe! 😂🌾 / Viral 2D Comedy EP-176 #shorts #funny | upload: run tools/schedule_ep172_to_ep178.ps1 after the 13:30 IST quota reset, then add to channel_manifest.json |
+| EP-177 | 2027-06-24 19:00 | rendered | Crore Sunte Hi… Network Gayab! 😂📵 / Viral 2D Comedy EP-177 #shorts #funny | upload: run tools/schedule_ep172_to_ep178.ps1 after the 13:30 IST quota reset, then add to channel_manifest.json |
+| EP-178 | 2027-06-25 19:00 | rendered | Baraat Kal… Taiyari Aaj! 😂🍥 / Viral 2D Comedy EP-178 #shorts #funny | upload: run tools/schedule_ep172_to_ep178.ps1 after the 13:30 IST quota reset, then add to channel_manifest.json |
 
 ## On YouTube
 

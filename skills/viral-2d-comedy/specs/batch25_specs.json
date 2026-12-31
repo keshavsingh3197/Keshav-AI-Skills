@@ -1,0 +1,1661 @@
+[
+ {
+  "dir": "ep172_income_tax_bDdrZhYpSHg",
+  "n": 172,
+  "slug": "ep172_income_tax",
+  "banner": "इनकम टैक्स का कॉल… पेट्रोल के लिए! 😂⛽",
+  "base": "Ep172_ViralSquad_Income_Tax_Call_Toon2D",
+  "scene": "scenes/expansion/place - Village Chowk Tea Stall.png",
+  "cast": {
+   "naveen": [
+    "Naveen",
+    "raccoon",
+    "'इनकम टैक्स' नवीन",
+    "#dc2626",
+    "black shirt, jeans, phone"
+   ],
+   "bhola": [
+    "Bhola",
+    "scholar",
+    "डरा हुआ भोला",
+    "#16a34a",
+    "green t-shirt, phone"
+   ]
+  },
+  "captions": [
+   [
+    0.32,
+    2.8,
+    "naveen",
+    "हेलो! क्या मेरी बात भोला से हो रही है? 📞"
+   ],
+   [
+    2.96,
+    4.8,
+    "bhola",
+    "हां सर, मैं भोला ही बोल रहा हूं!"
+   ],
+   [
+    4.96,
+    9.3,
+    "naveen",
+    "मैं इनकम टैक्स ऑफिस से बोल रहा हूं… सुना है तुम्हारे खाते में 10-15 करोड़ पड़ा है! 🧾"
+   ],
+   [
+    9.52,
+    13.6,
+    "bhola",
+    "ठीक है सर… मैं अभी चेक करके बता रहा हूं… 😰"
+   ],
+   [
+    13.84,
+    18.1,
+    "bhola",
+    "अरे सर, आपको कोई गलतफहमी हुई है… मेरे खाते में तो सिर्फ ₹400 पड़े हैं! 😅"
+   ],
+   [
+    18.32,
+    23.9,
+    "naveen",
+    "अरे यार, मैं नवीन बोल रहा हूं! जितने पड़े हैं उतने डाल दे… मोटरसाइकिल में तेल खत्म है! 🏍️"
+   ],
+   [
+    24.24,
+    28.4,
+    "outro",
+    "हाहाहा!! इनकम टैक्स नहीं… पेट्रोल टैक्स! 😂⛽"
+   ]
+  ],
+  "stickers": [
+   [
+    "stk_it",
+    "इनकम टैक्स ऑफिस! 🧾",
+    "#2563eb",
+    "#ffffff"
+   ],
+   [
+    "stk_400",
+    "खाते में ₹400! 😅",
+    "#7c3aed",
+    "#ffffff"
+   ],
+   [
+    "stk_tel",
+    "तेल डलवा दे!! ⛽",
+    "#facc15",
+    "#111827"
+   ]
+  ],
+  "acts": [
+   {
+    "t": [
+     0.0,
+     9.52
+    ],
+    "who": [
+     [
+      "naveen",
+      "neutral",
+      "angry",
+      "think",
+      "explain"
+     ],
+     [
+      "bhola",
+      "shock",
+      "awkward",
+      "cower",
+      "nod"
+     ]
+    ],
+    "stk": [
+     [
+      "stk_it",
+      5.2,
+      9.2
+     ]
+    ]
+   },
+   {
+    "t": [
+     9.52,
+     18.32
+    ],
+    "who": [
+     [
+      "naveen",
+      "neutral",
+      "neutral",
+      "nod",
+      "nod"
+     ],
+     [
+      "bhola",
+      "awkward",
+      "awkward",
+      "think",
+      "shrug"
+     ]
+    ],
+    "z": [
+     1.03,
+     1.1
+    ],
+    "stk": [
+     [
+      "stk_400",
+      14.0,
+      18.0
+     ]
+    ]
+   },
+   {
+    "t": [
+     18.32,
+     28.561
+    ],
+    "who": [
+     [
+      "naveen",
+      "laugh",
+      "laugh",
+      "laugh",
+      "explain"
+     ],
+     [
+      "bhola",
+      "angry",
+      "shock",
+      "hands-on-hips",
+      "facepalm"
+     ]
+    ],
+    "shake": [
+     18.4,
+     20.0
+    ],
+    "z": [
+     1.06,
+     1.15
+    ],
+    "p": [
+     -0.03,
+     0.04
+    ],
+    "speedlines": true,
+    "stk": [
+     [
+      "stk_tel",
+      19.5,
+      25.0
+     ]
+    ]
+   }
+  ],
+  "thumb": {
+   "lines": [
+    "इनकम टैक्स",
+    "का कॉल…",
+    "⛽😂"
+   ],
+   "badge": "तेल डलवा दे!!",
+   "actors": [
+    [
+     "naveen",
+     "laugh",
+     "laugh"
+    ],
+    [
+     "bhola",
+     "shock",
+     "facepalm"
+    ]
+   ]
+  },
+  "title": "Income Tax Ka Call… Petrol Ke Liye! 😂⛽ | Viral 2D Comedy EP-172 #shorts #funny",
+  "desc": "'मैं इनकम टैक्स ऑफिस से बोल रहा हूं… तुम्हारे खाते में 10-15 करोड़ हैं!' 🧾😰\nभोला: 'सिर्फ ₹400 हैं सर!' — नवीन: 'उतने ही डाल दे, बाइक में तेल खत्म है!' 😂\n\n⏱️ Comedy Beats:\n0:00 इनकम टैक्स का कॉल 📞\n0:09 चेक कर रहा हूं 😰\n0:13 सिर्फ ₹400! 😅\n0:18 तेल डलवा दे! ⛽\n\n🎨 Viral Squad 2D Comedy Series ({TAG}) — Subscribe for Daily Viral Comedy Shorts!\n\n#shorts #funny #comedy #2danimation #desicomedy #naveencomedy #incometax #indiananimation #hindicomedy #viral",
+  "tags": [
+   "income tax prank comedy",
+   "dost prank call hindi",
+   "petrol comedy shorts",
+   "desi 2d comedy shorts",
+   "hindi cartoon comedy",
+   "funny hindi animation",
+   "viral comedy animation 2027"
+  ]
+ },
+ {
+  "dir": "ep173_paanch_rupaye_oZEgJYogpJ0",
+  "n": 173,
+  "slug": "ep173_paanch_rupaye",
+  "banner": "जान भी दे दूंगी… पर ₹5 ही! 😂📲",
+  "base": "Ep173_ViralSquad_Paanch_Rupaye_Paytm_Toon2D",
+  "scene": "scenes/ep01_jijaji/place - Village Gali.png",
+  "cast": {
+   "naveen": [
+    "Naveen",
+    "raccoon",
+    "कर्ज़दार नवीन",
+    "#dc2626",
+    "blue shirt, jeans"
+   ],
+   "bhola": [
+    "Bhola",
+    "scholar",
+    "दोस्त भोला",
+    "#16a34a",
+    "green t-shirt"
+   ],
+   "pinki": [
+    "Pinki",
+    "woman",
+    "गर्लफ्रेंड पिंकी",
+    "#db2777",
+    "pink suit, phone"
+   ]
+  },
+  "captions": [
+   [
+    0.08,
+    4.8,
+    "bhola",
+    "नवीन, तू तो पहला बॉयफ्रेंड है जो अपनी गर्लफ्रेंड से पैसे मांगने चला! 🤦"
+   ],
+   [
+    4.96,
+    9.4,
+    "naveen",
+    "पर यार क्या करूं, 10,000 की किस्त भी तो भरनी है… मैं तो जा रहा हूं मांगने! 💸"
+   ],
+   [
+    9.6,
+    10.7,
+    "naveen",
+    "पिंकी!"
+   ],
+   [
+    10.88,
+    11.7,
+    "pinki",
+    "हां बोलो! 😊"
+   ],
+   [
+    11.84,
+    13.6,
+    "naveen",
+    "मुझे ना कुछ पैसों की ज़रूरत है…"
+   ],
+   [
+    13.76,
+    14.8,
+    "pinki",
+    "अच्छा, कितने?"
+   ],
+   [
+    14.96,
+    16.2,
+    "naveen",
+    "ज़्यादा ना… बस 10 एक! 🙏"
+   ],
+   [
+    16.32,
+    19.7,
+    "pinki",
+    "बाबू, 10 तो नहीं हो पाने के… मैं तुम्हें ₹5 Paytm कर रही हूं! 📲"
+   ],
+   [
+    19.84,
+    23.5,
+    "naveen",
+    "और तू तो कहती थी… मैं जान भी दे दूंगी तुझे! 😭"
+   ],
+   [
+    23.6,
+    27.0,
+    "outro",
+    "हाहाहा!! जान देगी… पर ₹5 ही! 😂📲"
+   ]
+  ],
+  "stickers": [
+   [
+    "stk_kist",
+    "10,000 की किस्त! 💸",
+    "#2563eb",
+    "#ffffff"
+   ],
+   [
+    "stk_10",
+    "बस 10 एक! 🙏",
+    "#7c3aed",
+    "#ffffff"
+   ],
+   [
+    "stk_5",
+    "₹5 Paytm!! 📲",
+    "#facc15",
+    "#111827"
+   ]
+  ],
+  "acts": [
+   {
+    "t": [
+     0.0,
+     9.6
+    ],
+    "who": [
+     [
+      "naveen",
+      "sad",
+      "sad",
+      "shrug",
+      "explain"
+     ],
+     [
+      "bhola",
+      "laugh",
+      "laugh",
+      "facepalm",
+      "point"
+     ]
+    ],
+    "stk": [
+     [
+      "stk_kist",
+      5.0,
+      9.3
+     ]
+    ]
+   },
+   {
+    "t": [
+     9.6,
+     16.32
+    ],
+    "who": [
+     [
+      "naveen",
+      "happy",
+      "happy",
+      "plead",
+      "plead"
+     ],
+     [
+      "pinki",
+      "happy",
+      "happy",
+      "nod",
+      "explain"
+     ]
+    ],
+    "z": [
+     1.03,
+     1.1
+    ],
+    "hearts": true,
+    "stk": [
+     [
+      "stk_10",
+      14.9,
+      16.3
+     ]
+    ]
+   },
+   {
+    "t": [
+     16.32,
+     27.121
+    ],
+    "who": [
+     [
+      "naveen",
+      "shock",
+      "sad",
+      "facepalm",
+      "plead"
+     ],
+     [
+      "pinki",
+      "happy",
+      "happy",
+      "wave",
+      "explain"
+     ],
+     [
+      "bhola",
+      "laugh",
+      "laugh",
+      "laugh",
+      "laugh"
+     ]
+    ],
+    "shake": [
+     18.0,
+     19.6
+    ],
+    "z": [
+     1.06,
+     1.15
+    ],
+    "p": [
+     -0.03,
+     0.04
+    ],
+    "speedlines": true,
+    "stk": [
+     [
+      "stk_5",
+      17.0,
+      23.0
+     ]
+    ]
+   }
+  ],
+  "thumb": {
+   "lines": [
+    "10,000 मांगे…",
+    "मिले",
+    "₹5! 📲"
+   ],
+   "badge": "जान भी दे दूंगी!",
+   "actors": [
+    [
+     "naveen",
+     "shock",
+     "facepalm"
+    ],
+    [
+     "pinki",
+     "happy",
+     "wave"
+    ]
+   ]
+  },
+  "title": "Jaan Bhi De Dungi… Par ₹5 Hi! 😂📲 | Viral 2D Comedy EP-173 #shorts #funny",
+  "desc": "नवीन को 10,000 की किस्त भरनी है… तो मांगने चला गर्लफ्रेंड से! 💸\nपिंकी: 'बाबू, ₹5 Paytm कर रही हूं!' 😂📲\n\n⏱️ Comedy Beats:\n0:00 पहला ऐसा बॉयफ्रेंड 🤦\n0:09 पैसों की ज़रूरत 🙏\n0:16 ₹5 Paytm! 📲\n0:19 जान भी दे दूंगी… 😭\n\n🎨 Viral Squad 2D Comedy Series ({TAG}) — Subscribe for Daily Viral Comedy Shorts!\n\n#shorts #funny #comedy #2danimation #desicomedy #naveencomedy #girlfriend #indiananimation #hindicomedy #viral",
+  "tags": [
+   "girlfriend paytm comedy",
+   "boyfriend money comedy hindi",
+   "kist comedy shorts",
+   "desi 2d comedy shorts",
+   "hindi cartoon comedy",
+   "funny hindi animation",
+   "viral comedy animation 2027"
+  ]
+ },
+ {
+  "dir": "ep174_aaram_abhi_wrn9rBYTzNU",
+  "n": 174,
+  "slug": "ep174_aaram_abhi",
+  "banner": "पढ़ाई, नौकरी, पैसा… फिर आराम? अभी कर रहा हूं! 😴",
+  "base": "Ep174_ViralSquad_Aaram_Abhi_Se_Toon2D",
+  "scene": "scenes/expansion/place - Desi Charpai Room.png",
+  "cast": {
+   "naveen": [
+    "Naveen",
+    "raccoon",
+    "आलसी नवीन",
+    "#dc2626",
+    "white vest, shorts"
+   ],
+   "papa": [
+    "Papa",
+    "elder",
+    "परेशान पापा",
+    "#b45309",
+    "white kurta, dhoti"
+   ]
+  },
+  "captions": [
+   [
+    5.2,
+    6.6,
+    "papa",
+    "सो रहा है? पढ़ नहीं सकता?! 😤"
+   ],
+   [
+    6.6,
+    7.3,
+    "naveen",
+    "उससे क्या हो जाएगा?"
+   ],
+   [
+    7.36,
+    9.0,
+    "papa",
+    "नौकरी लग जावेगी! 💼"
+   ],
+   [
+    9.0,
+    10.6,
+    "naveen",
+    "तो उससे क्या हो जाएगा?"
+   ],
+   [
+    10.72,
+    12.6,
+    "papa",
+    "पैसे कमावेगा! 💰"
+   ],
+   [
+    12.6,
+    14.3,
+    "naveen",
+    "फिर क्या हो जाएगा?"
+   ],
+   [
+    14.4,
+    16.2,
+    "papa",
+    "फिर क्या? फिर आराम करियो! 😌"
+   ],
+   [
+    16.2,
+    19.2,
+    "naveen",
+    "आराम तो मैं अभी कर रहा हूं! 😴"
+   ],
+   [
+    19.4,
+    27.2,
+    "outro",
+    "हाहाहा!! शॉर्टकट से सीधा आराम!! 😂😴"
+   ]
+  ],
+  "stickers": [
+   [
+    "stk_padh",
+    "पढ़ ले! 📚",
+    "#2563eb",
+    "#ffffff"
+   ],
+   [
+    "stk_chain",
+    "पढ़ाई → नौकरी → पैसा 💰",
+    "#7c3aed",
+    "#ffffff"
+   ],
+   [
+    "stk_aaram",
+    "आराम अभी से!! 😴",
+    "#facc15",
+    "#111827"
+   ]
+  ],
+  "acts": [
+   {
+    "t": [
+     0.0,
+     7.36
+    ],
+    "who": [
+     [
+      "naveen",
+      "neutral",
+      "neutral",
+      "think",
+      "shrug"
+     ],
+     [
+      "papa",
+      "angry",
+      "angry",
+      "hands-on-hips",
+      "point"
+     ]
+    ],
+    "stk": [
+     [
+      "stk_padh",
+      4.0,
+      7.2
+     ]
+    ]
+   },
+   {
+    "t": [
+     7.36,
+     16.2
+    ],
+    "who": [
+     [
+      "naveen",
+      "neutral",
+      "neutral",
+      "nod",
+      "shrug"
+     ],
+     [
+      "papa",
+      "neutral",
+      "happy",
+      "explain",
+      "explain"
+     ]
+    ],
+    "z": [
+     1.03,
+     1.1
+    ],
+    "stk": [
+     [
+      "stk_chain",
+      8.0,
+      15.5
+     ]
+    ]
+   },
+   {
+    "t": [
+     16.2,
+     27.469
+    ],
+    "who": [
+     [
+      "naveen",
+      "laugh",
+      "happy",
+      "laugh",
+      "shrug"
+     ],
+     [
+      "papa",
+      "shock",
+      "shock",
+      "facepalm",
+      "facepalm"
+     ]
+    ],
+    "shake": [
+     16.5,
+     18.0
+    ],
+    "z": [
+     1.06,
+     1.15
+    ],
+    "p": [
+     -0.03,
+     0.04
+    ],
+    "speedlines": true,
+    "stk": [
+     [
+      "stk_aaram",
+      16.6,
+      23.0
+     ]
+    ]
+   }
+  ],
+  "thumb": {
+   "lines": [
+    "फिर आराम?",
+    "अभी कर",
+    "रहा हूं! 😴"
+   ],
+   "badge": "पढ़ाई का फायदा?",
+   "actors": [
+    [
+     "naveen",
+     "laugh",
+     "shrug"
+    ],
+    [
+     "papa",
+     "shock",
+     "facepalm"
+    ]
+   ]
+  },
+  "title": "Padhai, Naukri, Paisa… Phir Aaram? Abhi Kar Raha Hoon! 😂 | Viral 2D Comedy EP-174 #shorts",
+  "desc": "पापा: 'पढ़ ले, नौकरी लगेगी, पैसे कमाएगा, फिर आराम करियो!' 💼💰\nनवीन: 'आराम तो मैं अभी कर रहा हूं!' 😴😂\n\n⏱️ Comedy Beats:\n0:05 सो रहा है? 😤\n0:07 नौकरी लग जावेगी 💼\n0:14 फिर आराम करियो 😌\n0:16 अभी कर रहा हूं! 😴\n\n🎨 Viral Squad 2D Comedy Series ({TAG}) — Subscribe for Daily Viral Comedy Shorts!\n\n#shorts #funny #comedy #2danimation #desicomedy #naveencomedy #aalsi #indiananimation #hindicomedy #viral",
+  "tags": [
+   "lazy son comedy hindi",
+   "papa beta padhai comedy",
+   "aaram comedy shorts",
+   "desi 2d comedy shorts",
+   "hindi cartoon comedy",
+   "funny hindi animation",
+   "viral comedy animation 2027"
+  ]
+ },
+ {
+  "dir": "ep175_kanwar_das_MhStLsFVw1Q",
+  "n": 175,
+  "slug": "ep175_kanwar_das",
+  "banner": "पापा ही भगवान… इनाम ₹10! 😂🙏",
+  "base": "Ep175_ViralSquad_Kanwar_Ke_Das_Rupaye_Toon2D",
+  "scene": "scenes/ep01_jijaji/place - Village Gali Mid.png",
+  "cast": {
+   "naveen": [
+    "Naveen",
+    "raccoon",
+    "आज्ञाकारी नवीन",
+    "#dc2626",
+    "saffron t-shirt, phone"
+   ],
+   "papa": [
+    "Papa",
+    "elder",
+    "कंजूस पापा",
+    "#b45309",
+    "white kurta, cap"
+   ]
+  },
+  "captions": [
+   [
+    0.16,
+    5.8,
+    "naveen",
+    "हां हेलो… हां भैया! ना भैया, मैं ना जा पाने का कांवड़ लेने… 📞"
+   ],
+   [
+    5.92,
+    10.2,
+    "naveen",
+    "तुझे तो पता है ना, मेरे पापा ने मना कर दी कांवड़ लेने जाने के लिए…"
+   ],
+   [
+    10.32,
+    15.8,
+    "naveen",
+    "पर मैं अपने पापा को इस दुनिया में सबसे ज़्यादा प्यार करूं… एक-एक बात मानूं अपने पापा की! 🥹"
+   ],
+   [
+    15.92,
+    20.4,
+    "naveen",
+    "जैसा मेरे पापा कह देंगे वैसे ही करूंगा… मेरे लिए तो वही भगवान हैं! 🙏"
+   ],
+   [
+    20.56,
+    22.3,
+    "naveen",
+    "ठीक है भैया, मैं ना जा पाने का…"
+   ],
+   [
+    22.4,
+    27.5,
+    "papa",
+    "ले… ₹10! तेरे दोस्त ज़्यादा ज़िद कर रहे हैं तो जा… कांवड़ ले आ! 💸"
+   ],
+   [
+    27.6,
+    34.5,
+    "outro",
+    "हाहाहा!! इतना इमोशनल ड्रामा… और इनाम ₹10!! 😂🙏"
+   ]
+  ],
+  "stickers": [
+   [
+    "stk_kanwar",
+    "कांवड़ यात्रा? 🚩",
+    "#ea580c",
+    "#ffffff"
+   ],
+   [
+    "stk_bhagwan",
+    "पापा ही भगवान! 🙏",
+    "#7c3aed",
+    "#ffffff"
+   ],
+   [
+    "stk_10",
+    "₹10 का इनाम!! 💸",
+    "#facc15",
+    "#111827"
+   ]
+  ],
+  "acts": [
+   {
+    "t": [
+     0.0,
+     10.32
+    ],
+    "who": [
+     [
+      "naveen",
+      "sad",
+      "sad",
+      "think",
+      "explain"
+     ],
+     [
+      "papa",
+      "neutral",
+      "neutral",
+      "think",
+      "think"
+     ]
+    ],
+    "stk": [
+     [
+      "stk_kanwar",
+      1.0,
+      6.0
+     ]
+    ]
+   },
+   {
+    "t": [
+     10.32,
+     22.4
+    ],
+    "who": [
+     [
+      "naveen",
+      "happy",
+      "happy",
+      "plead",
+      "explain"
+     ],
+     [
+      "papa",
+      "happy",
+      "happy",
+      "nod",
+      "nod"
+     ]
+    ],
+    "z": [
+     1.03,
+     1.1
+    ],
+    "hearts": true,
+    "stk": [
+     [
+      "stk_bhagwan",
+      16.0,
+      20.3
+     ]
+    ]
+   },
+   {
+    "t": [
+     22.4,
+     34.76
+    ],
+    "who": [
+     [
+      "naveen",
+      "shock",
+      "shock",
+      "facepalm",
+      "facepalm"
+     ],
+     [
+      "papa",
+      "happy",
+      "happy",
+      "explain",
+      "explain"
+     ]
+    ],
+    "shake": [
+     27.6,
+     29.2
+    ],
+    "z": [
+     1.06,
+     1.15
+    ],
+    "p": [
+     -0.03,
+     0.04
+    ],
+    "speedlines": true,
+    "stk": [
+     [
+      "stk_10",
+      23.0,
+      30.0
+     ]
+    ]
+   }
+  ],
+  "thumb": {
+   "lines": [
+    "पापा ही",
+    "भगवान…",
+    "इनाम ₹10! 💸"
+   ],
+   "badge": "कांवड़ ले आ! 🚩",
+   "actors": [
+    [
+     "naveen",
+     "shock",
+     "facepalm"
+    ],
+    [
+     "papa",
+     "happy",
+     "explain"
+    ]
+   ]
+  },
+  "title": "Papa Hi Bhagwan… Inaam ₹10! 😂🙏 | Viral 2D Comedy EP-175 #shorts #funny",
+  "desc": "नवीन: 'पापा ने मना किया तो कांवड़ लेने ना जाऊंगा… मेरे लिए तो वही भगवान हैं!' 🙏\nपापा ने सुन लिया… और दिए पूरे ₹10! 😂💸\n\n⏱️ Comedy Beats:\n0:00 कांवड़ ना जा पाऊंगा 📞\n0:10 पापा ही भगवान 🙏\n0:22 ले ₹10! 💸\n\n🎨 Viral Squad 2D Comedy Series ({TAG}) — Subscribe for Daily Viral Comedy Shorts!\n\n#shorts #funny #comedy #2danimation #desicomedy #naveencomedy #kanwar #indiananimation #hindicomedy #viral",
+  "tags": [
+   "kanwar yatra comedy",
+   "papa beta emotional comedy",
+   "bholenath bhakt comedy",
+   "desi 2d comedy shorts",
+   "hindi cartoon comedy",
+   "funny hindi animation",
+   "viral comedy animation 2027"
+  ]
+ },
+ {
+  "dir": "ep176_hal_kandha_RyFdx5A02jE",
+  "n": 176,
+  "slug": "ep176_hal_kandha",
+  "banner": "पैर टूटे हैं… पर हल मेरे कंधे पे! 😂🌾",
+  "base": "Ep176_ViralSquad_Hal_Mere_Kandhe_Pe_Toon2D",
+  "scene": "scenes/ep01_jijaji/place - Village Car Lane.png",
+  "cast": {
+   "naveen": [
+    "Naveen",
+    "raccoon",
+    "'पक्का' दोस्त नवीन",
+    "#dc2626",
+    "white vest, dhoti, gamchha"
+   ],
+   "bhola": [
+    "Bhola",
+    "scholar",
+    "किसान भोला",
+    "#16a34a",
+    "green t-shirt, plough on shoulder"
+   ]
+  },
+  "captions": [
+   [
+    0.24,
+    2.7,
+    "bhola",
+    "अरे आजा भाई नवीन, खेत जोतने चलने! 🌾"
+   ],
+   [
+    2.8,
+    7.2,
+    "naveen",
+    "भाई तेरे दिमाग पे तो पत्थर पड़ गए! तुझे ना दिख रही, मेरे पैर टूट रहे हैं! 🦵"
+   ],
+   [
+    7.36,
+    9.0,
+    "bhola",
+    "अरे चल दे यार, दोस्त ना है?"
+   ],
+   [
+    9.12,
+    11.4,
+    "naveen",
+    "अरे मैं ना जा रहा भैया, मुझसे चला ना जा रहा!"
+   ],
+   [
+    11.52,
+    14.0,
+    "bhola",
+    "अरे चल देता तो यार मेरा जी सा लग जाता… 🥺"
+   ],
+   [
+    14.08,
+    18.3,
+    "naveen",
+    "अरे तू भी यार भोला कैसी बात कर रहा है! तेरे काम ना आएंगे तो किसके काम आएंगे! 🤝"
+   ],
+   [
+    18.4,
+    20.7,
+    "bhola",
+    "अरे नवीन, तू वैसे मेरा सबसे पक्का दोस्त है! 🥹"
+   ],
+   [
+    20.8,
+    25.5,
+    "naveen",
+    "अगर तुझे हल से वज़न लग रहा हो… तो इस हल को मेरे कंधे पे धर दे! 💪"
+   ],
+   [
+    25.6,
+    26.9,
+    "outro",
+    "हाहाहा!! पैर टूटे… पर दोस्ती पक्की! 😂"
+   ]
+  ],
+  "stickers": [
+   [
+    "stk_khet",
+    "खेत जोतने चलें? 🌾",
+    "#16a34a",
+    "#ffffff"
+   ],
+   [
+    "stk_dost",
+    "सबसे पक्का दोस्त! 🤝",
+    "#7c3aed",
+    "#ffffff"
+   ],
+   [
+    "stk_hal",
+    "हल मेरे कंधे पे! 💪",
+    "#facc15",
+    "#111827"
+   ]
+  ],
+  "acts": [
+   {
+    "t": [
+     0.0,
+     11.52
+    ],
+    "who": [
+     [
+      "naveen",
+      "sad",
+      "angry",
+      "cower",
+      "point"
+     ],
+     [
+      "bhola",
+      "happy",
+      "happy",
+      "wave",
+      "explain"
+     ]
+    ],
+    "stk": [
+     [
+      "stk_khet",
+      0.5,
+      6.5
+     ]
+    ]
+   },
+   {
+    "t": [
+     11.52,
+     20.8
+    ],
+    "who": [
+     [
+      "naveen",
+      "happy",
+      "happy",
+      "nod",
+      "explain"
+     ],
+     [
+      "bhola",
+      "sad",
+      "happy",
+      "plead",
+      "clap"
+     ]
+    ],
+    "z": [
+     1.03,
+     1.1
+    ],
+    "hearts": true,
+    "stk": [
+     [
+      "stk_dost",
+      18.5,
+      20.7
+     ]
+    ]
+   },
+   {
+    "t": [
+     20.8,
+     26.958
+    ],
+    "who": [
+     [
+      "naveen",
+      "happy",
+      "happy",
+      "hands-on-hips",
+      "explain"
+     ],
+     [
+      "bhola",
+      "shock",
+      "shock",
+      "facepalm",
+      "facepalm"
+     ]
+    ],
+    "shake": [
+     23.0,
+     24.6
+    ],
+    "z": [
+     1.06,
+     1.15
+    ],
+    "p": [
+     -0.03,
+     0.04
+    ],
+    "speedlines": true,
+    "stk": [
+     [
+      "stk_hal",
+      21.0,
+      25.5
+     ]
+    ]
+   }
+  ],
+  "thumb": {
+   "lines": [
+    "पैर टूटे…",
+    "पर हल",
+    "कंधे पे! 💪"
+   ],
+   "badge": "पक्का दोस्त 🤝",
+   "actors": [
+    [
+     "naveen",
+     "happy",
+     "hands-on-hips"
+    ],
+    [
+     "bhola",
+     "shock",
+     "facepalm"
+    ]
+   ]
+  },
+  "title": "Pair Toote Hain… Par Hal Mere Kandhe Pe! 😂🌾 | Viral 2D Comedy EP-176 #shorts #funny",
+  "desc": "नवीन: 'मेरे पैर टूट रहे हैं, ना जाऊं खेत!' 🦵\nफिर दोस्ती जागी — 'हल का वज़न लगे तो मेरे कंधे पे धर दे!' 😂💪\n\n⏱️ Comedy Beats:\n0:00 खेत जोतने चलें? 🌾\n0:02 पैर टूट रहे! 🦵\n0:14 तेरे काम ना आएंगे? 🤝\n0:20 हल मेरे कंधे पे! 💪\n\n🎨 Viral Squad 2D Comedy Series ({TAG}) — Subscribe for Daily Viral Comedy Shorts!\n\n#shorts #funny #comedy #2danimation #desicomedy #naveencomedy #dosti #indiananimation #hindicomedy #viral",
+  "tags": [
+   "dosti comedy hindi",
+   "kisan comedy animation",
+   "village friends comedy",
+   "desi 2d comedy shorts",
+   "hindi cartoon comedy",
+   "funny hindi animation",
+   "viral comedy animation 2027"
+  ]
+ },
+ {
+  "dir": "ep177_crore_hello_Jn8T4CtOReg",
+  "n": 177,
+  "slug": "ep177_crore_hello",
+  "banner": "करोड़ सुनते ही… नेटवर्क गायब! 😂📵",
+  "base": "Ep177_ViralSquad_Crore_Sunte_Hi_Hello_Toon2D",
+  "scene": "scenes/ep01_jijaji/place - House Aangan Courtyard.png",
+  "cast": {
+   "naveen": [
+    "Naveen",
+    "raccoon",
+    "परेशान नवीन",
+    "#dc2626",
+    "checked shirt, jeans, phone"
+   ],
+   "pinki": [
+    "Pinki",
+    "woman",
+    "'प्यारी' पिंकी",
+    "#db2777",
+    "pink suit, phone"
+   ]
+  },
+  "captions": [
+   [
+    0.0,
+    1.4,
+    "pinki",
+    "क्या बोला? काम नहीं होता? कैसे?"
+   ],
+   [
+    1.44,
+    3.0,
+    "naveen",
+    "अरे मुझसे काम ना होता यार… 😞"
+   ],
+   [
+    3.12,
+    4.4,
+    "pinki",
+    "तू बोल ना, क्या चाहिए तेरे को? 🥰"
+   ],
+   [
+    4.56,
+    7.4,
+    "naveen",
+    "अरे चल तू छोड़ यार, तू का करेगी बूझ के… तू अपना बता।"
+   ],
+   [
+    7.52,
+    12.0,
+    "pinki",
+    "तू मेरा छोड़… तू अपना बोल! 😊"
+   ],
+   [
+    12.24,
+    13.4,
+    "pinki",
+    "अरे बोल ना!"
+   ],
+   [
+    13.6,
+    17.8,
+    "naveen",
+    "अच्छा… अगर वो चार-पांच करोड़ मिल जाते… 💰"
+   ],
+   [
+    18.0,
+    21.9,
+    "pinki",
+    "हेलो? हेलो? अरे आवाज़ ना आ रही क्या?! 📵"
+   ],
+   [
+    22.08,
+    24.6,
+    "naveen",
+    "हेलो! अरे देख ले यार, हो जाता जुगाड़… 😩"
+   ],
+   [
+    24.7,
+    26.6,
+    "outro",
+    "हाहाहा!! करोड़ सुनते ही नेटवर्क गायब! 😂📵"
+   ]
+  ],
+  "stickers": [
+   [
+    "stk_kya",
+    "बोल ना, क्या चाहिए? 🥰",
+    "#db2777",
+    "#ffffff"
+   ],
+   [
+    "stk_crore",
+    "4-5 करोड़! 💰",
+    "#7c3aed",
+    "#ffffff"
+   ],
+   [
+    "stk_net",
+    "नेटवर्क गायब!! 📵",
+    "#facc15",
+    "#111827"
+   ]
+  ],
+  "acts": [
+   {
+    "t": [
+     0.0,
+     13.6
+    ],
+    "who": [
+     [
+      "naveen",
+      "sad",
+      "sad",
+      "shrug",
+      "explain"
+     ],
+     [
+      "pinki",
+      "happy",
+      "happy",
+      "nod",
+      "explain"
+     ]
+    ],
+    "hearts": true,
+    "stk": [
+     [
+      "stk_kya",
+      3.2,
+      8.0
+     ]
+    ]
+   },
+   {
+    "t": [
+     13.6,
+     18.0
+    ],
+    "who": [
+     [
+      "naveen",
+      "neutral",
+      "awkward",
+      "think",
+      "explain"
+     ],
+     [
+      "pinki",
+      "neutral",
+      "neutral",
+      "nod",
+      "nod"
+     ]
+    ],
+    "z": [
+     1.03,
+     1.1
+    ],
+    "stk": [
+     [
+      "stk_crore",
+      14.0,
+      17.8
+     ]
+    ]
+   },
+   {
+    "t": [
+     18.0,
+     26.749
+    ],
+    "who": [
+     [
+      "naveen",
+      "shock",
+      "shock",
+      "facepalm",
+      "plead"
+     ],
+     [
+      "pinki",
+      "awkward",
+      "awkward",
+      "wave",
+      "wave"
+     ]
+    ],
+    "shake": [
+     18.1,
+     19.6
+    ],
+    "z": [
+     1.06,
+     1.15
+    ],
+    "p": [
+     -0.03,
+     0.04
+    ],
+    "speedlines": true,
+    "stk": [
+     [
+      "stk_net",
+      18.2,
+      24.0
+     ]
+    ]
+   }
+  ],
+  "thumb": {
+   "lines": [
+    "4-5 करोड़",
+    "सुनते ही…",
+    "📵😂"
+   ],
+   "badge": "हेलो? हेलो?",
+   "actors": [
+    [
+     "naveen",
+     "shock",
+     "facepalm"
+    ],
+    [
+     "pinki",
+     "awkward",
+     "wave"
+    ]
+   ]
+  },
+  "title": "Crore Sunte Hi… Network Gayab! 😂📵 | Viral 2D Comedy EP-177 #shorts #funny",
+  "desc": "पिंकी: 'तू बोल ना, क्या चाहिए तेरे को?' 🥰\nनवीन: 'चार-पांच करोड़…' — पिंकी: 'हेलो? आवाज़ ना आ रही!' 😂📵\n\n⏱️ Comedy Beats:\n0:00 काम ना होता 😞\n0:03 बोल ना क्या चाहिए 🥰\n0:13 4-5 करोड़ 💰\n0:18 हेलो? हेलो? 📵\n\n🎨 Viral Squad 2D Comedy Series ({TAG}) — Subscribe for Daily Viral Comedy Shorts!\n\n#shorts #funny #comedy #2danimation #desicomedy #naveencomedy #girlfriend #indiananimation #hindicomedy #viral",
+  "tags": [
+   "girlfriend network comedy",
+   "crore comedy hindi",
+   "phone call comedy shorts",
+   "desi 2d comedy shorts",
+   "hindi cartoon comedy",
+   "funny hindi animation",
+   "viral comedy animation 2027"
+  ]
+ },
+ {
+  "dir": "ep178_baraati_jalebi_lcJeINpHrn8",
+  "n": 178,
+  "slug": "ep178_baraati_jalebi",
+  "banner": "बारात कल… जलेबी की दुकान आज! 😂🍥",
+  "base": "Ep178_ViralSquad_Baraati_Ki_Taiyari_Toon2D",
+  "scene": "scenes/expansion/place - Village Bus Stand.png",
+  "cast": {
+   "naveen": [
+    "Naveen",
+    "raccoon",
+    "बाराती नवीन",
+    "#dc2626",
+    "yellow kurta, pyjama, bag"
+   ],
+   "tau": [
+    "Tau",
+    "elder",
+    "गांव के ताऊ",
+    "#64748b",
+    "grey kurta, cap"
+   ]
+  },
+  "captions": [
+   [
+    1.52,
+    2.6,
+    "naveen",
+    "अरे भैया!"
+   ],
+   [
+    2.6,
+    4.2,
+    "tau",
+    "हां भैया?"
+   ],
+   [
+    4.32,
+    6.7,
+    "naveen",
+    "अरे भैया, इस गांव में जलेबी की दुकान कहां पड़ेगी? 🍥"
+   ],
+   [
+    6.88,
+    12.5,
+    "tau",
+    "भैया, दुकान तो उधर है… पर तुम मुझे न बताओ, तुम इस गांव के तो ना लग रहे! 🤨"
+   ],
+   [
+    12.64,
+    17.2,
+    "naveen",
+    "भैया मैं इस गांव का ना हूं… इस गांव में तो कल को हमारे गांव से बारात आवेगी! 🎉"
+   ],
+   [
+    17.36,
+    17.9,
+    "tau",
+    "अच्छा!"
+   ],
+   [
+    18.0,
+    27.2,
+    "naveen",
+    "हां तो भैया, कल को तो टाइम ना मिलने का… नाचने-कूदने में रहेंगे! तो मैंने सोची आज पहले जाके दुकान ही बूझ जाऊं! 😎🍥"
+   ],
+   [
+    27.36,
+    28.7,
+    "outro",
+    "हाहाहा!! बारात कल… तैयारी आज! 😂"
+   ]
+  ],
+  "stickers": [
+   [
+    "stk_jalebi",
+    "जलेबी कहां मिलेगी? 🍥",
+    "#ea580c",
+    "#ffffff"
+   ],
+   [
+    "stk_baraat",
+    "कल बारात आवेगी! 🎉",
+    "#7c3aed",
+    "#ffffff"
+   ],
+   [
+    "stk_taiyari",
+    "एडवांस तैयारी!! 😎",
+    "#facc15",
+    "#111827"
+   ]
+  ],
+  "acts": [
+   {
+    "t": [
+     0.0,
+     12.64
+    ],
+    "who": [
+     [
+      "naveen",
+      "happy",
+      "happy",
+      "wave",
+      "explain"
+     ],
+     [
+      "tau",
+      "neutral",
+      "surprised",
+      "think",
+      "point"
+     ]
+    ],
+    "stk": [
+     [
+      "stk_jalebi",
+      4.4,
+      9.0
+     ]
+    ]
+   },
+   {
+    "t": [
+     12.64,
+     18.0
+    ],
+    "who": [
+     [
+      "naveen",
+      "happy",
+      "happy",
+      "nod",
+      "explain"
+     ],
+     [
+      "tau",
+      "surprised",
+      "surprised",
+      "nod",
+      "nod"
+     ]
+    ],
+    "z": [
+     1.03,
+     1.1
+    ],
+    "stk": [
+     [
+      "stk_baraat",
+      13.0,
+      17.5
+     ]
+    ]
+   },
+   {
+    "t": [
+     18.0,
+     28.77
+    ],
+    "who": [
+     [
+      "naveen",
+      "laugh",
+      "happy",
+      "hands-on-hips",
+      "explain"
+     ],
+     [
+      "tau",
+      "shock",
+      "shock",
+      "facepalm",
+      "facepalm"
+     ]
+    ],
+    "shake": [
+     24.0,
+     25.6
+    ],
+    "z": [
+     1.06,
+     1.15
+    ],
+    "p": [
+     -0.03,
+     0.04
+    ],
+    "speedlines": true,
+    "stk": [
+     [
+      "stk_taiyari",
+      22.0,
+      27.0
+     ]
+    ]
+   }
+  ],
+  "thumb": {
+   "lines": [
+    "बारात कल…",
+    "तैयारी",
+    "आज! 🍥"
+   ],
+   "badge": "दुकान कहां है?",
+   "actors": [
+    [
+     "naveen",
+     "laugh",
+     "hands-on-hips"
+    ],
+    [
+     "tau",
+     "shock",
+     "facepalm"
+    ]
+   ]
+  },
+  "title": "Baraat Kal… Taiyari Aaj! 😂🍥 | Viral 2D Comedy EP-178 #shorts #funny",
+  "desc": "बाराती नवीन एक दिन पहले ही गांव पहुंच गया! 🎉\n'कल तो नाचने में रहेंगे… तो आज ही जलेबी की दुकान बूझ लूं!' 😂🍥\n\n⏱️ Comedy Beats:\n0:01 अरे भैया! 👋\n0:04 दुकान कहां है? 🍥\n0:12 कल बारात आवेगी 🎉\n0:18 एडवांस तैयारी 😎\n\n🎨 Viral Squad 2D Comedy Series ({TAG}) — Subscribe for Daily Viral Comedy Shorts!\n\n#shorts #funny #comedy #2danimation #desicomedy #naveencomedy #baraat #indiananimation #hindicomedy #viral",
+  "tags": [
+   "baraat comedy hindi",
+   "baraati comedy animation",
+   "shaadi comedy shorts",
+   "desi 2d comedy shorts",
+   "hindi cartoon comedy",
+   "funny hindi animation",
+   "viral comedy animation 2027"
+  ]
+ }
+]

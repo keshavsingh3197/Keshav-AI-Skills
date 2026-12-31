@@ -1,6 +1,6 @@
 {
  "schema": "keshav-tracker/1",
- "updated": "2026-12-31 14:43 IST",
+ "updated": "2026-12-31 15:30 IST",
  "project": {
   "name": "Viral 2D comedy shorts",
   "channel": {
@@ -24,20 +24,20 @@
   ]
  },
  "summary": {
-  "episodes": 171,
+  "episodes": 178,
   "scheduled": 72,
-  "rendered": 99,
-  "with_sound_effects": 99,
-  "last_planned": "2027-06-18 19:00",
+  "rendered": 106,
+  "with_sound_effects": 106,
+  "last_planned": "2027-06-25 19:00",
   "next_batch": {
-   "first_episode": "EP-172",
-   "first_publish": "2027-06-19 19:00 IST"
+   "first_episode": "EP-179",
+   "first_publish": "2027-06-26 19:00 IST"
   },
   "source_pool": {
    "source_shorts": 746,
-   "used_or_skipped": 341,
-   "left": 405,
-   "left_27s_or_more": 24,
+   "used_or_skipped": 360,
+   "left": 386,
+   "left_27s_or_more": 6,
    "left_unknown_length": 190
   }
  },
@@ -2093,6 +2093,90 @@
    "status": "rendered",
    "video_id": null,
    "next": "upload: run tools/schedule_ep165_to_ep171.ps1 after the 13:30 IST quota reset, then add to channel_manifest.json"
+  },
+  {
+   "n": "EP-172",
+   "slug": "ep172_income_tax_bDdrZhYpSHg",
+   "title": "Income Tax Ka Call… Petrol Ke Liye! 😂⛽ | Viral 2D Comedy EP-172 #shorts #funny",
+   "source": "https://www.youtube.com/shorts/bDdrZhYpSHg",
+   "length": "29 s",
+   "sfx": true,
+   "planned": "2027-06-19T19:00:00+05:30",
+   "status": "rendered",
+   "video_id": null,
+   "next": "upload: run tools/schedule_ep172_to_ep178.ps1 after the 13:30 IST quota reset, then add to channel_manifest.json"
+  },
+  {
+   "n": "EP-173",
+   "slug": "ep173_paanch_rupaye_oZEgJYogpJ0",
+   "title": "Jaan Bhi De Dungi… Par ₹5 Hi! 😂📲 | Viral 2D Comedy EP-173 #shorts #funny",
+   "source": "https://www.youtube.com/shorts/oZEgJYogpJ0",
+   "length": "27 s",
+   "sfx": true,
+   "planned": "2027-06-20T19:00:00+05:30",
+   "status": "rendered",
+   "video_id": null,
+   "next": "upload: run tools/schedule_ep172_to_ep178.ps1 after the 13:30 IST quota reset, then add to channel_manifest.json"
+  },
+  {
+   "n": "EP-174",
+   "slug": "ep174_aaram_abhi_wrn9rBYTzNU",
+   "title": "Padhai, Naukri, Paisa… Phir Aaram? Abhi Kar Raha Hoon! 😂 | Viral 2D Comedy EP-174 #shorts",
+   "source": "https://www.youtube.com/shorts/wrn9rBYTzNU",
+   "length": "27 s",
+   "sfx": true,
+   "planned": "2027-06-21T19:00:00+05:30",
+   "status": "rendered",
+   "video_id": null,
+   "next": "upload: run tools/schedule_ep172_to_ep178.ps1 after the 13:30 IST quota reset, then add to channel_manifest.json"
+  },
+  {
+   "n": "EP-175",
+   "slug": "ep175_kanwar_das_MhStLsFVw1Q",
+   "title": "Papa Hi Bhagwan… Inaam ₹10! 😂🙏 | Viral 2D Comedy EP-175 #shorts #funny",
+   "source": "https://www.youtube.com/shorts/MhStLsFVw1Q",
+   "length": "35 s",
+   "sfx": true,
+   "planned": "2027-06-22T19:00:00+05:30",
+   "status": "rendered",
+   "video_id": null,
+   "next": "upload: run tools/schedule_ep172_to_ep178.ps1 after the 13:30 IST quota reset, then add to channel_manifest.json"
+  },
+  {
+   "n": "EP-176",
+   "slug": "ep176_hal_kandha_RyFdx5A02jE",
+   "title": "Pair Toote Hain… Par Hal Mere Kandhe Pe! 😂🌾 | Viral 2D Comedy EP-176 #shorts #funny",
+   "source": "https://www.youtube.com/shorts/RyFdx5A02jE",
+   "length": "27 s",
+   "sfx": true,
+   "planned": "2027-06-23T19:00:00+05:30",
+   "status": "rendered",
+   "video_id": null,
+   "next": "upload: run tools/schedule_ep172_to_ep178.ps1 after the 13:30 IST quota reset, then add to channel_manifest.json"
+  },
+  {
+   "n": "EP-177",
+   "slug": "ep177_crore_hello_Jn8T4CtOReg",
+   "title": "Crore Sunte Hi… Network Gayab! 😂📵 | Viral 2D Comedy EP-177 #shorts #funny",
+   "source": "https://www.youtube.com/shorts/Jn8T4CtOReg",
+   "length": "27 s",
+   "sfx": true,
+   "planned": "2027-06-24T19:00:00+05:30",
+   "status": "rendered",
+   "video_id": null,
+   "next": "upload: run tools/schedule_ep172_to_ep178.ps1 after the 13:30 IST quota reset, then add to channel_manifest.json"
+  },
+  {
+   "n": "EP-178",
+   "slug": "ep178_baraati_jalebi_lcJeINpHrn8",
+   "title": "Baraat Kal… Taiyari Aaj! 😂🍥 | Viral 2D Comedy EP-178 #shorts #funny",
+   "source": "https://www.youtube.com/shorts/lcJeINpHrn8",
+   "length": "29 s",
+   "sfx": true,
+   "planned": "2027-06-25T19:00:00+05:30",
+   "status": "rendered",
+   "video_id": null,
+   "next": "upload: run tools/schedule_ep172_to_ep178.ps1 after the 13:30 IST quota reset, then add to channel_manifest.json"
   }
  ]
 }
