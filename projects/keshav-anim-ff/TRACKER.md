@@ -1,10 +1,10 @@
 # KESHAV ANIM FF — production tracker
 
-_Updated 2026-12-31 12:55 IST by `tracker.py`. Source of truth for what is made, what is left and what is scheduled._
+_Updated 2026-12-31 14:00 IST by `tracker.py`. Source of truth for what is made, what is left and what is scheduled._
 
 ## At a glance
 
-- **21:00 Raat Ki Kahaani:** 0 scheduled (up to none), 15 still to finish.
+- **21:00 Raat Ki Kahaani:** 0 scheduled (up to none), 17 still to finish.
 - **12:30 POV Safety shorts:** 16 scheduled (up to 2027-01-17).
 - **19:00 Viral 2D Comedy:** made in AnimStudio, scheduled up to 2027-02-20 (EP-53).
 - **Sound folders still empty:** alarm_bell, brakes, cough, crash, crowd, door_open, fire, glass, horn, hospital, lift_ding, lift_hum, night, office, phone_ring, river, siren, splash, traffic, wind (see `sfx/NEEDED.md`).
@@ -28,6 +28,8 @@ _Updated 2026-12-31 12:55 IST by `tracker.py`. Source of truth for what is made,
 | RK-13 | Sankranti Pe Patang Taar Mein Atki: Lohe Ki Rod Se Nikaaloge? 😱🪁 | storyboard + scenes | voices + render | 2027-01-13 21:00 |
 | RK-14 | Dadaji Ko Video Call Pe 'Digital Arrest' 😨📱 Paise Bhejoge? | storyboard + scenes | voices + render | 2027-01-15 21:00 |
 | RK-15 | Gudiya Ne Sikka Nigal Liya 😱 Paani Pilaoge Ya Peeth Pe Thapki? | storyboard + scenes | voices + render | 2027-01-16 21:00 |
+| RK-16 | Garam Kadhai Ka Tel Gira 😭🔥 Toothpaste Lagaoge Ya Paani? | storyboard + scenes | voices + render | 2027-01-17 21:00 |
+| RK-17 | Online Dost Ne Akele Milne Bulaya 😨📱 Jaoge Ya Batoge? | storyboard + scenes | voices + render | 2027-01-18 21:00 |
 
 ## Raat Ki Kahaani (long, 16:9, 21:00 IST)
 
@@ -48,6 +50,8 @@ _Updated 2026-12-31 12:55 IST by `tracker.py`. Source of truth for what is made,
 | RK-13 | `rk13_patang_aur_taar` | Sankranti Pe Patang Taar Mein Atki: Lohe Ki Rod Se Nikaaloge? 😱🪁 | 23 | gemini-3.8-flash-lite-tts | storyboard + scenes |  | 2027-01-13 21:00 |
 | RK-14 | `rk14_digital_arrest` | Dadaji Ko Video Call Pe 'Digital Arrest' 😨📱 Paise Bhejoge? | 17 | gemini-3.8-flash-lite-tts | storyboard + scenes |  | 2027-01-15 21:00 |
 | RK-15 | `rk15_sikka_gale_mein` | Gudiya Ne Sikka Nigal Liya 😱 Paani Pilaoge Ya Peeth Pe Thapki? | 17 | gemini-3.8-flash-lite-tts | storyboard + scenes |  | 2027-01-16 21:00 |
+| RK-16 | `rk16_garam_kadhai` | Garam Kadhai Ka Tel Gira 😭🔥 Toothpaste Lagaoge Ya Paani? | 17 | gemini-3.8-flash-lite-tts | storyboard + scenes |  | 2027-01-17 21:00 |
+| RK-17 | `rk17_insta_wala_dost` | Online Dost Ne Akele Milne Bulaya 😨📱 Jaoge Ya Batoge? | 15 | gemini-3.8-flash-lite-tts | storyboard + scenes |  | 2027-01-18 21:00 |
 
 ## POV Safety (shorts, 9:16, 12:30 IST)
 
