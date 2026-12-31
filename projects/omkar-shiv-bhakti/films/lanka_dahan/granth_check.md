@@ -8,7 +8,7 @@ Sources cited from the granth (Gita Press numbering) as known when writing, 2026
 |---|---|---|---|
 | 1 | जब रावण ने, हनुमान जी की पूँछ में, आग लगवाई, और जल उठी, स्वयं लंका। | Ravana set Hanuman's tail on fire, and Lanka itself burned | Valmiki (valmikiramayan.net) Sundara 53.3-8, 54.1-47 |
 | 2 | माता सीता से मिलकर, हनुमान जी ने, अशोक वाटिका, उजाड़ दी। | After meeting Sita, Hanuman laid waste the Ashoka grove | Valmiki (valmikiramayan.net) Sundara 41.10-11, 42.3 |
-| 3 | रावण के सैनिक आए, हनुमान जी ने, सबको, भगा दिया। | Ravana's soldiers came; Hanuman drove them off | Valmiki (valmikiramayan.net) Sundara 42-47 (kinkaras, Jambumali, ministers' sons, five generals, Aksha killed) |
+| 3 | रावण के योद्धा आए, अक्षकुमार समेत, सब, हनुमान जी के हाथों, मारे गए। | Ravana's warriors came; all, Akshakumara too, were killed by Hanuman | Valmiki Sundara 42-47 (kinkaras, Jambumali, ministers' sons, five generals, Aksha 47.36-37) Rewritten 2026-12-31 (second check) |
 | 4 | तब, मेघनाद ने, ब्रह्मास्त्र चलाया। | Then Meghanada used the Brahmastra | Valmiki (valmikiramayan.net) Sundara 48.36-37 |
 | 5 | ब्रह्मा जी का मान रखने, हनुमान जी, स्वयं बँध गए। | To honour Brahma, Hanuman let himself be bound | Valmiki (valmikiramayan.net) Sundara 48.39-43; Manas (sanskritdocuments) Sundar doha 19 ("जौं न ब्रह्मसर मानउँ महिमा मिटइ अपार") |
 | 6 | उन्हें, रावण की सभा में, लाया गया। | He was brought to Ravana's court | Valmiki (valmikiramayan.net) Sundara 48-49; Manas (sanskritdocuments) Sundar, chaupai before doha 20 |

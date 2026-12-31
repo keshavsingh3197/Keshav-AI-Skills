@@ -15,8 +15,8 @@ Sources cited from the granth (Gita Press numbering) as known when writing, 2026
 | 7 | बालक ने, वेद और शास्त्र, बहुत जल्दी सीख लिए। | The boy quickly learnt the Vedas and shastras | Shatarudra 6.50: 'Within five years my father taught me all the Vedas... as well as other sacred texts' |
 | 8 | एक दिन, मित्र और वरुण, दो मुनि, आश्रम में आए। | One day the two sages Mitra and Varuna came to the ashram | Line rewritten 2026-12-31 to follow the text (the old line added: 'दो देवता' (two devas)).: Shatarudra 6.51-54: 'the two sages Mitra and Varuna' (called 'brahmins'), sent by Shiva (7.10) |
 | 9 | उन्होंने कहा, यह बालक, अल्पायु है। | They said: this child is short-lived | Shatarudra 6.53: 'your son Nandin will be short-lived'; not more than a year |
-| 10 | शिलाद मुनि दुखी हो गए, पर नन्दी, मुस्कुराए। | Shilada grieved, but Nandi smiled | Shatarudra 6.54-55: Shilada lamented; Nandin spoke 'after remembering the lotus-like feet of Siva with a delightful mind' |
-| 11 | बोले, पिताजी, जिसके रक्षक महादेव हों, उसे किसका डर? | Father, whom need he fear whose guard is Mahadeva? | Shatarudra 6.58-61 (paraphrase): 'I will not be short-lived... By worshipping great god, I will conquer death' |
+| 10 | शिलाद मुनि दुखी हो गए, पर नन्दी, प्रसन्न मन से बोले। | Shilada grieved, but Nandi spoke with a glad mind | Shatarudra 6.55 Rewritten 2026-12-31 (second check) |
+| 11 | बोले, पिताजी, दुखी न हों, महादेव की पूजा से, मैं मृत्यु को जीतूँगा। | He said: father, do not grieve; by worshipping Mahadeva I will conquer death | Shatarudra 6.58-61 Rewritten 2026-12-31 (second check) |
 | 12 | नन्दी, नदी किनारे जाकर, शिव का जप करने लगे। | Nandi went to a riverbank and chanted Shiva's name | Shiva Purana, Shatarudra Samhita 7.1-3 (Motilal/J.L. Shastri tr.: Rudra-japa on the northern bank of the river; he set out after 6.62) |
 | 13 | दिन रात, बस एक ही काम, रुद्र मंत्र का, जप। | Day and night one practice: japa of the Rudra mantra | Shiva Purana, Shatarudra Samhita 7.1-3 |
 | 14 | उनकी भक्ति देखकर, महादेव और माता पार्वती, प्रकट हुए। | Seeing his devotion, Shiva and Parvati appeared | Shatarudra 7.4: Shiva, 'accompanied by Parvati', pleased with the japa |

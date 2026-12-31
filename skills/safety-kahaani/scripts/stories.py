@@ -14,6 +14,7 @@ def car(papa="worried", mummy="worried", beta="worried", beti="worried", water=N
               ("fg", "front-seats"),
               ("actor", "papa", 620, 560, 0.7, papa, (1, 0.3), {"pose": "wheel", **(popts or {})}),
               ("actor", "mummy", 1300, 560, 0.7, mummy, (-1, 0.3)),
+              ("fg", "belts"),
               ("fg", "dash")]
     if water:
         layers.append(("water", *water))
@@ -1185,13 +1186,13 @@ KOHRA = dict(slug="rk09_kohre_mein_expressway", thumb=dict(scene=2, face=("papa"
                                           ("actor", "police", 1080, 760, 0.62, "worried", (-1, 0.2), {"pose": "open"}),
                                           ("actor", "papa", 560, 760, 0.6, "worried", (1, 0.2)),
                                           ("actor", "beta", 760, 770, 0.58, "worried", (1, 0.2))]), fog=0.4, police=True,
-         cam=(1.0, 1.04, 0.5, 0.6), chips=[("HIGHWAY PATROL", YEL, "#111", 0)], fx=[("siren", 0.0, -6)],
+         cam=(1.0, 1.22, 0.56, 0.55), chips=[("HIGHWAY PATROL", YEL, "#111", 0)], fx=[("siren", 0.0, -6)],
          lines=[("police", "Inspector", "आप बाहर निकल आए, इसीलिए बच गए। कोहरे में रुकी गाड़ी के अंदर बैठना सबसे ख़तरनाक है।",
                  ["Aap BAHAR nikal aaye, isiliye bach gaye.", "Kohre mein RUKI gaadi ke andar baithna sabse KHATARNAAK hai."], "highway police inspector, serious")]),
     dict(kind="story", layers=road(extra=[("fg", "rail-near"),
                                           ("actor", "papa", 760, 740, 1.0, "sad", (1, 0.3), {"pose": "open", "tear": True}),
                                           ("actor", "beti", 1160, 800, 0.8, "happy", (-1, 0.3))]), fog=0.3,
-         cam=(1.0, 1.04, 0.5, 0.55), chips=[("SUBAH 7:30 · KOHRA CHHATA", "white", "#111", 0)],
+         cam=(1.25, 1.0, 0.5, 0.55), chips=[("SUBAH 7:30 · KOHRA CHHATA", "white", "#111", 0)],
          lines=[("papa", "Papa", "फ़्लाइट छूट जाए, कोई बात नहीं। तुम सब साथ हो।", ["Flight CHHOOT jaaye, koi baat nahi.", "Tum sab SAATH ho."], "father, emotional, hugging"),
                 ("beti", "Gudiya", "अगली फ़्लाइट ले लेंगे, पापा!", ["AGLI flight le lenge, Papa!"], "little girl, cheerful")]),
     dict(kind="steps", steps_title="KOHRE MEIN DRIVE: YAAD RAKHO",
@@ -2862,7 +2863,7 @@ GAADI = dict(slug="rk28_band_gaadi_mein_gudiya", thumb=dict(scene=1, face=("beti
          title=[("DOPAHAR 1 BAJE", "white", 110), ("41 DEGREE...", YEL, 110)],
          lines=[("papa", "Papa", "गुड़िया पीछे सो गई है, उठाऊँगा तो रोएगी। बस पाँच मिनट, बैंक से पैसे निकालकर आता हूँ।", ["Gudiya peechhe SO gayi hai, uthaunga to royegi.", "Bas PAANCH minute, bank se aata hoon."], "father, in a hurry, talking to himself"),
                 ("papa", "Papa", "शीशा थोड़ा खुला छोड़ देता हूँ, हवा आती रहेगी।", ["SHEESHA thoda khula chhod deta hoon,", "HAWA aati rahegi."], "father, sure it is fine")]),
-    dict(kind="story", layers=[("bg", "cabin-day"), ("actor", "beti", 960, 480, 0.5, "sad", (1, 0.2), {"pose": "clasp", "tear": True})],
+    dict(kind="story", layers=[("bg", "cabin-day"), ("actor", "beti", 960, 480, 0.5, "sad", (1, 0.2), {"pose": "clasp", "tear": True, "sit": True})],
          red=True, cam=(1.04, 1.12, 0.5, 0.5), chips=[("20 MINUTE BAAD · ANDAR 55°C", RED, "white", 0)],
          lines=[("beti", "Gudiya", "पापा... बहुत गर्मी... दरवाज़ा नहीं खुल रहा... पापा...", ["Papa... bahut GARMI...", "...darwaza nahi KHUL raha... papa..."], "little girl crying weakly, hot and tired")]),
     dict(kind="story", layers=parked(("actor", "aurat", 520, 630, 0.6, "worried", (1, 0.2), {"pose": "stop"}),
@@ -3507,3 +3508,194 @@ KHAMBA = dict(slug="rk35_baarish_mein_khamba", thumb=dict(scene=1, face=("dost",
           "1912 helpline", "electric pole rain", "safety tips hindi", "suspense story hindi", "moral story hindi"]))
 
 STORIES.append(KHAMBA)
+
+
+# --------------------------------------------------------------------------- RK-36  earthquake at 3 a.m. on the 7th floor (storyboard: storyboards/rk36_raat_3_baje_bhookamp.md)
+# Long-form (about 6 min): three choices, a reveal after each, a light beat between the tense ones (owner: up to ~10 min,
+# never boring). Safety lines follow NDMA earthquake guidance.
+def quake_flat(*actors, amp=0.0, k=0.0, crack=None, table=False):
+    """flat-quake (702, 3:12 a.m.): swinging lamp + its light, optional falling plaster, window cracks and an open table."""
+    lay = [("bg", "flat-quake"), ("prop", "lamp_swing", 1200, 240, 1.0, {"amp": amp}), ("glow", 1200, 300, 420, "#ffcf7a", 0.35)]
+    if crack:
+        lay.append(("prop", "cracks", 370, 355, 1.2, {"ext": crack}))
+    lay += list(actors)
+    if table:
+        lay.append(("prop", "table_open", 900, 1000, 1.0, {"w": 760, "shake": 1.0 if k else 0.0}))
+    if k:
+        lay.append(("prop", "debris", 900, 0, 1.0, {"w": 1500, "k": k}))
+    return lay
+
+
+QUAKE_SHAKE = (9, None)  # constant shake while the ground moves
+
+BHOOKAMP = dict(slug="rk36_raat_3_baje_bhookamp", thumb=dict(scene=1, face=("beta", "shock", 1660, 600, 1.0),
+                                                            text=[("RAAT 3:12 BHOOKAMP!", "white", 120), ("BHAAGOGE?", RED, 150)]),
+                scenes=[
+    # 1 - hook: the only one awake, and the lamp moves on its own
+    dict(kind="story", layers=quake_flat(("actor", "beta", 620, 610, 0.6, "happy", (1, 0.1), {"pose": "phone"}),
+                                         ("glow", 700, 420, 260, "#7fb7ff", 0.45), amp=4),
+         tint=NIGHT, cam=(1.0, 1.08, 0.4, 0.5), chips=[("RAAT 3:12 · FLAT 702 · 7TH FLOOR", "white", "#111", 0)],
+         title=[("RAAT 3:12", "white", 110), ("SAB SO RAHE HAIN...", YEL, 100)],
+         lines=[("beta", "Rahul", "बस एक लेवल और... फिर पक्का सो जाऊँगा।", ["Bas ek LEVEL aur...", "phir PAKKA so jaaunga."], "teenager whispering, gaming late at night"),
+                ("beta", "Rahul", "ये लैंप क्यों हिल रहा है? पंखा तो बंद है...", ["Ye LAMP kyun hil raha hai?", "PANKHA to band hai..."], "teenager, puzzled, slowly looking up")]),
+    # 2 - it starts: everything shakes, Papa's instinct is to run
+    dict(kind="story", layers=quake_flat(("actor", "beta", 620, 610, 0.6, "shock", (1, -0.2)),
+                                         ("actor", "beti", 1000, 690, 0.48, "shock", (-1, 0.2), {"move": (-120, 0, 0, 0.4), "walk": True}),
+                                         ("actor", "papa", 1500, 610, 0.62, "shock", (-1, 0.2), {"pose": "point", "dir": -1}),
+                                         amp=22, k=0.5, crack=(0.0, 0.6)),
+         tint=NIGHT, shake=QUAKE_SHAKE, red=True, cam=(1.04, 1.12, 0.55, 0.5),
+         chips=[("BHOOKAMP!", RED, "white", 0)], fx=[("alarm_bell", 0.4, -8)],
+         lines=[("beti", "Gudiya", "भैया! मेरा बिस्तर हिल रहा है! सब हिल रहा है!", ["BHAIYA! Mera BISTAR hil raha hai!", "Sab HIL raha hai!"], "little girl screaming, running in"),
+                ("papa", "Papa", "भूकंप! सब बाहर भागो! लिफ़्ट से नीचे चलो, जल्दी!", ["BHOOKAMP! Sab BAAHAR bhaago!", "LIFT se neeche chalo, jaldi!"], "father shouting, panicking")]),
+    dict(kind="choice", hold=2.8, a=("BAAHAR BHAAGO", "lift ya seedhi se neeche"), b=("JHUKO, DHAKO, PAKDO", "table ke neeche, sir dhako"),
+         lines=[("narr", "", "आप क्या करते? हिलती ज़मीन पर बाहर भागते... या झुककर, सिर ढककर, टेबल पकड़ते?",
+                 ["Aap kya karte?", "Hilti zameen pe BAAHAR bhaagte...", "ya JHUKKAR, sir DHAKKAR, table PAKADTE?"], ASK)]),
+    # 4 - Rahul's call: drop, cover, hold on (Gudiya keeps her pillow on her head)
+    dict(kind="story", layers=quake_flat(("actor", "mummy", 700, 820, 0.45, "shock", (1, 0.2), {"pose": "cover"}),
+                                         ("actor", "beti", 900, 860, 0.4, "sad", (1, 0.2), {"pose": "cover"}),
+                                         ("prop", "pillow", 900, 780, 0.55, {}),
+                                         ("actor", "beta", 1100, 820, 0.45, "worried", (-1, 0.2), {"pose": "cover"}),
+                                         ("actor", "papa", 300, 610, 0.62, "shock", (1, 0.2), {"pose": "cheeks"}),
+                                         amp=26, k=1.0, crack=(0.6, 0.9), table=True),
+         tint=NIGHT, shake=QUAKE_SHAKE, cam=(1.0, 1.1, 0.5, 0.6), chips=[("JHUKO · SIR DHAKO · PAKDO", YEL, "#111", 0)],
+         lines=[("beta", "Rahul", "पापा, हिलते वक़्त भागना नहीं! झुको, सिर ढको, टेबल पकड़ो!", ["Papa, HILTE waqt bhaagna NAHI!", "JHUKO, sir DHAKO, table PAKDO!"], "teenager shouting, firm, under a table"),
+                ("beti", "Gudiya", "मैंने तकिया सिर पे रखा है, भैया!", ["Maine TAKIYA sir pe rakha hai, Bhaiya!"], "little girl, scared but brave")]),
+    # 5 - reveal: the window Papa was running past shatters
+    dict(kind="story", layers=quake_flat(("actor", "papa", 560, 640, 0.62, "shock", (1, 0.2), {"move": (260, 140, 0.15, 0.5)}),
+                                         ("actor", "mummy", 760, 820, 0.45, "shock", (-1, 0.2), {"pose": "cover"}),
+                                         ("actor", "beta", 1100, 820, 0.45, "worried", (-1, 0.2), {"pose": "cover"}),
+                                         ("prop", "debris", 370, 160, 1.2, {"w": 520, "k": 1.4}),
+                                         amp=24, k=0.8, crack=(0.9, 1.0), table=True),
+         tint=NIGHT, shake=(14, 1.0), red=True, cam=(1.0, 1.2, 0.25, 0.45), chips=[("KHIDKI KA SHEESHA TOOTA", RED, "white", 0.2)],
+         fx=[("glass", 0.15), ("glass", 0.45)],
+         lines=[("mummy", "Mummy", "खिड़की का शीशा! आप ठीक वहीं से भाग रहे थे!", ["KHIDKI ka sheesha!", "Aap THEEK wahin se bhaag rahe the!"], "mother screaming"),
+                ("papa", "Papa", "हे भगवान... अंदर आ गया, अंदर आ गया!", ["Hey Bhagwan...", "ANDAR aa gaya, andar aa gaya!"], "father, breathless, diving under the table")]),
+    # 6 - shaking stops: shoes, gas off, no matches
+    dict(kind="story", layers=quake_flat(("actor", "beta", 820, 610, 0.6, "worried", (1, 0.2), {"pose": "stop"}),
+                                         ("actor", "mummy", 1180, 610, 0.62, "worried", (-1, 0.2), {"pose": "point", "dir": 1}),
+                                         ("actor", "papa", 500, 610, 0.62, "sad", (1, 0.2)),
+                                         ("actor", "beti", 640, 700, 0.46, "sad", (1, 0.2)),
+                                         amp=5, crack=(1.0, 1.0)),
+         tint=NIGHT, cam=(1.06, 1.0, 0.5, 0.5), chips=[("HILNA RUKA · AB AARAAM SE NIKLO", "white", "#111", 0)],
+         lines=[("beta", "Rahul", "रुक गया। अब निकलो, पर आराम से। चप्पल पहनो, फ़र्श पर काँच है।", ["RUK gaya. Ab niklo, par AARAAM se.", "CHAPPAL pehno, farsh pe KAANCH hai."], "teenager, steady, taking charge"),
+                ("mummy", "Mummy", "मैं गैस का रेगुलेटर बंद करती हूँ। कोई स्विच नहीं, माचिस नहीं, टॉर्च जलाओ।", ["Main GAS ka regulator band karti hoon.", "Koi SWITCH nahi, MAACHIS nahi, TORCH jalao."], "mother, calm, practical")]),
+    # 7 - corridor: Papa goes for the lift
+    dict(kind="story", layers=[("bg", "corridor7"),
+                               ("actor", "papa", 560, 640, 0.6, "worried", (-1, 0.2), {"pose": "point", "dir": -1}),
+                               ("actor", "mummy", 820, 640, 0.6, "worried", (-1, 0.2)),
+                               ("actor", "beti", 980, 720, 0.46, "sad", (-1, 0.2)),
+                               ("actor", "beta", 1180, 640, 0.58, "worried", (-1, 0.2), {"pose": "phone"}),
+                               ("glow", 1240, 500, 240, "#e8f2ff", 0.5)],
+         tint=NIGHT, cam=(1.0, 1.1, 0.3, 0.5), chips=[("7TH FLOOR · CORRIDOR", "white", "#111", 0)],
+         lines=[("papa", "Papa", "लिफ़्ट बुलाओ! सात मंज़िल सीढ़ी से कौन उतरेगा, गुड़िया थक जाएगी।", ["LIFT bulao! Saat manzil SEEDHI se kaun utrega,", "Gudiya THAK jaayegi."], "father, hurried, pressing the button")]),
+    dict(kind="choice", hold=2.6, a=("LIFT LO", "jaldi neeche, Gudiya thakegi nahi"), b=("SEEDHI SE UTRO", "lift atak sakti hai"),
+         lines=[("narr", "", "भूकंप के बाद आप क्या लेते? लिफ़्ट... या सीढ़ी?", ["Bhookamp ke baad aap kya lete?", "LIFT... ya SEEDHI?"], ASK)]),
+    # 9 - the lift goes dark; a neighbour is stuck behind a jammed door
+    dict(kind="story", layers=[("bg", "corridor7"),
+                               ("actor", "beta", 700, 640, 0.58, "worried", (1, 0.2), {"pose": "stop"}),
+                               ("actor", "papa", 460, 640, 0.6, "shock", (1, 0.2)),
+                               ("actor", "mummy", 1100, 640, 0.6, "worried", (1, 0.2), {"pose": "point", "dir": 1})],
+         tint=(0, 0, 0, 0.45), cam=(1.0, 1.08, 0.6, 0.5), chips=[("LIFT KI BATTI BUJH GAYI", RED, "white", 0.3)],
+         fx=[("knock", 1.6)],
+         lines=[("beta", "Rahul", "देखो, लिफ़्ट की बत्ती बुझ गई। भूकंप के बाद बिजली गई, तो लिफ़्ट बीच में अटक जाती है।", ["Dekho, LIFT ki batti bujh gayi.", "Bijli gayi, to lift BEECH mein atak jaati hai."], "teenager, serious"),
+                ("kaka", "Verma Uncle", "अरे कोई है? मेरा दरवाज़ा जाम हो गया है!", ["Arre KOI hai?", "Mera DARWAAZA jaam ho gaya hai!"], "old man shouting from behind a door, muffled")]),
+    # 10 - light beat: Verma Uncle won't leave without his radio
+    dict(kind="story", layers=[("bg", "corridor7"),
+                               ("actor", "kaka", 1500, 640, 0.6, "worried", (-1, 0.2), {"pose": "clasp"}),
+                               ("actor", "papa", 1260, 640, 0.6, "happy", (1, 0.2), {"pose": "open"}),
+                               ("actor", "beti", 1040, 720, 0.46, "happy", (1, 0.2), {"pose": "point", "dir": 1})],
+         tint=NIGHT, cam=(1.0, 1.08, 0.7, 0.55), chips=[("DARWAAZA KHULA · VERMA UNCLE", "white", "#111", 0)],
+         lines=[("kaka", "Verma Uncle", "रुको! मेरा रेडियो! चालीस साल पुराना है, इसके बिना नहीं जाऊँगा!", ["Ruko! Mera RADIO!", "CHAALIS saal purana hai, iske bina NAHI jaaunga!"], "old man, stubborn, comic"),
+                ("beti", "Gudiya", "अंकल, रेडियो ज़रूरी नहीं, आप ज़रूरी हो!", ["Uncle, RADIO zaroori nahi,", "AAP zaroori ho!"], "little girl, sweet, firm"),
+                ("kaka", "Verma Uncle", "हा हा, ठीक है गुड़िया रानी, चलो।", ["Ha ha, THEEK hai Gudiya rani, chalo."], "old man laughing, giving in")]),
+    # 11 - stairwell: the aftershock hits mid-way
+    dict(kind="story", layers=[("bg", "stairwell4"),
+                               ("actor", "beta", 760, 206, 0.52, "shock", (1, 0.2), {"pose": "cover"}),
+                               ("actor", "kaka", 1020, 276, 0.54, "pain", (1, 0.2), {"pose": "clutch"}),
+                               ("actor", "papa", 1200, 319, 0.56, "shock", (-1, 0.2), {"pose": "cover"}),
+                               ("actor", "mummy", 1420, 394, 0.56, "shock", (-1, 0.2), {"pose": "cover"}),
+                               ("actor", "beti", 1580, 557, 0.44, "sad", (-1, 0.2), {"pose": "cover"}),
+                               ("prop", "debris", 1100, 0, 1.0, {"w": 1400, "k": 0.7})],
+         tint=(0, 0, 0, 0.4), shake=(12, 2.2), red=True, cam=(1.0, 1.06, 0.6, 0.62), chips=[("AFTERSHOCK!", RED, "white", 0)],
+         fx=[("alarm_bell", 0.2, -10)],
+         lines=[("beta", "Rahul", "आफ़्टरशॉक! वहीं रुको, झुको, सिर ढको, रेलिंग पकड़ो!", ["AFTERSHOCK! Wahin RUKO!", "JHUKO, sir DHAKO, railing PAKDO!"], "teenager shouting over rumbling"),
+                ("kaka", "Verma Uncle", "हे राम... ये फिर से!", ["Hey RAAM... ye phir se!"], "old man, frightened")]),
+    # 12 - outside, but everyone huddles right under the building
+    dict(kind="story", layers=[("bg", "building-ext"),
+                               ("actor", "aurat", 620, 760, 0.5, "worried", (1, 0.2), {"pose": "open"}),
+                               ("actor", "papa", 840, 760, 0.5, "worried", (-1, 0.2)),
+                               ("actor", "mummy", 1000, 760, 0.5, "worried", (-1, 0.2)),
+                               ("actor", "kaka", 1160, 760, 0.5, "sad", (-1, 0.2)),
+                               ("actor", "beti", 1300, 820, 0.4, "sad", (-1, 0.2))],
+         tint=NIGHT, cam=(1.06, 1.0, 0.5, 0.75), chips=[("BAAHAR · BUILDING KE NEECHE", "white", "#111", 0)],
+         lines=[("aurat", "Padosan", "यहीं खड़े रहो, सबके साथ। बिल्डिंग के पास ठंड कम लगती है।", ["YAHIN khade raho, sabke saath.", "BUILDING ke paas thand kam lagti hai."], "neighbour woman, shivering, friendly"),
+                ("papa", "Papa", "हाँ, यहीं रुकते हैं। अब तो रुक गया।", ["Haan, YAHIN rukte hain.", "Ab to RUK gaya."], "father, tired")]),
+    dict(kind="choice", hold=2.6, a=("BUILDING KE PAAS", "sab yahin hain, thand kam"), b=("KHULE MAIDAN MEIN", "building, taar, khambe se door"),
+         lines=[("narr", "", "आप कहाँ रुकते? सबके साथ बिल्डिंग के पास... या दूर खुले मैदान में?",
+                 ["Aap kahaan rukte?", "Sabke saath BUILDING ke paas...", "ya door KHULE MAIDAN mein?"], ASK)]),
+    # 14 - reveal: Rahul pulls everyone away; a balcony pot crashes where they stood
+    dict(kind="story", layers=[("bg", "building-ext"),
+                               ("actor", "beta", 1500, 780, 0.5, "worried", (-1, 0.2), {"pose": "point", "dir": -1}),
+                               ("actor", "papa", 900, 760, 0.5, "shock", (1, 0.2), {"move": (420, 20, 0.0, 0.5), "walk": True}),
+                               ("actor", "mummy", 1060, 760, 0.5, "shock", (1, 0.2), {"move": (360, 20, 0.0, 0.5), "walk": True}),
+                               ("actor", "aurat", 640, 760, 0.5, "shock", (1, 0.2), {"pose": "cheeks"}),
+                               ("prop", "debris", 900, 300, 1.4, {"w": 260, "k": 1.2})],
+         tint=NIGHT, cam=(1.0, 1.1, 0.6, 0.7), chips=[("BAALCONY SE GAMLA GIRA", RED, "white", 1.0)], fx=[("thud", 1.0), ("glass", 1.1)],
+         lines=[("beta", "Rahul", "बिल्डिंग से दूर आओ! ऊपर से गमले, शीशे गिर सकते हैं। और बिजली के तार से भी दूर!", ["Building se DOOR aao!", "Upar se GAMLE, SHEESHE gir sakte hain.", "Aur bijli ke TAAR se bhi door!"], "teenager shouting, waving them over"),
+                ("aurat", "Padosan", "अरे! गमला ठीक वहीं गिरा जहाँ हम खड़े थे!", ["Arre! GAMLA theek wahin gira", "jahaan hum KHADE the!"], "neighbour woman, shocked")]),
+    # 15 - dawn, open ground: the fire officer's rules for the hours after
+    dict(kind="story", layers=[("bg", "street-dawn"),
+                               ("actor", "fireman", 980, 700, 0.56, "worried", (-1, 0.2), {"pose": "open"}),
+                               ("actor", "papa", 700, 700, 0.55, "worried", (1, 0.2)),
+                               ("actor", "kaka", 480, 700, 0.55, "happy", (1, 0.2), {"pose": "clasp"}),
+                               ("actor", "beta", 260, 710, 0.53, "happy", (1, 0.2))],
+         cam=(1.0, 1.06, 0.4, 0.6), chips=[("SUBAH 5:40 · KHULA MAIDAN", "white", "#111", 0)], fx=[("siren", 0.0, -12)],
+         lines=[("fireman", "Fire Officer", "शाबाश, सब खुले में हैं। जाँच से पहले कोई अंदर नहीं जाएगा, आफ़्टरशॉक घंटों आ सकते हैं।", ["SHAABAASH, sab khule mein hain.", "JAANCH se pehle koi ANDAR nahi jaayega.", "AFTERSHOCK ghanton aa sakte hain."], "fire officer, calm, commanding"),
+                ("papa", "Papa", "पर अंदर दवाइयाँ, फ़ोन, कागज़...", ["Par andar DAWAIYAAN, phone, KAAGAZ..."], "father, worried"),
+                ("fireman", "Fire Officer", "इसीलिए हर घर में इमरजेंसी बैग: टॉर्च, पानी, दवाई, कागज़ात। दरवाज़े के पास।", ["Isiliye har ghar mein EMERGENCY BAG:", "TORCH, paani, DAWAI, kaagzaat. DARWAAZE ke paas."], "fire officer, clear")]),
+    # 16 - payoff with a laugh: the gamer was the one awake
+    dict(kind="story", layers=[("bg", "street-dawn"),
+                               ("actor", "beti", 520, 760, 0.46, "happy", (1, 0.2)),
+                               ("actor", "beta", 720, 700, 0.55, "relief", (1, 0.2)),
+                               ("actor", "mummy", 940, 700, 0.56, "angry", (-1, 0.2), {"pose": "point", "dir": -1}),
+                               ("actor", "papa", 1140, 700, 0.56, "relief", (-1, 0.2), {"pose": "open"})],
+         cam=(1.0, 1.1, 0.45, 0.55), chips=[("SAB SALAAMAT", "white", "#111", 0)],
+         lines=[("beti", "Gudiya", "भैया, आपको ये सब कैसे पता था?", ["Bhaiya, aapko ye sab KAISE pata tha?"], "little girl, admiring"),
+                ("beta", "Rahul", "स्कूल की मॉक ड्रिल में सीखा था।", ["School ki MOCK DRILL mein seekha tha."], "teenager, proud, shy"),
+                ("mummy", "Mummy", "और रात तीन बजे गेम? वो कहाँ सीखा?", ["Aur raat TEEN baje GAME?", "Wo kahaan seekha?"], "mother, mock-angry, teasing"),
+                ("beta", "Rahul", "...पर आज वही जगा हुआ था, तो सबको जगाया!", ["...par aaj wahi JAAGA hua tha,", "to SABKO jagaaya!"], "teenager, sheepish grin, everyone laughs")]),
+    dict(kind="steps", steps_title="BHOOKAMP: YAAD RAKHO",
+         steps=["HILTE WAQT BHAAGO MAT", "JHUKO · SIR DHAKO · PAKDO", "KHIDKI, SHEESHE SE DOOR", "BISTAR PE? TAKIYA SIR PE",
+                "GAS BAND · MAACHIS NAHI", "LIFT NAHI · SIRF SEEDHI", "KHULA MAIDAN · TAAR SE DOOR", "AFTERSHOCK? BAAHAR · 112"],
+         lines=[("narr", "", "भूकंप में हिलते वक़्त भागो मत। झुको, सिर ढको, और किसी मज़बूत चीज़ को पकड़ो। खिड़की और शीशे से दूर रहो। बिस्तर पर हो तो वहीं रहो और तकिया सिर पर रखो। हिलना रुके तो गैस बंद करो, माचिस या स्विच नहीं, टॉर्च जलाओ। लिफ़्ट नहीं, सिर्फ़ सीढ़ी। बाहर खुले मैदान में जाओ, बिल्डिंग, पेड़, खंभे और तारों से दूर। आफ़्टरशॉक आते हैं, जाँच होने तक अंदर मत जाओ, और मदद के लिए एक सौ बारह।",
+                 ["Hilte waqt BHAAGO mat.", "JHUKO, sir DHAKO, PAKDO.", "KHIDKI, sheeshe se DOOR.", "Bistar pe? TAKIYA sir pe.",
+                  "Rukne pe GAS band, MAACHIS nahi.", "LIFT nahi, sirf SEEDHI.", "KHULA maidan, TAAR se door.", "AFTERSHOCK aate hain. Madad: 112."], None)]),
+    dict(kind="outro", layers=[("bg", "street-dawn"),
+                               ("actor", "kaka", 360, 700, 0.55, "happy", (1, 0.2)),
+                               ("actor", "papa", 580, 700, 0.55, "happy", (1, 0.2), {"pose": "open"}),
+                               ("actor", "mummy", 790, 700, 0.55, "happy", (1, 0.2)),
+                               ("actor", "beta", 990, 700, 0.54, "happy", (1, 0.2), {"pose": "stop"}),
+                               ("actor", "beti", 1170, 770, 0.45, "happy", (1, 0.2))],
+         cam=(1.04, 1.0, 0.4, 0.6), outro_title=[("AAP BHAAGTE YA JHUKTE?", "white", 100), ("COMMENT KARO", YEL, 130)],
+         lines=[("narr", "", "आपके घर में इमरजेंसी बैग है? कमेंट में बताओ, और ये वीडियो पूरे परिवार को दिखाओ।",
+                 ["Aapke ghar mein EMERGENCY BAG hai?", "COMMENT mein batao, aur ye video PARIVAR ko dikhao."], None)]),
+], seo=dict(
+    title="Raat 3:12, Bhookamp! 7th Floor Se Bhaagoge Ya Table Ke Neeche? 😱🏢 | Raat Ki Kahaani",
+    description=("रात के 3:12 बजे, सब सो रहे हैं, बस राहुल गेम खेल रहा है। तभी लैंप हिलने लगा... भूकंप! "
+                 "पापा चिल्लाए 'सब बाहर भागो, लिफ़्ट से नीचे!' आप क्या करते?\n\n"
+                 "✅ भूकंप में (NDMA की सलाह):\n"
+                 "1. हिलते वक़्त भागो मत: झुको, सिर ढको, मज़बूत चीज़ पकड़ो\n"
+                 "2. खिड़की, शीशे और भारी अलमारी से दूर\n"
+                 "3. बिस्तर पर हो तो वहीं रहो, तकिया सिर पर\n"
+                 "4. हिलना रुके तो गैस बंद; माचिस, मोमबत्ती, स्विच नहीं; टॉर्च\n"
+                 "5. लिफ़्ट नहीं, सिर्फ़ सीढ़ी\n"
+                 "6. खुले मैदान में, बिल्डिंग, पेड़, खंभे, तारों से दूर\n"
+                 "7. आफ़्टरशॉक आते हैं; जाँच होने तक अंदर मत जाओ\n"
+                 "8. घर में इमरजेंसी बैग: टॉर्च, पानी, दवाई, कागज़ात · मदद: 112\n\n"
+                 "🎭 कहानी और किरदार काल्पनिक हैं; सुरक्षा सलाह असली है।\n"
+                 "🌙 Raat Ki Kahaani — har kahaani mein ek sabak. Subscribe karein!\n\n"
+                 "#hindistory #animatedstory #raatkikahaani #earthquake #bhookamp #2danimation"),
+    tags=["earthquake safety", "bhookamp story", "drop cover hold on", "raat ki kahani", "hindi animated story",
+          "aftershock safety", "emergency bag", "112 helpline", "suspense story hindi", "moral story hindi"]))
+
+STORIES.append(BHOOKAMP)

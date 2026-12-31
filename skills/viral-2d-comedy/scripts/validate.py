@@ -24,12 +24,14 @@ for s in json.load(open(sys.argv[1] if os.path.exists(sys.argv[1]) else os.path.
     sk={k[0] for k in s['stickers']}
     for a in A:
         if len(a['who'])>3: e.append('>3')
+        if a.get('bg') and not os.path.isfile(os.path.join(paths.PACK,a['bg'])): e.append('bg missing '+a['bg'])
         for w in a['who']:
             if w[0] not in s['cast']: e.append('who '+w[0])
             if w[1] not in M or w[2] not in M: e.append('mood '+str(w))
             if w[3] not in G or w[4] not in G: e.append('gest '+str(w))
         for k in a.get('stk',[]):
             if k[0] not in sk: e.append('stk '+k[0])
+    if not os.path.isfile(os.path.join(paths.PACK,s['scene'])): e.append('scene missing')
     for t in s['thumb']['actors']:
         if t[0] not in s['cast'] or t[1] not in M or t[2] not in G: e.append('thumb '+str(t))
     if len(s['title'])>100: e.append('title len')

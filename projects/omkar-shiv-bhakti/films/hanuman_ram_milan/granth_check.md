@@ -16,9 +16,9 @@ Sources cited from the granth (Gita Press numbering) as known when writing, 2026
 | 8 | श्री राम ने कहा, हम राजा दशरथ के पुत्र हैं। | We are King Dasharatha's sons | Manas Kishkindha, chaupai before doha 2 ("कोसलेस दसरथ के जाए") |
 | 9 | वन में सीता का हरण हुआ, उन्हीं को खोज रहे हैं। | Sita was taken in the forest; we search for her | Manas Kishkindha, chaupai before doha 2 ("इहाँ हरि निसिचर बैदेही। बिप्र फिरहिं हम खोजत तेही") |
 | 10 | प्रभु को पहचानते ही, हनुमान जी चरणों में गिर पड़े। | Knowing the Lord, Hanuman ji fell at his feet | Manas Kishkindha, chaupai before doha 2 ("प्रभु पहिचानि परेउ गहि चरना") |
-| 11 | उन्होंने अपना असली रूप प्रकट किया। | He showed his real form | Manas Kishkindha, chaupai before doha 3 ("निज तनु प्रगटि प्रीति उर छाई") |
+| 11 | पुलकित तन, मुख से बोल न निकले, फिर धीरज धरकर स्तुति की। | Thrilled, he could not speak; then, steadying himself, he praised the Lord | Manas Kishkindha, chaupais before doha 2 (पुलकित तन मुख आव न बचना ... पुनि धीरजु धरि अस्तुति कीन्ही). Rewritten 2026-12-31 (second check): the true form is shown only after his words |
 | 12 | बोले, मैं तो माया में भूला था, पर प्रभु, आपने भी मुझे बिसरा दिया? | I was lost in maya, but Lord, you too forgot me? | Manas Kishkindha, chaupai before doha 2 ("तव माया बस फिरउँ भुलाना") and doha 2 ("पुनि प्रभु मोहि बिसारेउ") |
-| 13 | श्री राम ने उन्हें उठाकर, हृदय से लगा लिया। | Shri Ram lifted him and held him to his heart | Manas Kishkindha, chaupai before doha 3 ("तब रघुपति उठाइ उर लावा") |
+| 13 | फिर अपना रूप प्रकट कर चरणों में गिरे, प्रभु ने उठाकर हृदय से लगा लिया। | Then, showing his own form, he fell at the feet; the Lord lifted him to his heart | Manas Kishkindha, chaupai before doha 3 (अस कहि परेउ चरन अकुलाई। निज तनु प्रगटि प्रीति उर छाई ... लै उर लावा). Rewritten 2026-12-31 (second check) |
 | 14 | प्रभु बोले, तुम मुझे लक्ष्मण से भी दुगने प्रिय हो। | You are twice as dear to me as Lakshman | Manas Kishkindha, chaupai before doha 3 ("तैं मम प्रिय लछिमन ते दूना") |
 | 15 | हनुमान जी ने, दोनों भाइयों को पीठ पर बिठा लिया। | Hanuman ji carried both brothers on his back | Manas Kishkindha, chaupai before doha 4 ("लिए दुऔ जन पीठि चढ़ाई") |
 | 16 | और सुग्रीव के पास ले जाकर, मित्रता करवाई। | And made friendship with Sugriva | Manas Kishkindha doha 4 ("पावक साखी देइ करि जोरी प्रीती दृढ़ाइ") |

@@ -1,6 +1,6 @@
 {
  "schema": "keshav-tracker/1",
- "updated": "2026-12-31 17:50 IST",
+ "updated": "2026-12-31 20:23 IST",
  "project": {
   "name": "Viral 2D comedy shorts",
   "channel": {
@@ -24,21 +24,21 @@
   ]
  },
  "summary": {
-  "episodes": 206,
+  "episodes": 213,
   "scheduled": 72,
-  "rendered": 134,
-  "with_sound_effects": 134,
-  "last_planned": "2027-07-23 19:00",
+  "rendered": 141,
+  "with_sound_effects": 141,
+  "last_planned": "2027-07-30 19:00",
   "next_batch": {
-   "first_episode": "EP-207",
-   "first_publish": "2027-07-24 19:00 IST"
+   "first_episode": "EP-214",
+   "first_publish": "2027-07-31 19:00 IST"
   },
   "source_pool": {
    "source_shorts": 746,
-   "used_or_skipped": 425,
-   "left": 321,
-   "left_27s_or_more": 90,
-   "left_unknown_length": 100
+   "used_or_skipped": 454,
+   "left": 292,
+   "left_27s_or_more": 149,
+   "left_unknown_length": 1
   }
  },
  "comedy_shorts": [
@@ -2513,6 +2513,90 @@
    "status": "rendered",
    "video_id": null,
    "next": "upload: run tools/schedule_ep200_to_ep206.ps1 after the 13:30 IST quota reset, then add to channel_manifest.json"
+  },
+  {
+   "n": "EP-207",
+   "slug": "ep207_diwali_patakhe_B1MQm_ZBgYM",
+   "title": "₹20,000 Ke Patakhe, Phir Padhai! 😂🧨 | Viral 2D Comedy EP-207 #shorts #funny",
+   "source": "https://www.youtube.com/shorts/B1MQm_ZBgYM",
+   "length": "85 s",
+   "sfx": true,
+   "planned": "2027-07-24T19:00:00+05:30",
+   "status": "rendered",
+   "video_id": null,
+   "next": "upload: run tools/schedule_ep207_to_ep213.ps1 after the 13:30 IST quota reset, then add to channel_manifest.json"
+  },
+  {
+   "n": "EP-208",
+   "slug": "ep208_rakhi_scooty_plot__SIBplVRMuU",
+   "title": "Rakhi Pe Behen Ko Scooty, Bua Ko Plot! 😂🪢 | Viral 2D Comedy EP-208 #shorts #funny",
+   "source": "https://www.youtube.com/shorts/_SIBplVRMuU",
+   "length": "38 s",
+   "sfx": true,
+   "planned": "2027-07-25T19:00:00+05:30",
+   "status": "rendered",
+   "video_id": null,
+   "next": "upload: run tools/schedule_ep207_to_ep213.ps1 after the 13:30 IST quota reset, then add to channel_manifest.json"
+  },
+  {
+   "n": "EP-209",
+   "slug": "ep209_holi_tika_pehchana_dGsS1D-yZUE",
+   "title": "Bas Tika Lagaya, Papa Ne Na Pehchana! 😂🎨 | Viral 2D Comedy EP-209 #shorts #funny",
+   "source": "https://www.youtube.com/shorts/dGsS1D-yZUE",
+   "length": "59 s",
+   "sfx": true,
+   "planned": "2027-07-26T19:00:00+05:30",
+   "status": "rendered",
+   "video_id": null,
+   "next": "upload: run tools/schedule_ep207_to_ep213.ps1 after the 13:30 IST quota reset, then add to channel_manifest.json"
+  },
+  {
+   "n": "EP-210",
+   "slug": "ep210_diwali_rasgulle_An6huXlWPv0",
+   "title": "Sade Rasgulle, Apne Hi Dibbe Ke! 😂🍬 | Viral 2D Comedy EP-210 #shorts #funny",
+   "source": "https://www.youtube.com/shorts/An6huXlWPv0",
+   "length": "45 s",
+   "sfx": true,
+   "planned": "2027-07-27T19:00:00+05:30",
+   "status": "rendered",
+   "video_id": null,
+   "next": "upload: run tools/schedule_ep207_to_ep213.ps1 after the 13:30 IST quota reset, then add to channel_manifest.json"
+  },
+  {
+   "n": "EP-211",
+   "slug": "ep211_doctor_pehla_operation_gXM02UIgbmc",
+   "title": "Doctor Ka Pehla Operation Aur Mala! 😂🌼 | Viral 2D Comedy EP-211 #shorts #funny",
+   "source": "https://www.youtube.com/shorts/gXM02UIgbmc",
+   "length": "21 s",
+   "sfx": true,
+   "planned": "2027-07-28T19:00:00+05:30",
+   "status": "rendered",
+   "video_id": null,
+   "next": "upload: run tools/schedule_ep207_to_ep213.ps1 after the 13:30 IST quota reset, then add to channel_manifest.json"
+  },
+  {
+   "n": "EP-212",
+   "slug": "ep212_amma_kaan_ka_fark_hej-wqBnONY",
+   "title": "Mard Aur Aurat Mein Antar? Amma Ka Jawab! 😂👂 | Viral 2D Comedy EP-212 #shorts #funny",
+   "source": "https://www.youtube.com/shorts/hej-wqBnONY",
+   "length": "21 s",
+   "sfx": true,
+   "planned": "2027-07-29T19:00:00+05:30",
+   "status": "rendered",
+   "video_id": null,
+   "next": "upload: run tools/schedule_ep207_to_ep213.ps1 after the 13:30 IST quota reset, then add to channel_manifest.json"
+  },
+  {
+   "n": "EP-213",
+   "slug": "ep213_pasand_ki_shaadi_dSIDWeOTZjs",
+   "title": "Pasand Ki Shaadi, Papa Ka U-Turn! 😂💍 | Viral 2D Comedy EP-213 #shorts #funny",
+   "source": "https://www.youtube.com/shorts/dSIDWeOTZjs",
+   "length": "24 s",
+   "sfx": true,
+   "planned": "2027-07-30T19:00:00+05:30",
+   "status": "rendered",
+   "video_id": null,
+   "next": "upload: run tools/schedule_ep207_to_ep213.ps1 after the 13:30 IST quota reset, then add to channel_manifest.json"
   }
  ]
 }

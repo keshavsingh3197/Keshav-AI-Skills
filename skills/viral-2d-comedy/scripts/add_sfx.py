@@ -50,6 +50,8 @@ FILES = {
     "scratch": os.path.join(COM, "record_scratch.ogg"),
     "trombone": os.path.join(COM, "sad_trombone.ogg"),
     "gasp": os.path.join(COM, "gasp_crowd.ogg"),
+    "cracker": os.path.join(COM, "cracker_bang.ogg"),
+    "fireworks": os.path.join(COM, "fireworks_bed.ogg"),
 }
 
 
@@ -139,9 +141,13 @@ def main():
         cues = cues_for(plan, ep)
         keep = os.path.join(ep, "verify", "nosfx")
         os.makedirs(keep, exist_ok=True)
+        marker = os.path.join(ep, "verify", "sfx_cues.json")  # written after every mix
+        last_mix = os.path.getmtime(marker) if os.path.exists(marker) else 0
         for f in videos:
             clean = os.path.join(keep, os.path.basename(f))
-            if not os.path.exists(clean):
+            # A video newer than the last mix is a fresh render: it becomes the clean copy. (Before, a re-render was
+            # silently replaced by the old clean copy on the next mix.)
+            if not os.path.exists(clean) or os.path.getmtime(f) > last_mix + 1:
                 shutil.copy2(f, clean)
             tmp = f + ".sfx.mp4"
             mix(clean, tmp, cues)

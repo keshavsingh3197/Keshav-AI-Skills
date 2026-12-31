@@ -38,7 +38,8 @@ f.shot(11, sky="night", set=SARAYU[:3] + [{"piece": "ground_mist"}], cast=[YD(0.
        SHR(0.66, None, opts={"pose": "lie"})], camera=cam(0.55))
 f.shot(12, sky="night", set=SARAYU[:3] + [{"piece": "ground_mist"}], cast=[YD(0.4, [a(0.4, "bow"), a(2.0, "kneel", dur=1), a(4.4, "offer")]), SHR(0.66, None, opts={"pose": "lie"})],
        camera=cam(0.55, 0.6, 0.05))
-f.shot(13, sky="moonlit", set=SARAYU[:3] + [{"piece": "ground_mist"}], cast=[YD(0.4, [a(0.4, "bow"), a(2.8, "close_eyes", dur=1.2)]), SHR(0.66, None, opts={"pose": "lie"})],
+f.shot(13, sky="moonlit", set=SARAYU[:3] + [{"piece": "ground_mist"}], cast=[YD(0.4, [a(0.3, "walk", to=0.48, dur=0.8), a(1.2, "kneel", dur=0.8), a(2.0, "raise_arm"), a(2.9, "lower_arm"), a(4.8, "bow")]),
+       SHR(0.66, [a(3.6, "close_eyes", dur=1.0)], opts={"pose": "lie"})],  # 13: Dasharatha draws out the arrow, then the boy dies
        sfx=[{"t": 0.3, "kind": "sarangi"}], camera=cam(0.6, 0.6, 0.06, "push"))
 f.shot(14, sky="moonlit", set=ASHRAM, cast=[YD(0.05, [a(0.4, "walk", to=0.42, dur=2.6), a(4.2, "offer")], opts={"held": "kalash"}), PITA(0.62), MATA(0.76)],
        camera=cam(0.5, 0.5, 0.03, "pan_right"))

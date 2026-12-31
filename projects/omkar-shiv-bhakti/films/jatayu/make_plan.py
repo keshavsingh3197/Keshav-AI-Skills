@@ -14,14 +14,15 @@ RAM = lambda x=0.3, acts=None, facing="right", **kw: c("ram", "ram_exile", x, fa
 LAK = lambda x=0.15, acts=None, facing="right", **kw: c("lakshman", "lakshman_exile", x, facing, None, acts, **kw)
 
 f.thumb("जटायु")
-f.shot(1, sky="court" if not WIDE else "dawn", set=BOX, title={"hindi": "जटायु"}, cast=[JAT(0.15, [a(0.4, "fly", to=0.5, y=0.4, dur=3)], "right", fly=True)], camera=cam(0.5, 0.5, 0.04))
+f.shot(1, sky="court" if not WIDE else "dawn", set=BOX, title={"hindi": "जटायु"}, cast=[RAM(0.34, [a(0.4, "kneel", dur=1.2), a(2.0, "speak"), a(3.8, "bless"), a(5.8, "pranam")]), JAT(0.62, [a(1.2, "bow"), a(4.8, "bow")])],
+       camera=cam(0.5, 0.5, 0.04))  # 1 the Lord calls the vulture "tata" and gives him farewell with his own hands
 f.shot(2, sky="dusk", set=[{"piece": "parnakuti", "x": 0.15}, {"piece": "hills"}, {"piece": "dust"}],
        cast=[RAVAN(-0.3, [a(0.3, "walk", to=0.55, dur=3.0)], opts={"rides": "rath"}), SITA(-0.38, [a(0.3, "walk", to=0.47, dur=3.0), a(3.6, "raise_arm")], "right", y=0.62, scale=0.6)],
        sfx=[{"t": 0.3, "kind": "horse_whinny"}], camera=cam(0.5))
 f.shot(3, sky="dusk", set=[{"piece": "clouds", "count": 3}, {"piece": "dust"}], cast=[SITA(0.5, [a(0.4, "raise_arm"), a(2.2, "startle"), a(4.0, "raise_arm")], "left")],
        sfx=[{"t": 0.3, "kind": "sarangi"}], camera=cam(0.5, 0.45, 0.06, "push"))
-f.shot(4, sky="dusk", set=FOREST + [{"piece": "banyan", "x": 0.8}], cast=[JAT(0.6, [a(0.4, "turn"), a(1.4, "startle"), a(3.6, "flap")])], camera=cam(0.55))
-f.shot(5, sky="dusk", set=FOREST, cast=[JAT(0.65, [a(0.4, "flap"), a(2.0, "flap")]), RAVAN(0.3, [a(1.0, "startle"), a(3.6, "raise_arm")])], sfx=[{"t": 0.4, "kind": "cloth_swish"}], camera=cam(0.5))
+f.shot(4, sky="dusk", set=FOREST + [{"piece": "banyan", "x": 0.8}], cast=[JAT(0.7, [a(0.4, "turn"), a(1.4, "startle"), a(3.6, "flap")], fly=True, y=0.42)], camera=cam(0.55))
+f.shot(5, sky="dusk", set=FOREST, cast=[JAT(0.65, [a(0.4, "flap"), a(2.0, "flap")], fly=True, y=0.42), RAVAN(0.3, [a(1.0, "startle"), a(3.6, "raise_arm")])], sfx=[{"t": 0.4, "kind": "cloth_swish"}], camera=cam(0.5))
 f.shot(6, sky="storm", set=FOREST + [{"piece": "dust"}], cast=[JAT(0.85, [a(0.4, "fly", to=0.62, y=0.42, dur=1.6)], fly=True), RAVAN(0.45, [a(1.8, "startle"), a(2.4, "fall")])],
        sfx=[{"t": 0.4, "kind": "swish"}, {"t": 1.9, "kind": "clack"}], camera=cam(0.45))
 f.shot(7, sky="storm", set=FOREST + [{"piece": "dust"}], cast=[RAVAN(0.4, [a(0.6, "stagger"), a(2.6, "raise_arm")]), JAT(0.72, [a(1.4, "flap")], fly=True, y=0.45)],
@@ -38,10 +39,10 @@ f.shot(13, sky="sunset", set=FOREST, cast=[RAM(0.5, [a(0.4, "offer"), a(2.8, "ra
 f.shot(14, sky="sunset", set=FOREST, cast=[RAM(0.5, [a(1.6, "close_eyes", dur=1.2)]), JAT(0.66, [a(0.4, "nod"), a(0.6, "flap"), a(3.8, "flap")])], camera=cam(0.58, 0.55, 0.05))
 f.shot(15, sky="dusk", set=FOREST, cast=[RAM(0.5, [a(0.4, "pranam"), a(3.0, "bow")]), JAT(0.66, [a(1.6, "bow")])], camera=cam(0.58, 0.55, 0.06, "push"))
 f.shot(16, sky="dusk", set=FOREST + [{"piece": "ground_mist"}], cast=[RAM(0.45, [a(2.8, "bow")]), JAT(0.66, [a(0.6, "exit_fade")])], sfx=[{"t": 0.6, "kind": "dissolve"}], camera=cam(0.5))
-f.shot(17, sky="dusk", set=[{"piece": "fire", "x": 0.6}, {"piece": "smoke"}, {"piece": "hills"}], cast=[RAM(0.35, [a(0.4, "offer"), a(2.6, "pranam")]), LAK(0.18, [a(1.6, "bow")])],
-       sfx=[{"t": 0.3, "kind": "drone_tanpura"}], camera=cam(0.5))
-f.shot(18, sky="kshir", set=[{"piece": "stars"}, {"piece": "flowers", "count": 20}], cast=[c("jatayu_hari", "vishnu", 0.5, "right", {"pose": "darshan"}, [a(0.4, "enter_fade"), a(2.6, "bless")], scale=0.9)],
+f.shot(17, sky="kshir", set=[{"piece": "stars"}, {"piece": "flowers", "count": 20}], cast=[c("jatayu_hari", "vishnu", 0.5, "right", {"pose": "darshan"}, [a(0.4, "enter_fade"), a(2.6, "bless")], scale=0.9)],
        transition="slit", sfx=[{"t": 0.4, "kind": "conch"}], camera=cam(0.5, 0.42, 0.05), thumb=True)
+f.shot(18, sky="dusk", set=[{"piece": "fire", "x": 0.6}, {"piece": "smoke"}, {"piece": "hills"}], cast=[RAM(0.35, [a(0.4, "offer"), a(2.6, "pranam")]), LAK(0.18, [a(1.6, "bow")])],
+       sfx=[{"t": 0.3, "kind": "drone_tanpura"}], camera=cam(0.5))
 f.shot(19, sky="sunset", set=[{"piece": "sunrise", "x": 0.5, "y": 0.4}, {"piece": "flowers", "count": 22}, {"piece": "hills"}], cast=[RAM(0.5, [a(0.4, "bless"), a(3.8, "raise_arm")]), LAK(0.28, [a(1.6, "pranam")])],
        transition="dissolve", camera=cam(0.5))
 f.shot(20, sky="sunset", set=[{"piece": "sunrise", "x": 0.5, "y": 0.4}, {"piece": "flowers", "count": 28}, {"piece": "hills"}], cast=[RAM(0.5, [a(0.4, "bow")]), LAK(0.28, [a(0.6, "bow")])],

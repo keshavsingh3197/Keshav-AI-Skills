@@ -27,16 +27,19 @@ f.shot(5, sky="sunrise", set=[SUN(0.8, 0.3), {"piece": "hills"}, {"piece": "clou
 f.shot(6, sky="sunrise", set=[SUN(0.72, 0.32), {"piece": "clouds", "count": 4}], cast=[HAN(0.2, [a(0.4, "fly", to=0.5, y=0.38, dur=3.2), a(3.9, "fly", to=0.56, y=0.34, dur=1.6)], opts={"pose": "fly"})], camera=cam(0.6, 0.4, 0.06, "push"))
 f.shot(7, sky="sunrise", set=[SUN(0.45, 0.32), {"piece": "clouds", "count": 3}], cast=[RAHU(0.78, [a(0.4, "enter_fade")]), HAN(0.18, [a(1.6, "fly", to=0.3, y=0.4, dur=2)], opts={"pose": "fly"})],
        sfx=[{"t": 0.4, "kind": "conch_dark"}], camera=cam(0.5))
-f.shot(8, sky="sunrise", set=[SUN(0.45, 0.32), {"piece": "clouds", "count": 3}], cast=[RAHU(0.72, [a(0.4, "startle"), a(2.2, "exit_fade")]), HAN(0.3, None, opts={"pose": "fly"}, y=0.4)],
-       camera=cam(0.5))
+# 8 on the sun's chariot the child touches Rahu; Rahu flees afraid to Indra
+f.shot(8, sky="sunrise", set=[SUN(0.45, 0.32), {"piece": "clouds", "count": 3}],
+       cast=[c("surya_rath", "rath", 0.8, "left", {"driver": "none"}, None, y=0.45, scale=0.7), HAN(0.3, [a(0.4, "fly", to=0.5, y=0.4, dur=1.6), a(2.0, "point", dur=1.0)], opts={"pose": "fly"}, y=0.4), RAHU(0.66, [a(2.3, "startle"), a(3.6, "turn"), a(4.6, "exit_fade")], y=0.45)],
+       sfx=[{"t": 2.2, "kind": "swish"}], camera=cam(0.55, 0.45, 0.05, "push"))
 f.shot(9, sky="day", set=[{"piece": "clouds", "count": 4}], cast=[INDRA(0.7, [a(0.3, "enter_fade")], scale=0.85), HAN(0.15, [a(1.6, "fly", to=0.38, y=0.4, dur=2.2)], opts={"pose": "fly"})],
        sfx=[{"t": 0.4, "kind": "elephant_trumpet"}], camera=cam(0.5))
 f.shot(10, sky="storm", set=[{"piece": "clouds", "count": 4}, {"piece": "lightning", "at": [1.2]}], cast=[INDRA(0.72, [a(0.6, "raise_arm")], scale=0.85), HAN(0.38, [a(1.3, "startle")], opts={"pose": "fly"}, y=0.4)],
        sfx=[{"t": 1.2, "kind": "thunder"}], camera=cam(0.5, 0.45, 0.06, "push"))
 f.shot(11, sky="dusk", set=[{"piece": "hills"}, {"piece": "ground_mist"}, {"piece": "dust"}], cast=[HAN(0.5, [a(0.4, "enter_fade")], opts={"pose": "lie"}), VAYU(0.85, [a(2.2, "walk", to=0.68, dur=1.6)])],
        sfx=[{"t": 0.4, "kind": "thud"}], camera=cam(0.5, 0.6, 0.05))
-f.shot(12, sky="patal", set=[{"piece": "ground_mist"}], cast=[VAYU(0.55, [a(0.4, "kneel", dur=1), a(1.8, "bow")], "left"), HAN(0.38, None, opts={"pose": "lie"})], sfx=[{"t": 0.3, "kind": "sarangi"}],
-       camera=cam(0.5, 0.55, 0.05))
+# 12 angry with Indra, Vayu stops his own movement and sits in a cave with his son
+f.shot(12, sky="cave", set=[{"piece": "ground_mist"}], cast=[VAYU(0.62, [a(0.4, "raise_arm"), a(2.4, "lower_arm"), a(3.6, "kneel", dur=1), a(5.4, "close_eyes"), a(7.2, "bow")], "left"), HAN(0.4, None, opts={"pose": "lie"})],
+       sfx=[{"t": 0.3, "kind": "wind"}, {"t": 2.6, "kind": "sarangi"}], camera=cam(0.5, 0.55, 0.05, "push"))
 f.shot(13, sky="storm", set=[{"piece": "hills"}, {"piece": "trees"}, {"piece": "dust"}, {"piece": "smoke"}],
        cast=[c("v1", "villager", 0.3, "right", None, [a(0.4, "startle")]), c("v2", "woman", 0.5, "right", {"color": "ochre"}, [a(1.0, "startle")]), c("r1", "sage", 0.72, "left", None, [a(1.8, "raise_arm")])],
        sfx=[{"t": 0.3, "kind": "storm_wind"}], camera=cam(0.5))

@@ -1,6 +1,6 @@
 {
  "schema": "keshav-tracker/1",
- "updated": "2026-12-31 17:56 IST",
+ "updated": "2026-12-31 19:19 IST",
  "project": {
   "name": "Safety stories",
   "skill": "safety-kahaani",
@@ -411,6 +411,17 @@
    "title": "Baarish Ka Paani Aur Khambe Mein Current! Haath Pakdoge? 😱⚡",
    "lines": 15,
    "planned": "2027-02-05T21:00:00+05:30",
+   "voice_model": "gemini-3.8-flash-lite-tts",
+   "status": "storyboard + scenes",
+   "video_id": null,
+   "next": "voices + render"
+  },
+  {
+   "n": "RK-36",
+   "slug": "rk36_raat_3_baje_bhookamp",
+   "title": "Raat 3:12, Bhookamp! 7th Floor Se Bhaagoge Ya Table Ke Neeche? 😱🏢",
+   "lines": 34,
+   "planned": "2027-02-06T21:00:00+05:30",
    "voice_model": "gemini-3.8-flash-lite-tts",
    "status": "storyboard + scenes",
    "video_id": null,

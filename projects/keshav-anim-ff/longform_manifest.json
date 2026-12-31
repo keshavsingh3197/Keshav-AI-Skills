@@ -106,6 +106,81 @@
       "slug": "rk21_dadaji_ko_chakkar",
       "planned_ist": "2027-01-22T21:00:00+05:30",
       "voice_model": "gemini-3.8-flash-lite-tts"
+    },
+    {
+      "slug": "rk22_kaan_mein_earphone",
+      "planned_ist": "2027-01-23T21:00:00+05:30",
+      "voice_model": "gemini-3.8-flash-lite-tts"
+    },
+    {
+      "slug": "rk23_heater_aur_rajai",
+      "planned_ist": "2027-01-24T21:00:00+05:30",
+      "voice_model": "gemini-3.8-flash-lite-tts"
+    },
+    {
+      "slug": "rk24_gas_ki_badboo",
+      "planned_ist": "2027-01-25T21:00:00+05:30",
+      "voice_model": "gemini-3.8-flash-lite-tts"
+    },
+    {
+      "slug": "rk25_qr_scan_karo_paise_lo",
+      "planned_ist": "2027-01-26T21:00:00+05:30",
+      "voice_model": "gemini-3.8-flash-lite-tts"
+    },
+    {
+      "slug": "rk26_khet_mein_saanp",
+      "planned_ist": "2027-01-27T21:00:00+05:30",
+      "voice_model": "gemini-3.8-flash-lite-tts"
+    },
+    {
+      "slug": "rk27_aaj_raat_bijli_kategi",
+      "planned_ist": "2027-01-28T21:00:00+05:30",
+      "voice_model": "gemini-3.8-flash-lite-tts"
+    },
+    {
+      "slug": "rk28_band_gaadi_mein_gudiya",
+      "planned_ist": "2027-01-29T21:00:00+05:30",
+      "voice_model": "gemini-3.8-flash-lite-tts"
+    },
+    {
+      "slug": "rk29_25_lakh_ki_lottery",
+      "planned_ist": "2027-01-30T21:00:00+05:30",
+      "voice_model": "gemini-3.8-flash-lite-tts"
+    },
+    {
+      "slug": "rk30_balti_bhar_paani",
+      "planned_ist": "2027-01-31T21:00:00+05:30",
+      "voice_model": "gemini-3.8-flash-lite-tts"
+    },
+    {
+      "slug": "rk31_raat_ka_auto",
+      "planned_ist": "2027-02-01T21:00:00+05:30",
+      "voice_model": "gemini-3.8-flash-lite-tts"
+    },
+    {
+      "slug": "rk32_mummy_main_musibat_mein",
+      "planned_ist": "2027-02-02T21:00:00+05:30",
+      "voice_model": "gemini-3.8-flash-lite-tts"
+    },
+    {
+      "slug": "rk33_gale_mein_atka_nivala",
+      "planned_ist": "2027-02-03T21:00:00+05:30",
+      "voice_model": "gemini-3.8-flash-lite-tts"
+    },
+    {
+      "slug": "rk34_gas_ka_dard_ya_dil",
+      "planned_ist": "2027-02-04T21:00:00+05:30",
+      "voice_model": "gemini-3.8-flash-lite-tts"
+    },
+    {
+      "slug": "rk35_baarish_mein_khamba",
+      "planned_ist": "2027-02-05T21:00:00+05:30",
+      "voice_model": "gemini-3.8-flash-lite-tts"
+    },
+    {
+      "slug": "rk36_raat_3_baje_bhookamp",
+      "planned_ist": "2027-02-06T21:00:00+05:30",
+      "voice_model": "gemini-3.8-flash-lite-tts"
     }
   ]
 }

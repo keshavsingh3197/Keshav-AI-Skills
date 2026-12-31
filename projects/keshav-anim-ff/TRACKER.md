@@ -1,10 +1,10 @@
 # KESHAV ANIM FF — production tracker
 
-_Updated 2026-12-31 17:56 IST by `tracker.py`. Source of truth for what is made, what is left and what is scheduled._
+_Updated 2026-12-31 19:19 IST by `tracker.py`. Source of truth for what is made, what is left and what is scheduled._
 
 ## At a glance
 
-- **21:00 Raat Ki Kahaani:** 4 scheduled (up to 2027-01-05), 31 still to finish.
+- **21:00 Raat Ki Kahaani:** 4 scheduled (up to 2027-01-05), 32 still to finish.
 - **12:30 POV Safety shorts:** 16 scheduled (up to 2027-01-17).
 - **19:00 Viral 2D Comedy:** made in AnimStudio, scheduled up to 2027-02-20 (EP-53).
 - **Sound folders still empty:** brakes, crash, crowd, lift_ding, lift_hum, night, office, traffic (see `sfx/NEEDED.md`).
@@ -44,6 +44,7 @@ _Updated 2026-12-31 17:56 IST by `tracker.py`. Source of truth for what is made,
 | RK-33 | Dadaji Ke Gale Mein Atka Nivala! Paani Pilaoge? 😨🍽️ | storyboard + scenes | voices + render | 2027-02-03 21:00 |
 | RK-34 | Papa Ko 'Gas' Ka Dard... Ya Heart Attack? 😨❤️ | storyboard + scenes | voices + render | 2027-02-04 21:00 |
 | RK-35 | Baarish Ka Paani Aur Khambe Mein Current! Haath Pakdoge? 😱⚡ | storyboard + scenes | voices + render | 2027-02-05 21:00 |
+| RK-36 | Raat 3:12, Bhookamp! 7th Floor Se Bhaagoge Ya Table Ke Neeche? 😱🏢 | storyboard + scenes | voices + render | 2027-02-06 21:00 |
 
 ## Raat Ki Kahaani (long, 16:9, 21:00 IST)
 
@@ -84,6 +85,7 @@ _Updated 2026-12-31 17:56 IST by `tracker.py`. Source of truth for what is made,
 | RK-33 | `rk33_gale_mein_atka_nivala` | Dadaji Ke Gale Mein Atka Nivala! Paani Pilaoge? 😨🍽️ | 14 | gemini-3.8-flash-lite-tts | storyboard + scenes |  | 2027-02-03 21:00 |
 | RK-34 | `rk34_gas_ka_dard_ya_dil` | Papa Ko 'Gas' Ka Dard... Ya Heart Attack? 😨❤️ | 16 | gemini-3.8-flash-lite-tts | storyboard + scenes |  | 2027-02-04 21:00 |
 | RK-35 | `rk35_baarish_mein_khamba` | Baarish Ka Paani Aur Khambe Mein Current! Haath Pakdoge? 😱⚡ | 15 | gemini-3.8-flash-lite-tts | storyboard + scenes |  | 2027-02-05 21:00 |
+| RK-36 | `rk36_raat_3_baje_bhookamp` | Raat 3:12, Bhookamp! 7th Floor Se Bhaagoge Ya Table Ke Neeche? 😱🏢 | 34 | gemini-3.8-flash-lite-tts | storyboard + scenes |  | 2027-02-06 21:00 |
 
 ## POV Safety (shorts, 9:16, 12:30 IST)
 

@@ -37,8 +37,10 @@ f.shot(5, sky="day", set=HOME, cast=[PUT(0.3, [a(0.4, "offer"), a(3.6, "offer")]
 f.shot(6, sky="day", set=HOME, cast=[PUT(0.4, [a(0.4, "offer"), a(2.8, "raise_arm")]), CARRY(0.38, [a(0.6, "enter_fade")]), YASH(0.66, [a(1.6, "nod")])], camera=cam(0.45, 0.55, 0.05))
 f.shot(7, sky="ember", set=HOME + [{"piece": "smoke"}], cast=[PUT(0.45, [a(0.4, "offer"), a(3.4, "raise_arm")]), CARRY(0.43)],
        sfx=[{"t": 0.3, "kind": "conch_dark"}], camera=cam(0.45, 0.5, 0.06, "push"))
-f.shot(8, sky="lotus", set=LIGHT, cast=[BABY(0.5, [a(0.4, "close_eyes", dur=1.6), a(2.2, "bless"), a(4.6, "raise_arm")], scale=0.6)],
-       transition="dissolve", sfx=[{"t": 0.4, "kind": "bansuri", "end": 6.0}], camera=cam(0.5, 0.5, 0.06))
+# 8 the Lord knew all: seeing her come, he had already closed his eyes
+f.shot(8, sky="dusk", set=HOME, cast=[c("baby", "krishna", 0.64, "left", {"held": "none", "eyes": "closed"}, [a(4.4, "bless")], scale=0.45),
+       PUT(0.08, [a(0.4, "walk", to=0.42, dur=3.2), a(5.8, "offer")])],
+       transition="dissolve", sfx=[{"t": 0.4, "kind": "bansuri", "end": 6.0}], camera=cam(0.55, 0.5, 0.06))
 f.shot(9, sky="storm", set=HOME + [{"piece": "lightning", "at": [1.4]}], cast=[PUT(0.45, [a(0.4, "startle"), a(2.4, "stagger"), a(4.2, "startle")]), CARRY(0.43)],
        sfx=[{"t": 1.4, "kind": "thunder"}], camera=cam(0.45, 0.5, 0.05))
 f.shot(10, sky="storm", set=[{"piece": "hills"}, {"piece": "hut", "x": 0.12}], cast=[PUT(0.45, [a(0.3, "startle"), a(1.6, "stagger"), a(3.4, "startle")]), CARRY(0.43)],

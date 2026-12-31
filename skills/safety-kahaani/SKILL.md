@@ -40,6 +40,11 @@ description: >-
 - **Characters speak the story.** No narrator during the story; the narrator only asks the two choice questions, reads
   the lesson card and the outro.
 - **Rotate genres** (thriller, horror, suspense, drama, emotion) and structures; never two of the same in a row.
+- **Length follows the story, up to about 10 minutes.** A bigger story may run long, but it must **never get boring**:
+  a new place, a new person, a reveal or a camera change at least every 20-30 s; stakes rise through the story; a
+  choice screen after each big turn (two or more in long stories); a light or warm beat between tense ones; no scene
+  where people only stand and explain. `python storyboard.py --check` flags slow stretches.
+- **Improvement is the default, every batch, even when nobody asks.** See "Improve every area, every batch" below.
 - **Every safety fact must be correct** (112, 108, 101, 1930, CPR rate 100–120/min, etc.). Stories are fictional and
   say so in the description.
 - **Every story is a new concept.** Read `python storyboard.py --topics` before inventing one; `storyboard.py` refuses a
@@ -61,6 +66,27 @@ description: >-
   video. If an area truly has nothing to fix, write why in the log instead of skipping it silently.
 - **No upload without the owner's "schedule"**, every time. YouTube allows about 6 uploads a day (resets 13:30 IST).
 - Hands and poses: avoid `reach` (reads as hands-up); prefer point/open/stop/clasp/cheeks/phone/wheel.
+- **Every character looks different** (face shape, hair, one or two details; see `LOOKS` in `longform.py`). A new
+  character gets a combination nobody else has; check a side-by-side line-up before using it.
+- **Feet on the ground:** feet sit at `y + 905 * scale`. When they are inside the frame they must land on the floor
+  (or a stair); people in cars or on sofas get `"sit": True` (automatic in `cabin*` backgrounds).
+- **Quality bar for every drawing** (vehicles, buildings, roads, props, rooms, people). The owner wants it to look
+  good from any angle, so:
+  - **Smooth edges always.** Backgrounds and foregrounds are drawn at 2x and scaled down (`_antialiased`), people on a
+    2x layer, props through `draw_prop` (2x, cropped to what they draw), vehicles at 3x (`vehicles.py`). New drawing
+    code goes through these paths; never draw straight onto the frame at 1x.
+  - **Real detail, not boxes.** A vehicle has wheel arches, spoked rims, door lines, handles, mirrors, lights, a plate;
+    a room has trim, switches, shadows; a prop has a rim, a highlight side and a shade side, and its working parts
+    (a torch's lens and switch, a bucket's handle lugs, a stool's brace). Curved shapes use `_bez` curves.
+  - **Every angle that a scene needs.** `V.car(view=...)`: `side`, `front`, `rear`, `top` (overhead, `road-top`
+    backgrounds), `three_quarter`; `flip=True` mirrors it, and writing (plates, "HORN OK PLEASE") stays readable.
+    Camera options per scene: `angle` (`low`/`high`), `tilt` (Dutch angle, number or animated tuple), `ots`
+    (over-the-shoulder back view), cam push/pull. People have a back view (`opts["back"]`).
+  - **Check it in the gallery** before using anything new: `python gallery.py [bgs props car cast]` writes contact
+    sheets to `out/_gallery/` (every background, every prop with a demo, every car view day/night, the cast with a
+    feet close-up). A prop that needs options gets a `PROP_DEMO` entry. Look at the sheet, fix what looks weak.
+  - **Regression:** after drawing changes, render one frame of every scene (all stories) and expect 0 failures;
+    a frame should stay under ~300 ms.
 - After every render or upload, update the tracker so nothing is lost.
 
 ## Read when needed

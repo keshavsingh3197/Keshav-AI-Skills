@@ -58,11 +58,15 @@ f.shot(15, sky="dusk", set=VAN + [{"piece": "flowers", "count": 12}], cast=[ARJ(
 f.shot(16, sky="dusk", set=VAN + [{"piece": "flowers", "count": 16}], cast=[ARJ(0.3, [a(0.4, "walk", to=0.44, dur=1.2), a(2.0, "kneel", dur=1), a(3.4, "bow")], held="none"),
        KIRAT(0.64, [a(4.2, "offer")], garland=True, held="none"), KIRATI(0.84)], camera=cam(0.55))
 f.shot(17, sky="kailash", set=TAPAS + [{"piece": "crack_light", "x": 0.64, "y": 0.72, "at": 0.4}, {"piece": "flowers", "count": 20}],
-       cast=[SHIVA(0.64, [a(0.6, "enter_fade"), a(2.4, "bless"), a(4.6, "offer")]), PAR(0.86, [a(1.0, "enter_fade")]), ARJ(0.3, [a(3.2, "raise_arm")], held="dhanush")],
-       transition="slit", sfx=[{"t": 0.4, "kind": "conch"}], camera=cam(0.55, 0.5, 0.05), thumb=True)
-f.shot(18, sky="kailash", set=TAPAS + [ARR(0.62, 0.45, 0.34, 0.55, 1.2, 2.2), {"piece": "crack_light", "x": 0.34, "y": 0.72, "at": 2.2}],
-       cast=[SHIVA(0.64, [a(0.4, "bless"), a(4.2, "bless")]), ARJ(0.32, [a(2.2, "raise_arm"), a(3.4, "bow")])], sfx=[{"t": 1.2, "kind": "slit_riser"}, {"t": 2.2, "kind": "bell"}],
-       camera=cam(0.48, 0.5, 0.05))
+       cast=[SHIVA(0.64, [a(0.6, "enter_fade"), a(2.0, "bless"), a(4.0, "walk", to=0.56, dur=1.0), a(5.4, "raise_arm")]), PAR(0.86, [a(1.0, "enter_fade"), a(3.0, "bless")]),
+             ARJ(0.3, [a(1.6, "pranam"), a(3.6, "walk", to=0.44, dur=1.2), a(5.4, "raise_arm")], held="none")],
+       transition="slit", sfx=[{"t": 0.4, "kind": "conch"}], camera=cam(0.52, 0.5, 0.06), thumb=True)
+# 18: the Pashupata first; Gandiva comes back only at the end of the line, so Arjun holds nothing through all of 18
+f.shot(18, upto="दिया", sky="kailash", set=TAPAS + [ARR(0.6, 0.45, 0.36, 0.55, 1.4, 2.4), {"piece": "crack_light", "x": 0.36, "y": 0.72, "at": 2.4}],
+       cast=[SHIVA(0.62, [a(0.4, "bless"), a(1.2, "offer")]), PAR(0.86), ARJ(0.34, [a(0.4, "kneel", dur=0.8), a(2.4, "raise_arm")], held="none")],
+       sfx=[{"t": 1.4, "kind": "slit_riser"}, {"t": 2.4, "kind": "bell"}], camera=cam(0.48, 0.5, 0.05))
+f.shot(18, sky="kailash", set=TAPAS, cast=[SHIVA(0.62, [a(0.3, "offer"), a(1.8, "bless")]), PAR(0.86), ARJ(0.36, [a(0.3, "stand"), a(0.9, "pranam"), a(2.2, "bow")], held="none")],
+       camera=cam(0.5, 0.5, 0.04))
 f.shot(19, sky="sunrise", set=[{"piece": "sunrise", "x": 0.85, "y": 0.4}, {"piece": "himalaya"}, {"piece": "flowers", "count": 24}],
        cast=[SHIVA(0.6, [a(0.4, "bless"), a(4.2, "bless")]), ARJ(0.32, [a(1.6, "pranam"), a(3.0, "bow")])], transition="dissolve", camera=cam(0.5))
 f.shot(20, sky="kailash", set=KAIL + [{"piece": "flowers", "count": 28}], cast=[SHIVA(0.5, [a(0.4, "bless")])], sfx=[{"t": 0.3, "kind": "conch"}], camera=cam(0.5, 0.45))

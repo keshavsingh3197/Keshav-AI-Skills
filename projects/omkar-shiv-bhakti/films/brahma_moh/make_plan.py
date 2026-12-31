@@ -31,12 +31,17 @@ f.shot(2, sky="day", set=YAM, cast=[GOPA("g1", 0.16, [a(1.6, "raise_arm")], opts
        transition="glide", sfx=[{"t": 0.3, "kind": "bansuri", "end": 6.0}], camera=cam(0.45))
 f.shot(3, sky="day", set=VAN, cast=[CALF("c1", 0.3, [a(0.3, "walk", to=0.86, dur=3.4)]), CALF("c2", 0.16, [a(0.5, "walk", to=0.72, dur=3.4)]), CALF("c3", 0.02, [a(0.7, "walk", to=0.58, dur=3.4)])],
        camera=cam(0.5, 0.55, 0.03, "pan_right"))
-f.shot(4, sky="dusk", set=SKY, cast=[BRAHMA_H(0.45, [a(0.4, "raise_arm"), a(2.0, "point", dur=1.2), a(4.0, "raise_arm")])], transition="dissolve",
+# 4 amazed at Aghasura's deliverance, Brahma wants to see more of the Lord's glory
+f.shot(4, sky="dusk", set=SKY, cast=[BRAHMA_H(0.45, [a(0.4, "startle"), a(2.0, "point", dur=1.2), a(4.0, "raise_arm")])], transition="dissolve",
        sfx=[{"t": 0.3, "kind": "conch_dark"}], camera=cam(0.45, 0.5, 0.05))
-f.shot(5, sky="day", set=VAN, cast=[BRAHMA(0.2, [a(0.3, "raise_arm")]), CALF("c1", 0.5, [a(0.8, "exit_fade")]), CALF("c2", 0.64, [a(1.1, "exit_fade")]), CALF("c3", 0.78, [a(1.4, "exit_fade")])],
+# 5 "you keep eating," says Kanhaiya, and goes into the forest to find the calves
+f.shot(5, sky="day", set=YAM, cast=[GOPA("g1", 0.12, [a(2.0, "nod")], opts={"pose": "sitg"}), GOPA("g2", 0.26, [a(2.4, "nod")], opts={"pose": "sitg"}),
+       GOPA("g3", 0.4, None, opts={"pose": "sitg"}), KAN(0.58, [a(0.4, "speak", dur=1.4), a(2.2, "raise_arm"), a(3.4, "walk", to=1.15, dur=2.6)])], camera=cam(0.45))
+# 6 meanwhile Brahma hides both the calves and the cowherd boys
+f.shot(6, sky="day", set=YAM, cast=[BRAHMA(0.08, [a(0.3, "raise_arm"), a(4.4, "lower_arm"), a(5.8, "exit_fade")]),
+       GOPA("g1", 0.26, [a(2.2, "exit_fade")], opts={"pose": "sitg"}), GOPA("g2", 0.38, [a(2.5, "exit_fade")], opts={"pose": "sitg"}), GOPA("g3", 0.5, [a(2.8, "exit_fade")], opts={"pose": "sitg"}),
+       CALF("c1", 0.64, [a(0.9, "exit_fade")]), CALF("c2", 0.74, [a(1.2, "exit_fade")]), CALF("c3", 0.84, [a(1.5, "exit_fade")])],
        sfx=[{"t": 0.8, "kind": "slit_riser"}], camera=cam(0.5))
-f.shot(6, sky="day", set=YAM, cast=[GOPA("g1", 0.12, [a(3.2, "exit_fade")], opts={"pose": "sitg"}), GOPA("g2", 0.26, [a(3.6, "exit_fade")], opts={"pose": "sitg"}),
-       KAN(0.46, [a(0.4, "walk", to=0.72, dur=2.4), a(4.6, "raise_arm")])], camera=cam(0.45))
 f.shot(7, sky="day", set=VAN, cast=[KAN(0.5, [a(0.4, "bless"), a(2.6, "raise_arm")], "left")], sfx=[{"t": 0.3, "kind": "bansuri"}], camera=cam(0.5, 0.5, 0.06))
 f.shot(8, sky="day", set=VAN, cast=[CALF("c1", 0.08, [a(2.6, "enter_fade")]), GOPA("g1", 0.22, [a(1.2, "enter_fade")]), GOPA("g2", 0.34, [a(1.8, "enter_fade")]),
        KAN(0.5, [a(0.4, "raise_arm"), a(4.2, "bless")]), GOPA("g3", 0.66, [a(1.5, "enter_fade")], "left"), GOPA("g4", 0.78, [a(2.1, "enter_fade")], "left"),

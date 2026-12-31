@@ -230,7 +230,7 @@ M = {
         hash='#Nachiketa #KathaUpanishad #Yamraj #Atma #BhaktiKatha #Upanishad #HindiKatha',
         tags=['nachiketa katha', 'nachiketa yamraj', 'katha upanishad hindi', 'atma gyan', 'upanishad katha', 'bhakti katha', 'hari om']),
     "jatayu": dict(
-        t='जटायु 🙏 जब प्रभु ने एक गिद्ध को पिता जैसा सम्मान दिया',
+        t='जटायु 🙏 जब प्रभु ने एक गिद्ध को तात कहकर अपने हाथों से विदा किया',
         hook='सीता जी को बचाने वृद्ध जटायु रावण से भिड़ गए। पंख कटे, पर प्रभु का नाम नहीं छूटा। प्रभु ने उनके सिर पर हाथ फेरा, और अपने हाथों से अंतिम क्रिया की। 🙏',
         teach='जा कर नाम मरत मुख आवा, अधमउ मुकुत होइ श्रुति गावा। (श्री रामचरितमानस, अरण्यकाण्ड)',
         src='श्री रामचरितमानस, अरण्यकाण्ड दोहा 28-32', jai='जय श्री राम 🙏',

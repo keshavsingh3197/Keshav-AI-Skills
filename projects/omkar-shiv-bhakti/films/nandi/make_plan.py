@@ -37,8 +37,8 @@ f.shot(8, sky="day", set=ASHRAM, cast=[SHIL(0.22), BAL(0.38), MITRA(1.1, [a(0.4,
        camera=cam(0.5))
 f.shot(9, sky="dusk", set=ASHRAM, cast=[SHIL(0.22, [a(2.4, "startle")]), BAL(0.38), MITRA(0.62, [a(0.4, "raise_arm"), a(1.6, "point", dur=1.4)]), VARUN(0.8, [a(3.0, "nod")])],
        sfx=[{"t": 0.4, "kind": "conch_dark"}], camera=cam(0.5))
-f.shot(10, sky="dusk", set=ASHRAM, cast=[SHIL(0.3, [a(0.4, "bow")]), BAL(0.5, [a(2.4, "raise_arm")])], sfx=[{"t": 0.3, "kind": "sarangi"}], camera=cam(0.45, 0.5, 0.05))
-f.shot(11, sky="dusk", set=ASHRAM, cast=[SHIL(0.3, [a(3.4, "nod")]), BAL(0.5, [a(0.4, "raise_arm"), a(2.4, "offer")])], camera=cam(0.5))
+f.shot(10, sky="dusk", set=ASHRAM, cast=[SHIL(0.3, [a(0.4, "bow")]), BAL(0.5, [a(2.6, "speak", dur=2.0), a(3.0, "raise_arm")])], sfx=[{"t": 0.3, "kind": "sarangi"}], camera=cam(0.45, 0.5, 0.05))
+f.shot(11, sky="dusk", set=ASHRAM, cast=[SHIL(0.3, [a(0.4, "bow"), a(5.2, "nod")]), BAL(0.5, [a(0.3, "speak", dur=3.0), a(0.6, "offer"), a(3.4, "raise_arm")])], camera=cam(0.5))
 f.shot(12, sky="sunset", set=RIVER, cast=[BAL(0.05, [a(0.4, "walk", to=0.45, dur=2.8), a(3.6, "pranam")], "right")], camera=cam(0.45, 0.5, 0.03, "pan_right"))
 f.shot(13, sky="night", set=RIVER + [{"piece": "stars"}, {"piece": "big_moon", "x": 0.8, "y": 0.22}], cast=[BAL(0.45, [a(1.0, "bow")], "right", opts={"pose": "sitg", "eyes": "closed"})],
        transition="dissolve", sfx=[{"t": 0.3, "kind": "drone_tanpura"}], camera=cam(0.45, 0.55, 0.05, "rise"))

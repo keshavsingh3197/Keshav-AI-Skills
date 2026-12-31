@@ -20,7 +20,7 @@ Sources cited from the granth (Gita Press numbering) as known when writing, 2026
 | 12 | मा निषाद प्रतिष्ठां त्वमगमः शाश्वतीः समाः। | Verse | Valmiki (valmikiramayan.net) Bala 2.15 (first half; matches word for word) |
 | 13 | वाल्मीकि जी चकित हुए, यह तो, छंद में बँधा, श्लोक है! | Valmiki marvelled: this is a verse in metre | Valmiki (valmikiramayan.net) Bala 2.16-18 |
 | 14 | आश्रम लौटे, तो स्वयं, ब्रह्मा जी, प्रकट हुए। | Back at the ashram, Brahma himself appeared | Valmiki (valmikiramayan.net) Bala 2.20-24 |
-| 15 | ब्रह्मा जी बोले, यह मेरी ही इच्छा से हुआ, अब इसी छंद में, श्री राम की कथा लिखो। | Brahma: it came by my will; now write Ram's story in this metre | Valmiki (valmikiramayan.net) Bala 2.30-32 ("macchandad eva", by my will; compose the whole story of Rama); the verse form: 2.30, 2.41 |
+| 15 | ब्रह्मा जी बोले, यह वाणी, मेरी ही इच्छा से निकली, अब श्री राम की, पूरी कथा रचो। | Brahma said: this speech came by my will; now compose the whole story of Rama | Valmiki Bala 2.30-32 (the metre is Valmiki's own choice, 2.41) Rewritten 2026-12-31 (second check) |
 | 16 | जब तक पर्वत और नदियाँ रहेंगी, तब तक, रामायण की कथा गाई जाएगी। | As long as mountains and rivers stand, the Ramayana will be sung | Valmiki (valmikiramayan.net) Bala 2.36 |
 | 17 | और वाल्मीकि जी ने, चौबीस हज़ार श्लोकों में, रामायण रची। | And Valmiki composed the Ramayana in 24,000 verses | Valmiki (valmikiramayan.net) Bala 4.2 ("चतुर्विंशत्सहस्राणि श्लोकानाम्"); also Uttara 94.26 (sa.wikisource) |
 | 18 | इसीलिए, उन्हें, आदिकवि कहा जाता है। | So he is called the first poet | Valmiki (valmikiramayan.net) Yuddha 128.107 (the poem called "आदिकाव्यम्", the first poem); the title Adikavi follows from this |

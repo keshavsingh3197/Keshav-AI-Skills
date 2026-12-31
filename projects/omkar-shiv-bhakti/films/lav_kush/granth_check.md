@@ -15,14 +15,14 @@ Sources cited from the granth (Gita Press numbering) as known when writing, 2026
 | 7 | गुरु बोले, जाओ, ऋषियों के बीच, और प्रभु के सामने, यह कथा, मधुर स्वर में गाओ। | The guru: go sing this katha sweetly among the rishis and before the Lord | Valmiki (sa.wikisource) Uttara 93.5-7, 93.10, 93.16 |
 | 8 | धन का लोभ मत करना, तुम, ऋषि कुमार हो। | Do not desire wealth; you are sons of the ashram | Valmiki (sa.wikisource) Uttara 93.12 |
 | 9 | वीणा लेकर, बालक, कथा गाने लगे। | With their vinas the boys began to sing | Valmiki (sa.wikisource) Uttara 93.14 (strings, tantri), 94.1-3 |
-| 10 | उनका स्वर सुनकर, सब, मंत्रमुग्ध हो गए। | All who heard were spellbound | Valmiki (sa.wikisource) Uttara 94.11-15 |
+| 10 | श्री राम ने, उनका गान सुना, और वे, उत्सुक हो उठे। | Shri Rama heard their singing and grew curious | Valmiki Uttara 94.2-3 Rewritten 2026-12-31 (second check) |
 | 11 | श्री राम ने, बालकों को, राज सभा में बुलाया। | Shri Ram called the boys into the assembly | Valmiki (sa.wikisource) Uttara 94.4-10 |
-| 12 | बालकों ने, दिन प्रतिदिन, कथा के सर्ग गाए। | Day after day the boys sang the cantos | Valmiki (sa.wikisource) Uttara 93.11 (twenty sargas a day), 94.16-17 (first twenty sargas), 95.1 (Rama heard it many days) |
+| 12 | पहले दिन, बालकों ने, आरंभ से, बीस सर्ग गाए। | On the first day the boys sang twenty sargas from the beginning | Valmiki Uttara 94.16-18 Rewritten 2026-12-31 (second check) |
 | 13 | श्री राम ने, उन्हें, अठारह हज़ार स्वर्ण मुद्राएँ देनी चाहीं। | Shri Ram wished to give them eighteen thousand gold coins | Valmiki (sa.wikisource) Uttara 94.17-18 (Rama tells Lakshmana to give it) |
 | 14 | बालक बोले, हम वनवासी हैं, फल फूल खाते हैं, स्वर्ण का क्या करेंगे? | The boys: we live in the forest on fruit; what would we do with gold? | Valmiki (sa.wikisource) Uttara 94.19-20 |
 | 15 | श्री राम ने पूछा, यह कथा, किसने रची? | Shri Ram asked: who composed this katha? | Valmiki (sa.wikisource) Uttara 94.22-23 |
 | 16 | बालक बोले, महर्षि वाल्मीकि ने, जिसमें, आपका ही चरित्र है। | The boys: Maharshi Valmiki; it is your own story | Valmiki (sa.wikisource) Uttara 94.25-27 ("कृतानि गुरुणास्माकमृषिणा चरितं तव") |
-| 17 | तब श्री राम ने जाना, ये बालक, माता सीता के, पुत्र हैं। | Then Shri Ram knew them to be Sita's sons | Valmiki (sa.wikisource) Uttara 95.2 |
+| 17 | कई दिन कथा सुनकर, श्री राम ने जाना, ये बालक, माता सीता के, पुत्र हैं। | After hearing the story many days, Shri Rama knew the boys were Sita's sons | Valmiki Uttara 95.1-2 Rewritten 2026-12-31 (second check) |
 | 18 | तब श्री राम ने, दूत भेजकर, महर्षि वाल्मीकि को, संदेश भिजवाया। | Then Shri Rama sent envoys with a message to Maharshi Valmiki | Line rewritten 2026-12-31 to follow the text (the old line added: the Lord's heart filling with love.). The text gives no such feeling: knowing them to be Sita's sons, Rama sends envoys to Valmiki asking that Sita take an oath of purity before the assembly the next morning (Valmiki (sa.wikisource) Uttara 95.2-6). |
 | 19 | जो कथा, प्रेम से गाई जाए, वह स्वयं, भगवान तक पहुँचती है। | Teaching | teaching |
 | 20 | जय सियाराम। | Jai Siyaram | jaikara |

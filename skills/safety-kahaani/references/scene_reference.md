@@ -9,21 +9,28 @@
 - **scene keys:** `cam=(z0, z1, fx, fy)`, `shake=(amp, decay|None)`, `chips=[(text, bg, fg, t_from)]`, `title=[(text, colour, size)]`,
   `rain="windows"|"all"`, `fog=0..1|"windows"`, `tint=(r, g, b, a)`, `red=True`, `police=True`, `iris=(cx, cy, r)` (peephole),
   `amb="rain"` (sound bed), `fx=[(kind, t, gain_db)]` (sound one-shots).
+- **camera keys:** `angle="low"|"high"` (perspective), `tilt=deg` or `(deg0, deg1)` (Dutch angle, animated),
+  `ots=(style, side[, mood])` (blurred over-the-shoulder back view in front), `cut=True` (no cross-fade).
+- **glow layer:** `("glow", x, y, radius, "#rrggbb", strength[, flicker])` for lamp pools, screen light, fire.
 - **choice:** `a=(title, sub)`, `b=(title, sub)`, `hold=2.8`; last line is the narrator question.
 - **steps:** `steps=[6 short lines]`, `steps_title`; one narrator line read over it.
 - **outro:** `outro_title=[...]`; the narrator asks for comments.
 - **actor opts:** `pose` (rest, clasp, cheeks, clutch, gesture, point + `dir`, wheel, phone, open, stop, pray, reach),
-  `move=(dx, dy[, a, b])` + `walk=True`, `rot`, `still`, `tear`, `sweat`. Moods: happy, worried, sad, shock, pain.
+  `move=(dx, dy[, a, b])` + `walk=True`, `rot`, `still`, `tear`, `sweat`, `sit`, `back` (seen from behind), cover pose.
+  Moods: happy, worried, sad, shock, pain, angry, relief.
 - **thumb:** `dict(scene=i, face=(style, mood, x, y, scale), text=[(text, colour, size)], zoom, focus)`.
 
 ## Backgrounds
 `cabin`, `cabin-day`, `road-night`, `village-night`, `underpass`, `underpass-dawn`, `flat-night`, `corridor`, `stairwell`, `building-ext`, `balcony`, `street-fire`, `street-dawn`, `flat-midnight`, `corridor5`, `office-night`, `river-dusk`, `river-evening`, `lift-dark`, `lift-lit`, `corridor7`, `mela`, `mela-desk`, `room-winter`, `hospital`, `expressway`, `bathroom`, `flat-day`, `rooftop`, `street-day`, `balcony-day`, `highway-dark`, `chowki`, `chowki-dawn`, `kitchen`, `kitchen-night`, `khet-dusk`, `khet-night` (add `:blur` for close-ups)
 
 ## Foregrounds
-`front-seats`, `dash`, `balcony-rail`, `bushes`, `rail-near`
+`front-seats`, `belts` (seatbelts over Papa + Mummy in the `car()` layout), `dash`, `balcony-rail`, `bushes`, `rail-near`
 
 ## Props
-`car`, `torch`, `gps`, `rope`, `flames`, `truck`, `dupatta`, `phonelight`, `towels`, `glare`, `barrier`, `stick`, `bottle`, `peephole`, `balloons`, `angithi`, `lorry`, `bucket`, `puppy`, `kite`, `iron_rod`, `stool`, `shuttle`, `pills`, `earbuds` (opts `ear`, `music`), `heater` (opt `on`), `gas_smell` (opt `k`), `snake` (opt `gone`), `balti` (opts `splash`, `colour`), `auto` (opts `moving`, `flip`), `dinner_table` (opt `w`; list after the actors), `khamba` (opt `sparks`)
+`car` (opts `view`=side/front/rear/top/three_quarter, `lights`, `moving`, `colour`, `hazard`, `flip`; top view: y is the car's centre), `car_old`, `torch` (opt `aim`), `gps`, `rope`, `flames`, `truck`, `dupatta`, `phonelight`, `towels`, `glare`, `barrier`, `stick`, `bottle`, `peephole`, `balloons`, `angithi`, `lorry` (opts `tail`, `flip`), `bucket` (opt `on`), `puppy`, `kite`, `iron_rod`, `stool`, `shuttle`, `pills`, `earbuds` (opts `ear`, `music`), `heater` (opt `on`), `gas_smell` (opt `k`), `snake` (opt `gone`), `balti` (opts `splash`, `colour`), `auto` (opts `moving`, `flip`), `dinner_table` (opt `w`; list after the actors), `khamba` (opt `sparks`), `table_open`, `lamp_swing` (opt `amp`), `cracks` (opt `ext`), `debris`, `pillow`, `truck` (opts `ext`, `ladder_to`), `barrier` (opt `up`, animated tuple ok)
+
+Backgrounds also: `flat-quake`, `stairwell4`, `road-top`, `road-top-night` (overhead). Check any of them with
+`python gallery.py bgs props car cast` (sheets in `out/_gallery/`).
 
 ## Cast (Gemini voice)
 | style | voice | voice brief | outfit |
