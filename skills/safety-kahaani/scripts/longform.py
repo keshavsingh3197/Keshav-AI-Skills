@@ -1115,12 +1115,25 @@ def auto(d, cx, by, s, t, moving=False, flip=False):
         d.ellipse((wx - r * 0.4, y - 40 * s - r * 0.4, wx + r * 0.4, y - 40 * s + r * 0.4), fill="#8a8a8a")
     d.ellipse((X(228) - 12 * s, y - 100 * s, X(228) + 12 * s, y - 76 * s), fill="#fff6c8")
 
+def dinner_table(d, cx, by, s, t, w=900):
+    """A dining table seen from the front (list it after the actors so it hides their legs): wooden top, plates with
+    roti, dal bowls and a steel jug."""
+    top = by - 300 * s
+    d.rectangle((cx - w / 2 * s, top, cx + w / 2 * s, top + 40 * s), fill="#8a5a32", outline="#111", width=max(3, int(5 * s)))
+    d.rectangle((cx - w / 2 * s + 20 * s, top + 40 * s, cx + w / 2 * s - 20 * s, by), fill="#6e4524", outline="#111", width=max(3, int(5 * s)))
+    for k in range(4):
+        px = cx + (k - 1.5) * (w / 4.2) * s
+        d.ellipse((px - 70 * s, top - 22 * s, px + 70 * s, top + 14 * s), fill="#e8e8ea", outline="#666", width=3)  # thali
+        d.ellipse((px - 40 * s, top - 18 * s, px + 10 * s, top + 4 * s), fill="#d9a55a", outline="#8a5a20", width=2)  # roti
+        d.ellipse((px + 18 * s, top - 18 * s, px + 52 * s, top + 2 * s), fill="#e0b020", outline="#7a5a10", width=2)  # dal
+    d.rounded_rectangle((cx + w / 2 * s - 90 * s, top - 90 * s, cx + w / 2 * s - 40 * s, top), int(10 * s), fill="#c8ccd2", outline="#555", width=3)  # jug
+
 
 LPROPS = {"car": car_side, "torch": torch, "gps": gps_phone, "rope": lambda d, x, y, s, t, **o: rope(d, x, y, o["x1"], o["y1"], s, t),
           "flames": flames, "truck": fire_truck, "dupatta": dupatta, "phonelight": phone_light,
           "towels": lambda d, x, y, s, t, **o: towels(d, x, y, s, t, o["x1"]),
           "glare": glare, "barrier": barrier, "stick": stick, "bottle": bottle, "peephole": peephole_ring, "balloons": balloons, "angithi": angithi, "lorry": lorry, "bucket": bucket_rod, "puppy": puppy, "kite": kite, "iron_rod": iron_rod,
-          "stool": stool, "shuttle": shuttle, "pills": pills, "earbuds": earbuds, "heater": heater, "gas_smell": gas_smell, "snake": snake, "balti": balti, "auto": auto}
+          "stool": stool, "shuttle": shuttle, "pills": pills, "earbuds": earbuds, "heater": heater, "gas_smell": gas_smell, "snake": snake, "balti": balti, "auto": auto, "dinner_table": dinner_table}
 
 
 # =========================================================================== overlays

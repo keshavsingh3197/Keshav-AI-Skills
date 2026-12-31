@@ -1,6 +1,6 @@
 {
  "schema": "keshav-tracker/1",
- "updated": "2026-12-31 16:12 IST",
+ "updated": "2026-12-31 16:39 IST",
  "project": {
   "name": "Safety stories",
   "skill": "safety-kahaani",
@@ -367,6 +367,28 @@
    "title": "Raat 11 Baje Auto Ne Raasta Badla! 😨🛺 Chup Rahogi Ya...?",
    "lines": 14,
    "planned": "2027-02-01T21:00:00+05:30",
+   "voice_model": "gemini-3.8-flash-lite-tts",
+   "status": "storyboard + scenes",
+   "video_id": null,
+   "next": "voices + render"
+  },
+  {
+   "n": "RK-32",
+   "slug": "rk32_mummy_main_musibat_mein",
+   "title": "Mummy Bachao! Awaaz Bete Ki, Par Beta Nahi? 😱📞",
+   "lines": 14,
+   "planned": "2027-02-02T21:00:00+05:30",
+   "voice_model": "gemini-3.8-flash-lite-tts",
+   "status": "storyboard + scenes",
+   "video_id": null,
+   "next": "voices + render"
+  },
+  {
+   "n": "RK-33",
+   "slug": "rk33_gale_mein_atka_nivala",
+   "title": "Dadaji Ke Gale Mein Atka Nivala! Paani Pilaoge? 😨🍽️",
+   "lines": 14,
+   "planned": "2027-02-03T21:00:00+05:30",
    "voice_model": "gemini-3.8-flash-lite-tts",
    "status": "storyboard + scenes",
    "video_id": null,
