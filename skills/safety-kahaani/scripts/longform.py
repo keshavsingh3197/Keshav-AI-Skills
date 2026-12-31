@@ -57,6 +57,29 @@ E.STYLES.setdefault("police", dict(hair="short", outfit="tshirt", c1="#b59a5b", 
 
 
 # =========================================================================== backgrounds (static, cached)
+# ---- distinct looks: every character has their own face shape, hair and one or two details, so nobody reads as a
+# copy at small size (owner, 31 Dec: "their face looks the same, their haircut the same")
+LOOKS = {
+    "beta":    dict(hair="side", face="oval"),                                        # Rahul: side parting, long face
+    "papa":    dict(face="square"),                                                   # thin hair, glasses, moustache
+    "mummy":   dict(face="oval", nosepin=True),                                       # bun, bindi, studs, nose pin
+    "beti":    dict(face="chubby"),                                                   # pigtails, round cheeks
+    "dost":    dict(hair="curly", face="chubby"),                                     # curly mop
+    "sunny":   dict(hair="short", face="square", cap="#d7263d"),                      # red cap
+    "ajnabi":  dict(hair="short", face="square", stubble="#5b3b2c", cap="#2a2a2a"),   # stranger: dark cap, stubble
+    "nakli":   dict(hair="side", face="oval", stubble="#5b3b2c"),                     # scammer: slick hair, stubble
+    "kaka":    dict(hair="bald", hair_col="#e8e6e0", beard="#efedea", shawl="#7a4b2a", stick=True, face="oval",
+                    moustache=False),                                                 # elder: bald, white beard, shawl, stick
+    "aurat":   dict(hair="braid", face="chubby", earrings="hoop"),                    # neighbour: braid, hoops
+    "doctor":  dict(hair="bob", face="oval", bindi=False, glasses=True),              # doctor: bob cut, glasses, coat
+    "police":  dict(face="square", cap="#8c7640", badge=True),                        # khaki peaked cap + badge
+    "fireman": dict(face="round", helmet="#f2c230"),                                  # yellow helmet
+}
+for _k, _v in LOOKS.items():
+    if _k in E.STYLES:
+        E.STYLES[_k].update(_v)
+
+
 def _rgba():
     return Image.new("RGBA", (LW, LH), (0, 0, 0, 0))
 
@@ -270,8 +293,8 @@ def bg_stairwell(floor="9"):
         x = 330 + i * 160
         y = 380 + (x - 300) * 70 / 150
         d.line([(x, y), (x, y + 140)], fill="#2b2b2b", width=6)
-    d.rounded_rectangle((1560, 120, 1800, 220), 12, fill="#f3efe4", outline="#1b1b1b", width=6)
-    d.text((1680, 170), f"FLOOR {floor}", font=E.F("impact.ttf", 54), fill="#1b1b1b", anchor="mm")
+    d.rounded_rectangle((1380, 150, 1620, 250), 12, fill="#f3efe4", outline="#1b1b1b", width=6)
+    d.text((1500, 200), f"FLOOR {floor}", font=E.F("impact.ttf", 54), fill="#1b1b1b", anchor="mm")
     return im
 
 
@@ -1349,6 +1372,7 @@ def add_glow(im, x, y, r, colour, k):
 
 def draw_world(sc, t):
     im = None
+    seated = False
     fogged = not sc.get("fog")
     for item in sc["layers"]:
         kind = item[0]
@@ -1356,11 +1380,14 @@ def draw_world(sc, t):
             im, fogged = apply_fog(im, sc["fog"]), True
         if kind == "bg":
             im = get_bg(item[1]).copy()
+            seated = item[1].startswith("cabin")  # inside a car everyone sits: no legs
         elif kind == "fg":
             im.paste(get_fg(item[1]), (0, 0), get_fg(item[1]))
         elif kind == "actor":
             _, style, x, y, s, mood, look, *rest = item
             opts = rest[0] if rest else {}
+            if seated and "sit" not in opts:
+                opts = dict(opts, sit=True)
             mx, my = moved(opts, sc, t)
             x, y = x + mx, y + my
             talk = E.talking(sc, t, E.STYLES[style]["voice"])

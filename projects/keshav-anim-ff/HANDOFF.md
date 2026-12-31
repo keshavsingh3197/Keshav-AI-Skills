@@ -99,6 +99,8 @@ After every render or upload: run `tracker.py`, copy any changed `stories.py` / 
 - Sound folders still empty: brakes, crash, crowd, lift_ding, lift_hum, night, office, traffic (Commons search was
   busy; re-run `python fetch_sfx.py` when it is back). Audio is gitignored; `sfx/CREDITS.md` lists every source.
 - RK-08..35 written (storyboards + scenes, stills checked), queued 9 Jan – 5 Feb.
+- 31 Dec: characters got legs/feet and distinct looks. RK-05..07, 10, 11 were rendered before this; re-render them
+  (voices are cached, so no voice quota) if the owner wants the new look before scheduling.
 - RK-36 "Raat 3:12, Bhookamp!" (earthquake, ~3.5-4 min, 18 scenes, 3 choices) written, stills checked, queued 6 Feb.
 - `storyboard.py --check` still flags 12 older stories for 3 same-place scenes in a row: reframe each before it renders.
 - The skill's work is on branch `feat/safety-kahaani-skill`, open PR #3 (PR #2 is merged).

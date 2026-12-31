@@ -66,6 +66,10 @@ description: >-
   video. If an area truly has nothing to fix, write why in the log instead of skipping it silently.
 - **No upload without the owner's "schedule"**, every time. YouTube allows about 6 uploads a day (resets 13:30 IST).
 - Hands and poses: avoid `reach` (reads as hands-up); prefer point/open/stop/clasp/cheeks/phone/wheel.
+- **Every character looks different** (face shape, hair, one or two details; see `LOOKS` in `longform.py`). A new
+  character gets a combination nobody else has; check a side-by-side line-up before using it.
+- **Feet on the ground:** feet sit at `y + 905 * scale`. When they are inside the frame they must land on the floor
+  (or a stair); people in cars or on sofas get `"sit": True` (automatic in `cabin*` backgrounds).
 - After every render or upload, update the tracker so nothing is lost.
 
 ## Read when needed

@@ -5,6 +5,9 @@ and screens/packaging. Each improvement gets a line here (newest first). Look at
 
 | Date | Area | What changed | Why |
 |---|---|---|---|
+| 2026-12-31 | Characters | Legs + footwear for every outfit (trousers/shoes, pyjama/chappal, frock/kids' shoes); saree falls to the ankle; feet planted while breathing, swing on `walk`; `sit` hides legs, automatic in car (`cabin*`) scenes | Owner: "where is foot?" Bodies ended at the hem whenever a full figure showed |
+| 2026-12-31 | Characters | Distinct looks (`LOOKS` in longform.py): face shapes (oval/square/chubby), hair (side, curly, bald, braid, bob), hair colour, beard/stubble, cap+badge, helmet colour, shawl, walking stick, nose pin, hoops | Owner: everyone had the same face and haircut |
+| 2026-12-31 | Visual style | RK-36 stairwell: feet placed on the stair line; floor sign moved clear of the handle | Characters floated beside the stairs |
 | 2026-12-31 | Graphics | Title plate: soft dark band behind story/outro titles | Titles sat on the wall clock (RK-10 QA) |
 | 2026-12-31 | Graphics | `("glow", x, y, r, colour, k[, flicker])` light layer (lamp pools, phone light on faces, fire flicker) | Scenes were flat-lit; night scenes had no light sources |
 | 2026-12-31 | Graphics | New props `lamp_swing`, `cracks` (animated), `debris`, `pillow`, `table_open`; backgrounds `flat-quake`, `stairwell4` (stairwell sign takes a floor) | Earthquake story needed them; reusable for any disaster scene |
@@ -27,7 +30,8 @@ and screens/packaging. Each improvement gets a line here (newest first). Look at
 ## Ideas waiting for a run
 - Pacing: 12 older stories still have 3 same-place scenes in a row (`storyboard.py --check`); reframe each before it renders.
 - Graphics: a real flower-pot prop falling (RK-36 uses debris chips); a lit "LIFT BAND" display.
-- Characters: Verma Uncle (kaka) and Papa look close at small size; give kaka a shawl or walking stick.
+- Characters: the `cover` pose hides the face; raise the hands to the crown.
+- Characters: all eyes are identical; try eye shapes per character (narrow, almond, big) next.
 - Sound: lift_ding, lift_hum, crowd, traffic, night, office, brakes, crash still empty; try again when Commons search is back.
 - Thumbnail: try a two-face split (worried face vs. the danger) and check click-through against the single face.
 - Lying-down poses look stiff (rot 70-80 on a standing figure); a proper lying pose would read better in hospital scenes.
