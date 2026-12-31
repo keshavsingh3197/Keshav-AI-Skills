@@ -17,7 +17,7 @@
 - **thumb:** `dict(scene=i, face=(style, mood, x, y, scale), text=[(text, colour, size)], zoom, focus)`.
 
 ## Backgrounds
-`cabin`, `road-night`, `village-night`, `underpass`, `underpass-dawn`, `flat-night`, `corridor`, `stairwell`, `building-ext`, `balcony`, `street-fire`, `street-dawn`, `flat-midnight`, `corridor5`, `office-night`, `river-dusk`, `river-evening`, `lift-dark`, `lift-lit`, `corridor7`, `mela`, `mela-desk`, `room-winter`, `hospital`, `expressway`, `bathroom`, `flat-day`, `rooftop`, `street-day`, `balcony-day`, `highway-dark`, `chowki`, `chowki-dawn`, `kitchen`, `kitchen-night`, `khet-dusk`, `khet-night` (add `:blur` for close-ups)
+`cabin`, `cabin-day`, `road-night`, `village-night`, `underpass`, `underpass-dawn`, `flat-night`, `corridor`, `stairwell`, `building-ext`, `balcony`, `street-fire`, `street-dawn`, `flat-midnight`, `corridor5`, `office-night`, `river-dusk`, `river-evening`, `lift-dark`, `lift-lit`, `corridor7`, `mela`, `mela-desk`, `room-winter`, `hospital`, `expressway`, `bathroom`, `flat-day`, `rooftop`, `street-day`, `balcony-day`, `highway-dark`, `chowki`, `chowki-dawn`, `kitchen`, `kitchen-night`, `khet-dusk`, `khet-night` (add `:blur` for close-ups)
 
 ## Foregrounds
 `front-seats`, `dash`, `balcony-rail`, `bushes`, `rail-near`

@@ -77,16 +77,18 @@ def _trees(d, base, colour, seed, n=14, hmin=160, hmax=320):
         d.rectangle((x - 10, base - 20, x + 10, base + 30), fill=colour)
 
 
-def bg_car_cabin():
-    """Inside the car at night, camera on the dashboard looking back: side windows, rear window, rear seat."""
-    im = Image.new("RGB", (LW, LH), "#1a1d26")
+def bg_car_cabin(day=False):
+    """Inside the car, camera on the dashboard looking back: side windows, rear window, rear seat. day=True: parked in
+    hard sunshine (bright glass, warm cabin, no cabin light)."""
+    im = Image.new("RGB", (LW, LH), "#1a1d26" if not day else "#4a3a30")
     d = ImageDraw.Draw(im)
     for box in WINDOWS:
-        d.rounded_rectangle(box, 40, fill="#0c1430")
+        d.rounded_rectangle(box, 40, fill="#0c1430" if not day else "#ffe9a8")
         x0, y0, x1, y1 = box
-        _trees(d, y1 - 30, "#060a18", seed=x0, n=5, hmin=60, hmax=150)
-    d.rounded_rectangle((-40, -60, LW + 40, 120), 60, fill="#2a2e3a")  # roof liner
-    d.ellipse((880, 40, 1040, 90), fill="#f3e3a0")  # cabin light
+        _trees(d, y1 - 30, "#060a18" if not day else "#b9a46a", seed=x0, n=5, hmin=60, hmax=150)
+    d.rounded_rectangle((-40, -60, LW + 40, 120), 60, fill="#2a2e3a" if not day else "#6a5646")  # roof liner
+    if not day:
+        d.ellipse((880, 40, 1040, 90), fill="#f3e3a0")  # cabin light
     d.rounded_rectangle((330, 520, 1590, 1000), 70, fill="#3a3340", outline="#111", width=8)  # rear bench
     d.rounded_rectangle((330, 520, 1590, 600), 50, fill="#463d4d")
     return im
@@ -672,7 +674,7 @@ def bg_blur(name):
     return base.resize((LW // 4, LH // 4), Image.BILINEAR).filter(ImageFilter.GaussianBlur(4)).resize((LW, LH), Image.BILINEAR)
 
 
-_BG = {"cabin": bg_car_cabin, "road-night": bg_road_night, "village-night": bg_village_night,
+_BG = {"cabin": bg_car_cabin, "cabin-day": lambda: bg_car_cabin(True), "road-night": bg_road_night, "village-night": bg_village_night,
        "underpass": bg_underpass, "underpass-dawn": lambda: bg_underpass(True),
        "flat-night": bg_flat_night, "corridor": bg_corridor, "stairwell": bg_stairwell, "building-ext": bg_building_ext,
        "balcony": bg_balcony, "street-fire": bg_street_fire, "street-dawn": lambda: bg_street_fire(True),

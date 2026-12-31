@@ -2846,3 +2846,166 @@ BIJLI = dict(slug="rk27_aaj_raat_bijli_kategi", thumb=dict(scene=1, face=("papa"
           "1930 helpline", "cyber fraud hindi", "family story hindi", "suspense story hindi", "moral story hindi"]))
 
 STORIES.append(BIJLI)
+
+
+# --------------------------------------------------------------------------- RK-28  child left in a parked car in the sun (storyboard: storyboards/rk28_band_gaadi_mein_gudiya.md)
+def parked(*actors, car_x=1250):
+    """street-day with the family car parked at the kerb (engine off)."""
+    return [("bg", "street-day"), ("prop", "car", car_x, 960, 1.0, {"lights": False, "colour": "#3d6fb3"}), *actors]
+
+
+GAADI = dict(slug="rk28_band_gaadi_mein_gudiya", thumb=dict(scene=1, face=("beti", "sad", 1660, 620, 1.1),
+                                                          text=[("BAS 5 MINUTE...", "white", 130), ("GAADI MEIN BACHCHI!", RED, 120)]),
+             scenes=[
+    dict(kind="story", layers=parked(("actor", "papa", 760, 620, 0.62, "happy", (1, 0.2), {"pose": "phone"})),
+         cam=(1.0, 1.05, 0.5, 0.6), chips=[("DOPAHAR 1 BAJE · 41°C · BANK KE BAAHAR", "white", "#111", 0)],
+         title=[("DOPAHAR 1 BAJE", "white", 110), ("41 DEGREE...", YEL, 110)],
+         lines=[("papa", "Papa", "गुड़िया पीछे सो गई है, उठाऊँगा तो रोएगी। बस पाँच मिनट, बैंक से पैसे निकालकर आता हूँ।", ["Gudiya peechhe SO gayi hai, uthaunga to royegi.", "Bas PAANCH minute, bank se aata hoon."], "father, in a hurry, talking to himself"),
+                ("papa", "Papa", "शीशा थोड़ा खुला छोड़ देता हूँ, हवा आती रहेगी।", ["SHEESHA thoda khula chhod deta hoon,", "HAWA aati rahegi."], "father, sure it is fine")]),
+    dict(kind="story", layers=[("bg", "cabin-day"), ("actor", "beti", 960, 480, 0.5, "sad", (1, 0.2), {"pose": "clasp", "tear": True})],
+         red=True, cam=(1.04, 1.12, 0.5, 0.5), chips=[("20 MINUTE BAAD · ANDAR 55°C", RED, "white", 0)],
+         lines=[("beti", "Gudiya", "पापा... बहुत गर्मी... दरवाज़ा नहीं खुल रहा... पापा...", ["Papa... bahut GARMI...", "...darwaza nahi KHUL raha... papa..."], "little girl crying weakly, hot and tired")]),
+    dict(kind="story", layers=parked(("actor", "aurat", 520, 630, 0.6, "worried", (1, 0.2), {"pose": "stop"}),
+                                     ("actor", "dost", 800, 630, 0.6, "shock", (1, 0.2), {"pose": "point", "dir": 1})),
+         shake=(3, 0.8), cam=(1.0, 1.06, 0.55, 0.6), chips=[("GAADI MEIN BACHCHI · PASEENE SE LATHPATH", RED, "white", 0)],
+         lines=[("dost", "Aman", "आंटी देखो! गाड़ी में बच्ची बंद है! पसीने से भीगी है, आँखें बंद हो रही हैं!", ["Aunty dekho! Gaadi mein BACHCHI band hai!", "PASEENE se bheegi, aankhein BAND ho rahi hain!"], "young man, alarmed"),
+                ("aurat", "Raahgir aunty", "रुको बेटा, मालिक आता होगा। शीशा तोड़ा तो तुम पर ही केस हो जाएगा।", ["Ruko beta, MAALIK aata hoga.", "Sheesha toda to tum par hi CASE ho jaayega."], "passer-by woman, nervous")]),
+    dict(kind="choice", hold=2.8, a=("MAALIK KA INTEZAAR", "sheesha mat todo"), b=("112 + SHEESHA TODO", "bachchi se door wala"),
+         lines=[("narr", "", "आप क्या करते? मालिक का इंतज़ार करते... या एक सौ बारह बुलाकर शीशा तोड़ते?",
+                 ["Aap kya karte?", "MAALIK ka intezaar... ya 112 aur SHEESHA todo?"], ASK)]),
+    dict(kind="story", layers=parked(("actor", "dost", 900, 630, 0.6, "worried", (1, 0.2), {"pose": "phone"}),
+                                     ("actor", "aurat", 600, 630, 0.6, "worried", (1, 0.2), {"pose": "clasp"})),
+         fx=[("glass", 1.6)], cam=(1.0, 1.06, 0.55, 0.6), chips=[("112 PAR CALL · DOOR WALA SHEESHA", YEL, "#111", 0)],
+         lines=[("dost", "Aman", "हेलो एक सौ बारह? स्टेट बैंक के बाहर, नीली कार में बच्ची बंद है, बेहोश हो रही है! मैं शीशा तोड़ रहा हूँ।",
+                 ["Hello 112? Bank ke baahar NEELI car mein bachchi band,", "BEHOSH ho rahi hai! Main SHEESHA tod raha hoon."], "young man on phone, fast and clear"),
+                ("dost", "Aman", "बच्ची से दूर वाला शीशा, आंटी, पीछे हटो!", ["Bachchi se DOOR wala sheesha,", "aunty, PEECHHE hato!"], "young man, firm")]),
+    dict(kind="story", layers=[("bg", "street-day"),
+                               ("actor", "papa", 1240, 620, 0.62, "shock", (-1, 0.2), {"pose": "cheeks"}),
+                               ("actor", "dost", 760, 630, 0.6, "worried", (1, 0.2), {"pose": "clasp"}),
+                               ("actor", "beti", 980, 700, 0.46, "sad", (-1, 0.2), {"rot": 20})],
+         cam=(1.0, 1.06, 0.5, 0.6), chips=[("CHHAAON · GEELA KAPDA · 108", "white", "#111", 0)],
+         lines=[("papa", "Papa", "गुड़िया! मैं तो बस पंद्रह मिनट... शीशा भी खुला छोड़ा था!", ["GUDIYA! Main to bas PANDRAH minute...", "...sheesha bhi KHULA chhoda tha!"], "father horrified, breathless"),
+                ("dost", "Aman", "अंकल, धूप में बंद गाड़ी दस मिनट में भट्ठी बन जाती है। थोड़ा खुला शीशा कुछ नहीं करता।",
+                 ["Uncle, dhoop mein band gaadi das minute mein BHATTHI.", "Thoda khula sheesha KUCHH nahi karta."], "young man, serious")]),
+    dict(kind="choice", hold=2.8, a=("ZABARDASTI THANDA PAANI", "jaldi pilao"), b=("CHHAAON, GEELA KAPDA", "hosh ho to ghoont-ghoont, 108"),
+         lines=[("narr", "", "और बच्ची सुस्त हो तो? ज़बरदस्ती ढेर सारा ठंडा पानी पिलाते... या छाँव में गीले कपड़े से ठंडा करते?",
+                 ["Aur bachchi SUST ho to?", "Zabardasti PAANI... ya CHHAAON aur GEELA kapda?"], ASK)]),
+    dict(kind="story", layers=[("bg", "hospital"),
+                               ("actor", "doctor", 700, 600, 0.62, "happy", (1, 0.2), {"pose": "open"}),
+                               ("actor", "papa", 940, 600, 0.62, "sad", (-1, 0.2), {"pose": "clasp"}),
+                               ("actor", "beti", 1150, 680, 0.48, "happy", (-1, 0.2))],
+         cam=(1.0, 1.04, 0.5, 0.5), chips=[("HEAT STROKE · SAHI WAQT PE BACHI", "white", "#111", 0)],
+         lines=[("doctor", "Doctor", "हीट स्ट्रोक था। उस लड़के ने जल्दी निकाला और छाँव में गीले कपड़े से ठंडा किया, इसीलिए बच गई। बेहोश बच्चे को ज़बरदस्ती पानी नहीं, साँस में जा सकता है।",
+                 ["HEAT STROKE tha. Jaldi nikaala, CHHAAON mein thanda kiya, isliye bachi.", "BEHOSH bachche ko zabardasti PAANI nahi."], "doctor, kind but serious"),
+                ("doctor", "Doctor", "बच्चे को गाड़ी में दो मिनट के लिए भी अकेला मत छोड़िए, एसी चालू हो तब भी नहीं।",
+                 ["Bachche ko gaadi mein DO minute bhi akela mat chhodiye,", "AC chalu ho tab bhi NAHI."], "doctor, firm")]),
+    dict(kind="story", layers=parked(("actor", "papa", 600, 620, 0.62, "happy", (1, 0.2), {"pose": "open"}),
+                                     ("actor", "beti", 820, 690, 0.48, "happy", (-1, 0.2), {"pose": "point", "dir": -1})),
+         cam=(1.0, 1.04, 0.45, 0.6), chips=[("AGLE HAFTE · GAADI LOCK SE PEHLE PEECHHE DEKHO", "white", "#111", 0)],
+         lines=[("beti", "Gudiya", "पापा, अब मैं बैंक भी आपके साथ चलूँगी! गाड़ी में अकेले नहीं!", ["Papa, ab main BANK bhi aapke saath chalungi!", "Gaadi mein AKELE nahi!"], "little girl, cheerful"),
+                ("papa", "Papa", "हमेशा। और लॉक करने से पहले पीछे की सीट देखूँगा।", ["HAMESHA.", "Aur LOCK se pehle PEECHHE ki seat dekhunga."], "father, warm, learned")]),
+    dict(kind="steps", steps_title="BACHCHA + GAADI: YAAD RAKHO",
+         steps=["2 MINUTE BHI AKELA NAHI", "THODA KHULA SHEESHA BEKAAR", "LOCK SE PEHLE PEECHHE DEKHO",
+                "BAND BACHCHA DIKHE? 112", "DOOR WALA SHEESHA TODO", "CHHAAON, GEELA KAPDA, 108"],
+         lines=[("narr", "", "बच्चे को गाड़ी में दो मिनट के लिए भी अकेला मत छोड़ो। धूप में बंद गाड़ी कुछ ही मिनट में भट्ठी बन जाती है, थोड़ा खुला शीशा कुछ नहीं करता। गाड़ी लॉक करने से पहले हमेशा पीछे की सीट देखो। किसी गाड़ी में बच्चा बंद दिखे, तो तुरंत एक सौ बारह बुलाओ, और बच्चा बेहाल हो तो बच्चे से दूर वाला शीशा तोड़ो। बाहर निकालकर छाँव में, गीले कपड़े से ठंडा करो, होश में हो तो घूँट-घूँट पानी दो, और एक सौ आठ बुलाओ।",
+                 ["2 minute bhi AKELA nahi.", "Thoda khula SHEESHA bekaar.", "LOCK se pehle PEECHHE dekho.",
+                  "Band bachcha dikhe? 112.", "DOOR wala sheesha todo.", "CHHAAON, geela kapda, 108."], None)]),
+    dict(kind="outro", layers=parked(("actor", "papa", 420, 620, 0.6, "happy", (1, 0.2), {"pose": "open"}),
+                                     ("actor", "mummy", 620, 620, 0.6, "happy", (1, 0.2)),
+                                     ("actor", "dost", 820, 630, 0.58, "happy", (1, 0.2), {"pose": "stop"}),
+                                     ("actor", "beti", 1000, 690, 0.48, "happy", (1, 0.2)), car_x=1500),
+         cam=(1.04, 1.0, 0.45, 0.6), outro_title=[("GHAR MEIN CHHOTA BACHCHA?", "white", 90), ("SHARE KARO", YEL, 130)],
+         lines=[("narr", "", "आपके घर में छोटा बच्चा है और गाड़ी भी? ये वीडियो हर माता-पिता को भेजो, और कमेंट में बताओ।",
+                 ["Ghar mein chhota BACHCHA aur GAADI bhi?", "Ye video har MAATA-PITA ko bhejo, aur COMMENT karo."], None)]),
+], seo=dict(
+    title="Bas 5 Minute... Band Gaadi Mein Bachchi! 😱🚗 Sheesha Todoge? | Raat Ki Kahaani",
+    description=("दोपहर एक बजे, इकतालीस डिग्री, पापा 'बस पाँच मिनट' के लिए बैंक गए… सोती गुड़िया बंद गाड़ी में। "
+                 "बीस मिनट बाद एक लड़के ने उसे पसीने से भीगा, बेहाल देखा। आंटी बोलीं 'शीशा तोड़ा तो केस होगा!' आप क्या करते?\n\n"
+                 "✅ बच्चे और गाड़ी:\n"
+                 "1. बच्चे को गाड़ी में दो मिनट भी अकेला मत छोड़ो, AC चालू हो तब भी नहीं\n"
+                 "2. थोड़ा खुला शीशा गर्मी नहीं रोकता\n"
+                 "3. लॉक करने से पहले पीछे की सीट देखो\n"
+                 "4. किसी गाड़ी में बच्चा बंद दिखे: तुरंत 112\n"
+                 "5. बच्चा बेहाल हो: बच्चे से दूर वाला शीशा तोड़ो\n"
+                 "6. छाँव, गीला कपड़ा, होश हो तो घूँट-घूँट पानी, 108\n\n"
+                 "🎭 कहानी और किरदार काल्पनिक हैं; सुरक्षा सलाह असली है।\n"
+                 "🌙 Raat Ki Kahaani — har kahaani mein ek sabak. Subscribe karein!\n\n"
+                 "#hindistory #animatedstory #raatkikahaani #childsafety #heatstroke #2danimation"),
+    tags=["child left in car", "raat ki kahani", "hindi animated story", "heat stroke child", "car safety hindi",
+          "parenting tips hindi", "112 helpline", "summer safety", "suspense story hindi", "moral story hindi"]))
+
+STORIES.append(GAADI)
+
+
+# --------------------------------------------------------------------------- RK-29  fake TV-show lottery call (storyboard: storyboards/rk29_25_lakh_ki_lottery.md)
+LOTTERY = dict(slug="rk29_25_lakh_ki_lottery", thumb=dict(scene=1, face=("kaka", "happy", 1660, 600, 1.0),
+                                                        text=[("25 LAKH JEETE!", "white", 140), ("PEHLE TAX BHEJO?", RED, 130)]),
+               scenes=[
+    dict(kind="story", layers=ghar(("actor", "kaka", 640, 600, 0.62, "happy", (1, 0.2), {"pose": "phone"}),
+                                   ("actor", "mummy", 940, 600, 0.62, "worried", (-1, 0.2))),
+         cam=(1.0, 1.05, 0.45, 0.55), chips=[("WHATSAPP CALL · 'TV SHOW LOTTERY' PHOTO", "white", "#111", 0)],
+         title=[("SUBAH 11 BAJE", "white", 110), ("LOTTERY LAG GAYI!", YEL, 110)],
+         lines=[("kaka", "Dadaji", "बहू! मेरी पच्चीस लाख की लॉटरी लगी है! व्हाट्सऐप पर फ़ोटो भी आई है, टीवी वाले शो की!", ["Bahu! Meri PACHCHEES LAAKH ki lottery lagi hai!", "WhatsApp par PHOTO bhi aayi hai!"], "grandfather thrilled"),
+                ("mummy", "Mummy", "पापाजी, आपने लॉटरी का टिकट कब लिया था?", ["Papaji, aapne lottery ka TICKET", "kab liya tha?"], "daughter-in-law, puzzled")]),
+    dict(kind="story", layers=call("happy"), cam=(1.0, 1.05, 0.5, 0.5), chips=[("'LOTTERY MANAGER' · +92 NUMBER", RED, "white", 0)],
+         lines=[("nakli", "Manager", "बधाई हो सर! आपके सिम कार्ड नंबर पर पच्चीस लाख निकले हैं। बस बारह हज़ार पाँच सौ टैक्स आज भेज दीजिए, कल पैसे खाते में।",
+                 ["BADHAAI ho sir! Aapke SIM number par 25 lakh nikle hain.", "Bas 12,500 TAX aaj bhej dijiye, kal paise khaate mein."], "fast cheerful caller, a showman")]),
+    dict(kind="story", layers=ghar(("actor", "kaka", 640, 600, 0.62, "happy", (1, 0.2), {"pose": "phone"}),
+                                   ("actor", "beti", 900, 680, 0.5, "shock", (-1, 0.2), {"pose": "stop"})),
+         cam=(1.04, 1.1, 0.4, 0.55), chips=[("JEETNE KE LIYE PEHLE PAISE?", YEL, "#111", 0)],
+         lines=[("kaka", "Dadaji", "सिर्फ़ बारह हज़ार! पच्चीस लाख के सामने क्या है। पेंशन वाले खाते से भेज देता हूँ।", ["Sirf BAARAH hazaar! 25 lakh ke saamne kya hai.", "PENSION wale khaate se bhej deta hoon."], "grandfather, excited, reaching for phone"),
+                ("beti", "Priya", "दादाजी रुको! जो इनाम जीता हो, उसके लिए पहले पैसे क्यों भेजें?", ["Dadaji RUKO!", "Inaam ke liye PEHLE paise kyon bhejein?"], "teenage granddaughter, sharp")]),
+    dict(kind="choice", hold=2.8, a=("TAX BHEJ DO", "25 lakh aayenge"), b=("CALL KAATO", "bina ticket lottery nahi"),
+         lines=[("narr", "", "आप क्या करते? पच्चीस लाख के लिए टैक्स भेज देते... या कॉल काट देते?",
+                 ["Aap kya karte?", "TAX bhej dete... ya CALL kaat dete?"], ASK)]),
+    dict(kind="story", layers=ghar(("actor", "beti", 760, 680, 0.5, "worried", (1, 0.2), {"pose": "point", "dir": 1}),
+                                   ("actor", "kaka", 1000, 600, 0.62, "sad", (-1, 0.2), {"pose": "clasp"})),
+         cam=(1.0, 1.06, 0.5, 0.55), chips=[("TICKET NAHI = LOTTERY NAHI", YEL, "#111", 0)],
+         lines=[("beti", "Priya", "दादाजी, आपने टिकट ही नहीं लिया तो लॉटरी कैसे? और टीवी शो कभी फ़ोन करके पैसे नहीं माँगता। ये प्लस नौ दो वाला नंबर तो विदेशी है!",
+                 ["Dadaji, TICKET hi nahi liya to lottery kaise?", "Aur ye +92 wala number to VIDESHI hai!"], "granddaughter, gentle but firm"),
+                ("kaka", "Dadaji", "सच में... मैं तो ख़ुशी में भूल ही गया।", ["Sach mein...", "...main to KHUSHI mein bhool hi gaya."], "grandfather, embarrassed")]),
+    dict(kind="story", layers=call("worried", {"pose": "point"}), cam=(1.0, 1.06, 0.5, 0.5), shake=(3, 0.8),
+         chips=[("DOBARA CALL · 'BAS AADHAAR BHEJ DO'", RED, "white", 0)],
+         lines=[("nakli", "Manager", "सर, टैक्स मत दीजिए, कोई बात नहीं! बस आधार कार्ड की फ़ोटो और बैंक पासबुक भेज दीजिए, वेरिफ़िकेशन के लिए।",
+                 ["Sir, TAX mat dijiye, koi baat nahi!", "Bas AADHAAR ki photo aur PASSBOOK bhej dijiye."], "caller, sweet and pushy")]),
+    dict(kind="choice", hold=2.8, a=("SIRF AADHAAR BHEJ DO", "paise to nahi maange"), b=("KUCHH NAHI · BLOCK", "report karo"),
+         lines=[("narr", "", "और अब वो सिर्फ़ आधार और पासबुक माँगे? आप भेज देते... या कुछ नहीं भेजते और ब्लॉक करते?",
+                 ["Aur ab sirf AADHAAR aur PASSBOOK maange?", "Bhej dete... ya KUCHH nahi, BLOCK?"], ASK)]),
+    dict(kind="story", layers=ghar(("actor", "kaka", 600, 600, 0.62, "happy", (1, 0.2), {"pose": "phone"}),
+                                   ("actor", "beti", 860, 680, 0.5, "happy", (-1, 0.2), {"pose": "open"}),
+                                   ("actor", "mummy", 1080, 600, 0.62, "happy", (-1, 0.2))),
+         cam=(1.0, 1.04, 0.5, 0.55), chips=[("BLOCK · REPORT · SANCHAR SAATHI / 1930", "white", "#111", 0)],
+         lines=[("beti", "Priya", "आधार और पासबुक से वो आपके नाम पर लोन या नया सिम निकाल सकते हैं। ब्लॉक किया, और संचार साथी पर नंबर रिपोर्ट भी।",
+                 ["AADHAAR aur PASSBOOK se aapke naam par LOAN ya SIM nikal sakte hain.", "BLOCK kiya, aur Sanchar Saathi par REPORT bhi."], "granddaughter, proud"),
+                ("kaka", "Dadaji", "आज से नियम: जो लॉटरी मैंने ख़रीदी नहीं, वो मेरी नहीं!", ["Aaj se NIYAM:", "jo lottery maine KHAREEDI nahi, wo meri NAHI!"], "grandfather laughing")]),
+    dict(kind="steps", steps_title="LOTTERY SCAM: YAAD RAKHO",
+         steps=["TICKET NAHI = LOTTERY NAHI", "INAAM KE LIYE PEHLE PAISA? SCAM", "TV SHOW CALL PE PAISE NAHI MAANGTA",
+                "AADHAAR, PASSBOOK, OTP NAHI", "VIDESHI / ANJAAN NUMBER = SHAK", "BLOCK + REPORT · PAISE KATE? 1930"],
+         lines=[("narr", "", "जो लॉटरी आपने ख़रीदी ही नहीं, वो कभी नहीं लगती। इनाम देने के लिए जो पहले टैक्स या फ़ीस माँगे, वो ठग है। कोई टीवी शो या कंपनी फ़ोन करके पैसे नहीं माँगती। आधार की फ़ोटो, पासबुक या ओ टी पी किसी अनजान को मत भेजो। ऐसे नंबर को ब्लॉक करो, संचार साथी पर रिपोर्ट करो, और पैसे कट जाएँ तो तुरंत उन्नीस सौ तीस पर कॉल करो।",
+                 ["Ticket NAHI = lottery NAHI.", "Inaam ke liye PEHLE paisa? SCAM.", "TV show call pe paise NAHI maangta.",
+                  "AADHAAR, passbook, OTP nahi.", "Videshi / anjaan NUMBER = shak.", "BLOCK + REPORT, paise kate? 1930."], None)]),
+    dict(kind="outro", layers=ghar(("actor", "papa", 420, 610, 0.6, "happy", (1, 0.2), {"pose": "open"}),
+                                   ("actor", "mummy", 620, 610, 0.6, "happy", (1, 0.2)),
+                                   ("actor", "kaka", 820, 610, 0.6, "happy", (1, 0.2), {"pose": "stop"}),
+                                   ("actor", "beti", 1000, 680, 0.5, "happy", (1, 0.2))),
+         cam=(1.04, 1.0, 0.45, 0.6), outro_title=[("DADA-DADI KO DIKHAO", "white", 100), ("SHARE KARO", YEL, 130)],
+         lines=[("narr", "", "आपके घर के बड़ों को भी ऐसा कॉल आया है? ये वीडियो उन्हें ज़रूर दिखाओ, और कमेंट में बताओ।",
+                 ["Ghar ke BADON ko bhi aisa call aaya hai?", "Ye video unhe zaroor DIKHAO, aur COMMENT karo."], None)]),
+], seo=dict(
+    title="Dadaji Ki 25 Lakh Ki Lottery! Pehle Tax Bhejo? 🤑😨 | Raat Ki Kahaani",
+    description=("व्हाट्सऐप पर टीवी शो वाली फ़ोटो, और कॉल: 'बधाई हो! आपके सिम नंबर पर पच्चीस लाख निकले हैं, बस बारह हज़ार पाँच सौ टैक्स भेज दो।' "
+                 "दादाजी पेंशन के खाते से भेजने ही वाले थे… आप क्या करते?\n\n"
+                 "✅ लॉटरी / इनाम स्कैम से बचो:\n"
+                 "1. जो लॉटरी ख़रीदी नहीं, वो कभी नहीं लगती\n"
+                 "2. इनाम के लिए पहले टैक्स / फ़ीस माँगे = ठगी\n"
+                 "3. कोई टीवी शो या कंपनी कॉल पर पैसे नहीं माँगती\n"
+                 "4. आधार की फ़ोटो, पासबुक, OTP किसी अनजान को नहीं\n"
+                 "5. विदेशी / अनजान नंबर से कॉल पर शक करो\n"
+                 "6. ब्लॉक करो, Sanchar Saathi पर रिपोर्ट; पैसे कटे तो 1930\n\n"
+                 "🎭 कहानी और किरदार काल्पनिक हैं; सुरक्षा सलाह असली है।\n"
+                 "🌙 Raat Ki Kahaani — har kahaani mein ek sabak. Subscribe karein!\n\n"
+                 "#hindistory #animatedstory #raatkikahaani #lotteryscam #cyberfraud #2danimation"),
+    tags=["lottery scam", "raat ki kahani", "hindi animated story", "tv show lottery fraud", "whatsapp lottery call",
+          "senior citizen scam", "1930 helpline", "cyber fraud hindi", "family story hindi", "moral story hindi"]))
+
+STORIES.append(LOTTERY)

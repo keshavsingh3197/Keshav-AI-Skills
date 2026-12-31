@@ -1,6 +1,6 @@
 {
  "schema": "keshav-tracker/1",
- "updated": "2026-12-31 15:39 IST",
+ "updated": "2026-12-31 16:04 IST",
  "project": {
   "name": "Safety stories",
   "skill": "safety-kahaani",
@@ -323,6 +323,28 @@
    "title": "'Aaj Raat 9:30 Bijli Kategi' SMS! Officer Ka Number? 😨⚡",
    "lines": 14,
    "planned": "2027-01-28T21:00:00+05:30",
+   "voice_model": "gemini-3.8-flash-lite-tts",
+   "status": "storyboard + scenes",
+   "video_id": null,
+   "next": "voices + render"
+  },
+  {
+   "n": "RK-28",
+   "slug": "rk28_band_gaadi_mein_gudiya",
+   "title": "Bas 5 Minute... Band Gaadi Mein Bachchi! 😱🚗 Sheesha Todoge?",
+   "lines": 17,
+   "planned": "2027-01-29T21:00:00+05:30",
+   "voice_model": "gemini-3.8-flash-lite-tts",
+   "status": "storyboard + scenes",
+   "video_id": null,
+   "next": "voices + render"
+  },
+  {
+   "n": "RK-29",
+   "slug": "rk29_25_lakh_ki_lottery",
+   "title": "Dadaji Ki 25 Lakh Ki Lottery! Pehle Tax Bhejo? 🤑😨",
+   "lines": 14,
+   "planned": "2027-01-30T21:00:00+05:30",
    "voice_model": "gemini-3.8-flash-lite-tts",
    "status": "storyboard + scenes",
    "video_id": null,
