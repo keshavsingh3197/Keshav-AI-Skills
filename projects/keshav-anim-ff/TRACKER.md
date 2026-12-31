@@ -1,0 +1,115 @@
+# KESHAV ANIM FF — production tracker
+
+_Updated 2026-12-31 14:14 IST by `tracker.py`. Source of truth for what is made, what is left and what is scheduled._
+
+## At a glance
+
+- **21:00 Raat Ki Kahaani:** 0 scheduled (up to none), 17 still to finish.
+- **12:30 POV Safety shorts:** 16 scheduled (up to 2027-01-17).
+- **19:00 Viral 2D Comedy:** made in AnimStudio, scheduled up to 2027-02-20 (EP-53).
+- **Sound folders still empty:** alarm_bell, brakes, cough, crash, crowd, door_open, fire, glass, horn, hospital, lift_ding, lift_hum, night, office, phone_ring, river, siren, splash, traffic, wind (see `sfx/NEEDED.md`).
+
+## What still needs doing (in order)
+
+| # | Story | Status | Next step | Planned slot |
+|---|---|---|---|---|
+| RK-01 | Raat 11:40, GPS Ne Paani Bhare Underpass Ka Shortcut Dikhaya: Gaadi Nikaloge Ya Waapas Mudoge? 😱 | rendered | frames check + schedule (last try: YouTube daily upload limit; retry after 13:30 IST) | 2027-01-02 21:00 |
+| RK-02 | Raat 2:15, 9th Floor Pe Aag: Lift Loge Ya Seedhi? 😱🔥 | rendered | frames check + schedule | 2027-01-03 21:00 |
+| RK-03 | Raat 1:10, Highway Pe Aurat Madad Maang Rahi Hai: Rukoge Ya Nahi? 😨🚗 | rendered | frames check + schedule | 2027-01-04 21:00 |
+| RK-04 | Raat 12:20, Darwaze Pe 'Bijli Wala': Khologe Ya Nahi? 😱🚪 | rendered | frames check + schedule | 2027-01-05 21:00 |
+| RK-05 | Shaam 6 Baje, Dost Nadi Mein Doob Raha Hai: Kood Ke Bachaoge? 😢🌊 | needs voices | 11 voice lines failed (quota); re-run render after 13:30 IST | 2027-01-06 21:00 |
+| RK-06 | Raat 10:40, Lift Beech Mein Atak Gayi: Darwaza Kholke Koodoge? 😰🛗 | storyboard + scenes | voices + render | 2027-01-07 21:00 |
+| RK-07 | Mele Mein Gudiya Kho Gayi: Anjaan Uncle Ke Saath Jaayegi? 😢🎡 | storyboard + scenes | voices + render | 2027-01-08 21:00 |
+| RK-08 | Band Kamre Mein Angithi: Subah Uthoge? 😨🔥 | storyboard + scenes | voices + render | 2027-01-09 21:00 |
+| RK-09 | Subah 5:50, Kohre Mein Expressway: Overtake Karoge? 😱🌫️ | storyboard + scenes | voices + render | 2027-01-10 21:00 |
+| RK-10 | 5,000 Ka Loan, 12,000 Ki Dhamki: Rahul Chhupayega Ya Batayega? 😰📱 | storyboard + scenes | voices + render | 2027-01-11 21:00 |
+| RK-11 | Subah 6:30, Bucket Mein Rod: Gudiya Ko Current! Pakdoge Ya Switch? 😱⚡ | storyboard + scenes | voices + render | 2027-01-12 21:00 |
+| RK-12 | Gali Ke Pille Ne Kaata: Haldi Lagaoge Ya Teeka? 😢🐶 | storyboard + scenes | voices + render | 2027-01-14 21:00 |
+| RK-13 | Sankranti Pe Patang Taar Mein Atki: Lohe Ki Rod Se Nikaaloge? 😱🪁 | storyboard + scenes | voices + render | 2027-01-13 21:00 |
+| RK-14 | Dadaji Ko Video Call Pe 'Digital Arrest' 😨📱 Paise Bhejoge? | storyboard + scenes | voices + render | 2027-01-15 21:00 |
+| RK-15 | Gudiya Ne Sikka Nigal Liya 😱 Paani Pilaoge Ya Peeth Pe Thapki? | storyboard + scenes | voices + render | 2027-01-16 21:00 |
+| RK-16 | Garam Kadhai Ka Tel Gira 😭🔥 Toothpaste Lagaoge Ya Paani? | storyboard + scenes | voices + render | 2027-01-17 21:00 |
+| RK-17 | Online Dost Ne Akele Milne Bulaya 😨📱 Jaoge Ya Batoge? | storyboard + scenes | voices + render | 2027-01-18 21:00 |
+
+## Raat Ki Kahaani (long, 16:9, 21:00 IST)
+
+| # | Slug | Title | Voice lines | Voice model | Status | YouTube id | Publishes |
+|---|---|---|---|---|---|---|---|
+| RK-01 | `rk01_gps_shortcut_underpass` | Raat 11:40, GPS Ne Paani Bhare Underpass Ka Shortcut Dikhaya: Gaadi Nikaloge Ya Waapas Mudoge? 😱 | 47 | gemini-3.8-flash-tts | rendered |  | 2027-01-02 21:00 |
+| RK-02 | `rk02_aag_9th_floor` | Raat 2:15, 9th Floor Pe Aag: Lift Loge Ya Seedhi? 😱🔥 | 32 | gemini-3.8-flash-lite-tts | rendered |  | 2027-01-03 21:00 |
+| RK-03 | `rk03_highway_pe_madad` | Raat 1:10, Highway Pe Aurat Madad Maang Rahi Hai: Rukoge Ya Nahi? 😨🚗 | 28 | gemini-3.8-flash-lite-tts | rendered |  | 2027-01-04 21:00 |
+| RK-04 | `rk04_darwaze_pe_dastak` | Raat 12:20, Darwaze Pe 'Bijli Wala': Khologe Ya Nahi? 😱🚪 | 25 | gemini-3.8-flash-lite-tts | rendered |  | 2027-01-05 21:00 |
+| RK-05 | `rk05_nadi_mein_dost` | Shaam 6 Baje, Dost Nadi Mein Doob Raha Hai: Kood Ke Bachaoge? 😢🌊 | 27 | gemini-3.8-flash-lite-tts | needs voices |  | 2027-01-06 21:00 |
+| RK-06 | `rk06_lift_mein_band` | Raat 10:40, Lift Beech Mein Atak Gayi: Darwaza Kholke Koodoge? 😰🛗 | 21 | gemini-3.8-flash-lite-tts | storyboard + scenes |  | 2027-01-07 21:00 |
+| RK-07 | `rk07_mele_mein_gudiya` | Mele Mein Gudiya Kho Gayi: Anjaan Uncle Ke Saath Jaayegi? 😢🎡 | 23 | gemini-3.8-flash-lite-tts | storyboard + scenes |  | 2027-01-08 21:00 |
+| RK-08 | `rk08_angithi_wali_raat` | Band Kamre Mein Angithi: Subah Uthoge? 😨🔥 | 24 | gemini-3.8-flash-lite-tts | storyboard + scenes |  | 2027-01-09 21:00 |
+| RK-09 | `rk09_kohre_mein_expressway` | Subah 5:50, Kohre Mein Expressway: Overtake Karoge? 😱🌫️ | 20 | gemini-3.8-flash-lite-tts | storyboard + scenes |  | 2027-01-10 21:00 |
+| RK-10 | `rk10_loan_app_ka_jaal` | 5,000 Ka Loan, 12,000 Ki Dhamki: Rahul Chhupayega Ya Batayega? 😰📱 | 23 | gemini-3.8-flash-lite-tts | storyboard + scenes |  | 2027-01-11 21:00 |
+| RK-11 | `rk11_bucket_mein_rod` | Subah 6:30, Bucket Mein Rod: Gudiya Ko Current! Pakdoge Ya Switch? 😱⚡ | 18 | gemini-3.8-flash-lite-tts | storyboard + scenes |  | 2027-01-12 21:00 |
+| RK-12 | `rk12_gali_ka_pilla` | Gali Ke Pille Ne Kaata: Haldi Lagaoge Ya Teeka? 😢🐶 | 21 | gemini-3.8-flash-lite-tts | storyboard + scenes |  | 2027-01-14 21:00 |
+| RK-13 | `rk13_patang_aur_taar` | Sankranti Pe Patang Taar Mein Atki: Lohe Ki Rod Se Nikaaloge? 😱🪁 | 23 | gemini-3.8-flash-lite-tts | storyboard + scenes |  | 2027-01-13 21:00 |
+| RK-14 | `rk14_digital_arrest` | Dadaji Ko Video Call Pe 'Digital Arrest' 😨📱 Paise Bhejoge? | 17 | gemini-3.8-flash-lite-tts | storyboard + scenes |  | 2027-01-15 21:00 |
+| RK-15 | `rk15_sikka_gale_mein` | Gudiya Ne Sikka Nigal Liya 😱 Paani Pilaoge Ya Peeth Pe Thapki? | 17 | gemini-3.8-flash-lite-tts | storyboard + scenes |  | 2027-01-16 21:00 |
+| RK-16 | `rk16_garam_kadhai` | Garam Kadhai Ka Tel Gira 😭🔥 Toothpaste Lagaoge Ya Paani? | 17 | gemini-3.8-flash-lite-tts | storyboard + scenes |  | 2027-01-17 21:00 |
+| RK-17 | `rk17_insta_wala_dost` | Online Dost Ne Akele Milne Bulaya 😨📱 Jaoge Ya Batoge? | 15 | gemini-3.8-flash-lite-tts | storyboard + scenes |  | 2027-01-18 21:00 |
+
+## POV Safety (shorts, 9:16, 12:30 IST)
+
+| Slug | Status | YouTube id | Publishes |
+|---|---|---|---|
+| `ep01_cooker` | scheduled | _tV86HUYSck | 2027-01-01 12:30 |
+| `ep02_phone_battery` | scheduled | XwNm5imY978 | 2027-01-02 12:30 |
+| `ep03_burn` | scheduled | xweGcmpbEhI | 2027-01-03 12:30 |
+| `ep04_nosebleed` | scheduled | ZLF_wncd8UY | 2027-01-04 12:30 |
+| `ep05_otp_scam` | scheduled | yluwtVvpKcY | 2027-01-05 12:30 |
+| `ep06_snake_bite` | scheduled | ma1kGB4lpzk | 2027-01-06 12:30 |
+| `ep07_accident_helmet` | scheduled | vcb7xWfEzB0 | 2027-01-07 12:30 |
+| `ep08_button_battery` | scheduled | URsnRi5y950 | 2027-01-08 12:30 |
+| `ep09_heart_attack` | scheduled | a_KZtVXu6jg | 2027-01-09 12:30 |
+| `ep10_seizure` | scheduled | mfQqn4QZDsg | 2027-01-10 12:30 |
+| `ep11_ghar_mein_koi` | rendered |  | 2027-01-11 12:30 |
+| `ep12_peeke_mat_chalao` | scheduled | CnPEiGEz7Z8 | 2027-01-12 12:30 |
+| `ep13_gale_mein_atka` | scheduled | OhKezFPRj1Y | 2027-01-13 12:30 |
+| `ep14_digital_arrest` | scheduled | KvdJuyILh34 | 2027-01-14 12:30 |
+| `ep15_gas_ki_smell` | scheduled | 1etnmBrNKkY | 2027-01-15 12:30 |
+| `ep16_code_word` | scheduled | Jt3tzm4-MH4 | 2027-01-16 12:30 |
+| `ep17_lakwa_ke_lakshan` | scheduled | pqqaqbwh72g | 2027-01-17 12:30 |
+
+## Sound library (real recordings only)
+
+| Kind | Files |
+|---|---|
+| alarm_bell | 0 |
+| brakes | 0 |
+| cough | 0 |
+| crash | 0 |
+| crowd | 0 |
+| door_open | 0 |
+| fire | 0 |
+| glass | 0 |
+| horn | 0 |
+| hospital | 0 |
+| knock | 1 |
+| lift_ding | 0 |
+| lift_hum | 0 |
+| night | 0 |
+| office | 0 |
+| phone_ring | 0 |
+| river | 0 |
+| siren | 0 |
+| splash | 0 |
+| traffic | 0 |
+| wind | 0 |
+| rain | 2 |
+| storm | 1 |
+| thunder | 1 |
+| thud | 1 |
+
+## How to continue on any computer / account
+
+1. Clone `keshavsingh3197/Keshav-AI-Skills`; the studio code is `skills/safety-kahaani/scripts/`.
+2. Copy `kahaani.local.example.json` to `kahaani.local.json` and fill this computer's paths (no secrets).
+3. Voices come from AnimStudio's key pool (`tts-batch`); quotas reset at 13:30 IST (Gemini lite ~60–70 lines/day,
+   YouTube ~6 uploads/day).
+4. Pick the next row above, render (`python -u longform.py <slug>`), check `out/<slug>/qa_sheet.png`, get the owner's
+   OK, schedule with the YouTube CLI, then run `python tracker.py --out <repo>/projects/keshav-anim-ff` and commit.

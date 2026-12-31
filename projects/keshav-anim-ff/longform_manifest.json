@@ -1,0 +1,91 @@
+{
+  "series": "Raat Ki Kahaani",
+  "slot_ist": "21:00",
+  "stories": [
+    {
+      "slug": "rk01_gps_shortcut_underpass",
+      "planned_ist": "2027-01-02T21:00:00+05:30",
+      "voice_model": "gemini-3.8-flash-tts"
+    },
+    {
+      "slug": "rk02_aag_9th_floor",
+      "planned_ist": "2027-01-03T21:00:00+05:30",
+      "voice_model": "gemini-3.8-flash-lite-tts"
+    },
+    {
+      "slug": "rk03_highway_pe_madad",
+      "planned_ist": "2027-01-04T21:00:00+05:30",
+      "voice_model": "gemini-3.8-flash-lite-tts"
+    },
+    {
+      "slug": "rk04_darwaze_pe_dastak",
+      "planned_ist": "2027-01-05T21:00:00+05:30",
+      "voice_model": "gemini-3.8-flash-lite-tts"
+    },
+    {
+      "slug": "rk05_nadi_mein_dost",
+      "planned_ist": "2027-01-06T21:00:00+05:30",
+      "voice_model": "gemini-3.8-flash-lite-tts"
+    },
+    {
+      "slug": "rk06_lift_mein_band",
+      "planned_ist": "2027-01-07T21:00:00+05:30",
+      "voice_model": "gemini-3.8-flash-lite-tts"
+    },
+    {
+      "slug": "rk07_mele_mein_gudiya",
+      "planned_ist": "2027-01-08T21:00:00+05:30",
+      "voice_model": "gemini-3.8-flash-lite-tts"
+    },
+    {
+      "slug": "rk08_angithi_wali_raat",
+      "planned_ist": "2027-01-09T21:00:00+05:30",
+      "voice_model": "gemini-3.8-flash-lite-tts"
+    },
+    {
+      "slug": "rk09_kohre_mein_expressway",
+      "planned_ist": "2027-01-10T21:00:00+05:30",
+      "voice_model": "gemini-3.8-flash-lite-tts"
+    },
+    {
+      "slug": "rk10_loan_app_ka_jaal",
+      "planned_ist": "2027-01-11T21:00:00+05:30",
+      "voice_model": "gemini-3.8-flash-lite-tts"
+    },
+    {
+      "slug": "rk11_bucket_mein_rod",
+      "planned_ist": "2027-01-12T21:00:00+05:30",
+      "voice_model": "gemini-3.8-flash-lite-tts"
+    },
+    {
+      "slug": "rk13_patang_aur_taar",
+      "planned_ist": "2027-01-13T21:00:00+05:30",
+      "voice_model": "gemini-3.8-flash-lite-tts"
+    },
+    {
+      "slug": "rk12_gali_ka_pilla",
+      "planned_ist": "2027-01-14T21:00:00+05:30",
+      "voice_model": "gemini-3.8-flash-lite-tts"
+    },
+    {
+      "slug": "rk14_digital_arrest",
+      "planned_ist": "2027-01-15T21:00:00+05:30",
+      "voice_model": "gemini-3.8-flash-lite-tts"
+    },
+    {
+      "slug": "rk15_sikka_gale_mein",
+      "planned_ist": "2027-01-16T21:00:00+05:30",
+      "voice_model": "gemini-3.8-flash-lite-tts"
+    },
+    {
+      "slug": "rk16_garam_kadhai",
+      "planned_ist": "2027-01-17T21:00:00+05:30",
+      "voice_model": "gemini-3.8-flash-lite-tts"
+    },
+    {
+      "slug": "rk17_insta_wala_dost",
+      "planned_ist": "2027-01-18T21:00:00+05:30",
+      "voice_model": "gemini-3.8-flash-lite-tts"
+    }
+  ]
+}

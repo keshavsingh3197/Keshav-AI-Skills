@@ -1,0 +1,47 @@
+# Scene reference (longform.py)
+
+## Scene dict
+`dict(kind="story"|"choice"|"steps"|"outro", layers=[...], lines=[...], ...)`
+
+- **lines:** `(voice_key, speaker_name, devanagari_text, [caption chunks in Hinglish], delivery_style)`; style `None` for the narrator.
+- **layers (drawn back to front):** `("bg", name)` · `("fg", name)` · `("actor", style, x, y, scale, mood, look, opts)` ·
+  `("prop", name, x, base_y, scale, opts)` · `("water", from_level, to_level[, (x0, x1)[, alpha]])` · `("smoke", y0, y1, k[, rise])`
+- **scene keys:** `cam=(z0, z1, fx, fy)`, `shake=(amp, decay|None)`, `chips=[(text, bg, fg, t_from)]`, `title=[(text, colour, size)]`,
+  `rain="windows"|"all"`, `fog=0..1|"windows"`, `tint=(r, g, b, a)`, `red=True`, `police=True`, `iris=(cx, cy, r)` (peephole),
+  `amb="rain"` (sound bed), `fx=[(kind, t, gain_db)]` (sound one-shots).
+- **choice:** `a=(title, sub)`, `b=(title, sub)`, `hold=2.8`; last line is the narrator question.
+- **steps:** `steps=[6 short lines]`, `steps_title`; one narrator line read over it.
+- **outro:** `outro_title=[...]`; the narrator asks for comments.
+- **actor opts:** `pose` (rest, clasp, cheeks, clutch, gesture, point + `dir`, wheel, phone, open, stop, pray, reach),
+  `move=(dx, dy[, a, b])` + `walk=True`, `rot`, `still`, `tear`, `sweat`. Moods: happy, worried, sad, shock, pain.
+- **thumb:** `dict(scene=i, face=(style, mood, x, y, scale), text=[(text, colour, size)], zoom, focus)`.
+
+## Backgrounds
+`cabin`, `road-night`, `village-night`, `underpass`, `underpass-dawn`, `flat-night`, `corridor`, `stairwell`, `building-ext`, `balcony`, `street-fire`, `street-dawn`, `flat-midnight`, `corridor5`, `office-night`, `river-dusk`, `river-evening`, `lift-dark`, `lift-lit`, `corridor7`, `mela`, `mela-desk`, `room-winter`, `hospital`, `expressway`, `bathroom`, `flat-day`, `highway-dark`, `chowki`, `chowki-dawn` (add `:blur` for close-ups)
+
+## Foregrounds
+`front-seats`, `dash`, `balcony-rail`, `bushes`, `rail-near`
+
+## Props
+`car`, `torch`, `gps`, `rope`, `flames`, `truck`, `dupatta`, `phonelight`, `towels`, `glare`, `barrier`, `stick`, `bottle`, `peephole`, `balloons`, `angithi`, `lorry`, `bucket`
+
+## Cast (Gemini voice)
+| style | voice | voice brief | outfit |
+|---|---|---|---|
+| `mummy` | Kore | Indian mother, natural conversational Hindi | saree |
+| `beta` | Puck | Indian college boy, natural conversational Hindi | tshirt |
+| `papa` | Charon | Indian father in his fifties, natural conversational Hindi | kurta |
+| `beti` | Leda | Indian girl of about ten, natural conversational Hindi | frock |
+| `dost` | Fenrir | Indian college boy, loud and careless, natural conversational Hindi | tshirt |
+| `ajnabi` | Algieba | Indian man in his thirties, fake-friendly and soft, natural conversational Hindi | tshirt |
+| `kaka` | Iapetus | old Indian villager in his sixties, rustic warm Hindi | kurta |
+| `fireman` | Rasalgethi | Indian fire officer, loud, calm and commanding Hindi | tshirt |
+| `aurat` | Aoede | Indian woman in her thirties, natural conversational Hindi | saree |
+| `nakli` | Orus | Indian man in his thirties, smooth and overly polite, slightly suspicious Hindi | tshirt |
+| `sunny` | Umbriel | Indian teenage boy, easy-going, panics fast, natural conversational Hindi | tshirt |
+| `doctor` | Schedar | Indian doctor in her forties, calm, clear, kind Hindi | tshirt |
+| `police` | Alnilam | Indian police inspector, firm and calm Hindi | tshirt |
+
+## Sound kinds
+Beds: `rain`, `storm`, `crowd`, `traffic`, `river`, `night`, `fire`, `wind`, `office`, `hospital`, `lift_hum`. One-shots: `knock`, `thunder`, `thud`, `siren`, `horn`, `brakes`, `crash`, `phone_ring`, `door_open`, `lift_ding`, `alarm_bell`, `splash`, `glass`, `cough`.
+Backgrounds pick a bed automatically (`sfx.BG_AMB`).

@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; connect-src 'self'; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Production tracker · Keshav AI Skills</title>
+<meta name="description" content="What is scheduled, rendered, waiting for voices or still an idea, for every project made with these skills.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/css/site.css">
+<script src="assets/js/tracker.js" defer></script>
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="./"><span class="brand-mark" aria-hidden="true">K</span>Keshav AI Skills</a>
+    <nav class="nav" aria-label="Site">
+      <a href="./#skills">Skills</a>
+      <a href="tracker.html" aria-current="page">Tracker</a>
+      <a href="https://github.com/keshavsingh3197/Keshav-AI-Skills" rel="noopener">GitHub</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero hero-tight">
+    <div class="wrap">
+      <span class="eyebrow">Production tracker</span>
+      <h1 id="t-name">Loading…</h1>
+      <p class="lede" id="t-lede">What is scheduled, what is rendered, what still needs voices, and what is only an idea.
+        Built from <code>projects/&lt;name&gt;/tracker.json</code> on every push.</p>
+      <div class="tk-bar">
+        <label class="tk-pick" id="t-pick-wrap" hidden>Project
+          <select id="t-pick"></select>
+        </label>
+        <span class="tk-updated" id="t-updated"></span>
+        <a class="btn" id="t-handoff" href="#" rel="noopener" hidden>Hand-off guide</a>
+        <a class="btn" id="t-raw" href="#" hidden>Raw JSON</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="block block-tight">
+    <div class="wrap">
+      <div class="tk-tiles" id="t-tiles" aria-label="Totals by status"></div>
+      <div class="tk-progress" aria-hidden="true"><span id="t-progress"></span></div>
+    </div>
+  </section>
+
+  <section class="block block-tight">
+    <div class="wrap">
+      <div class="section-head"><span class="eyebrow">Next up</span><h2>Still to finish</h2></div>
+      <ol class="tk-next" id="t-next"></ol>
+    </div>
+  </section>
+
+  <section class="block block-tight">
+    <div class="wrap">
+      <div class="explorer-bar">
+        <div class="section-head tk-head"><span class="eyebrow">Everything</span><h2>By series</h2></div>
+        <div class="filters tk-filters" id="t-filters" role="group" aria-label="Show status"></div>
+      </div>
+      <div id="t-series"></div>
+    </div>
+  </section>
+
+  <section class="block block-tight">
+    <div class="wrap">
+      <div class="section-head"><span class="eyebrow">Sound</span><h2>Sound-effect folders</h2>
+        <p class="muted">Recordings found per kind. A kind with none stays silent in the video until files are added.</p></div>
+      <div class="tags" id="t-sound"></div>
+    </div>
+  </section>
+
+  <p class="wrap tk-error" id="t-error" role="alert" hidden></p>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>Keshav AI Skills</span>
+    <span><a href="https://github.com/keshavsingh3197/Keshav-AI-Skills/tree/main/projects" rel="noopener">projects/ on GitHub</a></span>
+  </div>
+</footer>
+</body>
+</html>

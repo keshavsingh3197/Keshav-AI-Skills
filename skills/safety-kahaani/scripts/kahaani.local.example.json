@@ -1,0 +1,7 @@
+{
+  "_about": "Copy to kahaani.local.json in the folder you render from and fill in this computer's values. Never put keys or passwords here: voices use AnimStudio's own key pool.",
+  "animstudio_cli": "D:/GITHUB/Keshav-AnimStudio-AI/backend/AnimStudio.YouTubeCli/AnimStudio.YouTubeCli.csproj",
+  "animstudio_user": "<AnimStudio owner user id>",
+  "rangmanch_sfx": "../../rangmanch/assets/sfx",
+  "youtube_channel": "<YouTube channel id>"
+}

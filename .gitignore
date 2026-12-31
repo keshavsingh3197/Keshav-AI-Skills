@@ -15,3 +15,10 @@ skills/**/renders/
 .env
 .DS_Store
 Thumbs.db
+# safety-kahaani: per-computer settings, voice cache and downloaded sound files stay local
+kahaani.local.json
+skills/safety-kahaani/scripts/tts/
+skills/safety-kahaani/scripts/sfx/**/*.ogg
+skills/safety-kahaani/scripts/sfx/**/*.wav
+skills/safety-kahaani/scripts/sfx/**/*.mp3
+skills/safety-kahaani/scripts/sfx/**/*.flac
