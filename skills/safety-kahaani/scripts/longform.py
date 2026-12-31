@@ -323,6 +323,41 @@ def bg_balcony():
     return im
 
 
+def bg_balcony_day():
+    im = Image.new("RGB", (LW, LH))
+    d = ImageDraw.Draw(im)
+    for y in range(LH):  # afternoon sky
+        k = y / LH
+        d.line([(0, y), (LW, y)], fill=(int(120 + 70 * k), int(180 + 40 * k), int(235 + 10 * k)))
+    rnd = random.Random(21)
+    d.rectangle((1050, 150, 1920, LH), fill="#c9b79c")  # opposite tower in daylight
+    for row in range(8):
+        for col in range(7):
+            x, y = 1090 + col * 118, 190 + row * 110
+            d.rectangle((x, y, x + 70, y + 66), fill=rnd.choice(["#7fa3c4", "#93b5d3", "#6d8fae"]), outline="#8a7a62", width=4)
+    d.rectangle((640, 420, 1000, LH), fill="#d8cdb8")  # a farther, lower block
+    for row in range(5):
+        for col in range(3):
+            x, y = 670 + col * 110, 450 + row * 100
+            d.rectangle((x, y, x + 60, y + 56), fill="#9db9cf", outline="#9c8f78", width=3)
+    d.rectangle((0, 0, 380, LH), fill="#e6dccb")  # own wall, light paint
+    d.rectangle((60, 160, 340, 900), fill="#8fb3cf", outline="#5b4a36", width=10)  # sliding glass door
+    d.line([(200, 160), (200, 900)], fill="#5b4a36", width=8)
+    d.rectangle((0, 880, LW, LH), fill="#b9ab94")  # balcony floor tiles
+    for x in range(0, LW, 120):
+        d.line([(x, 880), (x - 60, LH)], fill="#a89a82", width=3)
+    # AC outdoor unit on a bracket OUTSIDE the railing, right side, lower than the rail top
+    d.rectangle((1480, 830, 1800, 1010), fill="#e9e9e4", outline="#7c7c76", width=6)
+    d.ellipse((1530, 850, 1680, 1000), fill="#cfcfc9", outline="#7c7c76", width=5)
+    for i in range(6):
+        a0 = i * math.pi / 3
+        d.line([(1605, 925), (1605 + 62 * math.cos(a0), 925 + 62 * math.sin(a0))], fill="#9a9a94", width=6)
+    d.line([(1470, 1010), (1820, 1010)], fill="#55554f", width=10)  # bracket
+    d.rectangle((420, 860, 520, 960), fill="#b5653a", outline="#6a3a1f", width=5)  # flower pot
+    d.ellipse((400, 760, 540, 880), fill="#3f8f4a")
+    return im
+
+
 def fg_balcony_rail():
     im = _rgba()
     d = ImageDraw.Draw(im)
@@ -648,7 +683,7 @@ _BG = {"cabin": bg_car_cabin, "road-night": bg_road_night, "village-night": bg_v
        "room-winter": bg_room_winter, "hospital": bg_hospital, "expressway": bg_expressway,
        "bathroom": bg_bathroom, "flat-day": lambda: bg_flat_night(2, 0, "504", day=True),
        "rooftop": bg_rooftop, "street-day": lambda: bg_street_fire(True, burnt=False),
-       "highway-dark": bg_highway_dark, "chowki": bg_chowki, "chowki-dawn": lambda: bg_chowki(True)}
+       "balcony-day": bg_balcony_day, "highway-dark": bg_highway_dark, "chowki": bg_chowki, "chowki-dawn": lambda: bg_chowki(True)}
 _FG = {"front-seats": fg_front_seats, "dash": fg_dash, "balcony-rail": fg_balcony_rail, "bushes": fg_bushes, "rail-near": fg_rail_near}
 
 
@@ -914,10 +949,41 @@ def iron_rod(d, cx, cy, s, t):
     d.line([(cx, cy), (cx + 60 * s, cy - 380 * s)], fill="#8a8f96", width=int(12 * s))
 
 
+def stool(d, cx, by, s, t, colour="#2f7cf6"):
+    """Plastic stool, by = floor line."""
+    w, h = 120 * s, 130 * s
+    d.polygon([(cx - w * .55, by - h), (cx + w * .55, by - h), (cx + w * .5, by - h + 18 * s), (cx - w * .5, by - h + 18 * s)], fill=colour, outline="#111", width=4)
+    for dx in (-w * .45, w * .45):
+        d.polygon([(cx + dx - 10 * s, by - h + 18 * s), (cx + dx + 10 * s, by - h + 18 * s), (cx + dx * 1.15 + 9 * s, by), (cx + dx * 1.15 - 9 * s, by)], fill=colour, outline="#111", width=3)
+
+
+def shuttle(d, cx, cy, s, t):
+    """Badminton shuttlecock lying on its side."""
+    d.polygon([(cx - 10 * s, cy - 14 * s), (cx + 46 * s, cy - 30 * s), (cx + 46 * s, cy + 30 * s), (cx - 10 * s, cy + 14 * s)], fill="#fbfbf6", outline="#333", width=3)
+    d.ellipse((cx - 30 * s, cy - 16 * s, cx + 2 * s, cy + 16 * s), fill="#e0412f", outline="#333", width=3)
+
+
+def pills(d, cx, cy, s, t, spilled=False):
+    """A blister strip of tablets and a small bottle; spilled=True scatters a few tablets."""
+    d.rounded_rectangle((cx - 80 * s, cy - 34 * s, cx + 80 * s, cy + 34 * s), int(8 * s), fill="#d9dde3", outline="#555", width=3)
+    for i in range(5):
+        for j in range(2):
+            x, y = cx - 62 * s + i * 31 * s, cy - 16 * s + j * 32 * s
+            d.ellipse((x - 10 * s, y - 10 * s, x + 10 * s, y + 10 * s), fill="#f07ca8" if (i + j) % 2 else "#f4f4f4", outline="#888", width=2)
+    d.rounded_rectangle((cx + 100 * s, cy - 60 * s, cx + 150 * s, cy + 34 * s), int(8 * s), fill="#c8792e", outline="#5a3412", width=3)
+    d.rectangle((cx + 98 * s, cy - 76 * s, cx + 152 * s, cy - 58 * s), fill="#f2f2f2", outline="#555", width=2)
+    if spilled:
+        rnd = random.Random(5)
+        for _ in range(6):
+            x, y = cx + rnd.uniform(-140, 40) * s, cy + rnd.uniform(50, 90) * s
+            d.ellipse((x - 9 * s, y - 9 * s, x + 9 * s, y + 9 * s), fill=rnd.choice(["#f07ca8", "#f4f4f4"]), outline="#888", width=2)
+
+
 LPROPS = {"car": car_side, "torch": torch, "gps": gps_phone, "rope": lambda d, x, y, s, t, **o: rope(d, x, y, o["x1"], o["y1"], s, t),
           "flames": flames, "truck": fire_truck, "dupatta": dupatta, "phonelight": phone_light,
           "towels": lambda d, x, y, s, t, **o: towels(d, x, y, s, t, o["x1"]),
-          "glare": glare, "barrier": barrier, "stick": stick, "bottle": bottle, "peephole": peephole_ring, "balloons": balloons, "angithi": angithi, "lorry": lorry, "bucket": bucket_rod, "puppy": puppy, "kite": kite, "iron_rod": iron_rod}
+          "glare": glare, "barrier": barrier, "stick": stick, "bottle": bottle, "peephole": peephole_ring, "balloons": balloons, "angithi": angithi, "lorry": lorry, "bucket": bucket_rod, "puppy": puppy, "kite": kite, "iron_rod": iron_rod,
+          "stool": stool, "shuttle": shuttle, "pills": pills}
 
 
 # =========================================================================== overlays

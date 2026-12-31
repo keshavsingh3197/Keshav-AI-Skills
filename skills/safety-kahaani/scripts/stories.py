@@ -1993,3 +1993,186 @@ INSTA = dict(slug="rk17_insta_wala_dost", thumb=dict(scene=1, face=("beti", "wor
           "1930 helpline", "parenting hindi", "family story hindi", "suspense story hindi", "moral story hindi"]))
 
 STORIES.append(INSTA)
+
+
+# --------------------------------------------------------------------------- RK-18  balcony railing, 7th floor (storyboard: storyboards/rk18_balcony_ki_railing.md)
+def balcony(*items):
+    return [("bg", "balcony-day"), *items, ("fg", "balcony-rail")]
+
+
+SHUTTLE_ON_AC = ("prop", "shuttle", 1610, 800, 1.8, {})
+
+RAILING = dict(slug="rk18_balcony_ki_railing", thumb=dict(scene=1, face=("beta", "shock", 1660, 600, 1.0),
+                                                         text=[("7th FLOOR", "white", 140), ("STOOL PE CHADHOGE?", RED, 120)]),
+               scenes=[
+    dict(kind="story", layers=balcony(SHUTTLE_ON_AC,
+                                      ("actor", "beti", 760, 640, 0.5, "sad", (1, 0.2), {"pose": "point"}),
+                                      ("actor", "beta", 1060, 600, 0.6, "happy", (-1, 0.2), {"pose": "open"})),
+         cam=(1.0, 1.05, 0.55, 0.55), chips=[("DOPAHAR 4:00 · 7th FLOOR", "white", "#111", 0)],
+         title=[("DOPAHAR 4:00", "white", 110), ("SHUTTLE AC PE GIRA...", YEL, 100)],
+         lines=[("beti", "Gudiya", "भैया! शटल बाहर एसी के ऊपर गिर गया!", ["Bhaiya! SHUTTLE baahar AC ke upar gir gaya!"], "little girl, upset"),
+                ("beta", "Rahul", "छोड़, नया ले आएँगे। मैं पानी लेकर आता हूँ।", ["Chhod, NAYA le aayenge.", "Main PAANI le ke aata hoon."], "teenager, casual, walking inside")]),
+    dict(kind="story", layers=balcony(SHUTTLE_ON_AC,
+                                      ("prop", "stool", 1330, 960, 1.0, {}),
+                                      ("actor", "beti", 1330, 560, 0.5, "worried", (1, 0.2), {"pose": "point", "rot": -8})),
+         cam=(1.04, 1.12, 0.7, 0.55), red=True, chips=[("RAILING KE PAAS STOOL", RED, "white", 0)],
+         lines=[("beti", "Gudiya", "बस थोड़ा सा झुकूँ तो हाथ पहुँच जाएगा... थोड़ा और...", ["Bas THODA sa jhukoon to haath pahunch jayega...", "...thoda AUR..."], "little girl stretching, whispering to herself")]),
+    dict(kind="choice", hold=2.8, a=("STOOL PE CHADH JAO", "bas ek second"), b=("CHHOD DO", "badon ko bulao"),
+         lines=[("narr", "", "आप गुड़िया की जगह होते तो क्या करते? स्टूल पर चढ़कर शटल निकालते... या छोड़कर बड़ों को बुलाते?",
+                 ["Aap Gudiya ki jagah hote to?", "STOOL pe chadh ke nikaalte... ya CHHOD ke badon ko bulaate?"], ASK)]),
+    dict(kind="story", layers=balcony(SHUTTLE_ON_AC,
+                                      ("prop", "stool", 1330, 960, 1.0, {}),
+                                      ("actor", "beti", 1150, 640, 0.5, "shock", (-1, 0.2), {"pose": "cheeks"}),
+                                      ("actor", "beta", 960, 600, 0.62, "shock", (1, 0.2), {"pose": "stop", "move": (-200, 0, 0.0, 0.3), "walk": True})),
+         shake=(8, 1.0), cam=(1.04, 1.1, 0.55, 0.55), chips=[("RAHUL NE KHEENCH LIYA", RED, "white", 0)],
+         lines=[("beta", "Rahul", "गुड़िया! नीचे उतर! सातवीं मंज़िल है!", ["GUDIYA! Neeche UTAR!", "SAATVI manzil hai!"], "teenager shouting, terrified, pulling her back"),
+                ("beti", "Gudiya", "बस एक शटल था...", ["Bas ek SHUTTLE tha..."], "little girl, shaken, crying"),
+                ("beta", "Rahul", "शटल बीस रुपये का है। तू नहीं।", ["Shuttle BEES rupaye ka hai.", "Tu NAHI."], "teenager, hugging her, voice shaking")]),
+    dict(kind="story", layers=balcony(("prop", "stool", 600, 960, 1.0, {}),
+                                      ("actor", "mummy", 780, 590, 0.62, "worried", (1, 0.2), {"pose": "point", "dir": -1}),
+                                      ("actor", "papa", 1040, 590, 0.62, "worried", (-1, 0.2), {"pose": "open"}),
+                                      ("actor", "beti", 1260, 650, 0.5, "sad", (-1, 0.2), {"pose": "clasp", "tear": True})),
+         cam=(1.0, 1.05, 0.5, 0.55),
+         lines=[("mummy", "Mummy", "ये स्टूल यहाँ किसने रखा? रेलिंग के पास कभी कुछ नहीं रखना जिस पर बच्चा चढ़ सके।",
+                 ["Ye STOOL yahan kisne rakha?", "RAILING ke paas kabhi kuchh nahi rakhna jis pe bachcha CHADH sake."], "mother, frightened and stern"),
+                ("papa", "Papa", "शटल एसी वाला निकालेगा, सेफ़्टी बेल्ट के साथ। हम में से कोई नहीं झुकेगा।",
+                 ["Shuttle AC wala nikaalega, SAFETY BELT ke saath.", "Hum mein se koi NAHI jhukega."], "father, calm, firm")]),
+    dict(kind="story", layers=balcony(("actor", "beti", 760, 640, 0.5, "shock", (1, 0.2), {"pose": "point"}),
+                                      ("actor", "mummy", 1000, 590, 0.62, "shock", (1, 0.2), {"pose": "cheeks"})),
+         cam=(1.02, 1.1, 0.75, 0.45), chips=[("SAAMNE WALI KHIDKI · GRILL NAHI", RED, "white", 0)],
+         lines=[("beti", "Gudiya", "मम्मी! सामने वाली खिड़की पर छोटू खड़ा है! वहाँ ग्रिल नहीं है!",
+                 ["Mummy! SAAMNE wali khidki pe CHHOTU khada hai!", "Wahan GRILL nahi hai!"], "little girl, alarmed, pointing")]),
+    dict(kind="choice", hold=2.8, a=("HAMEIN KYA", "unka ghar, unki baat"), b=("TURANT PHONE KARO", "abhi batao"),
+         lines=[("narr", "", "आप क्या करते? सोचते कि उनका घर है... या तुरंत उन्हें फ़ोन करते?",
+                 ["Aap kya karte?", "Sochte UNKA ghar hai... ya TURANT phone karte?"], ASK)]),
+    dict(kind="story", layers=balcony(("actor", "mummy", 900, 590, 0.62, "worried", (1, 0.2), {"pose": "phone"})),
+         cam=(1.0, 1.06, 0.5, 0.5), chips=[("PHONE PE · SAAMNE WALI AUNTY", "white", "#111", 0)], fx=[("phone_ring", 0.0)],
+         lines=[("mummy", "Mummy", "शर्मा जी! आपका छोटू खिड़की पर चढ़ा है! जल्दी!", ["Sharma ji! Aapka CHHOTU khidki pe chadha hai!", "JALDI!"], "mother, urgent on the phone"),
+                ("aurat", "Sharma aunty", "हाय राम! मैं रसोई में थी... पकड़ लिया! थैंक यू बहन, थैंक यू!",
+                 ["Haay RAAM! Main rasoi mein thi...", "...PAKAD liya! Thank you behen, THANK YOU!"], "neighbour woman, panicked then crying with relief, on the phone")]),
+    dict(kind="story", layers=balcony(("actor", "papa", 600, 590, 0.62, "happy", (1, 0.2), {"pose": "point"}),
+                                      ("actor", "beti", 860, 650, 0.5, "happy", (-1, 0.2), {"pose": "open"}),
+                                      ("actor", "beta", 1080, 600, 0.6, "happy", (-1, 0.2))),
+         cam=(1.0, 1.04, 0.5, 0.55), chips=[("AGLE HAFTE · SAFETY NET + GRILL", "white", "#111", 0)],
+         lines=[("papa", "Papa", "अब बालकनी पर नेट और खिड़कियों पर ग्रिल। और शर्मा जी ने भी लगवा ली।",
+                 ["Ab balcony pe NET aur khidkiyon pe GRILL.", "Aur Sharma ji ne bhi LAGWA li."], "father, satisfied"),
+                ("beti", "Gudiya", "और अब शटल गिरेगा तो मैं सिर्फ़ आवाज़ लगाऊँगी! भैया!", ["Aur ab shuttle girega to main sirf AAWAAZ lagaungi!", "BHAIYA!"], "little girl giggling")]),
+    dict(kind="steps", steps_title="BALCONY / KHIDKI: YAAD RAKHO",
+         steps=["RAILING KE PAAS STOOL, KURSI NAHI", "RAILING PE JHUKO MAT, CHADHO MAT", "BAAHAR GIRI CHEEZ? BADON KO BULAO",
+                "KHIDKI PE GRILL, BALCONY PE NET", "CHHOTE BACHCHE AKELE NAHI", "KHATRA DIKHE? TURANT BATAO"],
+         lines=[("narr", "", "रेलिंग के पास स्टूल, कुर्सी, गमले या डिब्बे मत रखो, बच्चे उन पर चढ़ जाते हैं। रेलिंग पर झुको मत, चढ़ो मत। कुछ बाहर गिर जाए तो छोड़ दो और बड़ों को बुलाओ। खिड़कियों पर ग्रिल और बालकनी पर सेफ़्टी नेट लगवाओ। छोटे बच्चों को बालकनी में अकेले मत छोड़ो। और किसी और के घर में भी ख़तरा दिखे, तो तुरंत बताओ।",
+                 ["Railing ke paas STOOL, KURSI nahi.", "Railing pe JHUKO mat, CHADHO mat.", "Baahar giri cheez? BADON ko bulao.",
+                  "Khidki pe GRILL, balcony pe NET.", "Chhote bachche AKELE nahi.", "Khatra dikhe? TURANT batao."], None)]),
+    dict(kind="outro", layers=balcony(("actor", "papa", 420, 590, 0.6, "happy", (1, 0.2), {"pose": "open"}),
+                                      ("actor", "mummy", 620, 590, 0.6, "happy", (1, 0.2)),
+                                      ("actor", "beta", 820, 600, 0.58, "happy", (1, 0.2), {"pose": "stop"}),
+                                      ("actor", "beti", 1000, 650, 0.48, "happy", (1, 0.2))),
+         cam=(1.04, 1.0, 0.45, 0.55), outro_title=[("AAPKE GHAR GRILL HAI?", "white", 100), ("COMMENT KARO", YEL, 130)],
+         lines=[("narr", "", "आपके घर बालकनी में नेट और खिड़की पर ग्रिल है? कमेंट में बताओ, और ये वीडियो फ़्लैट में रहने वाले हर परिवार तक पहुँचाओ।",
+                 ["Aapke ghar NET aur GRILL hai?", "COMMENT karo, aur ye video SHARE karo."], None)]),
+], seo=dict(
+    title="7th Floor Ki Balcony, Shuttle AC Pe Gira: Stool Pe Chadhoge? 😱 | Raat Ki Kahaani",
+    description=("दोपहर की बैडमिंटन, सातवीं मंज़िल की बालकनी, और शटल बाहर एसी के ऊपर जा गिरा। गुड़िया स्टूल खींचकर रेलिंग पर झुक गई… "
+                 "और फिर सामने वाली खिड़की पर छोटू दिखा, जहाँ ग्रिल ही नहीं है। आप क्या करते?\n\n"
+                 "✅ बालकनी और खिड़की पर:\n"
+                 "1. रेलिंग के पास स्टूल, कुर्सी, गमले या डिब्बे मत रखो — बच्चे उन पर चढ़ जाते हैं\n"
+                 "2. रेलिंग पर झुको मत, चढ़ो मत\n"
+                 "3. कुछ बाहर गिर जाए तो छोड़ दो, बड़ों को बुलाओ (एसी वाला सेफ़्टी बेल्ट के साथ निकाले)\n"
+                 "4. खिड़कियों पर ग्रिल / लॉक और बालकनी पर सेफ़्टी नेट लगवाओ\n"
+                 "5. छोटे बच्चों को बालकनी या खुली खिड़की के पास अकेले मत छोड़ो\n"
+                 "6. किसी और के घर में भी ख़तरा दिखे तो तुरंत बताओ\n\n"
+                 "🎭 कहानी और किरदार काल्पनिक हैं; सुरक्षा सलाह असली है।\n"
+                 "🌙 Raat Ki Kahaani — har kahaani mein ek sabak. Subscribe karein!\n\n"
+                 "#hindistory #animatedstory #raatkikahaani #childsafety #balconysafety #2danimation"),
+    tags=["balcony safety", "raat ki kahani", "hindi animated story", "child fall from balcony", "window grill",
+          "child safety hindi", "flat safety tips", "family story hindi", "suspense story hindi", "moral story hindi"]))
+
+STORIES.append(RAILING)
+
+
+# --------------------------------------------------------------------------- RK-19  grandpa's pills taken as sweets (storyboard: storyboards/rk19_dadaji_ki_meethi_goli.md)
+GOLI = dict(slug="rk19_dadaji_ki_meethi_goli", thumb=dict(scene=1, face=("kaka", "shock", 1660, 600, 1.0),
+                                                       text=[("DAWAI KO TOFFEE", "white", 130), ("SAMJHA!", RED, 170)]),
+            scenes=[
+    dict(kind="story", layers=ghar(("prop", "pills", 960, 900, 1.2, {}),
+                                   ("actor", "kaka", 700, 600, 0.62, "happy", (1, 0.2), {"pose": "phone"}),
+                                   ("actor", "beti", 1180, 660, 0.5, "happy", (-1, 0.2), {"pose": "point", "dir": -1})),
+         cam=(1.0, 1.05, 0.5, 0.6), chips=[("SHAAM 5:00 · DAWAI KA TIME", "white", "#111", 0)], fx=[("phone_ring", 0.0)],
+         title=[("SHAAM 5:00", "white", 110), ("GULABI GOLI...", YEL, 110)],
+         lines=[("beti", "Gudiya", "दादाजी, ये गुलाबी वाली टॉफ़ी है? आप रोज़ खाते हो!", ["Dadaji, ye GULAABI wali toffee hai?", "Aap ROZ khaate ho!"], "little girl curious, sweet"),
+                ("kaka", "Dadaji", "हाँ हाँ, दादाजी की मीठी गोली... अरे फ़ोन आ गया, अभी आया।", ["Haan haan, Dadaji ki MEETHI goli...", "...arre PHONE aa gaya, abhi aaya."], "old man joking, distracted, walking away")]),
+    dict(kind="story", layers=close("beti", "happy", "flat-day:blur", {"pose": "point"}), cam=(1.0, 1.08, 0.5, 0.5), red=True,
+         chips=[("4 GOLIYAN · BP KI DAWAI", RED, "white", 0)],
+         lines=[("beti", "Gudiya", "एक... दो... तीन... चार! मीठी हैं! मैं भी दादाजी जैसी स्ट्रॉन्ग बनूँगी!",
+                 ["Ek... do... teen... CHAAR!", "MEETHI hain! Main bhi Dadaji jaisi STRONG banungi!"], "little girl whispering, giggling, eating")]),
+    dict(kind="story", layers=ghar(("prop", "pills", 960, 900, 1.2, {"spilled": True}),
+                                   ("actor", "beti", 700, 680, 0.5, "sad", (1, 0.2), {"pose": "clutch", "rot": 12}),
+                                   ("actor", "mummy", 980, 590, 0.62, "shock", (-1, 0.2), {"pose": "cheeks"}),
+                                   ("actor", "kaka", 1240, 600, 0.62, "shock", (-1, 0.2), {"pose": "point", "dir": -1})),
+         shake=(5, 0.8), cam=(1.04, 1.1, 0.5, 0.6), chips=[("AADHE GHANTE BAAD · CHAKKAR", RED, "white", 0)],
+         lines=[("mummy", "Mummy", "गुड़िया, इतनी सुस्त क्यों है? ये पत्ता खाली कैसे हुआ?", ["Gudiya, itni SUST kyon hai?", "Ye PATTA khaali kaise hua?"], "mother worried, then alarmed"),
+                ("kaka", "Dadaji", "हे भगवान! ये मेरी बीपी की दवाई है! चार गोलियाँ कम हैं!", ["He BHAGWAAN! Ye meri BP ki DAWAI hai!", "CHAAR goliyan kam hain!"], "old man horrified")]),
+    dict(kind="story", layers=ghar(("actor", "aurat", 520, 600, 0.6, "worried", (1, 0.2), {"pose": "point"}),
+                                   ("actor", "beti", 760, 680, 0.5, "sad", (1, 0.2), {"pose": "clutch", "rot": 12}),
+                                   ("actor", "mummy", 1040, 590, 0.62, "shock", (-1, 0.2), {"pose": "clasp"})),
+         cam=(1.0, 1.06, 0.5, 0.55),
+         lines=[("aurat", "Padosan", "नमक का पानी पिलाओ, उल्टी करवा दो! सब निकल जाएगा!", ["NAMAK ka paani pilao, ULTI karwa do!", "Sab nikal jayega!"], "neighbour woman, confident wrong advice")]),
+    dict(kind="choice", hold=2.8, a=("ULTI KARWAO", "namak-paani"), b=("108 + DAWAI KA PATTA", "kuchh mat khilao"),
+         lines=[("narr", "", "आप क्या करते? नमक पानी से उल्टी करवाते... या एक सौ आठ बुलाकर दवाई का पत्ता साथ ले जाते?",
+                 ["Aap kya karte?", "ULTI karwaate... ya 108 bula ke DAWAI ka patta saath?"], ASK)]),
+    dict(kind="story", layers=ghar(("actor", "beta", 700, 610, 0.62, "worried", (1, 0.2), {"pose": "stop"}),
+                                   ("actor", "mummy", 980, 590, 0.62, "worried", (-1, 0.2), {"pose": "phone"})),
+         cam=(1.0, 1.06, 0.5, 0.55), chips=[("108 · PATTA SAATH", YEL, "#111", 0)],
+         lines=[("beta", "Rahul", "उल्टी नहीं! ख़ुद से उल्टी करवाने से और नुक़सान हो सकता है। मम्मी, एक सौ आठ!",
+                 ["ULTI nahi! Khud se ulti karwaane se aur NUKSAAN ho sakta hai.", "Mummy, 108!"], "teenager firm and quick"),
+                ("operator", "108", "बच्ची जाग रही है? कुछ खिलाना पिलाना मत। कितनी गोलियाँ, कब खाईं, और दवाई का पत्ता साथ लाइए। एम्बुलेंस निकल गई है।",
+                 ["Bachchi JAAG rahi hai? Kuchh khilaana-pilaana MAT.", "KITNI goliyan, KAB khaayi... aur dawai ka PATTA saath laaiye."], "ambulance operator on the phone, calm, slow")]),
+    dict(kind="story", layers=[("bg", "hospital"),
+                               ("actor", "doctor", 700, 600, 0.62, "worried", (1, 0.2), {"pose": "open"}),
+                               ("actor", "beti", 940, 680, 0.5, "sad", (-1, 0.2)),
+                               ("actor", "kaka", 1160, 600, 0.62, "sad", (-1, 0.2), {"pose": "clasp"})],
+         cam=(1.0, 1.04, 0.5, 0.5), chips=[("EMERGENCY · NIGRAANI MEIN", "white", "#111", 0)],
+         lines=[("doctor", "Doctor", "अच्छा किया पत्ता ले आए, हमें तुरंत पता चल गया कौन सी दवाई है। बड़ों की बीपी की गोली बच्चे के लिए बहुत ख़तरनाक होती है।",
+                 ["Achha kiya PATTA le aaye, turant pata chal gaya kaunsi dawai hai.", "Badon ki BP ki goli BACHCHE ke liye bahut khatarnaak hoti hai."], "doctor, serious and kind"),
+                ("doctor", "Doctor", "रात भर निगरानी में रखेंगे। जल्दी आ गए, इसलिए सब ठीक होगा।", ["Raat bhar NIGRAANI mein rakhenge.", "JALDI aa gaye, isliye sab theek hoga."], "doctor, reassuring")]),
+    dict(kind="choice", hold=2.8, a=("TABLE PE HI RAKHO", "yaad rahe khaani hai"), b=("UPAR, BAND DABBE MEIN", "bachchon se door"),
+         lines=[("narr", "", "घर लौटकर दवाई कहाँ रखनी चाहिए? टेबल पर ताकि याद रहे... या ऊपर बंद डिब्बे में?",
+                 ["Ghar lautke dawai KAHAN rakhein?", "TABLE pe taaki yaad rahe... ya UPAR band dabbe mein?"], ASK)]),
+    dict(kind="story", layers=ghar(("actor", "kaka", 600, 600, 0.62, "sad", (1, 0.2), {"pose": "open"}),
+                                   ("actor", "beti", 860, 660, 0.5, "happy", (-1, 0.2), {"pose": "clasp"}),
+                                   ("actor", "mummy", 1100, 590, 0.62, "happy", (-1, 0.2))),
+         cam=(1.0, 1.04, 0.45, 0.5), chips=[("AGLE DIN · DAWAI KA BAND DABBA", "white", "#111", 0)],
+         lines=[("kaka", "Dadaji", "मेरी ग़लती थी। दवाई को टॉफ़ी बोला, और खुला छोड़ा। अब सब ऊपर वाले बंद डिब्बे में, और फ़ोन आए तो पहले दवाई अंदर।",
+                 ["Meri GALTI thi. Dawai ko TOFFEE bola, aur khula chhoda.", "Ab sab UPAR wale band dabbe mein."], "old man, emotional, honest"),
+                ("beti", "Gudiya", "और मैं बिना पूछे कभी कोई गोली नहीं खाऊँगी, चाहे कितनी भी मीठी लगे।", ["Aur main bina POOCHHE kabhi koi goli nahi khaungi...", "...chahe kitni bhi MEETHI lage."], "little girl, serious, sweet")]),
+    dict(kind="steps", steps_title="DAWAI AUR BACHCHE: YAAD RAKHO",
+         steps=["DAWAI UPAR, BAND DABBE MEIN", "DAWAI KO TOFFEE MAT BOLO", "KHA LI? ULTI MAT KARWAO",
+                "108 BULAO, KUCHH MAT KHILAO", "PATTA / BOTTLE SAATH LE JAO", "KITNI, KAB: DOCTOR KO BATAO"],
+         lines=[("narr", "", "दवाइयाँ बच्चों की पहुँच से दूर, ऊपर बंद डिब्बे में रखो, और इस्तेमाल के बाद तुरंत वापस रखो। बच्चों के सामने दवाई को टॉफ़ी मत कहो। बच्चा ग़लती से दवाई खा ले तो ख़ुद उल्टी मत करवाओ और कुछ मत खिलाओ पिलाओ। एक सौ आठ बुलाओ, दवाई का पत्ता या बोतल साथ ले जाओ, और डॉक्टर को बताओ कितनी गोलियाँ, कब खाईं। बच्चा ठीक दिखे, तब भी अस्पताल जाओ।",
+                 ["Dawai UPAR, band dabbe mein.", "Dawai ko TOFFEE mat bolo.", "Kha li? ULTI mat karwao.",
+                  "108 bulao, kuchh mat khilao.", "PATTA / bottle saath le jao.", "KITNI, KAB: doctor ko batao."], None)]),
+    dict(kind="outro", layers=ghar(("actor", "kaka", 420, 600, 0.6, "happy", (1, 0.2), {"pose": "open"}),
+                                   ("actor", "mummy", 620, 590, 0.6, "happy", (1, 0.2)),
+                                   ("actor", "beta", 820, 610, 0.58, "happy", (1, 0.2), {"pose": "stop"}),
+                                   ("actor", "beti", 1000, 680, 0.48, "happy", (1, 0.2))),
+         cam=(1.04, 1.0, 0.45, 0.5), outro_title=[("DAWAI KAHAN RAKHTE HO?", "white", 90), ("COMMENT KARO", YEL, 130)],
+         lines=[("narr", "", "आपके घर दवाइयाँ कहाँ रखी हैं? आज ही देखो, और ये वीडियो दादा दादी वाले हर घर तक पहुँचाओ।",
+                 ["Aapke ghar DAWAI kahan rakhi hai? AAJ hi dekho.", "Ye video SHARE karo."], None)]),
+], seo=dict(
+    title="Dadaji Ki 'Meethi Goli' Kha Li 😨💊 Ulti Karwaoge Ya 108? | Raat Ki Kahaani",
+    description=("दादाजी अपनी बीपी की दवाई को मज़ाक में 'मीठी गोली' कहते थे। फ़ोन आया, पत्ता टेबल पर छूट गया… और गुड़िया ने चार गोलियाँ खा लीं। "
+                 "पड़ोसन कहती हैं नमक पानी से उल्टी करवा दो। आप क्या करते?\n\n"
+                 "✅ दवाई और बच्चे:\n"
+                 "1. दवाइयाँ ऊपर, बंद डिब्बे में; इस्तेमाल के बाद तुरंत वापस\n"
+                 "2. बच्चों के सामने दवाई को 'टॉफ़ी' या 'मीठी गोली' मत कहो\n"
+                 "3. बच्चा दवाई खा ले तो ख़ुद उल्टी मत करवाओ, कुछ खिलाओ-पिलाओ मत\n"
+                 "4. तुरंत 108 / नज़दीकी अस्पताल; बच्चा ठीक दिखे तब भी\n"
+                 "5. दवाई का पत्ता या बोतल साथ ले जाओ\n"
+                 "6. डॉक्टर को बताओ: कौन सी दवाई, कितनी, कब\n\n"
+                 "🎭 कहानी और किरदार काल्पनिक हैं; सुरक्षा सलाह असली है।\n"
+                 "🌙 Raat Ki Kahaani — har kahaani mein ek sabak. Subscribe karein!\n\n"
+                 "#hindistory #animatedstory #raatkikahaani #childsafety #poisoning #2danimation"),
+    tags=["child swallowed medicine", "raat ki kahani", "hindi animated story", "medicine safety hindi", "poisoning first aid hindi",
+          "child safety hindi", "grandparents story", "family story hindi", "emotional story hindi", "moral story hindi"]))
+
+STORIES.append(GOLI)
