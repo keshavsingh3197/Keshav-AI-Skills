@@ -16,7 +16,9 @@
 - **steps:** `steps=[6 short lines]`, `steps_title`; one narrator line read over it.
 - **outro:** `outro_title=[...]`; the narrator asks for comments.
 - **actor opts:** `pose` (rest, clasp, cheeks, clutch, gesture, point + `dir`, wheel, phone, open, stop, pray, reach),
-  `move=(dx, dy[, a, b])` + `walk=True`, `rot`, `still`, `tear`, `sweat`, `sit`, `back` (seen from behind), cover pose.
+  `move=(dx, dy[, a, b])` + `walk=True`, `rot` (lying/tilted, whole body fits), `jerk` (seizure jolts, pixels), `still`, `tear`, `sweat`, `back` (seen from behind), cover pose.
+  Sitting: `sit: "chair"` (sofa/bench/stool: knees + shins + feet, place y as if standing), `sit: "floor"` (cross-legged,
+  body lowered 250 units: raise y by 250*scale), `sit: True` (no legs: car seats, bike riders, behind counters).
   Moods: happy, worried, sad, shock, pain, angry, relief.
 - **thumb:** `dict(scene=i, face=(style, mood, x, y, scale), text=[(text, colour, size)], zoom, focus)`.
 
@@ -48,6 +50,15 @@ Backgrounds also: `flat-quake`, `stairwell4`, `road-top`, `road-top-night` (over
 | `sunny` | Umbriel | Indian teenage boy, easy-going, panics fast, natural conversational Hindi | tshirt |
 | `doctor` | Schedar | Indian doctor in her forties, calm, clear, kind Hindi | tshirt |
 | `police` | Alnilam | Indian police inspector, firm and calm Hindi | tshirt |
+| `dadi` | Gacrux | Indian grandmother in her seventies, warm, slightly shaky Hindi | white saree, bun, glasses |
+| `teacher` | Despina | Indian schoolteacher in her thirties, clear, kind, a little strict Hindi | green saree, bob, hoops |
+| `driver` | Enceladus | Indian driver in his forties, gruff, practical Hindi | grey tshirt, navy cap, stubble |
+
+## More stories and assets (parallel writers)
+New stories go in `scripts/stories_more/<slug>.py` (one `STORY` each, loaded in file-name order); new backgrounds,
+foregrounds and props go in `scripts/assets_more/<batch>_assets.py` (`register(L)`, names prefixed with the batch
+letter, e.g. `e-trunk`). The writer brief is `scripts/stories_more/README.md`. RK-37..86 added ~70 assets: see each
+`assets_more/*_assets.py` docstring, and `python longform.py <slug> --stills` to see them in place.
 
 ## Sound kinds
 Beds: `rain`, `storm`, `crowd`, `traffic`, `river`, `night`, `fire`, `wind`, `office`, `hospital`, `lift_hum`. One-shots: `knock`, `thunder`, `thud`, `siren`, `horn`, `brakes`, `crash`, `phone_ring`, `door_open`, `lift_ding`, `alarm_bell`, `splash`, `glass`, `cough`.

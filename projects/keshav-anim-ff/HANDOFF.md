@@ -102,9 +102,18 @@ After every render or upload: run `tracker.py`, copy any changed `stories.py` / 
 - 31 Dec: characters got legs/feet and distinct looks. RK-05..07, 10, 11 were rendered before this; re-render them
   (voices are cached, so no voice quota) if the owner wants the new look before scheduling.
 - RK-36 "Raat 3:12, Bhookamp!" (earthquake, ~3.5-4 min, 18 scenes, 3 choices) written, stills checked, queued 6 Feb.
-- `storyboard.py --check` still flags 12 older stories for 3 same-place scenes in a row: reframe each before it renders.
+- The 12 older stories' same-place runs were reframed with push-in cameras: `--check` is 0 warnings over all 86.
 - 31 Dec (later): graphics pass after the owner said the car looked bad: new `vehicles.py` (car in 5 views, auto,
   lorry, fire engine), car interior + seatbelts, buildings/roads, camera angles (low/high/tilt/OTS/overhead), every
   prop anti-aliased and the weakest ones redrawn. `python gallery.py` shows everything; all 453 scenes render a frame
   with 0 failures. Videos rendered before this (RK-05..07, 10, 11) have the old look.
+- 31 Dec (night): snake redrawn; rooms dressed (flat, winter room, hospital, bathroom, office, corridor, kitchen);
+  new cast `dadi`, `teacher`, `driver`; seated poses `sit: "chair"` / `"floor"`; lying actors no longer cut off; `jerk`
+  works in long-form. RK-05, 06, 07 re-rendered in the new look (voices cached); RK-10, 11 re-render queued after them
+  (check `out/<slug>/qa_sheet.png`). All still need the owner's check before scheduling.
+- RK-37..86 (50 new stories) written by 10 parallel writers into `stories_more/` with assets in `assets_more/`; each
+  passed `--check`, storyboard uniqueness and a stills review. Queued one a day 7 Feb – 28 Mar 2027, 21:00 IST.
+  Not rendered (voice quota resets 13:30 IST daily). Facts to double-check before they go out: RK-78 Jeevan Pramaan
+  (November window; a stopped pension resumes once submitted), RK-55 StopNCII is adults-only / Take It Down for
+  under-18s, RK-72 MV Act s.194B child restraint.
 - The skill's work is on branch `feat/safety-kahaani-skill`, open PR #3 (PR #2 is merged).

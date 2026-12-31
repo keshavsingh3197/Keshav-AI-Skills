@@ -61,6 +61,20 @@ E.STYLES.setdefault("police", dict(hair="short", outfit="tshirt", c1="#b59a5b", 
 # =========================================================================== backgrounds (static, cached)
 # ---- distinct looks: every character has their own face shape, hair and one or two details, so nobody reads as a
 # copy at small size (owner, 31 Dec: "their face looks the same, their haircut the same")
+# more cast (RK-37 onward): grandmother, schoolteacher, driver
+E.GEMINI_CAST.setdefault("dadi", ("Gacrux", "Indian grandmother in her seventies, warm, slightly shaky, loving Hindi"))
+E.VOICES.setdefault("dadi", (E.SWARA, "-14Hz", "-6%"))
+E.STYLES.setdefault("dadi", dict(hair="bun", outfit="saree", c1="#e9e4d4", c2="#8a6d3b", sleeve="#e9e4d4", bindi=True,
+                                 earrings=False, skin="#a86a3e", voice="dadi", glasses=True))
+E.GEMINI_CAST.setdefault("teacher", ("Despina", "Indian schoolteacher in her thirties, clear, kind, a little strict Hindi"))
+E.VOICES.setdefault("teacher", (E.SWARA, "-2Hz", "+4%"))
+E.STYLES.setdefault("teacher", dict(hair="bob", outfit="saree", c1="#3a7d5c", c2="#e6c35c", sleeve="#3a7d5c", bindi=True,
+                                    earrings=True, skin="#c08050", voice="teacher"))
+E.GEMINI_CAST.setdefault("driver", ("Enceladus", "Indian driver in his forties, gruff, practical, everyday Hindi"))
+E.VOICES.setdefault("driver", (E.MADHUR, "-12Hz", "+2%"))
+E.STYLES.setdefault("driver", dict(hair="short", outfit="tshirt", c1="#6d6f73", c2="#4a4c50", sleeve="#6d6f73", bindi=False,
+                                   earrings=False, skin="#94603a", voice="driver", moustache=True))
+
 LOOKS = {
     "beta":    dict(hair="side", face="oval"),                                        # Rahul: side parting, long face
     "papa":    dict(face="square"),                                                   # thin hair, glasses, moustache
@@ -76,6 +90,9 @@ LOOKS = {
     "doctor":  dict(hair="bob", face="oval", bindi=False, glasses=True),              # doctor: bob cut, glasses, coat
     "police":  dict(face="square", cap="#8c7640", badge=True),                        # khaki peaked cap + badge
     "fireman": dict(face="round", helmet="#f2c230"),                                  # yellow helmet
+    "dadi":    dict(face="chubby", hair_col="#dcd8d0", glasses=True),                    # grandmother: white bun, glasses
+    "teacher": dict(hair="bob", face="square", glasses=False, earrings="hoop"),          # teacher: bob, hoops
+    "driver":  dict(face="square", cap="#3a4a6a", stubble="#4a3020"),                    # driver: navy cap, stubble
 }
 for _k, _v in LOOKS.items():
     if _k in E.STYLES:
@@ -308,6 +325,118 @@ def bg_underpass(dawn=False):
     return im
 
 
+# =========================================================================== room dressing (shared by indoor backgrounds)
+def _room_light(d, wall_y, night=False, lamp=None):
+    """Light and depth for a room: cornice at the ceiling line, darker upper corners, skirting board, a soft contact
+    shadow where wall meets floor, floor darkening towards the camera, optional warm lamp pool on the wall."""
+    a = 70 if night else 40
+    for k in range(10):  # ceiling falloff
+        d.rectangle((0, k * 14, LW, k * 14 + 14), fill=(0, 0, 0, int(a * (1 - k / 10))))
+    for side in (0, 1):  # darker wall corners
+        for k in range(8):
+            w = 160 - k * 18
+            x0 = 0 if side == 0 else LW - w
+            d.rectangle((x0, 0, x0 + w, wall_y), fill=(0, 0, 0, 10))
+    d.rectangle((0, 0, LW, 14), fill=(255, 255, 255, 30))  # cornice
+    d.line((0, 16, LW, 16), fill=(0, 0, 0, 70), width=3)
+    if lamp:
+        lx, ly, lr = lamp
+        for k in range(8):
+            r = lr * (1 - k / 8)
+            d.ellipse((lx - r * 1.4, ly - r, lx + r * 1.4, ly + r), fill=(255, 220, 150, 6 if night else 4))
+    d.rectangle((0, wall_y - 26, LW, wall_y), fill=(0, 0, 0, 60))  # skirting board
+    d.line((0, wall_y - 26, LW, wall_y - 26), fill=(255, 255, 255, 50), width=3)
+    for k in range(6):  # contact shadow on the floor
+        d.rectangle((0, wall_y + k * 8, LW, wall_y + k * 8 + 8), fill=(0, 0, 0, int(60 * (1 - k / 6))))
+    for k in range(8):  # floor gets darker towards the camera
+        y0 = LH - (8 - k) * 30
+        d.rectangle((0, y0, LW, y0 + 30), fill=(0, 0, 0, 6))
+
+
+def _window_dress(d, box, curtain="#8c4659", sill=True, curtains=True):
+    """Window extras: inner bevel, sill with a shadow, glass glint, gathered curtains with folds and a rod."""
+    x0, y0, x1, y1 = box
+    d.rectangle((x0 + 8, y0 + 8, x1 - 8, y1 - 8), outline=(255, 255, 255, 40), width=4)
+    d.line((x0 + 40, y0 + 40, x0 + 120, y0 + 40), fill=(255, 255, 255, 60), width=6)
+    d.line((x0 + 40, y0 + 60, x0 + 90, y0 + 60), fill=(255, 255, 255, 40), width=4)
+    if sill:
+        d.rounded_rectangle((x0 - 30, y1, x1 + 30, y1 + 26), 6, fill="#d9d2c4", outline="#1b1b1b", width=4)
+        d.rectangle((x0 - 26, y1 + 26, x1 + 26, y1 + 40), fill=(0, 0, 0, 50))
+    if curtains:
+        d.rectangle((x0 - 70, y0 - 46, x1 + 70, y0 - 34), fill="#6d5a40", outline="#1b1b1b", width=3)  # rod
+        for cx0, cx1 in ((x0 - 60, x0 + 30), (x1 - 30, x1 + 60)):
+            d.polygon([(cx0, y0 - 40), (cx1, y0 - 40), (cx1 - 6, y1 + 60), (cx0 + 6, y1 + 60)], fill=curtain, outline="#1b1b1b")
+            for fx in range(int(cx0) + 18, int(cx1) - 6, 22):  # folds
+                d.line((fx, y0 - 34, fx - 2, y1 + 56), fill=(0, 0, 0, 60), width=4)
+            d.ellipse((cx0 - 4, (y0 + y1) / 2 + 30, cx1 + 4, (y0 + y1) / 2 + 50), fill=(0, 0, 0, 70))  # tie-back
+
+
+def _door_dress(d, box, switch_side=-1):
+    """Door extras: architrave frame, hinges, a lever handle with a back plate, kick plate, and a switchboard beside."""
+    x0, y0, x1, y1 = box
+    d.rectangle((x0 - 26, y0 - 26, x1 + 26, y1), outline="#e8dfcf", width=18)  # architrave
+    d.rectangle((x0 - 26, y0 - 26, x1 + 26, y1), outline="#1b1b1b", width=3)
+    hx = x1 - 10 if switch_side < 0 else x0 + 10
+    for hy in (y0 + 60, y1 - 90):
+        d.rectangle((hx - 6, hy, hx + 6, hy + 40), fill="#b8a060", outline="#1b1b1b", width=2)
+    d.rectangle((x0 + 12, y1 - 70, x1 - 12, y1 - 14), fill=(0, 0, 0, 50))  # kick plate
+    sx = x0 - 110 if switch_side < 0 else x1 + 50
+    d.rounded_rectangle((sx, y0 + 230, sx + 60, y0 + 330), 8, fill="#f4f1ea", outline="#555", width=3)
+    for k in range(2):
+        d.rectangle((sx + 12, y0 + 246 + k * 40, sx + 48, y0 + 270 + k * 40), fill="#ddd8cc", outline="#888", width=2)
+
+
+def _sofa_dress(d, x0, y0, x1, y1, col="#7a3b4c"):
+    """Sofa extras: floor shadow, wooden legs, seat cushion seams, back cushions, arm rolls, a throw pillow."""
+    d.ellipse((x0 + 20, y1 - 20, x1 - 20, y1 + 30), fill=(0, 0, 0, 70))
+    for lx in (x0 + 50, x1 - 70):
+        d.rectangle((lx, y1 - 6, lx + 20, y1 + 22), fill="#3b2a1a")
+    n = 3
+    for k in range(1, n):
+        x = x0 + (x1 - x0) * k / n
+        d.line((x, y0 + 100, x, y1 - 30), fill=(0, 0, 0, 80), width=5)
+        d.line((x, y0 + 10, x, y0 + 120), fill=(0, 0, 0, 60), width=4)
+    d.line((x0 + 40, y0 + 130, x1 - 40, y0 + 130), fill=(255, 255, 255, 40), width=4)  # seat edge highlight
+    for ax in (x0, x1 - 70):
+        d.rounded_rectangle((ax, y0 + 60, ax + 70, y1 - 20), 30, fill=_mix(col, "#000000", 0.12), outline="#1b1b1b", width=6)
+    d.rounded_rectangle((x0 + 90, y0 + 20, x0 + 200, y0 + 110), 26, fill="#e3b448", outline="#1b1b1b", width=5)  # throw pillow
+    d.line((x0 + 100, y0 + 30, x0 + 190, y0 + 100), fill=(0, 0, 0, 40), width=3)
+
+
+def _switchboard(d, x, y, n=3):
+    d.rounded_rectangle((x, y, x + 30 + n * 34, y + 90), 8, fill="#f4f1ea", outline="#555", width=3)
+    for k in range(n):
+        d.rectangle((x + 16 + k * 34, y + 18, x + 40 + k * 34, y + 50), fill="#e6e1d6", outline="#888", width=2)
+    d.ellipse((x + 20, y + 60, x + 44, y + 82), fill="#e6e1d6", outline="#888", width=2)
+
+
+def _plant(d, x, by, s=1.0):
+    """Potted money plant: terracotta pot with rim and shade side, leaves in two greens."""
+    d.polygon([(x - 50 * s, by - 110 * s), (x + 50 * s, by - 110 * s), (x + 38 * s, by), (x - 38 * s, by)], fill="#b5653a", outline="#1b1b1b")
+    d.polygon([(x + 14 * s, by - 108 * s), (x + 50 * s, by - 110 * s), (x + 38 * s, by), (x + 8 * s, by)], fill=(0, 0, 0, 50))
+    d.rounded_rectangle((x - 58 * s, by - 126 * s, x + 58 * s, by - 104 * s), int(6 * s), fill="#c7744a", outline="#1b1b1b", width=3)
+    rnd = random.Random(int(x))
+    for k in range(14):
+        a = math.radians(rnd.uniform(200, 340))
+        r = rnd.uniform(40, 120) * s
+        lx, ly = x + math.cos(a) * r, by - 130 * s + math.sin(a) * r * 0.9
+        d.line((x, by - 120 * s, lx, ly), fill="#2f6b34", width=3)
+        d.ellipse((lx - 22 * s, ly - 14 * s, lx + 22 * s, ly + 14 * s), fill=rnd.choice(["#3f8f45", "#57a85a"]), outline="#1b1b1b", width=2)
+
+
+def _rug(d, cx, cy, w, h, col="#8a3a2e"):
+    d.ellipse((cx - w / 2, cy - h / 2, cx + w / 2, cy + h / 2), fill=col, outline="#1b1b1b", width=4)
+    d.ellipse((cx - w / 2 + 26, cy - h / 2 + 12, cx + w / 2 - 26, cy + h / 2 - 12), outline="#e3b448", width=5)
+    d.ellipse((cx - w / 4, cy - h / 5, cx + w / 4, cy + h / 5), outline=(255, 255, 255, 50), width=4)
+
+
+def _tube_light(d, x, y, on=True):
+    d.rounded_rectangle((x, y, x + 200, y + 22), 10, fill="#f6f2dc" if on else "#8c8c86", outline="#555", width=3)
+    if on:
+        for k in range(5):
+            d.ellipse((x - 60 - k * 20, y - 30 - k * 12, x + 260 + k * 20, y + 60 + k * 30), fill=(255, 250, 220, 6))
+
+
 def bg_flat_night(hh=2, mm=15, num="904", day=False):
     im = Image.new("RGB", (LW, LH), "#2a3350")
     d = ImageDraw.Draw(im)
@@ -350,6 +479,18 @@ def bg_flat_night(hh=2, mm=15, num="904", day=False):
     d.text((1550, 240), num, font=E.F("ariblk.ttf", 34), fill="#e7d19a", anchor="mt")
     if not day:
         d.rectangle((1380, 796, 1720, 808), fill="#ffb347")  # glow in the gap
+    dd = ImageDraw.Draw(im, "RGBA")
+    _rug(dd, 640, 980, 900, 150)
+    _room_light(dd, 760, night=not day, lamp=None if day else (1250, 380, 260))
+    _window_dress(dd, (120, 150, 620, 560))
+    _door_dress(dd, (1380, 220, 1720, 800))
+    _sofa_dress(dd, 180, 560, 980, 900)
+    _plant(dd, 1140, 800, 1.0)
+    dd.rectangle((708, 308, 852, 412), fill=(255, 255, 255, 30))  # photo glass
+    dd.ellipse((910, 130, 1030, 250), outline=(255, 255, 255, 50), width=4)  # clock glass
+    if not day:  # small table lamp beside the sofa, glowing
+        dd.rectangle((1220, 700, 1290, 790), fill="#6b4a2b", outline="#1b1b1b", width=4)
+        dd.polygon([(1210, 640), (1300, 640), (1280, 700), (1230, 700)], fill="#f3d9a0", outline="#1b1b1b")
     return im
 
 
@@ -381,6 +522,23 @@ def bg_corridor(floor="9", nb="903"):
     d.rectangle((1620, 280, 1880, 780), fill="#6b4226", outline="#1b1b1b", width=10)
     d.text((1750, 300), nb, font=E.F("ariblk.ttf", 30), fill="#e7d19a", anchor="mt")
     d.ellipse((1640, 520, 1668, 548), fill="#d8b84a")
+    dd = ImageDraw.Draw(im, "RGBA")
+    _room_light(dd, 780)
+    dd.rectangle((0, 160, LW, 176), fill=(0, 0, 0, 60))
+    for x in range(200, LW, 400):  # tube-light glow on the ceiling and wall
+        for k in range(4):
+            dd.ellipse((x - 40 - k * 30, 40 - k * 10, x + 200 + k * 30, 140 + k * 40), fill=(255, 250, 220, 7))
+    dd.rectangle((262, 262, 738, 778), outline=(255, 255, 255, 30), width=6)  # lift steel frame bevel
+    dd.line((500, 290, 500, 780), fill=(0, 0, 0, 90), width=4)  # lift door gap
+    dd.line((330, 300, 330, 770), fill=(255, 255, 255, 60), width=8)  # brushed-steel sheen
+    dd.line((545, 300, 545, 770), fill=(255, 255, 255, 60), width=8)
+    _door_dress(dd, (1180, 300, 1500, 780), switch_side=-1)
+    dd.rectangle((1620 - 22, 280 - 22, 1880 + 22, 780), outline="#e8dfcf", width=14)  # 903 frame
+    dd.rounded_rectangle((900, 520, 1000, 640), 8, fill="#c62828", outline="#111", width=4)  # fire hose box
+    dd.text((950, 545), "FIRE", font=E.F("ariblk.ttf", 22), fill="white", anchor="mm")
+    dd.ellipse((920, 570, 980, 630), outline="#f2d16b", width=6)
+    dd.rounded_rectangle((1560, 900, 1800, 960), 8, fill="#7a4a2a", outline="#111", width=3)  # door mat
+    dd.text((1680, 930), "WELCOME", font=E.F("ariblk.ttf", 22), fill="#e3c38a", anchor="mm")
     return im
 
 
@@ -709,6 +867,22 @@ def bg_office_night():
     d.rectangle((420, 560, 760, 760), fill="#111", outline="#000", width=6)  # monitor
     d.rectangle((440, 580, 740, 740), fill="#3d6fb3")
     d.text((590, 660), "NIGHT SHIFT", font=E.F("ariblk.ttf", 30), fill="#dfe8f5", anchor="mm")
+    dd = ImageDraw.Draw(im, "RGBA")
+    _room_light(dd, 780, night=True)
+    for k in range(4):  # monitor glow on the wall and desk
+        r = 260 + k * 70
+        dd.ellipse((590 - r, 660 - r * 0.7, 590 + r, 660 + r * 0.7), fill=(90, 140, 230, 10))
+    dd.rectangle((560, 760, 620, 770), fill="#111")  # monitor stand
+    dd.rectangle((150, 800, 175, 1000), fill="#3b2c20")  # desk legs
+    dd.rectangle((945, 800, 970, 1000), fill="#3b2c20")
+    dd.rounded_rectangle((470, 770, 720, 790), 6, fill="#2a2a2a", outline="#111", width=3)  # keyboard
+    dd.rounded_rectangle((760, 728, 800, 762), 6, fill="#f4f1ea", outline="#111", width=3)  # mug
+    dd.rounded_rectangle((200, 700, 340, 760), 6, fill="#e8e2d0", outline="#555", width=3)  # file stack
+    dd.line((200, 720, 340, 720), fill="#b5ad98", width=3)
+    _window_dress(dd, (1100, 120, 1800, 600), curtains=False)
+    for k in range(9):  # window blinds, half raised
+        dd.rectangle((1112, 132 + k * 18, 1788, 142 + k * 18), fill=(180, 190, 210, 90))
+    _plant(dd, 1900, 1010, 1.1)
     return im
 
 
@@ -829,6 +1003,21 @@ def bg_room_winter():
     d.ellipse((560, 540, 700, 600), fill="#efe6cf", outline="#111", width=5)  # pillow
     d.ellipse((880, 120, 960, 200), fill="#f2d16b")  # dim bulb
     d.line([(920, 0), (920, 120)], fill="#222", width=4)
+    dd = ImageDraw.Draw(im, "RGBA")
+    _room_light(dd, 760, night=True, lamp=(920, 260, 300))
+    dd.rectangle((86, 226, 374, 774), outline=(255, 255, 255, 30), width=6)  # door panels + frame
+    dd.rectangle((120, 270, 340, 470), outline=(0, 0, 0, 60), width=6)
+    dd.rectangle((120, 520, 340, 740), outline=(0, 0, 0, 60), width=6)
+    dd.ellipse((520, 800, 1240, 860), fill=(0, 0, 0, 80))  # bed shadow
+    for lx in (540, 1200):
+        dd.rectangle((lx, 815, lx + 26, 850), fill="#4a3020", outline="#111", width=3)  # bed legs
+    for k in range(4):  # quilt quilting lines
+        dd.line((600 + k * 150, 568, 640 + k * 150, 652), fill=(0, 0, 0, 60), width=4)
+    dd.rectangle((1290, 540, 1670, 560), fill="#d9d2c4", outline="#1b1b1b", width=4)  # sill
+    _switchboard(dd, 430, 430, 2)
+    dd.rounded_rectangle((1720, 600, 1880, 780), 10, fill="#7a5a3a", outline="#111", width=6)  # small trunk/almirah
+    dd.rectangle((1730, 650, 1870, 660), fill=(0, 0, 0, 70))
+    dd.ellipse((1790, 680, 1810, 700), fill="#d8b84a", outline="#111", width=2)
     return im
 
 
@@ -847,6 +1036,23 @@ def bg_hospital():
     d.rounded_rectangle((1120, 240, 1200, 340), 12, fill="#dff1fb", outline="#777", width=4)
     d.rounded_rectangle((680, 140, 1000, 230), 10, fill="#2e7d5b", outline="#1b1b1b", width=5)
     d.text((840, 185), "EMERGENCY", font=E.F("ariblk.ttf", 34), fill="white", anchor="mm")
+    dd = ImageDraw.Draw(im, "RGBA")
+    for x in (300, 1000, 1600):
+        _tube_light(dd, x, 30)
+    _room_light(dd, 760)
+    _window_dress(dd, (120, 140, 520, 320), curtain="#7fb7b0")
+    dd.rectangle((1250, 612, 1810, 650), fill="#cfe3f0")  # sheet edge
+    dd.rounded_rectangle((1310, 580, 1460, 630), 20, fill="#ffffff", outline="#777", width=4)  # pillow
+    dd.line((1240, 780, 1240, 840), fill="#777", width=8)
+    dd.line((1820, 780, 1820, 840), fill="#777", width=8)
+    for wx in (1240, 1820):
+        dd.ellipse((wx - 16, 834, wx + 16, 866), fill="#333")  # castor wheels
+    dd.rounded_rectangle((1500, 300, 1720, 440), 12, fill="#1b1f24", outline="#555", width=6)  # monitor
+    dd.line((1516, 380, 1560, 380, 1580, 330, 1600, 420, 1620, 380, 1704, 380), fill="#3fe07a", width=5)
+    dd.line((1610, 440, 1610, 600), fill="#777", width=6)
+    dd.rounded_rectangle((1060, 500, 1110, 720), 6, fill="#d33", outline="#111", width=4)  # fire extinguisher on wall
+    dd.rectangle((1072, 480, 1098, 500), fill="#222")
+    _switchboard(dd, 560, 420, 3)
     return im
 
 
@@ -894,6 +1100,26 @@ def bg_bathroom():
     d.rectangle((150, 120, 330, 320), fill="#9bb7c9", outline="#666", width=8)  # small window, misty
     d.rectangle((1700, 160, 1880, 260), fill="#f4f4f4", outline="#555", width=6)  # MCB box
     d.text((1790, 210), "MAIN / MCB", font=E.F("ariblk.ttf", 22), fill="#333", anchor="mm")
+    dd = ImageDraw.Draw(im, "RGBA")
+    _room_light(dd, 780)
+    dd.rectangle((158, 128, 322, 312), outline=(255, 255, 255, 50), width=5)  # misty window frame
+    for k in range(5):
+        dd.ellipse((170 + k * 28, 150 + (k % 2) * 60, 200 + k * 28, 180 + (k % 2) * 60), fill=(255, 255, 255, 40))  # mist drops
+    dd.rectangle((560, 0, 580, 320), fill="#b8bcc4")  # shower pipe and head
+    dd.rounded_rectangle((520, 300, 640, 330), 10, fill="#d0d4da", outline="#555", width=4)
+    dd.rounded_rectangle((420, 520, 520, 560), 8, fill="#d0d4da", outline="#555", width=4)  # tap
+    dd.rectangle((462, 470, 478, 520), fill="#b8bcc4")
+    dd.rounded_rectangle((700, 180, 900, 420), 16, fill="#a9c7d6", outline="#555", width=6)  # mirror
+    dd.line((730, 210, 790, 270), fill=(255, 255, 255, 120), width=6)
+    dd.rounded_rectangle((690, 430, 910, 450), 6, fill="#e8e8e8", outline="#555", width=3)  # shelf
+    for k, c in enumerate(("#3fa7e0", "#e04848", "#f2c94c")):
+        dd.rounded_rectangle((720 + k * 60, 380, 750 + k * 60, 430), 6, fill=c, outline="#333", width=2)  # bottles
+    dd.rounded_rectangle((60, 880, 300, 930), 12, fill="#7fb07a", outline="#2b4a2a", width=4)  # anti-skid mat
+    for k in range(6):
+        dd.line((80 + k * 36, 890, 80 + k * 36, 920), fill="#2b4a2a", width=3)
+    dd.ellipse((1100, 940, 1180, 960), fill="#5d7379")  # drain
+    for k in range(3):
+        dd.line((1112 + k * 20, 944, 1112 + k * 20, 956), fill="#2f3a3d", width=3)
     return im
 
 
@@ -1583,6 +1809,27 @@ def bg_kitchen(night=False):
     for k in range(3):
         d.rectangle((778 + k * 40, 330, 806 + k * 40, 380), fill="#ddd", outline="#111", width=3)
     d.text((830, 400), "BIJLI", font=E.F("ariblk.ttf", 18), fill="#333", anchor="mm")
+    dd = ImageDraw.Draw(im, "RGBA")
+    _room_light(dd, 760, night=night, lamp=(1400, 300, 280) if night else None)
+    _window_dress(dd, (150, 120, 560, 460), curtain="#d9a441")
+    for k in range(3):  # cabinet doors with handles on the left part
+        x = 1020 + k * 145
+        dd.rectangle((x, 640, x + 130, 880), outline=(0, 0, 0, 80), width=5)
+        dd.rounded_rectangle((x + 100, 740, x + 112, 790), 4, fill="#c9c2b5", outline="#111", width=2)
+    dd.line((1000, 566, LW, 566), fill=(255, 255, 255, 50), width=4)  # granite edge shine
+    dd.rounded_rectangle((1040, 380, 1180, 440), 8, fill="#7a5233", outline="#111", width=4)  # spice shelf
+    for k, c in enumerate(("#d84315", "#f9a825", "#6d4c41", "#2e7d32")):
+        dd.rounded_rectangle((1050 + k * 32, 340, 1076 + k * 32, 380), 6, fill="#ececec", outline="#333", width=2)
+        dd.rectangle((1052 + k * 32, 356, 1074 + k * 32, 378), fill=c)
+    dd.rounded_rectangle((1250, 440, 1330, 520), 10, fill="#9e9e9e", outline="#111", width=4)  # steel pressure cooker
+    dd.rectangle((1280, 420, 1300, 440), fill="#333")
+    dd.line((1330, 470, 1390, 470), fill="#222", width=8)
+    for k in range(4):  # ladle hooks + utensils
+        hx = 1720 + k * 40
+        dd.line((hx, 300, hx, 420), fill="#9e9e9e", width=6)
+        dd.ellipse((hx - 14, 410, hx + 14, 440), fill="#b0b0b0", outline="#555", width=2)
+    dd.rectangle((1700, 290, 1880, 300), fill="#6d5a40")
+    dd.rounded_rectangle((640, 700, 760, 760), 10, fill="#3b6ea5", outline="#111", width=4)  # water can on floor
     return im
 
 
@@ -1617,17 +1864,55 @@ def bg_khet(dusk=True):
 
 
 def snake(d, cx, by, s, t, gone=False):
-    """A brown-and-black snake gliding along the ground (cx, by); gone=True draws only its tail leaving to the right."""
-    n = 6 if gone else 22
+    """A brown snake (Russell's viper-like chain pattern) gliding along the ground; head at (cx, by), body trailing to
+    the right. Tapered body built from its spine, darker blotches with pale edges, light belly line, a top highlight,
+    shaped head with eye, nostril and a flicking forked tongue. gone=True: only the tail slipping away to the right."""
+    n = 34
+    seg = 14 * s
     off = 300 * s if gone else 0
-    pts = [(cx + off + i * 18 * s, by - 14 * s * math.sin(i * 0.7 - t * 4)) for i in range(n)]
-    for i in range(len(pts) - 1):
-        w = max(3, int((16 - 0.4 * i) * s))
-        d.line([pts[i], pts[i + 1]], fill="#5a3d1e" if i % 3 else "#1d140a", width=w)
-    if not gone:
-        hx, hy = pts[0]
-        d.ellipse((hx - 18 * s, hy - 12 * s, hx + 10 * s, hy + 12 * s), fill="#5a3d1e", outline="#1d140a", width=3)
-        d.line([(hx - 18 * s, hy), (hx - 34 * s, hy - 4 * s)], fill="#d22", width=max(2, int(3 * s)))
+    first = n - 10 if gone else 0  # gone: only the last 10 segments, starting at cx + off
+    spine = [(cx + off + (i - first) * seg, by - 16 * s * math.sin(i * 0.42 - t * 4) * min(1.0, i / 6)) for i in range(first, n)]
+
+    def width(i):
+        k = (i + (n - 10 if gone else 0)) / (n - 1)
+        return max(1.5, (13 - 11 * k ** 1.6) * s) if k > 0.06 else 10 * s
+
+    top, bot = [], []
+    for i, (x, y) in enumerate(spine):
+        x0, y0 = spine[max(0, i - 1)]
+        x1, y1 = spine[min(len(spine) - 1, i + 1)]
+        dx, dy = x1 - x0, y1 - y0
+        ln = math.hypot(dx, dy) or 1
+        nx, ny = -dy / ln, dx / ln
+        w = width(i)
+        top.append((x + nx * w, y + ny * w))
+        bot.append((x - nx * w, y - ny * w))
+    body = top + bot[::-1]
+    d.polygon(body, fill="#8a6535", outline="#1d140a", width=max(2, int(3 * s)))
+    d.line(top, fill="#d9c08a", width=max(2, int(4 * s)))  # pale belly edge (the +normal side faces down)
+    for i in range(2, len(spine) - 2, 3):  # chain of dark blotches with pale rims
+        x, y = spine[i]
+        w = width(i) * 0.8
+        d.ellipse((x - w * 1.2, y - w, x + w * 1.2, y + w), fill="#d9c08a")
+        d.ellipse((x - w, y - w * 0.8, x + w, y + w * 0.8), fill="#3a2612")
+    d.line(bot, fill=(255, 235, 190, 70), width=max(1, int(2 * s)))  # back highlight
+    if gone:
+        return
+    hx, hy = spine[0]
+    hx -= 10 * s
+    head = [(hx - 26 * s, hy), (hx - 14 * s, hy - 13 * s), (hx + 8 * s, hy - 14 * s), (hx + 18 * s, hy - 7 * s),
+            (hx + 18 * s, hy + 7 * s), (hx + 8 * s, hy + 13 * s), (hx - 14 * s, hy + 11 * s)]
+    d.polygon(head, fill="#7a5a2e", outline="#1d140a", width=max(2, int(3 * s)))
+    d.polygon([(hx - 8 * s, hy - 10 * s), (hx + 10 * s, hy - 11 * s), (hx + 2 * s, hy - 2 * s)], fill="#3a2612")  # head mark
+    d.ellipse((hx - 14 * s, hy - 9 * s, hx - 6 * s, hy - 1 * s), fill="#e8c34a", outline="#111", width=1)  # eye
+    d.line([(hx - 10 * s, hy - 8 * s), (hx - 10 * s, hy - 2 * s)], fill="#111", width=max(1, int(2 * s)))  # slit pupil
+    d.ellipse((hx - 24 * s, hy - 3 * s, hx - 21 * s, hy), fill="#111")  # nostril
+    if math.sin(t * 9) > 0:  # tongue flicks in and out
+        tx = hx - 26 * s
+        d.line([(tx, hy + 2 * s), (tx - 16 * s, hy + 3 * s)], fill="#d22", width=max(2, int(3 * s)))
+        d.line([(tx - 16 * s, hy + 3 * s), (tx - 24 * s, hy - 2 * s)], fill="#d22", width=max(1, int(2 * s)))
+        d.line([(tx - 16 * s, hy + 3 * s), (tx - 24 * s, hy + 8 * s)], fill="#d22", width=max(1, int(2 * s)))
+
 
 def _pail(d, cx, by, s, colour, water=True):
     """Plastic bucket body shared by balti and bucket_rod: tapered shell with ribs and a side highlight, thick rim,
@@ -1929,13 +2214,20 @@ def draw_world(sc, t):
                 opts = dict(opts, sit=True)
             mx, my = moved(opts, sc, t)
             x, y = x + mx, y + my
+            if opts.get("jerk"):  # seizure / shiver: fast jolts of the whole body, amplitude in frame pixels (as in engine.py)
+                k = 6.0 if opts["jerk"] is True else float(opts["jerk"])
+                x += k * math.sin(t * 43) * (0.6 + 0.4 * math.sin(t * 7))
+                y += k * math.cos(t * 37)
+                if opts.get("rot"):
+                    opts = dict(opts, rot=opts["rot"] + k * 0.4 * math.sin(t * 31))
             talk = E.talking(sc, t, E.STYLES[style]["voice"])
             # drawn at AA x on a layer fitted to the body and shrunk with a box filter: smooth outlines, low cost
-            if opts.get("rot"):
-                w_ = h_ = int(1300 * s)
+            if opts.get("rot"):  # lying / tilted: a square around the face centre big enough for the feet at FOOT_Y
+                w_ = h_ = int(2 * (E.FOOT_Y + 80) * s)
                 ox, oy = w_ / 2, h_ / 2
             else:
-                w_, h_ = int(780 * s), int(1180 * s)
+                drop = E.SIT_DROP if opts.get("sit") == "floor" else 0  # floor-sitters are drawn lower
+                w_, h_ = int(780 * s), int((1180 + drop) * s)
                 ox, oy = 390 * s, 250 * s
             ix, iy = int(x - ox), int(y - oy)
             layer = Image.new("RGBA", (w_ * AA, h_ * AA), (0, 0, 0, 0))
@@ -2252,6 +2544,22 @@ def render_long(ep, stills=False):
     (out / "schedule_meta.json").write_text(json.dumps(meta, ensure_ascii=False, indent=2), encoding="utf-8")
     print(f"[{ep['slug']}] done -> {final}")
     return final
+
+
+def _load_assets():
+    """Backgrounds/props added in assets_more/*.py (each module's register(L) fills _BG, _FG, LPROPS)."""
+    import importlib
+    import pkgutil
+    import assets_more
+    me = sys.modules[__name__]
+    for m in sorted(pkgutil.iter_modules(assets_more.__path__), key=lambda m: m.name):
+        try:
+            importlib.import_module("assets_more." + m.name).register(me)
+        except Exception as e:
+            print(f"[longform] skipped assets_more/{m.name}.py: {e!r}", file=sys.stderr)
+
+
+_load_assets()
 
 
 if __name__ == "__main__":

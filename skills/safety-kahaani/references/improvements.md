@@ -35,17 +35,27 @@ and screens/packaging. Each improvement gets a line here (newest first). Look at
 | 2026-12-31 | General | `storyboard.py` uniqueness check + `--topics` list | Owner rule: every story must be a new concept |
 | 2026-12-31 | General | `fetch_sfx.py` fills empty sound folders from Wikimedia Commons with credits | Most sound kinds had no file, so those cues were silent |
 | 2026-12-31 | General | Props/backgrounds: kitchen, khet-dusk, cabin-day, snake, balti, auto, dinner_table, khamba, earbuds, heater, gas_smell | New stories needed new places and objects |
+| 2026-12-31 | Graphics | Snake redrawn: tapered body from a 34-point spine, blotches with pale rims, belly line, shaped head, slit eye, flicking forked tongue | Snake was a plain tube |
+| 2026-12-31 | Screens | Rooms dressed (flat, winter room, hospital, bathroom, office, corridor, kitchen): ceiling falloff, corner shade, cornice, skirting, contact shadow, curtains, door frames, switchboards, plants, rugs, tube lights | Rooms looked flat next to the dressed car cabin |
+| 2026-12-31 | Graphics | Props drawn 2x inside their own box (`draw_prop`), see-through shapes composited per shape | Prop edges were jagged; flames lost their drawing on RGBA layers |
+| 2026-12-31 | Characters | New cast: `dadi` (white saree, bun, glasses), `teacher` (green saree, bob, hoops), `driver` (cap, stubble) with their own Gemini voices | Grandmother/teacher/driver were played by mummy/aurat/ajnabi and looked alike |
+| 2026-12-31 | Characters | Seated poses: `sit: "chair"` (lap, knees, shins, feet) and `sit: "floor"` (cross-legged, body lowered); `sit: True` stays legless for cars/bikes | 6 of 10 writers reported sitters reading as short people standing |
+| 2026-12-31 | Characters | Lying actors (`rot`) get a layer big enough for the feet; walking stick hidden when lying; `jerk` (seizure jolts) now works in long-form | Lying legs were cut off; seizure scenes could not shake |
+| 2026-12-31 | Story | `stories_more/` + `assets_more/` loaders and a writer brief (`stories_more/README.md`): 10 parallel writers added 50 stories (RK-37..86) and ~70 backgrounds/props without touching core files | One 500 KB stories.py could not take parallel writers |
+| 2026-12-31 | Story | Push-in camera framing on 12 older stories' repeated same-place scenes | `--check` pacing warnings; now 0 across 86 stories |
 
 ## Ideas waiting for a run
-- Graphics: still plain: snake (needs scales/head shape), khamba box, peephole, pillow, pills, iron rod, dupatta, earbuds, shuttle; rooms (bedroom, corridor, kitchen) need the same trim/shadow pass the cabin got.
+- Graphics: still plain: khamba box, peephole, pillow, pills, iron rod, dupatta, earbuds, shuttle.
 - Graphics: auto, lorry and fire engine have only a side view; add front/rear views like the car.
 - Characters: a side/profile view (walking across the frame looks flat with a front-facing body).
-- Pacing: 12 older stories still have 3 same-place scenes in a row (`storyboard.py --check`); reframe each before it renders.
 - Graphics: a real flower-pot prop falling (RK-36 uses debris chips); a lit "LIFT BAND" display.
 - Characters: the `cover` pose hides the face; raise the hands to the crown.
 - Characters: all eyes are identical; try eye shapes per character (narrow, almond, big) next.
 - Sound: lift_ding, lift_hum, crowd, traffic, night, office, brakes, crash still empty; try again when Commons search is back.
 - Thumbnail: try a two-face split (worried face vs. the danger) and check click-through against the single face.
-- Lying-down poses look stiff (rot 70-80 on a standing figure); a proper lying pose would read better in hospital scenes.
+- Lying-down poses still look stiff (rot 70-80 on a standing figure); a proper lying pose would read better. Batch e has an `e-fits` lying-actor prop worth folding into the engine.
+- Outro titles touch heads in a few outros (batch f); move the title band up or shrink the cast row automatically.
+- New backgrounds from assets_more have no ambient sound bed (map lives in sfx.py); add per-prefix defaults.
+- Impact font draws the rupee sign as a box; ship a font with it or keep using "Rs".
 - Choice screen could show a small icon for each option (e.g. phone, water) for viewers who skim.
 - A short "previously" hook at the start of a story that follows on from another one.

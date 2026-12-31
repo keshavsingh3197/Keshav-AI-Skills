@@ -1,10 +1,10 @@
 # KESHAV ANIM FF — production tracker
 
-_Updated 2026-12-31 19:19 IST by `tracker.py`. Source of truth for what is made, what is left and what is scheduled._
+_Updated 2027-01-01 00:17 IST by `tracker.py`. Source of truth for what is made, what is left and what is scheduled._
 
 ## At a glance
 
-- **21:00 Raat Ki Kahaani:** 4 scheduled (up to 2027-01-05), 32 still to finish.
+- **21:00 Raat Ki Kahaani:** 4 scheduled (up to 2027-01-05), 82 still to finish.
 - **12:30 POV Safety shorts:** 16 scheduled (up to 2027-01-17).
 - **19:00 Viral 2D Comedy:** made in AnimStudio, scheduled up to 2027-02-20 (EP-53).
 - **Sound folders still empty:** brakes, crash, crowd, lift_ding, lift_hum, night, office, traffic (see `sfx/NEEDED.md`).
@@ -45,6 +45,56 @@ _Updated 2026-12-31 19:19 IST by `tracker.py`. Source of truth for what is made,
 | RK-34 | Papa Ko 'Gas' Ka Dard... Ya Heart Attack? 😨❤️ | storyboard + scenes | voices + render | 2027-02-04 21:00 |
 | RK-35 | Baarish Ka Paani Aur Khambe Mein Current! Haath Pakdoge? 😱⚡ | storyboard + scenes | voices + render | 2027-02-05 21:00 |
 | RK-36 | Raat 3:12, Bhookamp! 7th Floor Se Bhaagoge Ya Table Ke Neeche? 😱🏢 | storyboard + scenes | voices + render | 2027-02-06 21:00 |
+| RK-37 | Shaadi Mein Dadi Ki Muskaan Tedhi! Paani Pilaoge Ya 108? 😨🧠 | storyboard + scenes | voices + render | 2027-02-07 21:00 |
+| RK-38 | 46°C Mein Cricket, Sunny Maidan Mein Gira! Paani Pilaoge Ya Thanda Karoge? 🥵🏏 | storyboard + scenes | voices + render | 2027-02-08 21:00 |
+| RK-39 | Raat Ki Gali Mein Kutton Ka Jhund! Tez Pedal Maaroge Ya Ruk Jaoge? 😱🐕 | storyboard + scenes | voices + render | 2027-02-09 21:00 |
+| RK-40 | 'Parcel Atka Hai, OTP Bata Do' Courier Ka Call! Bataoge? 😨📦 | storyboard + scenes | voices + render | 2027-02-10 21:00 |
+| RK-41 | Takiye Ke Neeche Power Bank, Raat 3:40 Aag! Paani Daaloge? 🔥🔋 | storyboard + scenes | voices + render | 2027-02-11 21:00 |
+| RK-42 | Teen Sawari, Ek Helmet, Raat Ka Gaddha! Helmet Kheench Ke Utaaroge? 😱🏍️ | storyboard + scenes | voices + render | 2027-02-12 21:00 |
+| RK-43 | Anar Nahi Jala... Waapas Jaake Dekhoge? Diwali Ki Raat Ki Galti 😱🎇 | storyboard + scenes | voices + render | 2027-02-13 21:00 |
+| RK-44 | Cooler Ka 'Saaf' Paani Aur 103 Bukhaar! Dard Ki Goli Doge? 😨🦟 | storyboard + scenes | voices + render | 2027-02-14 21:00 |
+| RK-45 | 'Aaj Raat SIM Aur Bank Band!' KYC Wale Bhaiya Ko Code Bataoge? 😨📱 | storyboard + scenes | voices + render | 2027-02-15 21:00 |
+| RK-46 | Remote Ki Chhoti Battery Nigal Li! Bachchi Has Rahi Hai... Subah Tak Rukoge? 😨🔋 | storyboard + scenes | voices + render | 2027-02-16 21:00 |
+| RK-47 | Geele Haath, Toota Switchboard: Mummy Ko Karant! Haath Pakdoge? 😱⚡ | storyboard + scenes | voices + render | 2027-02-17 21:00 |
+| RK-48 | Mez-Posh Kheencha, Garam Chai Gudiya Pe Giri! Barf Lagaoge? 😱☕ | storyboard + scenes | voices + render | 2027-02-18 21:00 |
+| RK-49 | Mummy Ka Dupatta Scooter Ke Pahiye Mein Phansa! Kheenchoge? 😱🛵 | storyboard + scenes | voices + render | 2027-02-19 21:00 |
+| RK-50 | Phatak Band, Train Door Hai... Jhuk Ke Niklo? 😱🚆 Railway Crossing | storyboard + scenes | voices + render | 2027-02-20 21:00 |
+| RK-51 | Paani Bhari Gali Mein Chhupa Khula Manhole! Koodoge Bachane? 😱🌧️ | storyboard + scenes | voices + render | 2027-02-21 21:00 |
+| RK-52 | Toofan Mein Sab Akele Ped Ke Neeche Bhaage! Bijli Se Kaise Bachein? ⚡😱 | storyboard + scenes | voices + render | 2027-02-22 21:00 |
+| RK-53 | Laal Batti Pe Bas Ek Message... Saamne Dadaji! Gaadi Chalate Phone? 😱📱🚗 | storyboard + scenes | voices + render | 2027-02-23 21:00 |
+| RK-54 | 'Papa Hospital Mein Hain, Jaldi Chalo!' School Ke Gate Pe Anjaan Uncle 😨🏫 | storyboard + scenes | voices + render | 2027-02-24 21:00 |
+| RK-55 | Nakli Photo, Asli Dhamki! 'Paise Bhejo Warna Sabko Bhej Dunga' 😨📱 | storyboard + scenes | voices + render | 2027-02-25 21:00 |
+| RK-56 | Google Pe Sabse Upar Wala Helpline Number... Nakli! Refund Ke Liye PIN? 😨📞 | storyboard + scenes | voices + render | 2027-02-26 21:00 |
+| RK-57 | Raat 2:40, Dadi Bathroom Mein Giri! Darwaza Todoge Ya Pehle Baat? 😨🚿 | storyboard + scenes | voices + render | 2027-02-27 21:00 |
+| RK-58 | School Function Mein Dost Ko Mirgi Ka Daura! Munh Mein Chammach Daaloge? 😨🎭 | storyboard + scenes | voices + render | 2027-02-28 21:00 |
+| RK-59 | Khel Diwas Pe Saans Phooli, Inhaler Class Mein! Lita Doge Ya Bithaoge? 😨🏃‍♀️ | storyboard + scenes | voices + render | 2027-03-01 21:00 |
+| RK-60 | Picnic Mein Madhumakkhi Ka Dank, Phir Papa Ka Gala Soojne Laga! Goli Ya 108? 😱🐝 | storyboard + scenes | voices + render | 2027-03-02 21:00 |
+| RK-61 | Luka-Chhupi Mein Sandook Mein Band Ho Gayi Gudiya! Pehle Kahaan Dhoondhoge? 😱📦 | storyboard + scenes | voices + render | 2027-03-03 21:00 |
+| RK-62 | Laddoo Almirah Ke Upar, Gudiya Daraaz Pe! Almirah Gir Gayi 😱🗄️ Kheench Ke Nikaloge? | storyboard + scenes | voices + render | 2027-03-04 21:00 |
+| RK-63 | Cold Drink Ki Bottle Mein Phenyl! Gudiya Ne Pee Liya 😱🧴 Ulti Karwaoge Ya 108? | storyboard + scenes | voices + render | 2027-03-05 21:00 |
+| RK-64 | Truck Mud Raha Tha, Rahul Left Se Nikal Raha Tha! 😱🚛 Andha Kona | storyboard + scenes | voices + render | 2027-03-06 21:00 |
+| RK-65 | Jharne Pe Reel, Barricade Ke Us Paar! Paani Achaanak Badha 😱🌊 Koodoge Ya Rassi? | storyboard + scenes | voices + render | 2027-03-07 21:00 |
+| RK-66 | Mele Ki Bheed Mein Gudiya Ki Chappal Giri! Jhukogi Ya Chalte Rahogi? 😱🛕 | storyboard + scenes | voices + render | 2027-03-08 21:00 |
+| RK-67 | 10,000 Bane 1 Lakh! Par Nikalne Ke Liye 'Tax Fee'? 😱📈 WhatsApp Stock Tips Group | storyboard + scenes | voices + render | 2027-03-09 21:00 |
+| RK-68 | 'Behenji, Galti Se 5000 Bhej Diye!' Wapas Karoge? 😢📱 Fake Credit SMS Scam | storyboard + scenes | voices + render | 2027-03-10 21:00 |
+| RK-69 | Phone 3%, Station Pe 'Free Charging'! 'Trust' Dabaoge? 😱🔌 Juice Jacking | storyboard + scenes | voices + render | 2027-03-11 21:00 |
+| RK-70 | Chhat Pe Bandaron Ka Jhund! Muskaraoge Ya Bhaagoge? 😱🐒 Monkey Safety | storyboard + scenes | voices + render | 2027-03-12 21:00 |
+| RK-71 | Shaadi Ke Baad Chacha Bole 'Main Theek Hoon!' Gaadi Mein Baithoge? 😱🚗 Drunk Driving | storyboard + scenes | voices + render | 2027-03-13 21:00 |
+| RK-72 | Bas 5 Minute Ka Raasta... Gudiya Mummy Ki Godi Mein Aage! 😨🚗 | storyboard + scenes | voices + render | 2027-03-14 21:00 |
+| RK-73 | Bus Ke Aage Gir Gayi Bottle! Jhukkar Uthaoge? 😱🚌 | storyboard + scenes | voices + render | 2027-03-15 21:00 |
+| RK-74 | Garmi Mein Bachche Ko Dast! Doodh Band Karoge, Cola Piloge? 😨🥤 | storyboard + scenes | voices + render | 2027-03-16 21:00 |
+| RK-75 | Raat 1:15, Bukhaar Mein Bachchi Ko Jhatke! Munh Mein Chammach Doge? 😱🤒 | storyboard + scenes | voices + render | 2027-03-17 21:00 |
+| RK-76 | Joote Mein Bichhu! Cheera Lagaoge Ya Hospital? 😱🦂 | storyboard + scenes | voices + render | 2027-03-18 21:00 |
+| RK-77 | Raat 1:40, Dost Ka 'Bye' Message! Mazaak Samjhoge Ya Baat Karoge? 📱💙 | storyboard + scenes | voices + render | 2027-03-19 21:00 |
+| RK-78 | 'Kal Se Pension Band!' Dadaji Ko Call, OTP Doge? 📞👴 Jeevan Pramaan Fraud | storyboard + scenes | voices + render | 2027-03-20 21:00 |
+| RK-79 | Parde Ke Peeche Papa Ka Lighter! Aag Chhupaoge Ya Chillaoge? 🔥👧 | storyboard + scenes | voices + render | 2027-03-21 21:00 |
+| RK-80 | Shaadi Se Pehle Ki Raat: Ek Board, 9 Plug Aur Jalne Ki Badboo! Paani Daaloge? ⚡🔥 | storyboard + scenes | voices + render | 2027-03-22 21:00 |
+| RK-81 | Cooker Ki Seeti Nahi Aayi! Dhakkan Zabardasti Khologe? 😱🍲 | storyboard + scenes | voices + render | 2027-03-23 21:00 |
+| RK-82 | Diwali Ki Safai: Palang Pe Stool, Upar Pankha! Papa Girenge? 😱🪜 | storyboard + scenes | voices + render | 2027-03-24 21:00 |
+| RK-83 | 'Ghar Khaali, 7 Din Masti!' Story Daali, Chor Dekh Rahe The 😱🏠 | storyboard + scenes | voices + render | 2027-03-25 21:00 |
+| RK-84 | Shaadi Ka Card.apk! Mummy Ne Install Kiya, OTP Gaayab 😱📱 | storyboard + scenes | voices + render | 2027-03-26 21:00 |
+| RK-85 | Train Chal Padi, Papa Platform Pe! Daud Ke Chadhoge? 😱🚆 | storyboard + scenes | voices + render | 2027-03-27 21:00 |
+| RK-86 | Raat 11:50, Gaadi Beech Highway Pe Band! Andar Baithoge Ya Barrier Ke Peeche? 😱🚗 | storyboard + scenes | voices + render | 2027-03-28 21:00 |
 
 ## Raat Ki Kahaani (long, 16:9, 21:00 IST)
 
@@ -86,6 +136,56 @@ _Updated 2026-12-31 19:19 IST by `tracker.py`. Source of truth for what is made,
 | RK-34 | `rk34_gas_ka_dard_ya_dil` | Papa Ko 'Gas' Ka Dard... Ya Heart Attack? 😨❤️ | 16 | gemini-3.8-flash-lite-tts | storyboard + scenes |  | 2027-02-04 21:00 |
 | RK-35 | `rk35_baarish_mein_khamba` | Baarish Ka Paani Aur Khambe Mein Current! Haath Pakdoge? 😱⚡ | 15 | gemini-3.8-flash-lite-tts | storyboard + scenes |  | 2027-02-05 21:00 |
 | RK-36 | `rk36_raat_3_baje_bhookamp` | Raat 3:12, Bhookamp! 7th Floor Se Bhaagoge Ya Table Ke Neeche? 😱🏢 | 34 | gemini-3.8-flash-lite-tts | storyboard + scenes |  | 2027-02-06 21:00 |
+| RK-37 | `rk37_dadi_ki_tedhi_muskaan` | Shaadi Mein Dadi Ki Muskaan Tedhi! Paani Pilaoge Ya 108? 😨🧠 | 38 | gemini-3.8-flash-lite-tts | storyboard + scenes |  | 2027-02-07 21:00 |
+| RK-38 | `rk38_mai_ki_dopahar_cricket` | 46°C Mein Cricket, Sunny Maidan Mein Gira! Paani Pilaoge Ya Thanda Karoge? 🥵🏏 | 31 | gemini-3.8-flash-lite-tts | storyboard + scenes |  | 2027-02-08 21:00 |
+| RK-39 | `rk39_raat_ki_gali_kutton_ka_jhund` | Raat Ki Gali Mein Kutton Ka Jhund! Tez Pedal Maaroge Ya Ruk Jaoge? 😱🐕 | 31 | gemini-3.8-flash-lite-tts | storyboard + scenes |  | 2027-02-09 21:00 |
+| RK-40 | `rk40_courier_wala_otp` | 'Parcel Atka Hai, OTP Bata Do' Courier Ka Call! Bataoge? 😨📦 | 32 | gemini-3.8-flash-lite-tts | storyboard + scenes |  | 2027-02-10 21:00 |
+| RK-41 | `rk41_takiye_ke_neeche_power_bank` | Takiye Ke Neeche Power Bank, Raat 3:40 Aag! Paani Daaloge? 🔥🔋 | 30 | gemini-3.8-flash-lite-tts | storyboard + scenes |  | 2027-02-11 21:00 |
+| RK-42 | `rk42_teen_sawari_ek_helmet` | Teen Sawari, Ek Helmet, Raat Ka Gaddha! Helmet Kheench Ke Utaaroge? 😱🏍️ | 32 | gemini-3.8-flash-lite-tts | storyboard + scenes |  | 2027-02-12 21:00 |
+| RK-43 | `rk43_anar_jo_nahi_jala` | Anar Nahi Jala... Waapas Jaake Dekhoge? Diwali Ki Raat Ki Galti 😱🎇 | 31 | gemini-3.8-flash-lite-tts | storyboard + scenes |  | 2027-02-13 21:00 |
+| RK-44 | `rk44_cooler_ka_saaf_paani` | Cooler Ka 'Saaf' Paani Aur 103 Bukhaar! Dard Ki Goli Doge? 😨🦟 | 31 | gemini-3.8-flash-lite-tts | storyboard + scenes |  | 2027-02-14 21:00 |
+| RK-45 | `rk45_kyc_wala_phone` | 'Aaj Raat SIM Aur Bank Band!' KYC Wale Bhaiya Ko Code Bataoge? 😨📱 | 29 | gemini-3.8-flash-lite-tts | storyboard + scenes |  | 2027-02-15 21:00 |
+| RK-46 | `rk46_remote_ki_chhoti_battery` | Remote Ki Chhoti Battery Nigal Li! Bachchi Has Rahi Hai... Subah Tak Rukoge? 😨🔋 | 29 | gemini-3.8-flash-lite-tts | storyboard + scenes |  | 2027-02-16 21:00 |
+| RK-47 | `rk47_geele_haath_switchboard` | Geele Haath, Toota Switchboard: Mummy Ko Karant! Haath Pakdoge? 😱⚡ | 32 | gemini-3.8-flash-lite-tts | storyboard + scenes |  | 2027-02-17 21:00 |
+| RK-48 | `rk48_garam_chai_mez_posh` | Mez-Posh Kheencha, Garam Chai Gudiya Pe Giri! Barf Lagaoge? 😱☕ | 29 | gemini-3.8-flash-lite-tts | storyboard + scenes |  | 2027-02-18 21:00 |
+| RK-49 | `rk49_dupatta_pahiye_mein` | Mummy Ka Dupatta Scooter Ke Pahiye Mein Phansa! Kheenchoge? 😱🛵 | 27 | gemini-3.8-flash-lite-tts | storyboard + scenes |  | 2027-02-19 21:00 |
+| RK-50 | `rk50_band_phatak_jhuk_ke` | Phatak Band, Train Door Hai... Jhuk Ke Niklo? 😱🚆 Railway Crossing | 26 | gemini-3.8-flash-lite-tts | storyboard + scenes |  | 2027-02-20 21:00 |
+| RK-51 | `rk51_paani_mein_chhupa_manhole` | Paani Bhari Gali Mein Chhupa Khula Manhole! Koodoge Bachane? 😱🌧️ | 30 | gemini-3.8-flash-lite-tts | storyboard + scenes |  | 2027-02-21 21:00 |
+| RK-52 | `rk52_akela_ped_aur_bijli` | Toofan Mein Sab Akele Ped Ke Neeche Bhaage! Bijli Se Kaise Bachein? ⚡😱 | 38 | gemini-3.8-flash-lite-tts | storyboard + scenes |  | 2027-02-22 21:00 |
+| RK-53 | `rk53_bas_ek_message` | Laal Batti Pe Bas Ek Message... Saamne Dadaji! Gaadi Chalate Phone? 😱📱🚗 | 35 | gemini-3.8-flash-lite-tts | storyboard + scenes |  | 2027-02-23 21:00 |
+| RK-54 | `rk54_papa_ne_bheja_hai` | 'Papa Hospital Mein Hain, Jaldi Chalo!' School Ke Gate Pe Anjaan Uncle 😨🏫 | 30 | gemini-3.8-flash-lite-tts | storyboard + scenes |  | 2027-02-24 21:00 |
+| RK-55 | `rk55_nakli_photo_ki_dhamki` | Nakli Photo, Asli Dhamki! 'Paise Bhejo Warna Sabko Bhej Dunga' 😨📱 | 31 | gemini-3.8-flash-lite-tts | storyboard + scenes |  | 2027-02-25 21:00 |
+| RK-56 | `rk56_refund_helpline_ka_jaal` | Google Pe Sabse Upar Wala Helpline Number... Nakli! Refund Ke Liye PIN? 😨📞 | 25 | gemini-3.8-flash-lite-tts | storyboard + scenes |  | 2027-02-26 21:00 |
+| RK-57 | `rk57_dadi_bathroom_mein_giri` | Raat 2:40, Dadi Bathroom Mein Giri! Darwaza Todoge Ya Pehle Baat? 😨🚿 | 37 | gemini-3.8-flash-lite-tts | storyboard + scenes |  | 2027-02-27 21:00 |
+| RK-58 | `rk58_function_mein_mirgi_ka_daura` | School Function Mein Dost Ko Mirgi Ka Daura! Munh Mein Chammach Daaloge? 😨🎭 | 29 | gemini-3.8-flash-lite-tts | storyboard + scenes |  | 2027-02-28 21:00 |
+| RK-59 | `rk59_khel_diwas_par_saans_phooli` | Khel Diwas Pe Saans Phooli, Inhaler Class Mein! Lita Doge Ya Bithaoge? 😨🏃‍♀️ | 28 | gemini-3.8-flash-lite-tts | storyboard + scenes |  | 2027-03-01 21:00 |
+| RK-60 | `rk60_picnic_mein_madhumakkhi` | Picnic Mein Madhumakkhi Ka Dank, Phir Papa Ka Gala Soojne Laga! Goli Ya 108? 😱🐝 | 28 | gemini-3.8-flash-lite-tts | storyboard + scenes |  | 2027-03-02 21:00 |
+| RK-61 | `rk61_sandook_mein_chhupi_gudiya` | Luka-Chhupi Mein Sandook Mein Band Ho Gayi Gudiya! Pehle Kahaan Dhoondhoge? 😱📦 | 29 | gemini-3.8-flash-lite-tts | storyboard + scenes |  | 2027-03-03 21:00 |
+| RK-62 | `rk62_almirah_ki_seedhi` | Laddoo Almirah Ke Upar, Gudiya Daraaz Pe! Almirah Gir Gayi 😱🗄️ Kheench Ke Nikaloge? | 35 | gemini-3.8-flash-lite-tts | storyboard + scenes |  | 2027-03-04 21:00 |
+| RK-63 | `rk63_cold_drink_bottle_mein_phenyl` | Cold Drink Ki Bottle Mein Phenyl! Gudiya Ne Pee Liya 😱🧴 Ulti Karwaoge Ya 108? | 30 | gemini-3.8-flash-lite-tts | storyboard + scenes |  | 2027-03-05 21:00 |
+| RK-64 | `rk64_truck_ka_andha_kona` | Truck Mud Raha Tha, Rahul Left Se Nikal Raha Tha! 😱🚛 Andha Kona | 30 | gemini-3.8-flash-lite-tts | storyboard + scenes |  | 2027-03-06 21:00 |
+| RK-65 | `rk65_jharne_pe_reel` | Jharne Pe Reel, Barricade Ke Us Paar! Paani Achaanak Badha 😱🌊 Koodoge Ya Rassi? | 29 | gemini-3.8-flash-lite-tts | storyboard + scenes |  | 2027-03-07 21:00 |
+| RK-66 | `rk66_bheed_mein_chappal` | Mele Ki Bheed Mein Gudiya Ki Chappal Giri! Jhukogi Ya Chalte Rahogi? 😱🛕 | 27 | gemini-3.8-flash-lite-tts | storyboard + scenes |  | 2027-03-08 21:00 |
+| RK-67 | `rk67_vip_stock_tips_group` | 10,000 Bane 1 Lakh! Par Nikalne Ke Liye 'Tax Fee'? 😱📈 WhatsApp Stock Tips Group | 33 | gemini-3.8-flash-lite-tts | storyboard + scenes |  | 2027-03-09 21:00 |
+| RK-68 | `rk68_galti_se_bheje_paise` | 'Behenji, Galti Se 5000 Bhej Diye!' Wapas Karoge? 😢📱 Fake Credit SMS Scam | 29 | gemini-3.8-flash-lite-tts | storyboard + scenes |  | 2027-03-10 21:00 |
+| RK-69 | `rk69_station_ka_free_charging` | Phone 3%, Station Pe 'Free Charging'! 'Trust' Dabaoge? 😱🔌 Juice Jacking | 28 | gemini-3.8-flash-lite-tts | storyboard + scenes |  | 2027-03-11 21:00 |
+| RK-70 | `rk70_chhat_pe_bandar` | Chhat Pe Bandaron Ka Jhund! Muskaraoge Ya Bhaagoge? 😱🐒 Monkey Safety | 28 | gemini-3.8-flash-lite-tts | storyboard + scenes |  | 2027-03-12 21:00 |
+| RK-71 | `rk71_shaadi_ke_baad_chacha_ki_chaabi` | Shaadi Ke Baad Chacha Bole 'Main Theek Hoon!' Gaadi Mein Baithoge? 😱🚗 Drunk Driving | 27 | gemini-3.8-flash-lite-tts | storyboard + scenes |  | 2027-03-13 21:00 |
+| RK-72 | `rk72_godi_mein_gudiya` | Bas 5 Minute Ka Raasta... Gudiya Mummy Ki Godi Mein Aage! 😨🚗 | 36 | gemini-3.8-flash-lite-tts | storyboard + scenes |  | 2027-03-14 21:00 |
+| RK-73 | `rk73_bus_ke_aage_bottle` | Bus Ke Aage Gir Gayi Bottle! Jhukkar Uthaoge? 😱🚌 | 29 | gemini-3.8-flash-lite-tts | storyboard + scenes |  | 2027-03-15 21:00 |
+| RK-74 | `rk74_dast_aur_ors` | Garmi Mein Bachche Ko Dast! Doodh Band Karoge, Cola Piloge? 😨🥤 | 33 | gemini-3.8-flash-lite-tts | storyboard + scenes |  | 2027-03-16 21:00 |
+| RK-75 | `rk75_bukhaar_mein_jhatke` | Raat 1:15, Bukhaar Mein Bachchi Ko Jhatke! Munh Mein Chammach Doge? 😱🤒 | 32 | gemini-3.8-flash-lite-tts | storyboard + scenes |  | 2027-03-17 21:00 |
+| RK-76 | `rk76_joote_mein_bichhu` | Joote Mein Bichhu! Cheera Lagaoge Ya Hospital? 😱🦂 | 31 | gemini-3.8-flash-lite-tts | storyboard + scenes |  | 2027-03-18 21:00 |
+| RK-77 | `rk77_dost_ke_alvida_message` | Raat 1:40, Dost Ka 'Bye' Message! Mazaak Samjhoge Ya Baat Karoge? 📱💙 | 37 | gemini-3.8-flash-lite-tts | storyboard + scenes |  | 2027-03-19 21:00 |
+| RK-78 | `rk78_pension_band_hogi_call` | 'Kal Se Pension Band!' Dadaji Ko Call, OTP Doge? 📞👴 Jeevan Pramaan Fraud | 34 | gemini-3.8-flash-lite-tts | storyboard + scenes |  | 2027-03-20 21:00 |
+| RK-79 | `rk79_parde_ke_peeche_lighter` | Parde Ke Peeche Papa Ka Lighter! Aag Chhupaoge Ya Chillaoge? 🔥👧 | 28 | gemini-3.8-flash-lite-tts | storyboard + scenes |  | 2027-03-21 21:00 |
+| RK-80 | `rk80_shaadi_ki_raat_extension_board` | Shaadi Se Pehle Ki Raat: Ek Board, 9 Plug Aur Jalne Ki Badboo! Paani Daaloge? ⚡🔥 | 30 | gemini-3.8-flash-lite-tts | storyboard + scenes |  | 2027-03-22 21:00 |
+| RK-81 | `rk81_cooker_ki_seeti_nahi_aayi` | Cooker Ki Seeti Nahi Aayi! Dhakkan Zabardasti Khologe? 😱🍲 | 30 | gemini-3.8-flash-lite-tts | storyboard + scenes |  | 2027-03-23 21:00 |
+| RK-82 | `rk82_palang_pe_stool` | Diwali Ki Safai: Palang Pe Stool, Upar Pankha! Papa Girenge? 😱🪜 | 35 | gemini-3.8-flash-lite-tts | storyboard + scenes |  | 2027-03-24 21:00 |
+| RK-83 | `rk83_ghar_khaali_7_din` | 'Ghar Khaali, 7 Din Masti!' Story Daali, Chor Dekh Rahe The 😱🏠 | 32 | gemini-3.8-flash-lite-tts | storyboard + scenes |  | 2027-03-25 21:00 |
+| RK-84 | `rk84_shaadi_card_apk` | Shaadi Ka Card.apk! Mummy Ne Install Kiya, OTP Gaayab 😱📱 | 33 | gemini-3.8-flash-lite-tts | storyboard + scenes |  | 2027-03-26 21:00 |
+| RK-85 | `rk85_chalti_train` | Train Chal Padi, Papa Platform Pe! Daud Ke Chadhoge? 😱🚆 | 32 | gemini-3.8-flash-lite-tts | storyboard + scenes |  | 2027-03-27 21:00 |
+| RK-86 | `rk86_highway_pe_band_gaadi` | Raat 11:50, Gaadi Beech Highway Pe Band! Andar Baithoge Ya Barrier Ke Peeche? 😱🚗 | 25 | gemini-3.8-flash-lite-tts | storyboard + scenes |  | 2027-03-28 21:00 |
 
 ## POV Safety (shorts, 9:16, 12:30 IST)
 

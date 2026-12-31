@@ -3699,3 +3699,49 @@ BHOOKAMP = dict(slug="rk36_raat_3_baje_bhookamp", thumb=dict(scene=1, face=("bet
           "aftershock safety", "emergency bag", "112 helpline", "suspense story hindi", "moral story hindi"]))
 
 STORIES.append(BHOOKAMP)
+
+
+# --------------------------------------------------------------------------- framing fixes for older stories
+# The pacing check (storyboard.py --check) flagged three scenes running in the same place with the same framing.
+# The middle scene of each run becomes a push-in close on the speakers (and a low angle where it adds tension).
+def _push_in(slug, n, actors_fx, head_y, angle=None):
+    st = next(s for s in STORIES if s["slug"] == slug)
+    sc = st["scenes"][n - 1]
+    sc["cam"] = (1.12, 1.34, actors_fx, head_y)
+    if angle:
+        sc["angle"] = angle
+
+
+for _slug, _n, _fx, _fy, _ang in [
+    ("rk01_gps_shortcut_underpass", 18, 0.42, 0.58, None),
+    ("rk04_darwaze_pe_dastak", 13, 0.78, 0.66, "low"),
+    ("rk05_nadi_mein_dost", 9, 0.22, 0.62, None),
+    ("rk07_mele_mein_gudiya", 2, 0.57, 0.72, None),
+    ("rk11_bucket_mein_rod", 2, 0.55, 0.74, None),
+    ("rk15_sikka_gale_mein", 2, 0.47, 0.66, None),
+    ("rk16_garam_kadhai", 2, 0.47, 0.66, None),
+    ("rk21_dadaji_ko_chakkar", 2, 0.51, 0.66, "low"),
+    ("rk22_kaan_mein_earphone", 2, 0.35, 0.66, None),
+    ("rk24_gas_ki_badboo", 2, 0.26, 0.64, "low"),
+    ("rk26_khet_mein_saanp", 2, 0.52, 0.68, None),
+    ("rk30_balti_bhar_paani", 2, 0.36, 0.64, None),
+]:
+    _push_in(_slug, _n, _fx, _fy, _ang)
+
+# --------------------------------------------------------------------------- RK-37 onward: one file per story in stories_more/
+def _load_more():
+    import importlib
+    import pkgutil
+    import sys as _sys
+    import stories_more
+    for m in sorted(pkgutil.iter_modules(stories_more.__path__), key=lambda m: m.name):
+        try:
+            st = importlib.import_module("stories_more." + m.name).STORY
+        except Exception as e:  # a story still being written must not break every other story
+            print(f"[stories] skipped stories_more/{m.name}.py: {e!r}", file=_sys.stderr)
+            continue
+        if all(o["slug"] != st["slug"] for o in STORIES):
+            STORIES.append(st)
+
+
+_load_more()
