@@ -70,6 +70,23 @@ description: >-
   character gets a combination nobody else has; check a side-by-side line-up before using it.
 - **Feet on the ground:** feet sit at `y + 905 * scale`. When they are inside the frame they must land on the floor
   (or a stair); people in cars or on sofas get `"sit": True` (automatic in `cabin*` backgrounds).
+- **Quality bar for every drawing** (vehicles, buildings, roads, props, rooms, people). The owner wants it to look
+  good from any angle, so:
+  - **Smooth edges always.** Backgrounds and foregrounds are drawn at 2x and scaled down (`_antialiased`), people on a
+    2x layer, props through `draw_prop` (2x, cropped to what they draw), vehicles at 3x (`vehicles.py`). New drawing
+    code goes through these paths; never draw straight onto the frame at 1x.
+  - **Real detail, not boxes.** A vehicle has wheel arches, spoked rims, door lines, handles, mirrors, lights, a plate;
+    a room has trim, switches, shadows; a prop has a rim, a highlight side and a shade side, and its working parts
+    (a torch's lens and switch, a bucket's handle lugs, a stool's brace). Curved shapes use `_bez` curves.
+  - **Every angle that a scene needs.** `V.car(view=...)`: `side`, `front`, `rear`, `top` (overhead, `road-top`
+    backgrounds), `three_quarter`; `flip=True` mirrors it, and writing (plates, "HORN OK PLEASE") stays readable.
+    Camera options per scene: `angle` (`low`/`high`), `tilt` (Dutch angle, number or animated tuple), `ots`
+    (over-the-shoulder back view), cam push/pull. People have a back view (`opts["back"]`).
+  - **Check it in the gallery** before using anything new: `python gallery.py [bgs props car cast]` writes contact
+    sheets to `out/_gallery/` (every background, every prop with a demo, every car view day/night, the cast with a
+    feet close-up). A prop that needs options gets a `PROP_DEMO` entry. Look at the sheet, fix what looks weak.
+  - **Regression:** after drawing changes, render one frame of every scene (all stories) and expect 0 failures;
+    a frame should stay under ~300 ms.
 - After every render or upload, update the tracker so nothing is lost.
 
 ## Read when needed

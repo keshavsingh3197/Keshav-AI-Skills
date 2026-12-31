@@ -5,6 +5,15 @@ and screens/packaging. Each improvement gets a line here (newest first). Look at
 
 | Date | Area | What changed | Why |
 |---|---|---|---|
+| 2026-12-31 | Graphics | New `vehicles.py`: detailed car (wheel arches, 5-spoke rims, door/handle lines, wing mirrors, lights, plate) in five views: side, front, rear, top, three-quarter; night beams and hazards; 3x supersampled | Owner: the car did not look good, "from any type of angles they should be looking good" |
+| 2026-12-31 | Graphics | Auto-rickshaw redrawn (rounded yellow fabric hood, narrow nose with one headlight, small front wheel, handlebar, bench, mirror); detailed lorry and fire engine with a split-out ladder | Old auto read as a van; trucks were boxes |
+| 2026-12-31 | Graphics | Flipped vehicles keep plates and "HORN OK PLEASE" readable (labels drawn after the mirror) | Text came out mirrored when a vehicle faced left |
+| 2026-12-31 | Visual style | Car interior: B/C pillars, door panels with handles and window switches, rear defogger, parcel shelf, rear headrests and belts, grab handles, cabin-light housing; front seats with bolsters and headrest posts; new `belts` layer (seatbelts over Papa and Mummy); dashboard with A-pillars, sun visors, rear-view mirror, vents, hazard button, full steering wheel with spokes, lit GPS phone | Cabin was three plain shapes |
+| 2026-12-31 | Graphics | Every prop is anti-aliased: `draw_prop` measures what a prop draws, draws it at 2x in just that box, blends see-through parts properly and shrinks it | Props had jagged 1x edges |
+| 2026-12-31 | Graphics | Props redrawn: bucket/balti (ribs, rim, lugs, highlight/shade, ripple), immersion rod (handle, power lamp, steam), puppy (jointed legs + paws, muzzle, eye shine, angry hackles), torch (ribbed body, switch, chrome head, two-layer beam), stool, water bottle, kite (bamboo spine, bow, tail, sagging string), angithi (feet, iron band, air holes, hot cores, dead ash when unlit), boom barrier (counterweight, lamp, STOP disc), stick | Props looked like placeholder shapes |
+| 2026-12-31 | Visual style | Buildings and streets redrawn (window frames + sills, facades, AC units, shop shutters, streetlights, pavements, road markings); overhead `road-top` backgrounds | Owner: buildings and roads should look better too |
+| 2026-12-31 | Visual style | Camera: low/high angle, Dutch tilt (static or animated), over-the-shoulder back view, overhead shots | Owner asked for good camera angles |
+| 2026-12-31 | General | `gallery.py` contact sheets (backgrounds, props, car views, cast + feet) and a whole-catalogue frame regression | Weak drawings were only found inside finished videos |
 | 2026-12-31 | Characters | Legs + footwear for every outfit (trousers/shoes, pyjama/chappal, frock/kids' shoes); saree falls to the ankle; feet planted while breathing, swing on `walk`; `sit` hides legs, automatic in car (`cabin*`) scenes | Owner: "where is foot?" Bodies ended at the hem whenever a full figure showed |
 | 2026-12-31 | Characters | Distinct looks (`LOOKS` in longform.py): face shapes (oval/square/chubby), hair (side, curly, bald, braid, bob), hair colour, beard/stubble, cap+badge, helmet colour, shawl, walking stick, nose pin, hoops | Owner: everyone had the same face and haircut |
 | 2026-12-31 | Visual style | RK-36 stairwell: feet placed on the stair line; floor sign moved clear of the handle | Characters floated beside the stairs |
@@ -28,6 +37,9 @@ and screens/packaging. Each improvement gets a line here (newest first). Look at
 | 2026-12-31 | General | Props/backgrounds: kitchen, khet-dusk, cabin-day, snake, balti, auto, dinner_table, khamba, earbuds, heater, gas_smell | New stories needed new places and objects |
 
 ## Ideas waiting for a run
+- Graphics: still plain: snake (needs scales/head shape), khamba box, peephole, pillow, pills, iron rod, dupatta, earbuds, shuttle; rooms (bedroom, corridor, kitchen) need the same trim/shadow pass the cabin got.
+- Graphics: auto, lorry and fire engine have only a side view; add front/rear views like the car.
+- Characters: a side/profile view (walking across the frame looks flat with a front-facing body).
 - Pacing: 12 older stories still have 3 same-place scenes in a row (`storyboard.py --check`); reframe each before it renders.
 - Graphics: a real flower-pot prop falling (RK-36 uses debris chips); a lit "LIFT BAND" display.
 - Characters: the `cover` pose hides the face; raise the hands to the crown.

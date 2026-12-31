@@ -573,6 +573,11 @@ STYLES = {
 }
 
 
+def _dark(hex_col, k=0.7):
+    h = hex_col.lstrip("#")
+    return "#%02x%02x%02x" % tuple(int(int(h[i:i + 2], 16) * k) for i in (0, 2, 4))
+
+
 FOOT_Y = 905  # person units below the face centre where the soles touch the ground (place actors with this in mind)
 
 
@@ -583,26 +588,44 @@ def legs(d, st, cx, cy, s, t, lw, skin, look, opts):
         return
     outfit = st["outfit"]
     pants = st.get("pants") or {"kurta": "#e9e4d4", "tshirt": "#2b3550"}.get(outfit, skin)
-    shoe = st.get("shoes") or ("#e8e8ec" if outfit == "frock" else "#3b2a20")
+    shoe = st.get("shoes") or {"frock": "#e8e8ec", "tshirt": "#2c3442"}.get(outfit, "#3b2a20")
     top = 560 if outfit in ("tshirt", "kurta") else 640
     half = 52 if outfit == "frock" else 62
     face = 1 if look[0] >= 0 else -1
+    chappal = outfit in ("kurta", "saree")
     for side in (-1, 1):
-        sw = 26 * math.sin(t * 9 + (0 if side < 0 else math.pi)) if opts.get("walk") else 0.0
-        lift = max(0.0, 14 * math.sin(t * 9 + (0 if side < 0 else math.pi))) if opts.get("walk") else 0.0
-        x0 = side * 70 + sw
+        ph = 0 if side < 0 else math.pi
+        sw = 26 * math.sin(t * 9 + ph) if opts.get("walk") else 0.0
+        lift = max(0.0, 14 * math.sin(t * 9 + ph)) if opts.get("walk") else 0.0
+        x0 = side * 66 + sw
+        fy = FOOT_Y - lift  # sole line
         col = skin if outfit in ("frock", "saree") else pants
-        poly = [(x0 - half, top), (x0 + half, top), (x0 + half * 0.8, FOOT_Y - 30 - lift), (x0 - half * 0.8, FOOT_Y - 30 - lift)]
+        ank = half * 0.55  # legs taper to the ankle
+        poly = [(x0 - half, top), (x0 + half, top), (x0 + ank, fy - 34), (x0 - ank, fy - 34)]
         d.polygon([(cx + x * s, cy + y * s) for x, y in poly], fill=col, outline=O, width=lw)
         if outfit == "kurta":  # pyjama cuff
-            d.line([(cx + (x0 - half * 0.8) * s, cy + (FOOT_Y - 50 - lift) * s), (cx + (x0 + half * 0.8) * s, cy + (FOOT_Y - 50 - lift) * s)],
+            d.line([(cx + (x0 - ank - 4) * s, cy + (fy - 52) * s), (cx + (x0 + ank + 4) * s, cy + (fy - 52) * s)],
                    fill="#c9c2b0", width=max(2, lw // 2))
-        fx0 = x0 - 46 + face * 22
-        d.rounded_rectangle((cx + fx0 * s, cy + (FOOT_Y - 42 - lift) * s, cx + (fx0 + 92) * s, cy + (FOOT_Y - lift) * s),
-                            radius=max(2, int(18 * s)), fill=shoe, outline=O, width=lw)
-        if outfit in ("tshirt", "frock"):  # shoe sole
-            d.line([(cx + (fx0 + 6) * s, cy + (FOOT_Y - 8 - lift) * s), (cx + (fx0 + 86) * s, cy + (FOOT_Y - 8 - lift) * s)],
-                   fill="#9a9aa2" if outfit == "frock" else "#d8d8dc", width=max(2, lw // 2))
+
+        def F(px, py):  # foot space: +px points the way the character faces
+            return (cx + (x0 + face * px) * s, cy + (fy + py) * s)
+        if chappal:  # thin sole, bare foot with toes, V strap
+            d.polygon([F(-36, 0), F(-38, -8), F(84, -8), F(86, 0)], fill="#2b1d14", outline=O, width=max(2, lw // 2))
+            d.polygon([F(-30, -8), F(-32, -30), F(-12, -46), F(30, -44), F(62, -34), F(80, -22), F(80, -8)],
+                      fill=skin, outline=O, width=lw)  # foot
+            for tx in (58, 67, 75):  # toes
+                d.line([F(tx, -24), F(tx + 2, -10)], fill=O, width=max(1, lw // 2))
+            d.line([F(-4, -42), F(34, -18), F(62, -34)], fill="#c8742a", width=max(3, int(lw * 1.8)))  # strap
+        else:  # closed shoe: heel, rounded toe, sole, laces
+            sole = "#f2f2f2" if outfit != "frock" else "#d9d9df"
+            d.polygon([F(-34, -2), F(-34, -34), F(-14, -44), F(26, -42), F(58, -30), F(80, -16), F(82, -2)],
+                      fill=shoe, outline=O, width=lw)
+            d.polygon([F(-36, 0), F(-36, -10), F(84, -10), F(84, 0)], fill=sole, outline=O, width=max(2, lw // 2))
+            if outfit == "tshirt":
+                for k in range(3):
+                    d.line([F(4 + k * 12, -40 + k * 2), F(14 + k * 12, -30 + k * 3)], fill="#e8e8ec", width=max(1, lw // 2))
+            else:  # kids' strap shoe
+                d.line([F(0, -40), F(30, -36)], fill="#e6397a", width=max(2, lw))
     if outfit == "saree":  # lower saree, ankle length, drawn over the legs (the upper saree is drawn by person())
         hem = FOOT_Y - 36
         d.polygon([(cx - 232 * s, cy + 690 * s), (cx + 232 * s, cy + 690 * s), (cx + 250 * s, cy + hem * s), (cx - 250 * s, cy + hem * s)],
@@ -637,8 +660,9 @@ def person(d, style, cx, cy, s, t, talk=False, look=(1.0, 0.0), mood="worried", 
         d.line([P(-200, 520), P(200, 520)], fill=st["c2"], width=lw * 3)
     else:
         d.polygon([P(-200, 700), P(-150, 175), P(150, 175), P(200, 700)], fill=st["c1"], outline=O, width=lw)
-        d.polygon([P(-40, 175), P(0, 235), P(40, 175)], fill=st["c2"], outline=O, width=lw)
-        if st["outfit"] == "kurta":
+        if not opts.get("back"):
+            d.polygon([P(-40, 175), P(0, 235), P(40, 175)], fill=st["c2"], outline=O, width=lw)
+        if st["outfit"] == "kurta" and not opts.get("back"):
             d.line([P(0, 235), P(0, 420)], fill=st["c2"], width=lw)
             for by in (270, 320, 370):
                 d.ellipse(B(-8, by - 8, 8, by + 8), fill="#8a7a5a")
@@ -687,6 +711,29 @@ def person(d, style, cx, cy, s, t, talk=False, look=(1.0, 0.0), mood="worried", 
         d.ellipse(B(-166, -142, 166, 152), fill=skin, outline=O, width=lw)
     else:
         d.ellipse(B(-150, -150, 150, 150), fill=skin, outline=O, width=lw)
+    if opts.get("back"):  # seen from behind: hair (or bald scalp) over the head, ears, no face; then the arms
+        bx = B(-150, -150, 150, 150)
+        for sx in (-1, 1):
+            d.ellipse(B(sx * 150 - 22, -20, sx * 150 + 22, 40), fill=skin, outline=O, width=max(2, lw // 2))
+        if st["hair"] == "bald" and not (st.get("cap") or st.get("helmet") or st.get("topi")):
+            d.ellipse(B(-150, -150, 150, 150), fill=skin, outline=O, width=lw)
+            d.chord(B(-150, -150, 150, 150), 15, 165, fill=hair, outline=O, width=lw)  # band of hair low at the back
+            d.arc(B(-60, -120, 20, -70), 200, 300, fill="#ffffff", width=max(2, lw))
+        else:
+            d.ellipse(bx, fill=st.get("helmet") or st.get("cap") or hair, outline=O, width=lw)
+            if st["hair"] == "bun":
+                d.ellipse(B(-55, -60, 55, 50), fill=hair, outline=O, width=lw)
+            elif st["hair"] == "braid":
+                for k in range(5):
+                    d.ellipse(B(-30, 60 + k * 50, 30, 115 + k * 50), fill=hair, outline=O, width=max(2, lw // 2))
+            elif st["hair"] == "pigtails":
+                for sx in (-1, 1):
+                    d.ellipse(B(sx * 150 - 45, -40, sx * 150 + 45, 50), fill=hair, outline=O, width=lw)
+            elif not (st.get("cap") or st.get("helmet")):
+                for k in range(4):  # hair strands
+                    d.arc(B(-110 + k * 50, -120, -40 + k * 50, 60), 240, 300, fill=_dark(hair), width=max(2, lw // 2))
+        arms(d, st, P, s, lw, skin, t, talk, mood, opts)
+        return
     if st.get("beard"):  # full beard along the jaw (mouth is drawn on top later)
         d.chord(B(-140, -40, 140, 175), 0, 180, fill=st["beard"], outline=O, width=lw)
     elif st.get("stubble"):

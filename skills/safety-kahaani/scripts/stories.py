@@ -14,6 +14,7 @@ def car(papa="worried", mummy="worried", beta="worried", beti="worried", water=N
               ("fg", "front-seats"),
               ("actor", "papa", 620, 560, 0.7, papa, (1, 0.3), {"pose": "wheel", **(popts or {})}),
               ("actor", "mummy", 1300, 560, 0.7, mummy, (-1, 0.3)),
+              ("fg", "belts"),
               ("fg", "dash")]
     if water:
         layers.append(("water", *water))

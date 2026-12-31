@@ -103,4 +103,8 @@ After every render or upload: run `tracker.py`, copy any changed `stories.py` / 
   (voices are cached, so no voice quota) if the owner wants the new look before scheduling.
 - RK-36 "Raat 3:12, Bhookamp!" (earthquake, ~3.5-4 min, 18 scenes, 3 choices) written, stills checked, queued 6 Feb.
 - `storyboard.py --check` still flags 12 older stories for 3 same-place scenes in a row: reframe each before it renders.
+- 31 Dec (later): graphics pass after the owner said the car looked bad: new `vehicles.py` (car in 5 views, auto,
+  lorry, fire engine), car interior + seatbelts, buildings/roads, camera angles (low/high/tilt/OTS/overhead), every
+  prop anti-aliased and the weakest ones redrawn. `python gallery.py` shows everything; all 453 scenes render a frame
+  with 0 failures. Videos rendered before this (RK-05..07, 10, 11) have the old look.
 - The skill's work is on branch `feat/safety-kahaani-skill`, open PR #3 (PR #2 is merged).
