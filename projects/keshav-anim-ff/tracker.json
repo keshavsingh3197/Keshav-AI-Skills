@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31 12:24 IST",
+ "updated": "2026-12-31 12:33 IST",
  "raat_ki_kahaani": [
   {
    "n": "RK-01",
@@ -117,6 +117,28 @@
    "title": "Subah 6:30, Bucket Mein Rod: Gudiya Ko Current! Pakdoge Ya Switch? 😱⚡",
    "lines": 18,
    "planned": "2027-01-12T21:00:00+05:30",
+   "voice_model": "gemini-3.8-flash-lite-tts",
+   "status": "storyboard + scenes",
+   "video_id": null,
+   "next": "voices + render"
+  },
+  {
+   "n": "RK-12",
+   "slug": "rk12_gali_ka_pilla",
+   "title": "Gali Ke Pille Ne Kaata: Haldi Lagaoge Ya Teeka? 😢🐶",
+   "lines": 21,
+   "planned": "2027-01-14T21:00:00+05:30",
+   "voice_model": "gemini-3.8-flash-lite-tts",
+   "status": "storyboard + scenes",
+   "video_id": null,
+   "next": "voices + render"
+  },
+  {
+   "n": "RK-13",
+   "slug": "rk13_patang_aur_taar",
+   "title": "Sankranti Pe Patang Taar Mein Atki: Lohe Ki Rod Se Nikaaloge? 😱🪁",
+   "lines": 23,
+   "planned": "2027-01-13T21:00:00+05:30",
    "voice_model": "gemini-3.8-flash-lite-tts",
    "status": "storyboard + scenes",
    "video_id": null,

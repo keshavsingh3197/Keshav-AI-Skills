@@ -1432,3 +1432,217 @@ ROD = dict(slug="rk11_bucket_mein_rod", thumb=dict(scene=1, face=("mummy", "shoc
           "CPR hindi", "winter safety hindi", "suspense story hindi", "family story hindi", "moral story hindi"]))
 
 STORIES.append(ROD)
+
+
+# --------------------------------------------------------------------------- RK-12  puppy bite and rabies (storyboard: storyboards/rk12_gali_ka_pilla.md)
+PILLA = dict(slug="rk12_gali_ka_pilla", thumb=dict(scene=1, face=("mummy", "shock", 1660, 600, 1.0),
+                                                   text=[("PILLE NE KAATA", "white", 130), ("HALDI LAGAOGE?", RED, 140)]),
+             scenes=[
+    dict(kind="story", layers=[("bg", "street-day"),
+                               ("actor", "beta", 500, 640, 0.6, "worried", (1, 0.2), {"pose": "stop"}),
+                               ("actor", "beti", 760, 700, 0.5, "happy", (1, 0.2), {"pose": "point"}),
+                               ("prop", "puppy", 1060, 960, 1.0, {})],
+         cam=(1.0, 1.05, 0.45, 0.6), chips=[("DOPAHAR 2:00 · SCHOOL SE WAPSI", "white", "#111", 0)],
+         title=[("DOPAHAR 2:00", "white", 110), ("GALI KA PILLA...", YEL, 110)],
+         lines=[("beti", "Gudiya", "कितना प्यारा पिल्ला! आजा, आजा!", ["Kitna PYAARA pilla!", "Aaja, AAJA!"], "little girl delighted, cooing"),
+                ("beta", "Rahul", "गुड़िया, गली के कुत्ते को मत छेड़। वो खाना खा रहा है।", ["Gudiya, gali ke kutte ko mat CHHED.", "Wo KHAANA kha raha hai."], "older brother, warning")]),
+    dict(kind="story", layers=[("bg", "street-day"),
+                               ("actor", "beti", 860, 700, 0.5, "pain", (1, 0.2), {"pose": "clutch"}),
+                               ("prop", "puppy", 1060, 960, 1.0, {"angry": True, "flip": True})],
+         red=True, shake=(8, 1.0), cam=(1.06, 1.14, 0.55, 0.65), chips=[("KAAT LIYA!", RED, "white", 0)],
+         lines=[("beti", "Gudiya", "आह! भैया! इसने काट लिया!", ["AAH! Bhaiya!", "Isne KAAT liya!"], "little girl crying out in pain")]),
+    dict(kind="story", layers=close("beti", "sad", "street-day:blur", {"pose": "clutch", "tear": True}), cam=(1.0, 1.06, 0.5, 0.5),
+         lines=[("beti", "Gudiya", "बस थोड़ा सा ख़ून है... छोटा सा पिल्ला था।", ["Bas thoda sa KHOON hai...", "...chhota sa PILLA tha."], "little girl sniffling, brave"),
+                ("beta", "Rahul", "चल, जल्दी घर।", ["Chal, JALDI ghar."], "brother, worried")]),
+    dict(kind="story", layers=[("bg", "flat-day"),
+                               ("actor", "mummy", 420, 590, 0.62, "worried", (1, 0.2), {"pose": "point"}),
+                               ("actor", "beti", 640, 660, 0.5, "sad", (-1, 0.2), {"pose": "clutch", "tear": True}),
+                               ("actor", "papa", 900, 590, 0.62, "happy", (-1, 0.2), {"pose": "open"}),
+                               ("actor", "beta", 1100, 600, 0.6, "worried", (-1, 0.2))],
+         cam=(1.0, 1.05, 0.45, 0.5),
+         lines=[("mummy", "Mummy", "हल्दी और मिर्ची लगा देते हैं, ठीक हो जाएगा।", ["HALDI aur MIRCHI laga dete hain...", "...theek ho jayega."], "mother, caring, traditional"),
+                ("papa", "Papa", "छोटा पिल्ला था, इंजेक्शन की क्या ज़रूरत? बस खरोंच है।", ["Chhota pilla tha, INJECTION ki kya zaroorat?", "Bas KHAROCH hai."], "father, casual, dismissive")]),
+    dict(kind="choice", hold=2.8, a=("HALDI LAGAO", "bas kharoch hai"), b=("SAABUN + PAANI", "15 min, phir doctor"),
+         lines=[("narr", "", "आप क्या करते? हल्दी लगाकर छोड़ देते... या साबुन पानी से धोकर डॉक्टर के पास जाते?",
+                 ["Aap kya karte?", "HALDI laga ke chhod dete... ya SAABUN-PAANI se dho ke doctor?"], ASK)]),
+    dict(kind="story", layers=[("bg", "bathroom"),
+                               ("actor", "mummy", 760, 600, 0.65, "worried", (1, 0.2), {"pose": "stop"}),
+                               ("actor", "beti", 1000, 690, 0.52, "sad", (-1, 0.2), {"pose": "point", "dir": -1}),
+                               ("actor", "beta", 1300, 610, 0.62, "worried", (-1, 0.2), {"pose": "point", "dir": -1})],
+         cam=(1.0, 1.05, 0.5, 0.55), chips=[("15 MINUTE · SAABUN + BEHTA PAANI", YEL, "#111", 0)],
+         lines=[("beta", "Rahul", "नहीं मम्मी! टीचर ने बताया था, पहले साबुन और बहते पानी से पंद्रह मिनट धोना है। रेबीज़ छोटे पिल्ले से भी होता है।",
+                 ["Nahi Mummy! Pehle SAABUN aur behte paani se 15 MINUTE dhona hai.", "RABIES chhote pille se bhi hota hai."], "teenager firm, urgent"),
+                ("mummy", "Mummy", "ठीक है... हाथ नल के नीचे रख बेटा।", ["Theek hai...", "...haath NAL ke neeche rakh beta."], "mother, now careful")]),
+    dict(kind="story", layers=[("bg", "flat-day"),
+                               ("actor", "papa", 600, 590, 0.62, "worried", (1, 0.2), {"pose": "open"}),
+                               ("actor", "beta", 860, 600, 0.6, "worried", (-1, 0.2), {"pose": "stop"})],
+         cam=(1.0, 1.06, 0.45, 0.5),
+         lines=[("papa", "Papa", "आज इतवार है। कल चलेंगे डॉक्टर के पास।", ["Aaj ITWAAR hai.", "KAL chalenge doctor ke paas."], "father, lazy Sunday tone"),
+                ("beta", "Rahul", "पापा, टीका उसी दिन लगना चाहिए! सरकारी अस्पताल में इतवार को भी लगता है।",
+                 ["Papa, TEEKA usi din lagna chahiye!", "SARKARI hospital mein itwaar ko bhi lagta hai."], "teenager, pleading")]),
+    dict(kind="choice", hold=2.8, a=("KAL DEKHENGE", "itwaar hai"), b=("AAJ HI TEEKA", "anti-rabies"),
+         lines=[("narr", "", "आप क्या करते? कल देखते... या आज ही एंटी रेबीज़ टीका लगवाते?",
+                 ["Aap kya karte?", "KAL dekhte... ya AAJ hi anti-rabies teeka?"], ASK)]),
+    dict(kind="story", layers=[("bg", "hospital"),
+                               ("actor", "doctor", 700, 600, 0.62, "happy", (1, 0.2), {"pose": "open"}),
+                               ("actor", "beti", 940, 670, 0.5, "worried", (-1, 0.2), {"pose": "clasp"}),
+                               ("actor", "papa", 1140, 600, 0.62, "worried", (-1, 0.2))],
+         cam=(1.0, 1.04, 0.5, 0.5), chips=[("SARKARI HOSPITAL · ANTI-RABIES", "white", "#111", 0)],
+         lines=[("doctor", "Doctor", "अच्छा किया आज ही आए, और घाव धोया। हल्दी, मिर्ची, तेल कभी मत लगाना।",
+                 ["Achha kiya AAJ hi aaye, aur ghaav dhoya.", "HALDI, MIRCHI, TEL kabhi mat lagana."], "doctor, warm and firm"),
+                ("doctor", "Doctor", "आज पहली डोज़। बाक़ी डोज़ कार्ड पर लिखी तारीख़ों पर, एक भी छूटनी नहीं चाहिए।",
+                 ["Aaj PEHLI dose.", "Baaki doses CARD pe likhi taareekhon pe, ek bhi CHHOOTNI nahi chahiye."], "doctor, clear")]),
+    dict(kind="story", layers=[("bg", "hospital:blur"),
+                               ("actor", "papa", 680, 600, 1.1, "sad", (1, 0.3), {"pose": "open", "tear": True}),
+                               ("actor", "beti", 1260, 700, 0.95, "worried", (-1, 0.3), {"pose": "clutch"})], cam=(1.0, 1.04, 0.5, 0.5),
+         lines=[("beti", "Gudiya", "पापा, इंजेक्शन से डर लगता है...", ["Papa, INJECTION se dar lagta hai..."], "little girl, scared"),
+                ("papa", "Papa", "रेबीज़ से ज़्यादा नहीं, बेटा। आज मैं ही लापरवाही कर रहा था।", ["RABIES se zyada nahi, beta.", "Aaj main hi LAAPARWAAHI kar raha tha."], "father, emotional, hugging")]),
+    dict(kind="story", layers=[("bg", "street-day"),
+                               ("actor", "beti", 600, 700, 0.5, "happy", (1, 0.2), {"pose": "open"}),
+                               ("actor", "beta", 800, 640, 0.6, "happy", (1, 0.2)),
+                               ("prop", "puppy", 1400, 960, 0.9, {"flip": True})],
+         cam=(1.0, 1.04, 0.5, 0.6), chips=[("EK HAFTE BAAD", "white", "#111", 0)],
+         lines=[("beta", "Rahul", "पापा ने नगर निगम को फ़ोन किया है, इस पिल्ले का भी टीका लगेगा।", ["Papa ne NAGAR NIGAM ko phone kiya hai...", "...is pille ka bhi TEEKA lagega."], "teenager, cheerful"),
+                ("beti", "Gudiya", "बाय पिल्ले! दूर से!", ["Bye pille!", "DOOR se!"], "little girl laughing, waving")]),
+    dict(kind="steps", steps_title="KUTTA KAATE TO: YAAD RAKHO",
+         steps=["GALI KE JAANWAR KO MAT CHHEDO", "15 MIN SAABUN + BEHTA PAANI", "HALDI, MIRCHI, TEL MAT LAGAO",
+                "USI DIN ANTI-RABIES TEEKA", "SAARI DOSES TAAREEKH PE", "KHAROCH / CHAATNA BHI: DOCTOR"],
+         lines=[("narr", "", "गली के जानवर को मत छेड़ो, ख़ासकर जब वो खा रहा हो या सो रहा हो। कुत्ता या बिल्ली काटे या खरोंचे तो घाव को साबुन और बहते पानी से पंद्रह मिनट धोओ। हल्दी, मिर्ची या तेल मत लगाओ। उसी दिन अस्पताल जाकर एंटी रेबीज़ टीका लगवाओ, सरकारी अस्पताल में ये मुफ़्त मिलता है। सारी डोज़ कार्ड की तारीख़ों पर पूरी करो। छोटी खरोंच हो, तब भी डॉक्टर को दिखाओ।",
+                 ["Gali ke jaanwar ko mat CHHEDO.", "15 minute SAABUN aur behte paani se dho.", "HALDI, MIRCHI, TEL mat lagao.",
+                  "USI DIN anti-rabies teeka.", "Saari DOSES card ki taareekh pe.", "Chhoti KHAROCH ho to bhi doctor ko dikhao."], None)]),
+    dict(kind="outro", layers=[("bg", "street-day"),
+                               ("actor", "papa", 420, 640, 0.6, "happy", (1, 0.2), {"pose": "open"}),
+                               ("actor", "mummy", 600, 640, 0.6, "happy", (1, 0.2)),
+                               ("actor", "beta", 780, 645, 0.58, "happy", (1, 0.2), {"pose": "stop"}),
+                               ("actor", "beti", 940, 700, 0.48, "happy", (1, 0.2))],
+         cam=(1.04, 1.0, 0.45, 0.6), outro_title=[("AAPKE YAHAN KYA LAGATE?", "white", 90), ("COMMENT KARO", YEL, 130)],
+         lines=[("narr", "", "आपके यहाँ कुत्ता काटने पर क्या लगाते हैं? कमेंट में बताओ, और ये वीडियो अपने परिवार तक पहुँचाओ।",
+                 ["Aapke yahan kutta kaatne pe KYA lagaate hain?", "COMMENT karo, aur ye video SHARE karo."], None)]),
+], seo=dict(
+    title="Gali Ke Pille Ne Kaata: Haldi Lagaoge Ya Teeka? 😢🐶 | Raat Ki Kahaani",
+    description=("स्कूल से लौटते हुए गुड़िया ने गली के प्यारे पिल्ले को छेड़ा… और उसने काट लिया। मम्मी कहती हैं हल्दी-मिर्ची लगा दो, "
+                 "पापा कहते हैं 'बस खरोंच है, कल देखेंगे।' आप क्या करते?\n\n"
+                 "✅ कुत्ता / बिल्ली काटे या खरोंचे तो:\n"
+                 "1. गली के जानवर को मत छेड़ो, ख़ासकर खाते या सोते समय\n"
+                 "2. घाव को साबुन और बहते पानी से 15 मिनट धोओ\n"
+                 "3. हल्दी, मिर्ची, तेल या चूना मत लगाओ, कसकर पट्टी मत बाँधो\n"
+                 "4. उसी दिन एंटी-रेबीज़ टीका लगवाओ (सरकारी अस्पताल में मुफ़्त)\n"
+                 "5. सारी डोज़ कार्ड पर लिखी तारीख़ों पर पूरी करो\n"
+                 "6. छोटी खरोंच या घाव पर चाटना भी हो, तो डॉक्टर को दिखाओ — रेबीज़ के लक्षण आने के बाद इलाज नहीं होता\n\n"
+                 "🎭 कहानी और किरदार काल्पनिक हैं; सुरक्षा सलाह असली है।\n"
+                 "🌙 Raat Ki Kahaani — har kahaani mein ek sabak. Subscribe karein!\n\n"
+                 "#hindistory #animatedstory #raatkikahaani #rabies #dogbite #2danimation"),
+    tags=["dog bite story", "raat ki kahani", "hindi animated story", "rabies hindi", "kutta kaate to kya kare",
+          "anti rabies vaccine", "emotional story hindi", "family story hindi", "health awareness hindi", "moral story hindi"]))
+
+STORIES.append(PILLA)
+
+
+# --------------------------------------------------------------------------- RK-13  kite on the wire, glass manjha (storyboard: storyboards/rk13_patang_aur_taar.md)
+def roof(extra=()):
+    return [("bg", "rooftop"), *extra]
+
+
+PATANG = dict(slug="rk13_patang_aur_taar", thumb=dict(scene=1, face=("beta", "shock", 1660, 600, 1.0),
+                                                      text=[("PATANG TAAR MEIN", "white", 120), ("ROD SE NIKAALOGE?", RED, 120)]),
+              scenes=[
+    dict(kind="story", layers=roof([("prop", "kite", 900, 260, 1.0, {"x1": 640, "y1": 640}),
+                                    ("actor", "beta", 600, 640, 0.6, "happy", (1, 0.3), {"pose": "point"}),
+                                    ("actor", "dost", 860, 650, 0.6, "happy", (-1, 0.2), {"pose": "open"}),
+                                    ("actor", "sunny", 1100, 650, 0.6, "happy", (-1, 0.2))]),
+         cam=(1.0, 1.05, 0.5, 0.55), chips=[("MAKAR SANKRANTI · DOPAHAR 3:00", "white", "#111", 0)],
+         title=[("SANKRANTI", "white", 110), ("CHHAT PE PATANG...", YEL, 100)],
+         lines=[("dost", "Monu", "ये देखो चाइनीज़ मांझा! सबकी काट देगा!", ["Ye dekho CHINESE MANJHA!", "Sabki KAAT dega!"], "boastful teenage boy"),
+                ("beta", "Rahul", "ये तो बैन है यार, काँच वाला...", ["Ye to BAN hai yaar...", "...KAANCH wala..."], "teenager, uneasy"),
+                ("sunny", "Sunny", "अरे कुछ नहीं होता, उड़ा!", ["Arre kuchh NAHI hota, uda!"], "easy-going teenager")]),
+    dict(kind="story", layers=roof([("prop", "kite", 960, 300, 1.0, {}),
+                                    ("actor", "beta", 600, 640, 0.6, "shock", (1, 0.3), {"pose": "point"}),
+                                    ("prop", "iron_rod", 940, 900, 0.9, {"move": (60, 0)}),
+                                    ("actor", "dost", 860, 650, 0.6, "worried", (1, 0.3), {"pose": "point", "move": (60, 0), "walk": True})]),
+         cam=(1.0, 1.06, 0.5, 0.45), chips=[("PATANG TAAR MEIN ATAKI", RED, "white", 0)],
+         lines=[("beta", "Rahul", "अरे! मेरी पतंग तार में अटक गई!", ["Arre! Meri PATANG taar mein atak gayi!"], "teenager disappointed"),
+                ("dost", "Monu", "रुक, इस लोहे की रॉड से निकाल देता हूँ!", ["Ruk, is LOHE ki rod se nikaal deta hoon!"], "teenager eager, reaching up")]),
+    dict(kind="choice", hold=2.8, a=("ROD SE NIKAALO", "bas ek second"), b=("CHHOD DO", "taar ke paas mat jao"),
+         lines=[("narr", "", "आप क्या करते? लोहे की रॉड से पतंग निकालते... या पतंग छोड़ देते?",
+                 ["Aap kya karte?", "LOHE ki rod se nikaalte... ya patang CHHOD dete?"], ASK)]),
+    dict(kind="story", layers=roof([("actor", "beta", 760, 640, 0.62, "shock", (1, 0.3), {"pose": "stop"}),
+                                    ("actor", "dost", 1000, 650, 0.6, "worried", (-1, 0.2), {"pose": "clasp"})]),
+         cam=(1.04, 1.1, 0.5, 0.6), red=True, chips=[("11,000 VOLT", RED, "white", 0)],
+         lines=[("beta", "Rahul", "नहीं मोनू! लोहे की रॉड करंट खींच लेगी! ये हाई वोल्टेज तार है। पतंग छोड़ दे।",
+                 ["NAHI Monu! LOHE ki rod CURRENT kheench legi!", "Ye HIGH VOLTAGE taar hai. Patang chhod de."], "teenager shouting, grabbing the rod"),
+                ("dost", "Monu", "सौ रुपये की पतंग थी...", ["SAU RUPAYE ki patang thi..."], "teenager sulking"),
+                ("beta", "Rahul", "जान सौ रुपये की नहीं है।", ["JAAN sau rupaye ki nahi hai."], "teenager, firm, quiet")]),
+    dict(kind="story", layers=roof([("prop", "kite", 300, 380, 0.9, {"colour": "#f2c94c"}),
+                                    ("actor", "sunny", 760, 640, 0.6, "happy", (-1, 0.3), {"pose": "point", "dir": -1, "move": (-380, 0, 0.0, 0.7), "walk": True}),
+                                    ("actor", "beti", 1300, 700, 0.5, "shock", (-1, 0.2), {"pose": "cheeks"})]),
+         shake=(6, 1.5), cam=(1.0, 1.06, 0.35, 0.6), chips=[("CHHAT KI KINAARI!", RED, "white", 1.0)],
+         lines=[("sunny", "Sunny", "कटी पतंग! मेरी है! मेरी है!", ["KATI patang!", "Meri hai! MERI hai!"], "teenager running backwards, excited"),
+                ("beti", "Gudiya", "सनी भैया! पीछे दीवार नहीं है! रुको!", ["Sunny bhaiya! PEECHHE deewaar nahi hai!", "RUKO!"], "little girl screaming")]),
+    dict(kind="story", layers=[("bg", "street-day"),
+                               ("actor", "papa", 760, 640, 0.62, "pain", (1, 0.2), {"pose": "clutch"}),
+                               ("actor", "kaka", 1080, 640, 0.6, "shock", (-1, 0.2), {"pose": "stop", "move": (-80, 0, 0.0, 0.5), "walk": True})],
+         red=True, shake=(6, 1.0), cam=(1.04, 1.1, 0.5, 0.55), chips=[("NEECHE SADAK PE · MANJHA", RED, "white", 0)], fx=[("brakes", 0.0)],
+         lines=[("papa", "Papa", "आह! गले में धागा... कट गया!", ["AAH! Gale mein DHAAGA...", "...KAT gaya!"], "man in pain, shocked, holding his neck")]),
+    dict(kind="choice", hold=2.8, a=("JHATKE SE KHEENCHO", "dhaaga hatao"), b=("RUKO, DHEERE NIKAALO", "saaf kapda dabao"),
+         lines=[("narr", "", "आप क्या करते? धागा झटके से खींचते... या रुककर धीरे से निकालते और कपड़ा दबाते?",
+                 ["Aap kya karte?", "JHATKE se kheenchte... ya DHEERE nikaal ke kapda dabaate?"], ASK)]),
+    dict(kind="story", layers=[("bg", "street-day"),
+                               ("actor", "papa", 760, 640, 0.62, "pain", (1, 0.2), {"pose": "clutch"}),
+                               ("actor", "kaka", 1000, 640, 0.6, "worried", (-1, 0.2), {"pose": "stop"}),
+                               ("actor", "beta", 1300, 645, 0.58, "shock", (-1, 0.2), {"move": (-120, 0, 0.0, 0.5), "walk": True})],
+         cam=(1.0, 1.05, 0.5, 0.55), chips=[("SAAF KAPDA · DABAAO", YEL, "#111", 0)],
+         lines=[("kaka", "Kaka", "खींचो मत! रुको... धीरे से उठाओ... ये साफ़ कपड़ा ज़ोर से दबाओ।", ["KHEENCHO mat! Ruko... DHEERE se uthao...", "...ye SAAF kapda zor se dabao."], "old neighbour, calm and quick"),
+                ("beta", "Rahul", "पापा! ये मोनू का मांझा है...", ["PAPA!", "Ye Monu ka MANJHA hai..."], "teenager running, horrified")]),
+    dict(kind="story", layers=[("bg", "hospital"),
+                               ("actor", "doctor", 700, 600, 0.62, "worried", (1, 0.2), {"pose": "open"}),
+                               ("actor", "papa", 960, 600, 0.62, "sad", (-1, 0.2)),
+                               ("actor", "beta", 1150, 610, 0.6, "sad", (-1, 0.2))],
+         cam=(1.0, 1.04, 0.5, 0.5),
+         lines=[("doctor", "Doctor", "तीन टाँके लगे हैं। आप धीरे चल रहे थे, इसलिए बच गए। हर संक्रांति पर गला कटने के केस आते हैं।",
+                 ["TEEN taanke lage hain. Aap DHEERE chal rahe the, isliye bach gaye.", "Har Sankranti pe GALA katne ke case aate hain."], "doctor, serious")]),
+    dict(kind="story", layers=[("bg", "hospital"),
+                               ("actor", "dost", 700, 610, 0.6, "sad", (1, 0.2), {"pose": "clasp", "tear": True}),
+                               ("actor", "papa", 960, 600, 0.62, "happy", (-1, 0.2), {"pose": "open"}),
+                               ("actor", "beta", 1150, 610, 0.6, "happy", (-1, 0.2), {"pose": "phone"})],
+         cam=(1.0, 1.04, 0.5, 0.5),
+         lines=[("dost", "Monu", "अंकल सॉरी... वो मांझा मेरा था।", ["Uncle SORRY...", "...wo manjha MERA tha."], "teenager crying, ashamed"),
+                ("papa", "Papa", "ग़लती मानी, यही बड़ी बात है। आज से सिर्फ़ सूती धागा।", ["Galti MAANI, yahi badi baat hai.", "Aaj se sirf SOOTI dhaaga."], "father, kind"),
+                ("beta", "Rahul", "और उन्नीस बारह पर तार वाली पतंग की शिकायत कर दी है।", ["Aur 1912 pe TAAR wali patang ki", "...SHIKAYAT kar di hai."], "teenager, proud")]),
+    dict(kind="story", layers=roof([("prop", "kite", 760, 340, 1.0, {"x1": 640, "y1": 640, "colour": "#3fa7e0"}),
+                                    ("actor", "beta", 600, 640, 0.6, "happy", (1, 0.3), {"pose": "point"}),
+                                    ("actor", "beti", 820, 700, 0.5, "happy", (1, 0.2), {"pose": "open"})]),
+         cam=(1.0, 1.04, 0.45, 0.55), chips=[("AGLE DIN · SOOTI DHAAGA", "white", "#111", 0)],
+         lines=[("beti", "Gudiya", "भैया, कल मैदान में उड़ाएँगे? वहाँ तार नहीं हैं!", ["Bhaiya, kal MAIDAAN mein udaayenge?", "Wahan TAAR nahi hain!"], "little girl, cheerful"),
+                ("beta", "Rahul", "पक्का!", ["PAKKA!"], "teenager smiling")]),
+    dict(kind="steps", steps_title="PATANG / MANJHA: YAAD RAKHO",
+         steps=["CHINESE / KAANCH MANJHA NAHI", "TAAR MEIN PATANG? CHHOD DO", "LOHE KI ROD, GEELA DHAAGA TAAR SE DOOR",
+                "CHHAT KI KINAARI SE DOOR, MAIDAN MEIN", "BIKE PE GALA DHAKO, DHEERE CHALO", "1912 BIJLI · 108 GHAAV"],
+         lines=[("narr", "", "चाइनीज़ या काँच वाला मांझा मत लो, ये बैन है और जान ले लेता है, सूती धागा लो। पतंग तार में अटक जाए तो छोड़ दो। लोहे की रॉड, गीला धागा या डंडा तार के पास मत ले जाओ। छत की किनारी से दूर रहो, हो सके तो खुले मैदान में उड़ाओ। बाइक पर गला ढककर और धीरे चलो। तार की शिकायत के लिए उन्नीस बारह, और घाव हो तो साफ़ कपड़ा दबाकर एक सौ आठ।",
+                 ["CHINESE / kaanch manjha nahi, SOOTI dhaaga.", "Taar mein patang? CHHOD do.", "LOHE ki rod, geela dhaaga taar se DOOR.",
+                  "Chhat ki KINAARI se door, maidan mein udao.", "Bike pe GALA dhako, dheere chalo.", "1912 bijli, ghaav pe kapda dabao, 108."], None)]),
+    dict(kind="outro", layers=roof([("prop", "kite", 760, 340, 1.0, {"x1": 640, "y1": 640, "colour": "#3fa7e0"}),
+                                    ("actor", "papa", 420, 640, 0.6, "happy", (1, 0.2), {"pose": "open"}),
+                                    ("actor", "beta", 600, 645, 0.58, "happy", (1, 0.2), {"pose": "point"}),
+                                    ("actor", "dost", 780, 650, 0.58, "happy", (1, 0.2)),
+                                    ("actor", "beti", 940, 700, 0.48, "happy", (1, 0.2))]),
+         cam=(1.04, 1.0, 0.45, 0.55), outro_title=[("SANKRANTI SAFE!", "white", 110), ("COMMENT KARO", YEL, 130)],
+         lines=[("narr", "", "आप संक्रांति पर कौन सा धागा लेते हैं? कमेंट में बताओ, और सबको सूती धागे की याद दिलाओ।",
+                 ["Aap Sankranti pe KAUN sa dhaaga lete hain?", "COMMENT karo, aur SOOTI dhaage ki yaad dilao."], None)]),
+], seo=dict(
+    title="Sankranti Pe Patang Taar Mein Atki: Lohe Ki Rod Se Nikaaloge? 😱🪁 | Raat Ki Kahaani",
+    description=("मकर संक्रांति, छत पर पतंगबाज़ी। मोनू चाइनीज़ मांझा लाया है, राहुल की पतंग बिजली के तार में अटक गई, "
+                 "और मोनू लोहे की रॉड लेकर दौड़ा… नीचे सड़क पर पापा स्कूटर से आ रहे हैं। आप क्या करते?\n\n"
+                 "✅ पतंग उड़ाते समय:\n"
+                 "1. चाइनीज़ / काँच वाला मांझा मत लो — ये बैन है और गला काट देता है; सूती धागा लो\n"
+                 "2. पतंग तार में अटके तो छोड़ दो\n"
+                 "3. लोहे की रॉड, गीला धागा या डंडा बिजली के तार के पास मत ले जाओ\n"
+                 "4. छत की किनारी से दूर रहो; हो सके तो खुले मैदान में उड़ाओ\n"
+                 "5. संक्रांति के दिनों में बाइक / स्कूटर पर गला ढको और धीरे चलो\n"
+                 "6. तार की शिकायत 1912 पर; मांझे से घाव हो तो झटके से मत खींचो, साफ़ कपड़ा दबाओ और 108\n\n"
+                 "🎭 कहानी और किरदार काल्पनिक हैं; सुरक्षा सलाह असली है।\n"
+                 "🌙 Raat Ki Kahaani — har kahaani mein ek sabak. Subscribe karein!\n\n"
+                 "#hindistory #animatedstory #raatkikahaani #makarsankranti #kitesafety #2danimation"),
+    tags=["makar sankranti story", "raat ki kahani", "hindi animated story", "chinese manjha", "patang safety",
+          "kite flying safety hindi", "thriller story hindi", "family story hindi", "electric wire safety", "moral story hindi"]))
+
+STORIES.append(PATANG)

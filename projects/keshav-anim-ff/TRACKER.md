@@ -1,10 +1,10 @@
 # KESHAV ANIM FF — production tracker
 
-_Updated 2026-12-31 12:24 IST by `tracker.py`. Source of truth for what is made, what is left and what is scheduled._
+_Updated 2026-12-31 12:33 IST by `tracker.py`. Source of truth for what is made, what is left and what is scheduled._
 
 ## At a glance
 
-- **21:00 Raat Ki Kahaani:** 0 scheduled (up to none), 11 still to finish.
+- **21:00 Raat Ki Kahaani:** 0 scheduled (up to none), 13 still to finish.
 - **12:30 POV Safety shorts:** 16 scheduled (up to 2027-01-17).
 - **19:00 Viral 2D Comedy:** made in AnimStudio, scheduled up to 2027-02-20 (EP-53).
 - **Sound folders still empty:** alarm_bell, brakes, cough, crash, crowd, door_open, fire, glass, horn, hospital, lift_ding, lift_hum, night, office, phone_ring, river, siren, splash, traffic, wind (see `sfx/NEEDED.md`).
@@ -24,6 +24,8 @@ _Updated 2026-12-31 12:24 IST by `tracker.py`. Source of truth for what is made,
 | RK-09 | Subah 5:50, Kohre Mein Expressway: Overtake Karoge? 😱🌫️ | storyboard + scenes | voices + render | 2027-01-10 21:00 |
 | RK-10 | 5,000 Ka Loan, 12,000 Ki Dhamki: Rahul Chhupayega Ya Batayega? 😰📱 | storyboard + scenes | voices + render | 2027-01-11 21:00 |
 | RK-11 | Subah 6:30, Bucket Mein Rod: Gudiya Ko Current! Pakdoge Ya Switch? 😱⚡ | storyboard + scenes | voices + render | 2027-01-12 21:00 |
+| RK-12 | Gali Ke Pille Ne Kaata: Haldi Lagaoge Ya Teeka? 😢🐶 | storyboard + scenes | voices + render | 2027-01-14 21:00 |
+| RK-13 | Sankranti Pe Patang Taar Mein Atki: Lohe Ki Rod Se Nikaaloge? 😱🪁 | storyboard + scenes | voices + render | 2027-01-13 21:00 |
 
 ## Raat Ki Kahaani (long, 16:9, 21:00 IST)
 
@@ -40,6 +42,8 @@ _Updated 2026-12-31 12:24 IST by `tracker.py`. Source of truth for what is made,
 | RK-09 | `rk09_kohre_mein_expressway` | Subah 5:50, Kohre Mein Expressway: Overtake Karoge? 😱🌫️ | 20 | gemini-3.8-flash-lite-tts | storyboard + scenes |  | 2027-01-10 21:00 |
 | RK-10 | `rk10_loan_app_ka_jaal` | 5,000 Ka Loan, 12,000 Ki Dhamki: Rahul Chhupayega Ya Batayega? 😰📱 | 23 | gemini-3.8-flash-lite-tts | storyboard + scenes |  | 2027-01-11 21:00 |
 | RK-11 | `rk11_bucket_mein_rod` | Subah 6:30, Bucket Mein Rod: Gudiya Ko Current! Pakdoge Ya Switch? 😱⚡ | 18 | gemini-3.8-flash-lite-tts | storyboard + scenes |  | 2027-01-12 21:00 |
+| RK-12 | `rk12_gali_ka_pilla` | Gali Ke Pille Ne Kaata: Haldi Lagaoge Ya Teeka? 😢🐶 | 21 | gemini-3.8-flash-lite-tts | storyboard + scenes |  | 2027-01-14 21:00 |
+| RK-13 | `rk13_patang_aur_taar` | Sankranti Pe Patang Taar Mein Atki: Lohe Ki Rod Se Nikaaloge? 😱🪁 | 23 | gemini-3.8-flash-lite-tts | storyboard + scenes |  | 2027-01-13 21:00 |
 
 ## POV Safety (shorts, 9:16, 12:30 IST)
 

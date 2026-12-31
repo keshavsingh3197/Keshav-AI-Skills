@@ -176,7 +176,7 @@ def bg_underpass(dawn=False):
     return im
 
 
-def bg_flat_night(hh=2, mm=15, num="904"):
+def bg_flat_night(hh=2, mm=15, num="904", day=False):
     im = Image.new("RGB", (LW, LH), "#2a3350")
     d = ImageDraw.Draw(im)
     d.rectangle((0, 0, LW, 760), fill="#34406a")  # wall
@@ -186,13 +186,19 @@ def bg_flat_night(hh=2, mm=15, num="904"):
     for x in range(-400, LW + 400, 160):
         d.line([(x, 760), (x - 300, LH)], fill="#3f3228", width=3)
     # window with city lights
-    d.rectangle((120, 150, 620, 560), fill="#0a1230", outline="#1b1b1b", width=12)
-    rnd = random.Random(2)
-    for _ in range(60):
-        x, y = rnd.randint(140, 600), rnd.randint(300, 540)
-        d.rectangle((x, y, x + 10, y + 14), fill=rnd.choice(["#f3d36b", "#d9b94c", "#6b7cc9"]))
-    d.line([(370, 150), (370, 560)], fill="#1b1b1b", width=10)
-    d.ellipse((470, 190, 540, 260), fill="#e9ecf5")
+    if day:
+        d.rectangle((120, 150, 620, 560), fill="#9fd0f0", outline="#1b1b1b", width=12)
+        for x0, h in ((140, 160), (260, 220), (420, 130), (520, 190)):
+            d.rectangle((x0, 560 - h, x0 + 90, 556), fill="#c9c2b5", outline="#8a8478", width=3)
+        d.line([(370, 150), (370, 560)], fill="#1b1b1b", width=10)
+    else:
+        d.rectangle((120, 150, 620, 560), fill="#0a1230", outline="#1b1b1b", width=12)
+        rnd = random.Random(2)
+        for _ in range(60):
+            x, y = rnd.randint(140, 600), rnd.randint(300, 540)
+            d.rectangle((x, y, x + 10, y + 14), fill=rnd.choice(["#f3d36b", "#d9b94c", "#6b7cc9"]))
+        d.line([(370, 150), (370, 560)], fill="#1b1b1b", width=10)
+        d.ellipse((470, 190, 540, 260), fill="#e9ecf5")
     # wall clock 2:15
     d.ellipse((900, 120, 1040, 260), fill="#f4efe2", outline="#1b1b1b", width=8)
     ma = math.radians(mm * 6 - 90)
@@ -210,7 +216,8 @@ def bg_flat_night(hh=2, mm=15, num="904"):
     d.rectangle((1420, 520, 1680, 760), outline="#55331d", width=6)
     d.ellipse((1430, 500, 1462, 532), fill="#d8b84a", outline="#1b1b1b", width=4)
     d.text((1550, 240), num, font=E.F("ariblk.ttf", 34), fill="#e7d19a", anchor="mt")
-    d.rectangle((1380, 796, 1720, 808), fill="#ffb347")  # glow in the gap
+    if not day:
+        d.rectangle((1380, 796, 1720, 808), fill="#ffb347")  # glow in the gap
     return im
 
 
@@ -326,7 +333,7 @@ def fg_balcony_rail():
     return im
 
 
-def bg_street_fire(dawn=False):
+def bg_street_fire(dawn=False, burnt=True):
     im = Image.new("RGB", (LW, LH))
     d = ImageDraw.Draw(im)
     if dawn:
@@ -339,8 +346,8 @@ def bg_street_fire(dawn=False):
     for r in range(8):
         for k in range(4):
             x, y = 1140 + k * 165, 30 + r * 100
-            burnt = r in (3, 4) and k in (1, 2)
-            d.rectangle((x, y, x + 110, y + 60), fill="#1a1a1a" if burnt else ("#9aa3b8" if dawn else "#1c2238"), outline="#111", width=4)
+            burnt_w = burnt and r in (3, 4) and k in (1, 2)
+            d.rectangle((x, y, x + 110, y + 60), fill="#1a1a1a" if burnt_w else ("#9aa3b8" if dawn else "#1c2238"), outline="#111", width=4)
     d.rectangle((0, 820, LW, LH), fill="#2c2f38" if not dawn else "#55596a")  # road
     d.rectangle((0, 800, LW, 830), fill="#8a8a8a")  # footpath edge
     return im
@@ -601,6 +608,30 @@ def bg_bathroom():
     return im
 
 
+def bg_rooftop():
+    im = Image.new("RGB", (LW, LH))
+    d = ImageDraw.Draw(im)
+    for y in range(700):
+        k = y / 700
+        d.line([(0, y), (LW, y)], fill=(int(120 + 90 * k), int(180 + 50 * k), int(235 + 10 * k)))
+    rnd = random.Random(71)
+    for _ in range(9):  # other kites in the sky
+        x, y, c = rnd.randint(100, LW - 100), rnd.randint(60, 380), rnd.choice(["#e04848", "#f2c94c", "#3fa7e0", "#7d3c98", "#2f9a4f"])
+        d.polygon([(x, y - 26), (x + 20, y), (x, y + 26), (x - 20, y)], fill=c, outline="#111")
+    for x0, w, h, col in [(0, 420, 300, "#c9a98a"), (380, 360, 240, "#d8c3a5"), (1500, 420, 330, "#b9a38c")]:
+        d.rectangle((x0, 700 - h, x0 + w, 700), fill=col, outline="#7a6a58", width=4)  # neighbours' houses
+    d.line([(1180, 120), (1180, 700)], fill="#4a4a4a", width=18)  # electric pole
+    d.line([(1120, 160), (1240, 160)], fill="#4a4a4a", width=10)
+    for k, yy in enumerate((150, 175, 200)):  # wires sagging across, close to the roof
+        pts = [(x, yy + 120 * math.sin(math.pi * x / LW) + k * 6) for x in range(0, LW + 40, 40)]
+        d.line(pts, fill="#1b1b1b", width=4)
+    d.rectangle((0, 700, LW, LH), fill="#bfb3a3")  # our roof
+    d.rectangle((0, 680, LW, 720), fill="#9c8f7f", outline="#6a5f52", width=4)  # parapet
+    d.rounded_rectangle((60, 520, 300, 700), 20, fill="#2b2b2b", outline="#111", width=6)  # water tank
+    d.text((180, 610), "SINTEX", font=E.F("ariblk.ttf", 30), fill="#ddd", anchor="mm")
+    return im
+
+
 def bg_blur(name):
     base = get_bg(name)
     return base.resize((LW // 4, LH // 4), Image.BILINEAR).filter(ImageFilter.GaussianBlur(4)).resize((LW, LH), Image.BILINEAR)
@@ -615,7 +646,8 @@ _BG = {"cabin": bg_car_cabin, "road-night": bg_road_night, "village-night": bg_v
        "lift-dark": bg_lift_inside, "lift-lit": lambda: bg_lift_inside(False), "corridor7": lambda: bg_corridor("7", "702"),
        "mela": bg_mela, "mela-desk": lambda: bg_mela(True),
        "room-winter": bg_room_winter, "hospital": bg_hospital, "expressway": bg_expressway,
-       "bathroom": bg_bathroom, "flat-day": lambda: bg_flat_night(6, 30, "504"),
+       "bathroom": bg_bathroom, "flat-day": lambda: bg_flat_night(2, 0, "504", day=True),
+       "rooftop": bg_rooftop, "street-day": lambda: bg_street_fire(True, burnt=False),
        "highway-dark": bg_highway_dark, "chowki": bg_chowki, "chowki-dawn": lambda: bg_chowki(True)}
 _FG = {"front-seats": fg_front_seats, "dash": fg_dash, "balcony-rail": fg_balcony_rail, "bushes": fg_bushes, "rail-near": fg_rail_near}
 
@@ -851,10 +883,41 @@ def bucket_rod(d, cx, by, s, t, on=True):
             d.ellipse((cx - 40 * s + k * 30 * s, yy - 5 * s, cx - 30 * s + k * 30 * s, yy + 5 * s), fill=(220, 240, 255, 200))
 
 
+def puppy(d, cx, by, s, t, angry=False, flip=False):
+    sx = -1 if flip else 1
+    wag = 12 * s * math.sin(t * 14)
+    d.ellipse((cx - 70 * s, by - 110 * s, cx + 70 * s, by - 40 * s), fill="#b8864b", outline="#111", width=max(2, int(5 * s)))  # body
+    for lx in (-45, -15, 25, 50):
+        d.rectangle((cx + lx * s, by - 60 * s, cx + (lx + 14) * s, by), fill="#b8864b", outline="#111", width=max(2, int(3 * s)))
+    hx = cx + sx * 75 * s
+    d.ellipse((hx - 42 * s, by - 160 * s, hx + 42 * s, by - 85 * s), fill="#c9975a", outline="#111", width=max(2, int(5 * s)))  # head
+    d.polygon([(hx - 30 * s, by - 150 * s), (hx - 44 * s, by - 185 * s), (hx - 12 * s, by - 158 * s)], fill="#8a5f30", outline="#111")
+    d.polygon([(hx + 30 * s, by - 150 * s), (hx + 44 * s, by - 185 * s), (hx + 12 * s, by - 158 * s)], fill="#8a5f30", outline="#111")
+    d.ellipse((hx + sx * 8 * s - 6 * s, by - 135 * s, hx + sx * 8 * s + 6 * s, by - 123 * s), fill="#111")
+    d.ellipse((hx + sx * 34 * s - 7 * s, by - 118 * s, hx + sx * 34 * s + 7 * s, by - 106 * s), fill="#111")  # nose
+    if angry:
+        d.line([(hx + sx * 10 * s, by - 100 * s), (hx + sx * 38 * s, by - 96 * s)], fill="white", width=max(2, int(5 * s)))  # teeth
+    tx = cx - sx * 70 * s
+    d.line([(tx, by - 90 * s), (tx - sx * 40 * s, by - 130 * s + wag)], fill="#8a5f30", width=max(3, int(10 * s)))
+
+
+def kite(d, cx, cy, s, t, x1=None, y1=None, colour="#e04848"):
+    wob = 8 * s * math.sin(t * 3)
+    d.polygon([(cx, cy - 50 * s + wob), (cx + 40 * s, cy + wob), (cx, cy + 50 * s + wob), (cx - 40 * s, cy + wob)], fill=colour, outline="#111")
+    d.line([(cx, cy - 50 * s + wob), (cx, cy + 50 * s + wob)], fill="#111", width=2)
+    d.polygon([(cx, cy + 50 * s + wob), (cx - 14 * s, cy + 80 * s + wob), (cx + 14 * s, cy + 80 * s + wob)], fill=colour, outline="#111")
+    if x1 is not None:
+        d.line([(cx, cy + wob), (x1, y1)], fill="#f5f5f5", width=2)
+
+
+def iron_rod(d, cx, cy, s, t):
+    d.line([(cx, cy), (cx + 60 * s, cy - 380 * s)], fill="#8a8f96", width=int(12 * s))
+
+
 LPROPS = {"car": car_side, "torch": torch, "gps": gps_phone, "rope": lambda d, x, y, s, t, **o: rope(d, x, y, o["x1"], o["y1"], s, t),
           "flames": flames, "truck": fire_truck, "dupatta": dupatta, "phonelight": phone_light,
           "towels": lambda d, x, y, s, t, **o: towels(d, x, y, s, t, o["x1"]),
-          "glare": glare, "barrier": barrier, "stick": stick, "bottle": bottle, "peephole": peephole_ring, "balloons": balloons, "angithi": angithi, "lorry": lorry, "bucket": bucket_rod}
+          "glare": glare, "barrier": barrier, "stick": stick, "bottle": bottle, "peephole": peephole_ring, "balloons": balloons, "angithi": angithi, "lorry": lorry, "bucket": bucket_rod, "puppy": puppy, "kite": kite, "iron_rod": iron_rod}
 
 
 # =========================================================================== overlays
