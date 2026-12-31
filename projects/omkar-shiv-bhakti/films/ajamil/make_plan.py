@@ -8,7 +8,7 @@ BOX = [{"piece": "katha_box", "at": 0.5, "name": "अजामिल"}] if not W
 HOME = [{"piece": "hut", "x": 0.85}, {"piece": "lamp", "x": 0.15}, {"piece": "hills"}]
 AJ = lambda x=0.4, acts=None, facing="right", opts=None, **kw: c("ajamil", "villager", x, facing, {"costume": "dhoti", "color": "cream", "beard": "short", "held": "none", **(opts or {})}, acts, **kw)
 AJ_OLD = lambda x=0.4, acts=None, facing="right", opts=None, **kw: c("ajamil_old", "oldman", x, facing, {"costume": "dhoti", "color": "cream", "beard": "full", "beardColor": "white", "held": "staff", **(opts or {})}, acts, **kw)
-SON = lambda x=0.6, acts=None, facing="left": c("narayan", "child", x, facing, {"color": "ochre"}, acts, scale=0.85)
+SON = lambda x=0.6, acts=None, facing="left": c("narayan", "child", x, facing, {"color": "ochre", "canon": False}, acts, scale=0.85)
 YD = lambda i, x, acts=None: c(i, "yama", x, "left", None, acts, scale=0.85)
 VD = lambda i, x, acts=None: c(i, "vishnu", x, "right", None, acts, scale=0.85)
 

@@ -295,8 +295,19 @@ def build_cues(plan, clock, curtain_len):
                 add(st + float(p["at"]), "slit_riser", f"{s['id']} light grows in the pillar"); add(st + float(p["at"]), "slit", f"{s['id']} the pillar splits"); add(st + float(p["at"]) + 0.12, "thud", f"{s['id']} stone falls")
             if pn in ("falling_ring", "fall_ring"):
                 add(st + float(p.get("at", 0)) + 0.1, "swish", f"{s['id']} the ring falls")
-        if "fire" in pieces or "torch" in pieces:
+        if any(x in ("fire", "torch", "bonfire", "yajna", "havan", "forge") for x in pieces):
             add(st, "fire_crackle", f"{s['id']} fire bed", end=en)
+        # nature beds (2026-12-31): water by rivers and lakes, wind on the mountains, birds at dawn in ashram and forest
+        pj = " ".join(str(x) for x in pieces)
+        if any(w in pj for w in ("river", "lake", "yamuna", "ganga", "sarayu", "ghat", "stream")):
+            add(st, "water_flow", f"{s['id']} water bed", end=en)
+        if any(w in pj for w in ("himalaya", "kailash", "snow", "glacier")) or s.get("sky") in ("snow", "kailash"):
+            add(st, "wind", f"{s['id']} mountain wind bed", end=en)
+        elif s.get("sky") in ("sunrise", "dawn") and any(w in pj for w in ("tree", "parnakuti", "ashram", "kuti", "forest", "flowers", "lotus")):
+            add(st, "birds_morning", f"{s['id']} morning birds", end=en)
+        types = [c.get("type") for c in s.get("cast", [])]
+        if any(t in ("cow", "calf", "kamadhenu") for t in types):
+            add(st + 0.6, "cow_moo", f"{s['id']} a cow lows")
         riders = [c for c in s.get("cast", []) if c.get("rides")]
         if len(riders) >= 3:
             add(st + 0.3, "war_horn", f"{s['id']} an army of {len(riders)} riders")
@@ -327,6 +338,8 @@ def build_cues(plan, clock, curtain_len):
                     add(t + (0.35 if d == "enter_drop" else 0.25), "thud", f"{who} {d}")
                 if d == "enter_rise":
                     add(t, "swish", f"{who} rises into view")
+                if d == "enter_fade" and c.get("type") in ("shiva", "kirata_shiva", "mahadev"):
+                    add(t, "damru", f"{who} Mahadeva appears")
         if len(strikes) >= 2 and i not in battle_done:
             battle_done.add(i)
             add(min(strikes), "battle_low", f"{s['id']} battle")

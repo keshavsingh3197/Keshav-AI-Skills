@@ -23,6 +23,11 @@ description: >-
 | POV short | `python -u build.py <slug>` -> `out/<slug>/short.mp4` |
 | lite voices (main model out of quota) | set `POV_TTS_MODEL=gemini-3.8-flash-lite-tts` and `POV_TTS_LIMIT=400` first |
 | tracker | `python tracker.py --out <Keshav-AI-Skills>/projects/<channel>` then commit it |
+| what exists (read before a new idea) | `python storyboard.py --topics` (also `storyboards/TOPICS.txt`) |
+| script-craft check (before rendering) | `python storyboard.py --check [slug]` |
+| storyboard + uniqueness check + queue | `python storyboard.py <slug> --queue YYYY-MM-DD` (stops if the concept repeats a story) |
+| fill empty sound folders | `python fetch_sfx.py` (`--dry-run` to preview; Wikimedia Commons, free licences, credits kept) |
+| today's checks / renders | `python daily.py` / `python daily.py --render 2` |
 | schedule (owner said yes) | `dotnet run --no-build --project <AnimStudio.YouTubeCli> -- schedule --channel <id> --video out/<slug>/video.mp4 --thumb out/<slug>/thumb.jpg --meta out/<slug>/schedule_meta.json --publish-at <ISO time>` |
 
 ## Setup (once per computer)
@@ -37,8 +42,23 @@ description: >-
 - **Rotate genres** (thriller, horror, suspense, drama, emotion) and structures; never two of the same in a row.
 - **Every safety fact must be correct** (112, 108, 101, 1930, CPR rate 100–120/min, etc.). Stories are fictional and
   say so in the description.
+- **Every story is a new concept.** Read `python storyboard.py --topics` before inventing one; `storyboard.py` refuses a
+  story whose main topic (first SEO tag) is already used or that shares two specific tags with another story. Pick the
+  hazard, the setting and the people fresh each time; `--allow-similar` only when the owner asks for a sequel.
 - **Sound: real recordings only** (`sfx.py`): files in `sfx/<kind>/` or the CC0 files bundled with Rangmanch. Never
-  generated thumps/whooshes. A kind with no file stays silent; `sfx/NEEDED.md` lists what to download.
+  generated thumps/whooshes. **If a story needs a kind that has no file, fetch it** with `python fetch_sfx.py --kind
+  <kind>` (Wikimedia Commons; public domain / CC0 / CC BY / CC BY-SA only, author and licence written to
+  `sfx/CREDITS.md`). Listen to a new file before using it; CC BY files need the credit line in the video description.
+  If nothing suitable is found the kind stays silent and `sfx/NEEDED.md` says what to add by hand.
+- **Improve every area, every batch.** Each session that renders or writes stories makes at least one improvement in
+  **each** of these areas and logs every one in `references/improvements.md` (date + area + why):
+  1. **Characters**: looks, faces, expressions, poses, clothes, age/role cues (e.g. stethoscope for a doctor).
+  2. **Visual style**: backgrounds, props, colours, lighting/time of day, camera moves, transitions.
+  3. **Sound**: fill an empty sound kind (`fetch_sfx.py`), better mixing/levels, a better-fitting recording.
+  4. **Story and script**: hook, tension, dialogue that sounds natural, the payoff, a new genre feel.
+  5. **Screens and packaging**: captions, choice screen, safety card, thumbnail, title/description.
+  Start from the latest QA sheets and the "Ideas waiting" list. Fix the cause in code or assets, never by hand in one
+  video. If an area truly has nothing to fix, write why in the log instead of skipping it silently.
 - **No upload without the owner's "schedule"**, every time. YouTube allows about 6 uploads a day (resets 13:30 IST).
 - Hands and poses: avoid `reach` (reads as hands-up); prefer point/open/stop/clasp/cheeks/phone/wheel.
 - After every render or upload, update the tracker so nothing is lost.
@@ -46,4 +66,5 @@ description: >-
 ## Read when needed
 - `references/scene_reference.md` — every layer, scene key, background, prop, pose and cast voice.
 - `references/story_formula.md` — the beat sheet the stories follow and how to write a new one.
+- `references/improvements.md` — what each run improved, and ideas waiting for a run.
 - `storyboards/` — one per story already made.

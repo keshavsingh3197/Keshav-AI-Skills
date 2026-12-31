@@ -1,0 +1,1555 @@
+[
+ {
+  "dir": "ep186_rajai_lugai_Ao5xdqncaxA",
+  "n": 186,
+  "slug": "ep186_rajai_lugai",
+  "banner": "रज़ाई मांगनी थी… लुगाई मांग ली! 😂",
+  "base": "Ep186_ViralSquad_Rajai_Ya_Lugai_Toon2D",
+  "scene": "scenes/expansion/place - Desi Charpai Room.png",
+  "cast": {
+   "naveen": [
+    "Naveen",
+    "raccoon",
+    "कुंवारा नवीन",
+    "#dc2626",
+    "white vest, shorts"
+   ],
+   "papa": [
+    "Papa",
+    "elder",
+    "सख्त पापा",
+    "#b45309",
+    "white kurta, dhoti"
+   ]
+  },
+  "captions": [
+   [
+    0.16,
+    2.0,
+    "naveen",
+    "यार, आज थोड़ी सही से प्रैक्टिस कर लूं… 😤"
+   ],
+   [
+    2.16,
+    10.9,
+    "naveen",
+    "पापा, मुझे रात को ठंड लगे है… मुझे रज़ाई चाहिए! पापा, मुझे रज़ाई चाहिए! हां… अब ठीक है! 😎"
+   ],
+   [
+    12.08,
+    13.4,
+    "naveen",
+    "पापा…"
+   ],
+   [
+    13.6,
+    20.3,
+    "naveen",
+    "मुझे रात को ठंड लगे है… मुझे लुगाई चाहिए!! 😳"
+   ],
+   [
+    20.64,
+    24.6,
+    "outro",
+    "हाहाहा!! रज़ाई की जगह लुगाई!! 😂"
+   ]
+  ],
+  "stickers": [
+   [
+    "stk_practice",
+    "प्रैक्टिस चालू! 🎤",
+    "#2563eb",
+    "#ffffff"
+   ],
+   [
+    "stk_rajai",
+    "रज़ाई चाहिए 🛏️",
+    "#7c3aed",
+    "#ffffff"
+   ],
+   [
+    "stk_lugai",
+    "लुगाई चाहिए?!! 😳",
+    "#facc15",
+    "#111827"
+   ]
+  ],
+  "acts": [
+   {
+    "t": [
+     0.0,
+     12.08
+    ],
+    "who": [
+     [
+      "naveen",
+      "happy",
+      "happy",
+      "think",
+      "explain"
+     ]
+    ],
+    "stk": [
+     [
+      "stk_practice",
+      0.4,
+      4.0
+     ],
+     [
+      "stk_rajai",
+      5.0,
+      10.5
+     ]
+    ]
+   },
+   {
+    "t": [
+     12.08,
+     20.64
+    ],
+    "who": [
+     [
+      "naveen",
+      "neutral",
+      "happy",
+      "nod",
+      "plead"
+     ],
+     [
+      "papa",
+      "neutral",
+      "shock",
+      "think",
+      "facepalm"
+     ]
+    ],
+    "z": [
+     1.04,
+     1.12
+    ],
+    "shake": [
+     14.8,
+     16.4
+    ],
+    "stk": [
+     [
+      "stk_lugai",
+      14.5,
+      20.0
+     ]
+    ]
+   },
+   {
+    "t": [
+     20.64,
+     24.752
+    ],
+    "who": [
+     [
+      "naveen",
+      "awkward",
+      "awkward",
+      "cower",
+      "cower"
+     ],
+     [
+      "papa",
+      "angry",
+      "angry",
+      "slap-swing",
+      "slap-swing"
+     ]
+    ],
+    "z": [
+     1.06,
+     1.15
+    ],
+    "p": [
+     -0.03,
+     0.04
+    ],
+    "speedlines": true
+   }
+  ],
+  "thumb": {
+   "lines": [
+    "रज़ाई",
+    "चाहिए…",
+    "या लुगाई? 😳"
+   ],
+   "badge": "ज़ुबान फिसल गई!",
+   "actors": [
+    [
+     "naveen",
+     "awkward",
+     "cower"
+    ],
+    [
+     "papa",
+     "shock",
+     "facepalm"
+    ]
+   ]
+  },
+  "title": "Rajai Chahiye… Ya Lugai? 😂 | Viral 2D Comedy EP-186 #shorts #funny",
+  "desc": "नवीन ने पूरी प्रैक्टिस की — 'पापा, मुझे रज़ाई चाहिए!' 🛏️\nपर पापा के सामने निकला — 'मुझे लुगाई चाहिए!' 😂😳\n\n⏱️ Comedy Beats:\n0:00 प्रैक्टिस चालू 🎤\n0:02 रज़ाई चाहिए 🛏️\n0:13 लुगाई चाहिए!! 😳\n\n🎨 Viral Squad 2D Comedy Series ({TAG}) — Subscribe for Daily Viral Comedy Shorts!\n\n#shorts #funny #comedy #2danimation #desicomedy #naveencomedy #lugai #indiananimation #hindicomedy #viral",
+  "tags": [
+   "rajai lugai comedy",
+   "papa beta shaadi comedy",
+   "slip of tongue comedy hindi",
+   "desi 2d comedy shorts",
+   "hindi cartoon comedy",
+   "funny hindi animation",
+   "viral comedy animation 2027"
+  ]
+ },
+ {
+  "dir": "ep187_dost_papa_CcNGp63tURc",
+  "n": 187,
+  "slug": "ep187_dost_papa",
+  "banner": "पापा को दोस्त समझा… 'भाई ताराचंद'! 😂",
+  "base": "Ep187_ViralSquad_Papa_Bane_Dost_Toon2D",
+  "scene": "scenes/ep01_jijaji/place - House Aangan Courtyard.png",
+  "cast": {
+   "naveen": [
+    "Naveen",
+    "raccoon",
+    "जवान नवीन",
+    "#dc2626",
+    "checked shirt, jeans"
+   ],
+   "papa": [
+    "Papa",
+    "elder",
+    "'दोस्त' पापा",
+    "#b45309",
+    "white kurta, cap"
+   ]
+  },
+  "captions": [
+   [
+    0.16,
+    12.4,
+    "papa",
+    "देख बेटा, अब तू मेरे कंधे के बराबर हो गया… मेरी जूती तेरे पैर में आने लगी! अब मुझे बाप मत समझा कर, दोस्त समझा कर… जो मन में हो, खुल के बताया कर! 🤝"
+   ],
+   [
+    12.56,
+    13.9,
+    "naveen",
+    "सही में पापा? 🥹"
+   ],
+   [
+    14.08,
+    15.0,
+    "papa",
+    "हां हां, सही में!"
+   ],
+   [
+    15.0,
+    20.5,
+    "naveen",
+    "तो सुन भाई ताराचंद! अब मेरा ब्याह भी करवा दे… या मुझे नीलामी में बेचेगा?! 😤"
+   ],
+   [
+    20.7,
+    24.6,
+    "outro",
+    "हाहाहा!! दोस्त बनते ही… 'भाई ताराचंद'!! 😂"
+   ]
+  ],
+  "stickers": [
+   [
+    "stk_dost",
+    "अब हम दोस्त! 🤝",
+    "#2563eb",
+    "#ffffff"
+   ],
+   [
+    "stk_khul",
+    "खुल के बोल! 🗣️",
+    "#7c3aed",
+    "#ffffff"
+   ],
+   [
+    "stk_byah",
+    "ब्याह करवा दे!! 💍",
+    "#facc15",
+    "#111827"
+   ]
+  ],
+  "acts": [
+   {
+    "t": [
+     0.0,
+     12.56
+    ],
+    "who": [
+     [
+      "naveen",
+      "neutral",
+      "neutral",
+      "nod",
+      "nod"
+     ],
+     [
+      "papa",
+      "happy",
+      "happy",
+      "explain",
+      "explain"
+     ]
+    ],
+    "hearts": true,
+    "stk": [
+     [
+      "stk_dost",
+      4.0,
+      9.0
+     ]
+    ]
+   },
+   {
+    "t": [
+     12.56,
+     15.0
+    ],
+    "who": [
+     [
+      "naveen",
+      "happy",
+      "happy",
+      "clap",
+      "plead"
+     ],
+     [
+      "papa",
+      "happy",
+      "happy",
+      "nod",
+      "nod"
+     ]
+    ],
+    "z": [
+     1.03,
+     1.1
+    ],
+    "stk": [
+     [
+      "stk_khul",
+      12.7,
+      14.9
+     ]
+    ]
+   },
+   {
+    "t": [
+     15.0,
+     24.752
+    ],
+    "who": [
+     [
+      "naveen",
+      "angry",
+      "angry",
+      "hands-on-hips",
+      "point"
+     ],
+     [
+      "papa",
+      "shock",
+      "shock",
+      "facepalm",
+      "facepalm"
+     ]
+    ],
+    "shake": [
+     15.1,
+     16.7
+    ],
+    "z": [
+     1.06,
+     1.15
+    ],
+    "p": [
+     -0.03,
+     0.04
+    ],
+    "speedlines": true,
+    "stk": [
+     [
+      "stk_byah",
+      15.5,
+      21.0
+     ]
+    ]
+   }
+  ],
+  "thumb": {
+   "lines": [
+    "पापा अब",
+    "दोस्त…",
+    "भाई ताराचंद! 😂"
+   ],
+   "badge": "ब्याह करवा दे! 💍",
+   "actors": [
+    [
+     "naveen",
+     "angry",
+     "point"
+    ],
+    [
+     "papa",
+     "shock",
+     "facepalm"
+    ]
+   ]
+  },
+  "title": "Papa Ab Dost… Bhai Tarachand! 😂💍 | Viral 2D Comedy EP-187 #shorts #funny",
+  "desc": "पापा: 'अब मुझे बाप मत समझ, दोस्त समझ… खुल के बोल!' 🤝\nनवीन: 'तो सुन भाई ताराचंद — मेरा ब्याह करवा दे!' 😂💍\n\n⏱️ Comedy Beats:\n0:00 अब हम दोस्त 🤝\n0:12 सही में पापा? 🥹\n0:15 भाई ताराचंद! 😤\n0:17 ब्याह करवा दे 💍\n\n🎨 Viral Squad 2D Comedy Series ({TAG}) — Subscribe for Daily Viral Comedy Shorts!\n\n#shorts #funny #comedy #2danimation #desicomedy #naveencomedy #shaadi #indiananimation #hindicomedy #viral",
+  "tags": [
+   "papa beta dost comedy",
+   "shaadi karwa do comedy",
+   "desi papa comedy animation",
+   "desi 2d comedy shorts",
+   "hindi cartoon comedy",
+   "funny hindi animation",
+   "viral comedy animation 2027"
+  ]
+ },
+ {
+  "dir": "ep188_report_tv_PKWF7txeH58",
+  "n": 188,
+  "slug": "ep188_report_tv",
+  "banner": "रिपोर्ट में TB… पापा बोले TV कहां है? 😂📺",
+  "base": "Ep188_ViralSquad_Report_Mein_TV_Toon2D",
+  "scene": "scenes/ep01_jijaji/place - Village Gali Mid.png",
+  "cast": {
+   "naveen": [
+    "Naveen",
+    "raccoon",
+    "चिंतित नवीन",
+    "#dc2626",
+    "white shirt, jeans, report file"
+   ],
+   "papa": [
+    "Papa",
+    "elder",
+    "ऊंचा सुनने वाले पापा",
+    "#b45309",
+    "white kurta, cap"
+   ]
+  },
+  "captions": [
+   [
+    0.16,
+    3.3,
+    "naveen",
+    "पापा! पापा! 🏃"
+   ],
+   [
+    3.52,
+    5.3,
+    "naveen",
+    "पापा, तुम्हारी रिपोर्ट आ गई! 📋"
+   ],
+   [
+    5.3,
+    7.0,
+    "papa",
+    "क्या आया रिपोर्ट में?"
+   ],
+   [
+    7.12,
+    10.3,
+    "naveen",
+    "रिपोर्ट में… टीबी आई है! 😟"
+   ],
+   [
+    10.48,
+    15.5,
+    "papa",
+    "कहां है टीवी?! जल्दी लेके आ! साथ बैठ के फिल्म देखेंगे दोनों! 📺😃"
+   ],
+   [
+    15.7,
+    22.6,
+    "outro",
+    "हाहाहा!! TB को समझे TV!! 😂📺"
+   ]
+  ],
+  "stickers": [
+   [
+    "stk_report",
+    "रिपोर्ट आ गई! 📋",
+    "#2563eb",
+    "#ffffff"
+   ],
+   [
+    "stk_tb",
+    "रिपोर्ट में TB 😟",
+    "#dc2626",
+    "#ffffff"
+   ],
+   [
+    "stk_tv",
+    "TV कहां है?! 📺",
+    "#facc15",
+    "#111827"
+   ]
+  ],
+  "acts": [
+   {
+    "t": [
+     0.0,
+     7.12
+    ],
+    "who": [
+     [
+      "naveen",
+      "shock",
+      "shock",
+      "wave",
+      "explain"
+     ],
+     [
+      "papa",
+      "neutral",
+      "neutral",
+      "think",
+      "think"
+     ]
+    ],
+    "stk": [
+     [
+      "stk_report",
+      3.6,
+      7.0
+     ]
+    ]
+   },
+   {
+    "t": [
+     7.12,
+     10.48
+    ],
+    "who": [
+     [
+      "naveen",
+      "sad",
+      "sad",
+      "plead",
+      "plead"
+     ],
+     [
+      "papa",
+      "surprised",
+      "surprised",
+      "think",
+      "think"
+     ]
+    ],
+    "z": [
+     1.04,
+     1.12
+    ],
+    "stk": [
+     [
+      "stk_tb",
+      7.3,
+      10.4
+     ]
+    ]
+   },
+   {
+    "t": [
+     10.48,
+     22.802
+    ],
+    "who": [
+     [
+      "naveen",
+      "shock",
+      "shock",
+      "facepalm",
+      "facepalm"
+     ],
+     [
+      "papa",
+      "happy",
+      "laugh",
+      "clap",
+      "clap"
+     ]
+    ],
+    "shake": [
+     10.6,
+     12.2
+    ],
+    "z": [
+     1.06,
+     1.15
+    ],
+    "p": [
+     -0.03,
+     0.04
+    ],
+    "speedlines": true,
+    "stk": [
+     [
+      "stk_tv",
+      10.6,
+      16.0
+     ]
+    ]
+   }
+  ],
+  "thumb": {
+   "lines": [
+    "रिपोर्ट में",
+    "TB…",
+    "TV कहां है? 📺"
+   ],
+   "badge": "फिल्म देखेंगे! 😃",
+   "actors": [
+    [
+     "naveen",
+     "shock",
+     "facepalm"
+    ],
+    [
+     "papa",
+     "happy",
+     "clap"
+    ]
+   ]
+  },
+  "title": "Report Mein TB… Papa Bole TV Kahan Hai? 😂📺 | Viral 2D Comedy EP-188 #shorts #funny",
+  "desc": "नवीन: 'पापा, रिपोर्ट में टीबी आई है!' 😟\nपापा: 'कहां है टीवी? जल्दी ला, फिल्म देखेंगे!' 😂📺\n\n⏱️ Comedy Beats:\n0:00 पापा! पापा! 🏃\n0:03 रिपोर्ट आ गई 📋\n0:07 टीबी आई है 😟\n0:10 टीवी कहां है? 📺\n\n🎨 Viral Squad 2D Comedy Series ({TAG}) — Subscribe for Daily Viral Comedy Shorts!\n\n#shorts #funny #comedy #2danimation #desicomedy #naveencomedy #papa #indiananimation #hindicomedy #viral",
+  "tags": [
+   "papa beta comedy",
+   "report comedy hindi",
+   "behra papa comedy animation",
+   "desi 2d comedy shorts",
+   "hindi cartoon comedy",
+   "funny hindi animation",
+   "viral comedy animation 2027"
+  ]
+ },
+ {
+  "dir": "ep189_mama_zameen_vFuPT0NcSKk",
+  "n": 189,
+  "slug": "ep189_mama_zameen",
+  "banner": "₹10 ना दिए… तो मम्मी के हिस्से की ज़मीन! 😂",
+  "base": "Ep189_ViralSquad_Mama_Aur_Zameen_Toon2D",
+  "scene": "scenes/expansion/place - Village Chowk Tea Stall.png",
+  "cast": {
+   "gudiya": [
+    "Gudiya",
+    "woman",
+    "तेज़ भांजी गुड़िया",
+    "#db2777",
+    "pink frock, plaits"
+   ],
+   "mama": [
+    "Mama",
+    "elder",
+    "कंजूस मामा",
+    "#64748b",
+    "white vest, dhoti"
+   ]
+  },
+  "captions": [
+   [
+    0.4,
+    6.4,
+    "gudiya",
+    "मामा… मामा… मामा! ₹10 दे दो, चीज़ खानी है! 🍬"
+   ],
+   [
+    6.64,
+    8.4,
+    "mama",
+    "चल यहां से! मेरे पास ना पैसा-वैसा! 😒"
+   ],
+   [
+    8.56,
+    14.6,
+    "gudiya",
+    "तो सुन मामा… मेरी मम्मी के हिस्से की ज़मीन दे दे! 😤🏡"
+   ],
+   [
+    14.96,
+    22.0,
+    "mama",
+    "अरे मेरी फूल सी भांजी, तू तो गुस्सा हो गई! ले पकड़ ₹20… और चल दुकान पे! 😅💸"
+   ],
+   [
+    22.2,
+    23.5,
+    "outro",
+    "हाहाहा!! ₹10 से ₹20! 😂"
+   ]
+  ],
+  "stickers": [
+   [
+    "stk_10",
+    "₹10 दे दो! 🍬",
+    "#db2777",
+    "#ffffff"
+   ],
+   [
+    "stk_zameen",
+    "मम्मी के हिस्से की ज़मीन! 🏡",
+    "#dc2626",
+    "#ffffff"
+   ],
+   [
+    "stk_20",
+    "₹20 पकड़! 💸",
+    "#facc15",
+    "#111827"
+   ]
+  ],
+  "acts": [
+   {
+    "t": [
+     0.0,
+     8.56
+    ],
+    "who": [
+     [
+      "gudiya",
+      "happy",
+      "happy",
+      "plead",
+      "plead"
+     ],
+     [
+      "mama",
+      "neutral",
+      "angry",
+      "think",
+      "point"
+     ]
+    ],
+    "stk": [
+     [
+      "stk_10",
+      1.0,
+      6.0
+     ]
+    ]
+   },
+   {
+    "t": [
+     8.56,
+     14.96
+    ],
+    "who": [
+     [
+      "gudiya",
+      "angry",
+      "angry",
+      "hands-on-hips",
+      "point"
+     ],
+     [
+      "mama",
+      "shock",
+      "shock",
+      "cower",
+      "cower"
+     ]
+    ],
+    "z": [
+     1.04,
+     1.12
+    ],
+    "shake": [
+     9.0,
+     10.6
+    ],
+    "stk": [
+     [
+      "stk_zameen",
+      9.0,
+      14.5
+     ]
+    ]
+   },
+   {
+    "t": [
+     14.96,
+     23.615
+    ],
+    "who": [
+     [
+      "gudiya",
+      "laugh",
+      "laugh",
+      "clap",
+      "clap"
+     ],
+     [
+      "mama",
+      "awkward",
+      "happy",
+      "shrug",
+      "explain"
+     ]
+    ],
+    "z": [
+     1.06,
+     1.15
+    ],
+    "p": [
+     -0.03,
+     0.04
+    ],
+    "speedlines": true,
+    "stk": [
+     [
+      "stk_20",
+      16.0,
+      21.5
+     ]
+    ]
+   }
+  ],
+  "thumb": {
+   "lines": [
+    "₹10 ना दिए…",
+    "तो ज़मीन",
+    "दे दे! 🏡"
+   ],
+   "badge": "₹20 पकड़! 💸",
+   "actors": [
+    [
+     "gudiya",
+     "angry",
+     "hands-on-hips"
+    ],
+    [
+     "mama",
+     "shock",
+     "cower"
+    ]
+   ]
+  },
+  "title": "₹10 Na Diye… Toh Zameen De De! 😂🏡 | Viral 2D Comedy EP-189 #shorts #funny",
+  "desc": "गुड़िया: 'मामा ₹10 दे दो!' — 'चल यहां से!' 😒\n'तो मम्मी के हिस्से की ज़मीन दे दे!' — मामा ने तुरंत ₹20 पकड़ाए! 😂💸\n\n⏱️ Comedy Beats:\n0:00 मामा ₹10 दे दो 🍬\n0:06 पैसा-वैसा ना 😒\n0:08 ज़मीन दे दे! 🏡\n0:14 ले ₹20 💸\n\n🎨 Viral Squad 2D Comedy Series ({TAG}) — Subscribe for Daily Viral Comedy Shorts!\n\n#shorts #funny #comedy #2danimation #desicomedy #naveencomedy #mama #indiananimation #hindicomedy #viral",
+  "tags": [
+   "mama bhanji comedy",
+   "zameen comedy hindi",
+   "kids comedy animation",
+   "desi 2d comedy shorts",
+   "hindi cartoon comedy",
+   "funny hindi animation",
+   "viral comedy animation 2027"
+  ]
+ },
+ {
+  "dir": "ep190_teen_aurat_qN4g3P4XhXQ",
+  "n": 190,
+  "slug": "ep190_teen_aurat",
+  "banner": "3 औरतें… रोटी ज़ीरो! 😂🫓",
+  "base": "Ep190_ViralSquad_Teen_Aurat_Ka_Sawal_Toon2D",
+  "scene": "scenes/ep01_jijaji/place - Village Gali.png",
+  "cast": {
+   "master": [
+    "Master Ji",
+    "scholar",
+    "मास्टर जी",
+    "#2563eb",
+    "white shirt, spectacles, stick"
+   ],
+   "naveen": [
+    "Naveen",
+    "raccoon",
+    "होशियार नवीन",
+    "#dc2626",
+    "school uniform, bag"
+   ]
+  },
+  "captions": [
+   [
+    1.52,
+    8.8,
+    "master",
+    "अच्छा बच्चों, ये बताओ… अगर एक औरत एक घंटे में 50 रोटी बनाती है, तो तीन औरतें एक घंटे में कितनी रोटियां बनाएंगी? 🫓"
+   ],
+   [
+    9.04,
+    10.2,
+    "naveen",
+    "सर जी, मैं बताऊं? ✋"
+   ],
+   [
+    10.32,
+    11.2,
+    "master",
+    "हां, बता बेटा!"
+   ],
+   [
+    11.36,
+    13.6,
+    "naveen",
+    "सर जी… एक भी ना बनने की! 😎"
+   ],
+   [
+    13.84,
+    14.6,
+    "master",
+    "वो कैसे?! 🤨"
+   ],
+   [
+    14.8,
+    18.2,
+    "naveen",
+    "क्योंकि तीन औरतें मिलके बस बातें ही बनाएंगी! 🗣️"
+   ],
+   [
+    18.34,
+    22.9,
+    "outro",
+    "हाहाहा!! रोटी ज़ीरो… बातें हज़ार!! 😂"
+   ]
+  ],
+  "stickers": [
+   [
+    "stk_sawal",
+    "50 रोटी × 3 = ? 🫓",
+    "#2563eb",
+    "#ffffff"
+   ],
+   [
+    "stk_zero",
+    "जवाब: ज़ीरो! 😎",
+    "#7c3aed",
+    "#ffffff"
+   ],
+   [
+    "stk_baatein",
+    "बातें हज़ार!! 🗣️",
+    "#facc15",
+    "#111827"
+   ]
+  ],
+  "acts": [
+   {
+    "t": [
+     0.0,
+     9.04
+    ],
+    "who": [
+     [
+      "master",
+      "neutral",
+      "happy",
+      "think",
+      "explain"
+     ],
+     [
+      "naveen",
+      "neutral",
+      "neutral",
+      "think",
+      "think"
+     ]
+    ],
+    "stk": [
+     [
+      "stk_sawal",
+      2.5,
+      8.5
+     ]
+    ]
+   },
+   {
+    "t": [
+     9.04,
+     14.8
+    ],
+    "who": [
+     [
+      "master",
+      "surprised",
+      "surprised",
+      "nod",
+      "point"
+     ],
+     [
+      "naveen",
+      "happy",
+      "happy",
+      "wave",
+      "explain"
+     ]
+    ],
+    "z": [
+     1.03,
+     1.1
+    ],
+    "stk": [
+     [
+      "stk_zero",
+      11.5,
+      14.6
+     ]
+    ]
+   },
+   {
+    "t": [
+     14.8,
+     23.127
+    ],
+    "who": [
+     [
+      "master",
+      "shock",
+      "shock",
+      "facepalm",
+      "facepalm"
+     ],
+     [
+      "naveen",
+      "laugh",
+      "happy",
+      "hands-on-hips",
+      "gossip-point"
+     ]
+    ],
+    "shake": [
+     15.0,
+     16.6
+    ],
+    "z": [
+     1.06,
+     1.15
+    ],
+    "p": [
+     -0.03,
+     0.04
+    ],
+    "speedlines": true,
+    "stk": [
+     [
+      "stk_baatein",
+      15.0,
+      20.5
+     ]
+    ]
+   }
+  ],
+  "thumb": {
+   "lines": [
+    "3 औरतें…",
+    "कितनी",
+    "रोटी? 🫓"
+   ],
+   "badge": "ज़ीरो! 😂",
+   "actors": [
+    [
+     "naveen",
+     "laugh",
+     "hands-on-hips"
+    ],
+    [
+     "master",
+     "shock",
+     "facepalm"
+    ]
+   ]
+  },
+  "title": "3 Auratein… Kitni Roti? Zero! 😂🫓 | Viral 2D Comedy EP-190 #shorts #funny",
+  "desc": "मास्टर जी: '1 औरत 1 घंटे में 50 रोटी… तो 3 औरतें?' 🫓\nनवीन: 'एक भी ना! तीनों मिलके बस बातें बनाएंगी!' 😂🗣️\n\n⏱️ Comedy Beats:\n0:01 मास्टर जी का सवाल 🫓\n0:09 मैं बताऊं? ✋\n0:11 एक भी ना! 😎\n0:14 बातें बनाएंगी 🗣️\n\n🎨 Viral Squad 2D Comedy Series ({TAG}) — Subscribe for Daily Viral Comedy Shorts!\n\n#shorts #funny #comedy #2danimation #desicomedy #naveencomedy #school #indiananimation #hindicomedy #viral",
+  "tags": [
+   "school teacher comedy",
+   "math sawal comedy hindi",
+   "student teacher comedy animation",
+   "desi 2d comedy shorts",
+   "hindi cartoon comedy",
+   "funny hindi animation",
+   "viral comedy animation 2027"
+  ]
+ },
+ {
+  "dir": "ep191_snap_film_iJ_3kSE1i9k",
+  "n": 191,
+  "slug": "ep191_snap_film",
+  "banner": "पूरी फिल्म… स्नैप पे! 😂📱",
+  "base": "Ep191_ViralSquad_Snap_Pe_Film_Toon2D",
+  "scene": "scenes/ep01_jijaji/place - Village Car Lane.png",
+  "cast": {
+   "naveen": [
+    "Naveen",
+    "raccoon",
+    "नवीन",
+    "#dc2626",
+    "black jacket, jeans"
+   ],
+   "bhola": [
+    "Bhola",
+    "scholar",
+    "घरघुस्सू भोला",
+    "#16a34a",
+    "green t-shirt"
+   ],
+   "pappu": [
+    "Pappu",
+    "scholar",
+    "स्नैप वाला पप्पू",
+    "#0ea5e9",
+    "yellow t-shirt, phone"
+   ]
+  },
+  "captions": [
+   [
+    1.12,
+    2.4,
+    "naveen",
+    "ओए!"
+   ],
+   [
+    2.56,
+    4.3,
+    "naveen",
+    "फिल्म देखने चल रहा है क्या? 🎬"
+   ],
+   [
+    4.48,
+    5.4,
+    "bhola",
+    "यो भी जाएगा?"
+   ],
+   [
+    5.52,
+    6.6,
+    "naveen",
+    "हां, यो भी जाएगा!"
+   ],
+   [
+    6.8,
+    13.0,
+    "bhola",
+    "तो फिर मेरी क्या ज़रूरत है? यो पूरी फिल्म स्नैप पे दिखा देगा मुझे! 📱"
+   ],
+   [
+    13.2,
+    18.1,
+    "bhola",
+    "स्नैप ही इतनी भेजेगा यो… तुम ही चले जाओ, मैं तो स्नैप पे ही देख लूंगा घर पड़ा-पड़ा! 🛋️"
+   ],
+   [
+    18.32,
+    20.0,
+    "naveen",
+    "ओए पप्पू, स्नैप कम भेजा कर! 😤"
+   ],
+   [
+    20.2,
+    23.3,
+    "outro",
+    "हाहाहा!! टिकट बचाओ… स्नैप देखो!! 😂"
+   ]
+  ],
+  "stickers": [
+   [
+    "stk_film",
+    "फिल्म चलें? 🎬",
+    "#2563eb",
+    "#ffffff"
+   ],
+   [
+    "stk_snap",
+    "पूरी फिल्म स्नैप पे! 📱",
+    "#facc15",
+    "#111827"
+   ],
+   [
+    "stk_kam",
+    "स्नैप कम भेज!! 😤",
+    "#dc2626",
+    "#ffffff"
+   ]
+  ],
+  "acts": [
+   {
+    "t": [
+     0.0,
+     6.8
+    ],
+    "who": [
+     [
+      "naveen",
+      "happy",
+      "happy",
+      "wave",
+      "explain"
+     ],
+     [
+      "bhola",
+      "neutral",
+      "surprised",
+      "think",
+      "point"
+     ],
+     [
+      "pappu",
+      "happy",
+      "happy",
+      "nod",
+      "nod"
+     ]
+    ],
+    "stk": [
+     [
+      "stk_film",
+      2.6,
+      6.5
+     ]
+    ]
+   },
+   {
+    "t": [
+     6.8,
+     18.32
+    ],
+    "who": [
+     [
+      "naveen",
+      "surprised",
+      "surprised",
+      "think",
+      "think"
+     ],
+     [
+      "bhola",
+      "laugh",
+      "happy",
+      "point",
+      "explain"
+     ],
+     [
+      "pappu",
+      "awkward",
+      "awkward",
+      "shrug",
+      "shrug"
+     ]
+    ],
+    "z": [
+     1.03,
+     1.1
+    ],
+    "stk": [
+     [
+      "stk_snap",
+      7.5,
+      17.5
+     ]
+    ]
+   },
+   {
+    "t": [
+     18.32,
+     23.499
+    ],
+    "who": [
+     [
+      "naveen",
+      "angry",
+      "angry",
+      "point",
+      "point"
+     ],
+     [
+      "pappu",
+      "awkward",
+      "awkward",
+      "cower",
+      "cower"
+     ]
+    ],
+    "shake": [
+     18.4,
+     20.0
+    ],
+    "z": [
+     1.06,
+     1.15
+    ],
+    "p": [
+     -0.03,
+     0.04
+    ],
+    "speedlines": true,
+    "stk": [
+     [
+      "stk_kam",
+      18.4,
+      22.5
+     ]
+    ]
+   }
+  ],
+  "thumb": {
+   "lines": [
+    "पूरी",
+    "फिल्म…",
+    "स्नैप पे! 📱"
+   ],
+   "badge": "स्नैप कम भेज!",
+   "actors": [
+    [
+     "naveen",
+     "angry",
+     "point"
+    ],
+    [
+     "pappu",
+     "awkward",
+     "cower"
+    ]
+   ]
+  },
+  "title": "Poori Film… Snap Pe! 😂📱 | Viral 2D Comedy EP-191 #shorts #funny",
+  "desc": "नवीन: 'फिल्म देखने चल रहा है?' 🎬\nभोला: 'पप्पू भी जाएगा? तो पूरी फिल्म स्नैप पे दिखा देगा, मैं घर से देख लूंगा!' 😂📱\n\n⏱️ Comedy Beats:\n0:01 फिल्म चलें? 🎬\n0:04 यो भी जाएगा? 🤔\n0:06 स्नैप पे दिखा देगा 📱\n0:18 स्नैप कम भेज! 😤\n\n🎨 Viral Squad 2D Comedy Series ({TAG}) — Subscribe for Daily Viral Comedy Shorts!\n\n#shorts #funny #comedy #2danimation #desicomedy #naveencomedy #snapchat #indiananimation #hindicomedy #viral",
+  "tags": [
+   "snapchat comedy hindi",
+   "friends film comedy",
+   "dosti comedy animation",
+   "desi 2d comedy shorts",
+   "hindi cartoon comedy",
+   "funny hindi animation",
+   "viral comedy animation 2027"
+  ]
+ },
+ {
+  "dir": "ep192_beech_maang_kmj997CReBE",
+  "n": 192,
+  "slug": "ep192_beech_maang",
+  "banner": "बीच की मांग = डॉन?! 😂💇",
+  "base": "Ep192_ViralSquad_Beech_Ki_Maang_Toon2D",
+  "scene": "scenes/expansion/place - Village Bus Stand.png",
+  "cast": {
+   "dada": [
+    "Dada",
+    "elder",
+    "इलाके का दादा",
+    "#111827",
+    "black kurta, gold chain, sunglasses"
+   ],
+   "naveen": [
+    "Naveen",
+    "raccoon",
+    "'डॉन' नवीन",
+    "#dc2626",
+    "white shirt, middle-parted hair"
+   ],
+   "bhola": [
+    "Bhola",
+    "scholar",
+    "दादा का चेला",
+    "#16a34a",
+    "black t-shirt"
+   ]
+  },
+  "captions": [
+   [
+    0.08,
+    5.4,
+    "dada",
+    "बदमाशी टॉप पे चल रही है इलाके में… और तेरे यार भी उछल-कूद कर रहे हैं! 😠"
+   ],
+   [
+    5.6,
+    7.6,
+    "naveen",
+    "सॉरी भाई… 🙏"
+   ],
+   [
+    7.84,
+    10.0,
+    "bhola",
+    "बॉस, तुमने उसे यूं ही क्यों छोड़ दिया? 🤨"
+   ],
+   [
+    10.16,
+    16.6,
+    "dada",
+    "अरे तुमने देखा ना? उसने बीच की मांग काट रखी है… बीच की मांग मतलब बदमाश… यानी कि डॉन! 😨"
+   ],
+   [
+    16.88,
+    21.4,
+    "bhola",
+    "अरे हां रे चिकने… तू मेरे को ये बता, वो कौन सी गली में मिलेगा? 😂"
+   ],
+   [
+    21.6,
+    22.9,
+    "outro",
+    "हाहाहा!! मांग से डर गया दादा! 😂"
+   ]
+  ],
+  "stickers": [
+   [
+    "stk_dada",
+    "इलाके का दादा! 😠",
+    "#111827",
+    "#ffffff"
+   ],
+   [
+    "stk_maang",
+    "बीच की मांग = डॉन! 💇",
+    "#dc2626",
+    "#ffffff"
+   ],
+   [
+    "stk_dar",
+    "दादा डर गया!! 😨",
+    "#facc15",
+    "#111827"
+   ]
+  ],
+  "acts": [
+   {
+    "t": [
+     0.0,
+     7.84
+    ],
+    "who": [
+     [
+      "dada",
+      "angry",
+      "angry",
+      "hands-on-hips",
+      "point"
+     ],
+     [
+      "naveen",
+      "awkward",
+      "awkward",
+      "cower",
+      "plead"
+     ]
+    ],
+    "stk": [
+     [
+      "stk_dada",
+      0.5,
+      5.0
+     ]
+    ]
+   },
+   {
+    "t": [
+     7.84,
+     16.88
+    ],
+    "who": [
+     [
+      "dada",
+      "shock",
+      "shock",
+      "cower",
+      "explain"
+     ],
+     [
+      "bhola",
+      "surprised",
+      "surprised",
+      "think",
+      "point"
+     ]
+    ],
+    "z": [
+     1.04,
+     1.12
+    ],
+    "stk": [
+     [
+      "stk_maang",
+      10.5,
+      16.5
+     ]
+    ]
+   },
+   {
+    "t": [
+     16.88,
+     23.034
+    ],
+    "who": [
+     [
+      "dada",
+      "awkward",
+      "awkward",
+      "shrug",
+      "shrug"
+     ],
+     [
+      "bhola",
+      "laugh",
+      "laugh",
+      "gossip-point",
+      "gossip-point"
+     ]
+    ],
+    "shake": [
+     17.0,
+     18.6
+    ],
+    "z": [
+     1.06,
+     1.15
+    ],
+    "p": [
+     -0.03,
+     0.04
+    ],
+    "speedlines": true,
+    "stk": [
+     [
+      "stk_dar",
+      17.0,
+      22.0
+     ]
+    ]
+   }
+  ],
+  "thumb": {
+   "lines": [
+    "बीच की",
+    "मांग =",
+    "डॉन?! 💇"
+   ],
+   "badge": "दादा डर गया!",
+   "actors": [
+    [
+     "dada",
+     "shock",
+     "cower"
+    ],
+    [
+     "bhola",
+     "laugh",
+     "gossip-point"
+    ]
+   ]
+  },
+  "title": "Beech Ki Maang = Don?! 😂💇 | Viral 2D Comedy EP-192 #shorts #funny",
+  "desc": "दादा ने नवीन को डांटा… फिर अचानक छोड़ दिया! 🤨\n'उसने बीच की मांग काट रखी है… मतलब डॉन!' 😂💇\n\n⏱️ Comedy Beats:\n0:00 बदमाशी टॉप पे 😠\n0:05 सॉरी भाई 🙏\n0:10 बीच की मांग = डॉन 💇\n0:16 कौन सी गली? 😂\n\n🎨 Viral Squad 2D Comedy Series ({TAG}) — Subscribe for Daily Viral Comedy Shorts!\n\n#shorts #funny #comedy #2danimation #desicomedy #naveencomedy #don #indiananimation #hindicomedy #viral",
+  "tags": [
+   "don comedy hindi",
+   "gangster spoof comedy",
+   "hairstyle comedy animation",
+   "desi 2d comedy shorts",
+   "hindi cartoon comedy",
+   "funny hindi animation",
+   "viral comedy animation 2027"
+  ]
+ }
+]

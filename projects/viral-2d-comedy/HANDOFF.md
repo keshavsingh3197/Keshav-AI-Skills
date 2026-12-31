@@ -27,18 +27,27 @@ dashboard (pick "Viral 2D comedy shorts"). How to make episodes: [`skills/viral-
    near-copies of an earlier episode, and clips too thin to make a story.
 4. **Skip personal events and vlogs** (the creator's family function, chief-guest visits, etc.). If one slipped in,
    move it to `_skipped/` and renumber (done for the old EP-121/123).
-5. **Sound effects on every episode** (CC0 set in `skills/rangmanch/assets/sfx` + `indian`). The owner can download more
-   (slap, boing, laugh, record scratch, ding would help); add them there.
+5. **Sound effects on every episode, real recordings only.** Comedy sounds (boing, slap, audience laugh, ba-dum-tss,
+   record scratch, pop, slide whistle, sad trombone, gasp, phone ring) are real CC0 Freesound recordings in
+   `skills/viral-2d-comedy/assets/sfx/` (credited in its `CREDITS.txt`), plus whooshes from `skills/rangmanch/assets`.
+   Never synthesise sounds (the owner finds them weird). A missing file is re-downloaded automatically by
+   `scripts/fetch_sfx.py` after it confirms CC0 on the source page.
 6. **Check thumbnails and QA frames** of every batch before writing its schedule script.
-7. **Upload quota is used up, so keep everything local and keep creating.** Upload later, only with the owner's OK for
+7. **Improve every batch: video, generation and sound.** Learn from each batch and make the next better: look for
+   improvements in the video (frames), in how it is generated (scripts, checks, picking), and in the sound effects
+   (real downloaded CC0 only). Log each with a date in
+   [`skills/viral-2d-comedy/IMPROVEMENTS.md`](../../skills/viral-2d-comedy/IMPROVEMENTS.md). Read it before a batch.
+8. **Upload quota is used up, so keep everything local and keep creating.** Upload later, only with the owner's OK for
    that batch. Commit only when asked; work on a branch.
 
 ## Where it stands
 
-See `TRACKER.md` for live numbers. At hand-off (2026-12-31): EP-01–72 are on YouTube (to 2027-03-11); **EP-73–164 are
-rendered, have sound effects, have schedule scripts, and wait for upload** (2027-03-12 → 2027-06-11). The next batch
-is EP-165 from 2027-06-12. About 440 source Shorts are unused but only ~60 measured ones are ≥ 27 s; ~190 are not
-measured yet, so measure lengths (`yt-dlp --print duration`) before picking.
+See `TRACKER.md` for live numbers. Last update 2026-12-31: EP-01–72 are on YouTube (to 2027-03-11); **EP-73–206 are
+rendered, have sound effects, have schedule scripts, and wait for upload** (2027-03-12 → 2027-07-23). The next batch
+is EP-207 from 2027-07-24. Source pool: 2 reserve clips left (see `source_pool/skipped.md`); `rem_dur.txt` now has
+lengths for all unused clips (`scripts/measure_pool.py` fills any gap). Of 321 unused: 144 are "( part - N )" series
+parts (skipped); of the standalone ones, **22 are 27–90 s: use those first** (e.g. B1MQm_ZBgYM 85 s, SXPXfRivWQQ 72 s,
+sM9hisQE24k 61 s), then 39 of 20–26 s.
 
 ## Resume on a new computer
 

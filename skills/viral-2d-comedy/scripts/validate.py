@@ -4,6 +4,8 @@ G={'laugh','point','plead','hands-on-hips','nod','explain','cower','slap-swing',
 import os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import paths
+from add_sfx import FILES as _F
+SFX_KINDS=set(_F)
 ep=paths.EPISODES+'/'
 bad=0
 for s in json.load(open(sys.argv[1] if os.path.exists(sys.argv[1]) else os.path.join(paths.SPECS,sys.argv[1]),encoding='utf-8')):
@@ -31,6 +33,9 @@ for s in json.load(open(sys.argv[1] if os.path.exists(sys.argv[1]) else os.path.
     for t in s['thumb']['actors']:
         if t[0] not in s['cast'] or t[1] not in M or t[2] not in G: e.append('thumb '+str(t))
     if len(s['title'])>100: e.append('title len')
+    for x in s.get('sfx',[]):
+        if x[0] not in SFX_KINDS: e.append('sfx kind '+str(x[0]))
+        if not 0<=x[1]<d: e.append(f'sfx time {x[1]}')
     if f"EP-{s['n']}" not in s['title'] or not s['dir'].startswith(f"ep{s['n']}_"): e.append('number')
     bad+=bool(e); print(s['n'], d, e or 'OK')
 sys.exit(1 if bad else 0)

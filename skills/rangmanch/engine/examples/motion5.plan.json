@@ -1,0 +1,467 @@
+{
+ "title": "pack 5 motion",
+ "format": "9x16",
+ "fps": 30,
+ "duration": 24.0,
+ "captions": {
+  "mode": "none",
+  "cards": []
+ },
+ "shots": [
+  {
+   "id": "walk",
+   "start": 0.0,
+   "end": 2.0,
+   "board": 1.1,
+   "label": "walk: Brahma, Narad",
+   "sky": "bhor",
+   "transition_in": "curtain_open",
+   "camera": {
+    "move": "none"
+   },
+   "set": [],
+   "cast": [
+    {
+     "id": "walk_0",
+     "y": 0.76,
+     "x": 0.2,
+     "facing": "right",
+     "type": "brahma",
+     "actions": [
+      {
+       "t": 0.1,
+       "do": "walk",
+       "to": 0.45,
+       "dur": 1.8
+      }
+     ]
+    },
+    {
+     "id": "walk_1",
+     "y": 0.76,
+     "x": 0.8,
+     "facing": "left",
+     "type": "narad",
+     "actions": [
+      {
+       "t": 0.1,
+       "do": "walk",
+       "to": 0.6,
+       "dur": 1.8
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bless",
+   "start": 2.0,
+   "end": 4.0,
+   "board": 1.6,
+   "label": "bless: Brahma, Indra",
+   "sky": "bhor",
+   "transition_in": "cut",
+   "camera": {
+    "move": "none"
+   },
+   "set": [],
+   "cast": [
+    {
+     "id": "bless_0",
+     "y": 0.76,
+     "x": 0.28,
+     "facing": "right",
+     "type": "brahma",
+     "actions": [
+      {
+       "t": 0.2,
+       "do": "bless"
+      }
+     ]
+    },
+    {
+     "id": "bless_1",
+     "y": 0.76,
+     "x": 0.74,
+     "facing": "left",
+     "type": "indra",
+     "actions": [
+      {
+       "t": 0.2,
+       "do": "bless"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bless2",
+   "start": 4.0,
+   "end": 6.0,
+   "board": 1.6,
+   "label": "bless: Balaram, Yashoda",
+   "sky": "bhor",
+   "transition_in": "cut",
+   "camera": {
+    "move": "none"
+   },
+   "set": [],
+   "cast": [
+    {
+     "id": "bless2_0",
+     "y": 0.76,
+     "x": 0.28,
+     "facing": "right",
+     "type": "balaram",
+     "actions": [
+      {
+       "t": 0.2,
+       "do": "bless"
+      }
+     ]
+    },
+    {
+     "id": "bless2_1",
+     "y": 0.76,
+     "x": 0.74,
+     "facing": "left",
+     "type": "yashoda",
+     "actions": [
+      {
+       "t": 0.2,
+       "do": "bless"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bow",
+   "start": 6.0,
+   "end": 8.0,
+   "board": 1.2,
+   "label": "bow: Kirata, Kamdev",
+   "sky": "bhor",
+   "transition_in": "cut",
+   "camera": {
+    "move": "none"
+   },
+   "set": [],
+   "cast": [
+    {
+     "id": "bow_0",
+     "y": 0.76,
+     "x": 0.2,
+     "facing": "right",
+     "type": "kirata",
+     "actions": [
+      {
+       "t": 0.2,
+       "do": "bow"
+      }
+     ]
+    },
+    {
+     "id": "bow_1",
+     "y": 0.76,
+     "x": 0.82,
+     "facing": "left",
+     "type": "kamdev",
+     "actions": [
+      {
+       "t": 0.2,
+       "do": "bow"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "offer",
+   "start": 8.0,
+   "end": 10.0,
+   "board": 1.6,
+   "label": "offer: Rati, Narad",
+   "sky": "bhor",
+   "transition_in": "cut",
+   "camera": {
+    "move": "none"
+   },
+   "set": [],
+   "cast": [
+    {
+     "id": "offer_0",
+     "y": 0.76,
+     "x": 0.28,
+     "facing": "right",
+     "type": "rati",
+     "actions": [
+      {
+       "t": 0.2,
+       "do": "offer"
+      }
+     ]
+    },
+    {
+     "id": "offer_1",
+     "y": 0.76,
+     "x": 0.74,
+     "facing": "left",
+     "type": "narad",
+     "actions": [
+      {
+       "t": 0.2,
+       "do": "offer"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pranam",
+   "start": 10.0,
+   "end": 12.0,
+   "board": 1.6,
+   "label": "pranam at the linga",
+   "sky": "bhor",
+   "transition_in": "cut",
+   "camera": {
+    "move": "none"
+   },
+   "set": [
+    {
+     "piece": "shivling",
+     "x": 0.62,
+     "y": 0.76
+    }
+   ],
+   "cast": [
+    {
+     "id": "pranam_0",
+     "y": 0.76,
+     "x": 0.22,
+     "facing": "right",
+     "type": "yashoda",
+     "actions": [
+      {
+       "t": 0.2,
+       "do": "pranam"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cow_walk",
+   "start": 12.0,
+   "end": 14.0,
+   "board": 1.1,
+   "label": "cow walks, calf follows",
+   "sky": "bhor",
+   "transition_in": "cut",
+   "camera": {
+    "move": "none"
+   },
+   "set": [],
+   "cast": [
+    {
+     "id": "cow_walk_0",
+     "y": 0.76,
+     "x": 0.2,
+     "facing": "right",
+     "type": "cow",
+     "scale": 0.7,
+     "actions": [
+      {
+       "t": 0.1,
+       "do": "walk",
+       "to": 0.55,
+       "dur": 1.8
+      }
+     ]
+    },
+    {
+     "id": "cow_walk_1",
+     "y": 0.8,
+     "x": 0.05,
+     "facing": "right",
+     "type": "calf",
+     "scale": 0.8,
+     "actions": [
+      {
+       "t": 0.1,
+       "do": "walk",
+       "to": 0.3,
+       "dur": 1.8
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "shiva_bless",
+   "start": 14.0,
+   "end": 16.0,
+   "board": 1.6,
+   "label": "Shiva bless (stand)",
+   "sky": "bhor",
+   "transition_in": "cut",
+   "camera": {
+    "move": "none"
+   },
+   "set": [],
+   "cast": [
+    {
+     "id": "shiva_bless_0",
+     "y": 0.76,
+     "x": 0.5,
+     "facing": "right",
+     "type": "shiva",
+     "scale": 1.12,
+     "actions": [
+      {
+       "t": 0.2,
+       "do": "bless",
+       "dur": 1.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "shiva_bless_pose",
+   "start": 16.0,
+   "end": 18.0,
+   "board": 0.7,
+   "label": "Shiva bless (pose stand)",
+   "sky": "bhor",
+   "transition_in": "cut",
+   "camera": {
+    "move": "none"
+   },
+   "set": [],
+   "cast": [
+    {
+     "id": "shiva_bless_pose_0",
+     "y": 0.76,
+     "x": 0.5,
+     "facing": "right",
+     "type": "shiva",
+     "scale": 1.12,
+     "opts": {
+      "pose": "stand"
+     },
+     "actions": [
+      {
+       "t": 0.2,
+       "do": "bless",
+       "dur": 1.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kshiva_bless",
+   "start": 18.0,
+   "end": 20.0,
+   "board": 1.6,
+   "label": "Kirata-Shiva bless",
+   "sky": "bhor",
+   "transition_in": "cut",
+   "camera": {
+    "move": "none"
+   },
+   "set": [],
+   "cast": [
+    {
+     "id": "kshiva_bless_0",
+     "y": 0.76,
+     "x": 0.5,
+     "facing": "right",
+     "type": "kirata_shiva",
+     "scale": 1.12,
+     "actions": [
+      {
+       "t": 0.2,
+       "do": "bless"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "arjun_tapas",
+   "start": 20.0,
+   "end": 22.0,
+   "board": 1.0,
+   "label": "Arjun held none; Kirata garland",
+   "sky": "bhor",
+   "transition_in": "cut",
+   "camera": {
+    "move": "none"
+   },
+   "set": [],
+   "cast": [
+    {
+     "id": "arjun_tapas_0",
+     "y": 0.76,
+     "x": 0.28,
+     "facing": "right",
+     "type": "arjun",
+     "opts": {
+      "held": "none"
+     }
+    },
+    {
+     "id": "arjun_tapas_1",
+     "y": 0.76,
+     "x": 0.72,
+     "facing": "left",
+     "type": "kirata_shiva",
+     "opts": {
+      "garland": true
+     }
+    }
+   ]
+  },
+  {
+   "id": "garlands",
+   "start": 22.0,
+   "end": 24.0,
+   "board": 1.0,
+   "label": "garland: man, kirata head",
+   "sky": "bhor",
+   "transition_in": "cut",
+   "camera": {
+    "move": "none"
+   },
+   "set": [],
+   "cast": [
+    {
+     "id": "garlands_0",
+     "y": 0.76,
+     "x": 0.28,
+     "facing": "right",
+     "type": "man",
+     "opts": {
+      "garland": true
+     }
+    },
+    {
+     "id": "garlands_1",
+     "y": 0.76,
+     "x": 0.72,
+     "facing": "left",
+     "type": "kirata",
+     "opts": {
+      "garland": "head"
+     }
+    }
+   ]
+  }
+ ],
+ "end": {
+  "type": "none"
+ }
+}

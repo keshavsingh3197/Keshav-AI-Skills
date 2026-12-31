@@ -42,19 +42,15 @@ f.shot(12, sky="dusk", set=KAIL, cast=[MANTRI(-0.1, [a(0.3, "walk", to=0.24, dur
        transition="dissolve", camera=cam(0.45))
 f.shot(13, sky="kailash", set=NIGHT, cast=[RAVAN(0.34, [a(0.3, "kneel"), a(2.4, "raise_arm")], "right"),
        SHIVA(0.68, None, "left", pose="meditate", scale=0.85)], sfx=[{"t": 0.3, "kind": "drone_tanpura", "end": 6.0}], camera=cam(0.4, 0.55, 0.05))
-f.shot(14, sky="kailash", set=NIGHT, cast=[RAVAN(0.34, [a(0.3, "kneel"), a(3.0, "raise_arm")], "right"),
-       SHIVA(0.68, [a(2.0, "nod")], "left", pose="meditate", scale=0.85)], transition="dissolve", camera=cam(0.5, 0.55, 0.04, "rise"))
-f.shot(15, sky="kailash", set=NIGHT, cast=[RAVAN(0.4, [a(0.3, "kneel"), a(1.6, "raise_arm")], "right")], sfx=[{"t": 0.3, "kind": "sitar"}],
-       camera=cam(0.42, 0.55, 0.05, "push"))
-f.shot(16, sky="kailash", set=KAIL + [{"piece": "flowers", "count": 20}], cast=[RAVAN(0.2, [a(1.4, "raise_arm"), a(4.2, "bow")], "right"),
+f.shot(14, sky="kailash", set=KAIL + [{"piece": "flowers", "count": 20}], cast=[RAVAN(0.2, [a(1.4, "raise_arm"), a(4.2, "bow")], "right"),
        SHIVA(0.52, [a(0.4, "bless")], pose="darshan", scale=0.95), PAR(0.8, [a(2.4, "bless")])],
        transition="slit", sfx=[{"t": 0.3, "kind": "conch"}], camera=cam(0.5, 0.45, 0.05), thumb=True)
-f.shot(17, sky="kailash", set=KAIL + [{"piece": "flowers", "count": 20}], cast=[RAVAN(0.2, [a(2.4, "bow")], "right"),
+f.shot(15, sky="kailash", set=KAIL + [{"piece": "flowers", "count": 20}], cast=[RAVAN(0.2, [a(2.4, "bow")], "right"),
        SHIVA(0.52, [a(0.4, "bless"), a(4.4, "raise_arm")], pose="darshan", scale=0.95), PAR(0.8, [a(5.4, "nod")])], camera=cam(0.45, 0.45, 0.04))
-f.shot(18, sky="kailash", set=KAIL, cast=[RAVAN(0.3, [a(0.6, "raise_arm")], "right", opts={"held": "chandrahas"}), SHIVA(0.66, [a(0.3, "offer")], "left", pose="stand")],
+f.shot(16, sky="kailash", set=KAIL, cast=[RAVAN(0.3, [a(0.6, "raise_arm")], "right", opts={"held": "chandrahas"}), SHIVA(0.66, [a(0.3, "offer")], "left", pose="stand")],
        sfx=[{"t": 0.6, "kind": "sword"}], camera=cam(0.45))
-f.shot(19, sky="dawn", set=KAIL + [{"piece": "sunrise", "x": 0.5, "y": 0.4}], cast=[RAVAN(0.3, [a(0.4, "bow"), a(3.0, "pranam")], "right", opts={"held": "chandrahas"}),
+f.shot(17, sky="dawn", set=KAIL + [{"piece": "sunrise", "x": 0.5, "y": 0.4}], cast=[RAVAN(0.3, [a(0.4, "bow"), a(3.0, "pranam")], "right", opts={"held": "chandrahas"}),
        SHIVA(0.72, [a(1.6, "bless")], "left", pose="meditate", scale=0.9)], transition="dissolve", sfx=[{"t": 0.4, "kind": "bell"}], camera=cam(0.5))
-f.shot(20, sky="kailash", set=KAIL + [{"piece": "flowers", "count": 26}], cast=[NANDI(0.26), SHIVA(0.56, [a(0.3, "bless")], pose="darshan", scale=0.95)],
+f.shot(18, sky="kailash", set=KAIL + [{"piece": "flowers", "count": 26}], cast=[NANDI(0.26), SHIVA(0.56, [a(0.3, "bless")], pose="darshan", scale=0.95)],
        sfx=[{"t": 0.3, "kind": "conch"}], camera=cam(0.5, 0.45, 0.04))
 f.save("Ravan and Kailash")

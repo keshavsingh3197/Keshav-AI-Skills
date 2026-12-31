@@ -8,7 +8,7 @@ BOX = [{"piece": "katha_box", "at": 0.5, "name": "दामोदर"}] if not W
 HOME = [{"piece": "hut", "x": 0.85}, {"piece": "lamp", "x": 0.12}, {"piece": "hills"}]
 YARD = [{"piece": "banyan", "x": 0.42}, {"piece": "banyan", "x": 0.62}, {"piece": "hills"}, {"piece": "flowers", "count": 10}]
 KAN = lambda x=0.55, acts=None, facing="left", **kw: c("kanha", "krishna", x, facing, {"held": "none"}, acts, **{"scale": 0.7, **kw})
-YASH = lambda x=0.35, acts=None, facing="right", opts=None, **kw: c("yashoda", "woman", x, facing, {"color": "oxblood", **(opts or {})}, acts, **kw)
+YASH = lambda x=0.35, acts=None, facing="right", opts=None, **kw: c("yashoda", "yashoda", x, facing, {**(opts or {})}, acts, **kw)
 MONKEY = lambda i, x, acts=None: c(i, "vanara", x, "left", None, acts, scale=0.5)
 DEVA = lambda i, x, acts=None, facing="right": c(i, "king", x, facing, {"held": "none", "color": "cream"}, acts, scale=0.9)
 

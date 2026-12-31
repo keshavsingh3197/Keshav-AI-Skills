@@ -15,7 +15,7 @@ KRISHNA = lambda x=0.65, acts=None, facing="left", opts=None, **kw: c("krishna",
 DURYO = lambda x=0.3, acts=None, facing="right", **kw: c("duryodhan", "king", x, facing, {"color": "oxblood"}, acts, **kw)
 
 f.thumb("अक्षय पात्र")
-f.shot(1, sky="court" if not WIDE else "dawn", set=BOX, title={"hindi": "अक्षय पात्र"}, cast=[DRAU(0.45, [a(0.6, "offer"), a(2.8, "raise_arm")])], camera=cam(0.5, 0.5, 0.04))
+f.shot(1, sky="court" if not WIDE else "dawn", set=BOX, title={"hindi": "अक्षय पात्र"}, cast=[KRISHNA(0.5, [a(0.6, "offer"), a(2.6, "raise_arm")], "right", opts={"held": "kalash"}, scale=1.1)], camera=cam(0.5, 0.45, 0.05))
 f.shot(2, sky="sunrise", set=[{"piece": "sunrise", "x": 0.7, "y": 0.35}, {"piece": "hills"}, {"piece": "flowers", "count": 12}], cast=[YUDH(0.35, [a(0.4, "pranam"), a(2.6, "raise_arm")])],
        sfx=[{"t": 0.3, "kind": "conch"}], camera=cam(0.5, 0.45, 0.05, "rise"))
 f.shot(3, sky="day", set=VAN, cast=[DRAU(0.4, [a(0.4, "offer"), a(2.6, "offer")]), YUDH(0.18, [a(1.6, "nod")]), c("muni1", "sage", 0.65, "left", None, [a(1.2, "bless")], scale=0.85)], camera=cam(0.45))
@@ -25,7 +25,7 @@ f.shot(5, sky="day", set=VAN, cast=[DRAU(0.25, [a(2.4, "startle")]), DUR(1.0, [a
        SHISHYA("s2", 1.3, [a(0.7, "walk", to=0.82, dur=2)])], camera=cam(0.5))
 f.shot(6, sky="day", set=VAN, cast=[DRAU(0.25, [a(2.6, "pranam")]), DUR(0.55, [a(0.4, "speak", dur=2), a(1.2, "point", dur=1.4)]), SHISHYA("s1", 0.7, [a(3.0, "walk", to=1.2, dur=2)]),
        SHISHYA("s2", 0.82, [a(3.2, "walk", to=1.3, dur=2)])], camera=cam(0.45))
-f.shot(7, sky="dusk", set=VAN, cast=[DRAU(0.45, [a(0.4, "startle"), a(2.2, "close_eyes", dur=1.4)])], camera=cam(0.45, 0.5, 0.06, "push"))
+f.shot(7, sky="dusk", set=VAN, cast=[DRAU(0.45, [a(0.4, "startle"), a(2.2, "close_eyes", dur=1.4), a(4.4, "raise_arm")])], camera=cam(0.45, 0.5, 0.06, "push"))
 f.shot(8, sky="dusk", set=VAN[:2] + [{"piece": "lamp", "x": 0.2}], cast=[DRAU(0.45, [a(0.4, "raise_arm"), a(2.4, "pranam"), a(4.2, "bow")], opts={"held": "none"})], sfx=[{"t": 0.3, "kind": "sarangi"}],
        camera=cam(0.45, 0.45, 0.06, "push"))
 f.shot(9, sky="dawn", set=VAN[:2] + [{"piece": "flowers", "count": 18}], cast=[KRISHNA(0.65, [a(0.4, "enter_fade"), a(2.4, "bless")]), DRAU(0.35, [a(1.6, "pranam")], opts={"held": "none"})],
@@ -34,13 +34,14 @@ f.shot(10, sky="dawn", set=VAN[:2], cast=[KRISHNA(0.62, [a(0.4, "speak", dur=2),
 f.shot(11, sky="dawn", set=VAN[:2], cast=[DRAU(0.35, [a(0.4, "bow"), a(2.4, "offer")]), KRISHNA(0.62, [a(3.4, "nod")])], camera=cam(0.45))
 f.shot(12, sky="dawn", set=VAN[:2], cast=[KRISHNA(0.62, [a(0.4, "point", dur=1.4), a(3.4, "raise_arm")]), DRAU(0.35, [a(1.6, "nod")])], camera=cam(0.5))
 f.shot(13, sky="dawn", set=VAN[:2], cast=[DRAU(0.4, [a(0.4, "offer")]), KRISHNA(0.62, [a(1.6, "nod"), a(3.4, "offer")])], sfx=[{"t": 0.4, "kind": "clack"}], camera=cam(0.52, 0.55, 0.07, "push"))
-f.shot(14, sky="sunrise", set=[{"piece": "sunrise", "x": 0.62, "y": 0.4}, {"piece": "flowers", "count": 20}], cast=[KRISHNA(0.62, [a(0.4, "raise_arm"), a(2.6, "bless")]), DRAU(0.35, [a(1.8, "pranam")])],
-       sfx=[{"t": 2.6, "kind": "bell"}], camera=cam(0.5))
+f.shot(14, sky="sunrise", set=[{"piece": "sunrise", "x": 0.62, "y": 0.4}, {"piece": "flowers", "count": 20}], cast=[KRISHNA(0.62, [a(0.4, "offer"), a(1.6, "raise_arm"), a(3.4, "nod"), a(5.0, "bless")], opts={"held": "kalash"}), DRAU(0.35, [a(2.4, "pranam")], opts={"held": "none"})],
+       sfx=[{"t": 3.4, "kind": "bell"}], camera=cam(0.5))
 f.shot(15, sky="day", set=[{"piece": "river"}, {"piece": "reeds"}], cast=[DUR(0.5, [a(0.4, "startle")], "right"), SHISHYA("s1", 0.3, [a(1.0, "startle")], "right"), SHISHYA("s2", 0.7, [a(1.6, "startle")])],
        transition="dissolve", camera=cam(0.5))
 f.shot(16, sky="day", set=[{"piece": "river"}, {"piece": "reeds"}], cast=[DUR(0.5, [a(0.4, "nod"), a(1.4, "raise_arm")], "right"), SHISHYA("s1", 0.3, [a(2.0, "bow")], "right"), SHISHYA("s2", 0.7, [a(2.4, "bow")])],
        camera=cam(0.5))
-f.shot(17, sky="dusk", set=[{"piece": "hills"}, {"piece": "trees"}], cast=[DUR(0.5, [a(0.4, "walk", to=-0.25, dur=3)]), SHISHYA("s1", 0.65, [a(0.6, "walk", to=-0.1, dur=3)]), SHISHYA("s2", 0.8, [a(0.8, "walk", to=0.05, dur=3), a(4.2, "exit_fade")])],
+f.shot(17, sky="dusk", set=[{"piece": "hills"}, {"piece": "trees"}], cast=[DUR(0.5, [a(0.3, "startle"), a(1.2, "walk", to=-0.3, dur=1.6)]), SHISHYA("s1", 0.68, [a(0.5, "startle"), a(1.4, "walk", to=-0.3, dur=1.7)]), SHISHYA("s2", 0.84, [a(0.7, "startle"), a(1.6, "walk", to=-0.3, dur=1.8)])],
+       sfx=[{"t": 1.2, "kind": "swish"}],
        camera=cam(0.45))
 f.shot(18, sky="dawn", set=[{"piece": "sunrise", "x": 0.5, "y": 0.42}, {"piece": "flowers", "count": 22}, {"piece": "hills"}],
        cast=[c("krishna_d", "krishna", 0.5, "right", {"pose": "darshan"}, [a(0.3, "enter_fade"), a(2.4, "bless")], scale=0.9)], transition="dissolve", sfx=[{"t": 0.3, "kind": "bansuri"}], camera=cam(0.5, 0.42))

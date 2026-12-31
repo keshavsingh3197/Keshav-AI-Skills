@@ -1,0 +1,35 @@
+RK01  gps shortcut story             Raat 11:40, GPS Ne Paani Bhare Underpass Ka Shortcut Dikhaya: Gaadi Nikaloge Ya Waapas Mudoge? 😱
+RK02  building fire story            Raat 2:15, 9th Floor Pe Aag: Lift Loge Ya Seedhi? 😱🔥
+RK03  highway loot story             Raat 1:10, Highway Pe Aurat Madad Maang Rahi Hai: Rukoge Ya Nahi? 😨🚗
+RK04  darwaze pe dastak story        Raat 12:20, Darwaze Pe 'Bijli Wala': Khologe Ya Nahi? 😱🚪
+RK05  drowning rescue story          Shaam 6 Baje, Dost Nadi Mein Doob Raha Hai: Kood Ke Bachaoge? 😢🌊
+RK06  lift stuck story               Raat 10:40, Lift Beech Mein Atak Gayi: Darwaza Kholke Koodoge? 😰🛗
+RK07  lost child story               Mele Mein Gudiya Kho Gayi: Anjaan Uncle Ke Saath Jaayegi? 😢🎡
+RK08  angithi story                  Band Kamre Mein Angithi: Subah Uthoge? 😨🔥
+RK09  fog driving story              Subah 5:50, Kohre Mein Expressway: Overtake Karoge? 😱🌫️
+RK10  loan app blackmail story       5,000 Ka Loan, 12,000 Ki Dhamki: Rahul Chhupayega Ya Batayega? 😰📱
+RK11  immersion rod shock story      Subah 6:30, Bucket Mein Rod: Gudiya Ko Current! Pakdoge Ya Switch? 😱⚡
+RK12  dog bite story                 Gali Ke Pille Ne Kaata: Haldi Lagaoge Ya Teeka? 😢🐶
+RK13  makar sankranti story          Sankranti Pe Patang Taar Mein Atki: Lohe Ki Rod Se Nikaaloge? 😱🪁
+RK14  digital arrest scam            Dadaji Ko Video Call Pe 'Digital Arrest' 😨📱 Paise Bhejoge?
+RK15  child choking first aid        Gudiya Ne Sikka Nigal Liya 😱 Paani Pilaoge Ya Peeth Pe Thapki?
+RK16  burn first aid hindi           Garam Kadhai Ka Tel Gira 😭🔥 Toothpaste Lagaoge Ya Paani?
+RK17  online safety for kids         Online Dost Ne Akele Milne Bulaya 😨📱 Jaoge Ya Batoge?
+RK18  balcony safety                 7th Floor Ki Balcony, Shuttle AC Pe Gira: Stool Pe Chadhoge? 😱
+RK19  child swallowed medicine       Dadaji Ki 'Meethi Goli' Kha Li 😨💊 Ulti Karwaoge Ya 108?
+RK20  part time job scam             Like Karo, ₹150 Lo: Part-Time Job Ya Jaal? 😱📱
+RK21  low sugar first aid            Dadaji Ko Walk Pe Chakkar: Sugar Patient Ko Meetha Doge? 😨🍬
+RK22  road safety hindi              Kaan Mein Earphone, Saamne Truck! 😱🎧 Sadak Par Ek Galti
+RK23  room heater safety             Heater Ke Paas Rajai, Raat 2 Baje Aag! 🔥😨 Paani Daaloge?
+RK24  gas leak safety                Subah 5 Baje Gas Ki Badboo! Light Jalaoge? 😱🔥
+RK25  qr code scam                   Paise Lene Ke Liye PIN Daalo? 😨📱 QR Code Scam
+RK26  snake bite first aid           Khet Mein Saanp Ne Kaata! Zeher Chooso Ya Hospital? 😱🐍
+RK27  electricity bill scam          'Aaj Raat 9:30 Bijli Kategi' SMS! Officer Ka Number? 😨⚡
+RK28  child left in car              Bas 5 Minute... Band Gaadi Mein Bachchi! 😱🚗 Sheesha Todoge?
+RK29  lottery scam                   Dadaji Ki 25 Lakh Ki Lottery! Pehle Tax Bhejo? 🤑😨
+RK30  toddler drowning bucket        Sirf Ek Balti Paani... 2 Saal Ki Chinki! 😱🪣 Ulta Latkaoge?
+RK31  women safety tips              Raat 11 Baje Auto Ne Raasta Badla! 😨🛺 Chup Rahogi Ya...?
+RK32  ai voice scam                  Mummy Bachao! Awaaz Bete Ki, Par Beta Nahi? 😱📞
+RK33  choking first aid              Dadaji Ke Gale Mein Atka Nivala! Paani Pilaoge? 😨🍽️
+RK34  heart attack symptoms          Papa Ko 'Gas' Ka Dard... Ya Heart Attack? 😨❤️
+RK35  electric shock first aid       Baarish Ka Paani Aur Khambe Mein Current! Haath Pakdoge? 😱⚡

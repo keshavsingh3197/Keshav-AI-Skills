@@ -13,7 +13,7 @@ KR = lambda x=0.3, acts=None, facing="right", opts=None, **kw: c("krishna", "kri
 KR_D = lambda x=0.5, acts=None, **kw: c("krishna", "krishna", x, "right", {"pose": "darshan"}, acts, **kw)
 UD = lambda x=0.7, acts=None, facing="left", held="scroll", **kw: c("uddhav", "king", x, facing, {"color": "cream", "held": held}, acts, **{"rides": None, **kw})
 NANDA = lambda x=0.62, acts=None, facing="left", **kw: c("nanda", "old_man", x, facing, {"color": "ochre"}, acts, **kw)
-YASH = lambda x=0.82, acts=None, facing="left", **kw: c("yashoda", "woman", x, facing, {"color": "oxblood"}, acts, **kw)
+YASH = lambda x=0.82, acts=None, facing="left", **kw: c("yashoda", "yashoda", x, facing, None, acts, **kw)
 GOPI_C = {"g1": "teal", "g2": "terracotta", "g3": "indigo"}
 GOPI = lambda id_, x, acts=None, facing="right", **kw: c(id_, "woman", x, facing, {"color": GOPI_C[id_]}, acts, **kw)
 

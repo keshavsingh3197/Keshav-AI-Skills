@@ -36,7 +36,7 @@ f.shot(15, sky="day", set=[{"piece": "hills"}, {"piece": "himalaya"}], cast=[HAN
        RAM(0.08, [{"t": 0.3, "do": "walk", "to": 0.43, "dur": 2.6}], scale=0.8), LAK(-0.04, [{"t": 0.3, "do": "walk", "to": 0.31, "dur": 2.6}], scale=0.8)], camera=cam(0.5))
 f.shot(16, sky="day", set=[{"piece": "himalaya"}, {"piece": "lamp", "x": 0.5}], cast=[RAM(0.3, [{"t": 0.4, "do": "bless"}]), SUG(0.7, [{"t": 0.8, "do": "pranam"}, {"t": 2.4, "do": "bow"}]),
        HAN(0.5, None, "left", scale=0.85)], sfx=[{"t": 0.8, "kind": "bell"}], camera=cam(0.5))
-f.shot(17, sky="sunrise", set=VAN_SET + [{"piece": "sunrise", "x": 0.5, "y": 0.42}], cast=[RAM(0.38, [{"t": 0.6, "do": "bless"}]), HAN(0.62, [{"t": 1.4, "do": "pranam"}, {"t": 4.2, "do": "bow"}])], transition="dissolve",
+f.shot(17, sky="sunrise", set=VAN_SET + [{"piece": "sunrise", "x": 0.5, "y": 0.42}], cast=[RAM(0.3, [{"t": 0.6, "do": "bless"}]), SUG(0.56, [{"t": 1.4, "do": "pranam"}, {"t": 4.2, "do": "bow"}]), HAN(0.8)], transition="dissolve",
        camera=cam(0.5))
 f.shot(18, sky="sunrise", set=[{"piece": "sunrise", "x": 0.5, "y": 0.4}, {"piece": "flowers", "count": 22}, {"piece": "hills"}],
        cast=[RAM(0.4, [{"t": 0.4, "do": "bless"}]), HAN(0.62, [{"t": 1.0, "do": "kneel", "dur": 1}])], camera=cam(0.5, 0.45, 0.04))

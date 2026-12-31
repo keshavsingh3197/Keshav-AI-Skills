@@ -25,7 +25,9 @@ Run everything with `PYTHONIOENCODING=utf-8` (Hindi text). `S=skills/viral-2d-co
 ## Make the next batch of 7 ("start next 7")
 
 1. **Pick 7 sources.** From `source_pool/all_shorts.txt`, take ids **not** in `source_pool/used_ids.txt`. Prefer ≥ 27 s
-   (`rem_dur.txt` has lengths). Never reuse an id: that is the "never recreate" rule.
+   (`rem_dur.txt` has lengths; `python -X utf8 $S/measure_pool.py` measures any unused clip it lacks, in throttled
+   chunks, resumable). Never reuse an id: that is the "never recreate" rule. Titles with "( part - N )" are series
+   parts: skip them (standalone Shorts only). Check past titles for near-copies of the same joke before picking.
 2. **Captions:** `yt-dlp --write-auto-sub --sub-lang hi-orig --skip-download --sub-format vtt -o "<cand>/%(id)s" -- <id>`
    (sleep ~9 s between ids or YouTube answers HTTP 429). `python $S/vttdump.py <cand>` prints them. Read, and drop
    unusable ones (see rules). Add every id you looked at, used or skipped, to `source_pool/used_ids.txt`, and the reason for each skip to `source_pool/skipped.md`.
@@ -37,17 +39,34 @@ Run everything with `PYTHONIOENCODING=utf-8` (Hindi text). `S=skills/viral-2d-co
    base, scene, cast{id:[name, role, badge, color, look]}, captions[[s,e,speaker,text]], stickers, acts[{t, who[[id,
    mood, speakMood, gesture, speakGesture]], z?, p?, shake?, speedlines?, hearts?, stk?}], thumb{lines[3], badge,
    actors}, title (≤100, contains EP-N), desc, tags`. Acts cover 0 → duration with no gaps, ≤ 3 actors, captions
-   never overlap, last caption speaker `outro`. Moods/gestures allowed: see `scripts/validate.py`.
+   never overlap, last caption speaker `outro`. Optional `sfx: [[kind, t, length_s?, gain_db?]]` adds story sounds on
+   top of the automatic ones (kinds = `add_sfx.py` `FILES`, e.g. `phone` for a call, `trombone` for a let-down,
+   `gasp`, `slide_up`/`slide_down`); `build_plan.py` writes them to `storyboard/sfx_extra.json`, `validate.py` checks
+   them. Don't stack one on an automatic cue at the same moment (shake → scratch, speedlines → boing). Actors in 1- and
+   2-person acts are drawn larger automatically (`ACTOR_SCALE` in `build_plan.py`); 3-person acts keep the old size. No flag emojis (🇮🇳) in on-screen text: the renderer draws them as letters ("IN"); they are fine in title/desc. Moods/gestures allowed: see `scripts/validate.py`.
 5. `python $S/validate.py batch<K>_specs.json` must print OK for all 7, then `python $S/build_plan.py specs/batch<K>_specs.json`.
 6. **Render** (background, ~1 min each): `powershell -File $S/render_checked.ps1 -Dirs <dir1>,<dir2>,...`. It re-renders
    up to 3× if a video comes out shorter than the audio. Every line must say `OK`.
-7. **Sound effects:** `python $S/add_sfx.py $EP/<dir> ...` (CC0 set from `skills/rangmanch/assets`; clean copies kept in
-   `verify/nosfx/`, so reruns never stack).
-8. **Look at it:** `python $S/sheets.py "$EP/ep16[5-9]_*" 25` → open `_sheets/thumbs25.jpg` and `_sheets/qa25.jpg`. Fix
+7. **Sound effects:** `python $S/add_sfx.py $EP/<dir> ...` (real CC0 comedy recordings in `assets/sfx/` plus whooshes from `skills/rangmanch/assets`; never synthesised; clean copies kept in
+   `verify/nosfx/`, so reruns never stack). A missing sound file is downloaded again automatically (`scripts/fetch_sfx.py`: opens the source page in
+   the `CREDITS.txt` beside it, refuses it unless the page still shows CC0, converts to OGG). `python $S/fetch_sfx.py --check`
+   lists missing files without downloading. New sounds: add a CC0 file plus its `CREDITS.txt` row and a key in `add_sfx.py` `FILES`.
+8. **Look at it:** `python $S/sheets.py 28 --n 193-199` (or explicit folders) → open `_sheets/thumbs28.jpg` and `_sheets/qa28.jpg`. Fix
    anything wrong (cut-off text, wrong character, empty frame) before going on.
 9. **Schedule script:** `python $S/sched.py batch<K>_specs.json <first date>` (date = tracker's "Next batch starts").
    Writes `tools/schedule_epA_to_epB.ps1` + rows in `tools/PENDING_UPLOADS.md`. **Uploads nothing.**
-10. `python -I -X utf8 $S/comedy_tracker.py`, then `python -I -X utf8 skills/project-tracker/scripts/tracker_status.py --check`.
+10. **Improve every batch (owner's rule, not optional).** Learn from this batch and make it better than the last, in
+    each of these three areas where you can, at least one per batch:
+    - **Video:** what the frames show (tiny figures, cut-off or long captions, dull silent stretches, wrong gesture,
+      same zoom every act, empty frame).
+    - **Generation / process:** a script that failed quietly, a step done by hand that a script could do, a check that
+      would have caught a mistake, faster picking of sources.
+    - **Sound:** a missing or wrong effect, effects too loud or stacked, a moment that needs a real sound. New sounds
+      are real CC0 recordings downloaded with credits (never synthesised).
+    Make it in the scripts/specs/this file, and add a dated entry to [`IMPROVEMENTS.md`](IMPROVEMENTS.md) under
+    Video / Generation / Sound saying what changed and why. Read that file (and its "Ideas not done yet") before each
+    batch so fixes stick, and pick the next improvement from there.
+11. `python -I -X utf8 $S/comedy_tracker.py`, then `python -I -X utf8 skills/project-tracker/scripts/tracker_status.py --check`.
 
 ## Upload (only with the owner's OK for that batch)
 

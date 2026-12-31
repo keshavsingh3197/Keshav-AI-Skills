@@ -1,13 +1,13 @@
 # KESHAV ANIM FF — production tracker
 
-_Updated 2026-12-31 16:43 IST by `tracker.py`. Source of truth for what is made, what is left and what is scheduled._
+_Updated 2026-12-31 17:56 IST by `tracker.py`. Source of truth for what is made, what is left and what is scheduled._
 
 ## At a glance
 
 - **21:00 Raat Ki Kahaani:** 4 scheduled (up to 2027-01-05), 31 still to finish.
 - **12:30 POV Safety shorts:** 16 scheduled (up to 2027-01-17).
 - **19:00 Viral 2D Comedy:** made in AnimStudio, scheduled up to 2027-02-20 (EP-53).
-- **Sound folders still empty:** alarm_bell, brakes, cough, crash, crowd, door_open, fire, glass, horn, hospital, lift_ding, lift_hum, night, office, phone_ring, river, siren, splash, traffic, wind (see `sfx/NEEDED.md`).
+- **Sound folders still empty:** brakes, crash, crowd, lift_ding, lift_hum, night, office, traffic (see `sfx/NEEDED.md`).
 
 ## What still needs doing (in order)
 
@@ -18,9 +18,9 @@ _Updated 2026-12-31 16:43 IST by `tracker.py`. Source of truth for what is made,
 | RK-07 | Mele Mein Gudiya Kho Gayi: Anjaan Uncle Ke Saath Jaayegi? 😢🎡 | rendered | frames check + schedule | 2027-01-08 21:00 |
 | RK-08 | Band Kamre Mein Angithi: Subah Uthoge? 😨🔥 | storyboard + scenes | voices + render | 2027-01-09 21:00 |
 | RK-09 | Subah 5:50, Kohre Mein Expressway: Overtake Karoge? 😱🌫️ | storyboard + scenes | voices + render | 2027-01-10 21:00 |
-| RK-10 | 5,000 Ka Loan, 12,000 Ki Dhamki: Rahul Chhupayega Ya Batayega? 😰📱 | storyboard + scenes | voices + render | 2027-01-11 21:00 |
-| RK-11 | Subah 6:30, Bucket Mein Rod: Gudiya Ko Current! Pakdoge Ya Switch? 😱⚡ | storyboard + scenes | voices + render | 2027-01-12 21:00 |
-| RK-12 | Gali Ke Pille Ne Kaata: Haldi Lagaoge Ya Teeka? 😢🐶 | storyboard + scenes | voices + render | 2027-01-14 21:00 |
+| RK-10 | 5,000 Ka Loan, 12,000 Ki Dhamki: Rahul Chhupayega Ya Batayega? 😰📱 | rendered | frames check + schedule | 2027-01-11 21:00 |
+| RK-11 | Subah 6:30, Bucket Mein Rod: Gudiya Ko Current! Pakdoge Ya Switch? 😱⚡ | rendered | frames check + schedule | 2027-01-12 21:00 |
+| RK-12 | Gali Ke Pille Ne Kaata: Haldi Lagaoge Ya Teeka? 😢🐶 | needs voices | 19 voice lines failed (quota); re-run render after 13:30 IST | 2027-01-14 21:00 |
 | RK-13 | Sankranti Pe Patang Taar Mein Atki: Lohe Ki Rod Se Nikaaloge? 😱🪁 | storyboard + scenes | voices + render | 2027-01-13 21:00 |
 | RK-14 | Dadaji Ko Video Call Pe 'Digital Arrest' 😨📱 Paise Bhejoge? | storyboard + scenes | voices + render | 2027-01-15 21:00 |
 | RK-15 | Gudiya Ne Sikka Nigal Liya 😱 Paani Pilaoge Ya Peeth Pe Thapki? | storyboard + scenes | voices + render | 2027-01-16 21:00 |
@@ -58,9 +58,9 @@ _Updated 2026-12-31 16:43 IST by `tracker.py`. Source of truth for what is made,
 | RK-07 | `rk07_mele_mein_gudiya` | Mele Mein Gudiya Kho Gayi: Anjaan Uncle Ke Saath Jaayegi? 😢🎡 | 23 | gemini-3.8-flash-lite-tts | rendered |  | 2027-01-08 21:00 |
 | RK-08 | `rk08_angithi_wali_raat` | Band Kamre Mein Angithi: Subah Uthoge? 😨🔥 | 24 | gemini-3.8-flash-lite-tts | storyboard + scenes |  | 2027-01-09 21:00 |
 | RK-09 | `rk09_kohre_mein_expressway` | Subah 5:50, Kohre Mein Expressway: Overtake Karoge? 😱🌫️ | 20 | gemini-3.8-flash-lite-tts | storyboard + scenes |  | 2027-01-10 21:00 |
-| RK-10 | `rk10_loan_app_ka_jaal` | 5,000 Ka Loan, 12,000 Ki Dhamki: Rahul Chhupayega Ya Batayega? 😰📱 | 23 | gemini-3.8-flash-lite-tts | storyboard + scenes |  | 2027-01-11 21:00 |
-| RK-11 | `rk11_bucket_mein_rod` | Subah 6:30, Bucket Mein Rod: Gudiya Ko Current! Pakdoge Ya Switch? 😱⚡ | 18 | gemini-3.8-flash-lite-tts | storyboard + scenes |  | 2027-01-12 21:00 |
-| RK-12 | `rk12_gali_ka_pilla` | Gali Ke Pille Ne Kaata: Haldi Lagaoge Ya Teeka? 😢🐶 | 21 | gemini-3.8-flash-lite-tts | storyboard + scenes |  | 2027-01-14 21:00 |
+| RK-10 | `rk10_loan_app_ka_jaal` | 5,000 Ka Loan, 12,000 Ki Dhamki: Rahul Chhupayega Ya Batayega? 😰📱 | 23 | gemini-3.8-flash-lite-tts | rendered |  | 2027-01-11 21:00 |
+| RK-11 | `rk11_bucket_mein_rod` | Subah 6:30, Bucket Mein Rod: Gudiya Ko Current! Pakdoge Ya Switch? 😱⚡ | 18 | gemini-3.8-flash-lite-tts | rendered |  | 2027-01-12 21:00 |
+| RK-12 | `rk12_gali_ka_pilla` | Gali Ke Pille Ne Kaata: Haldi Lagaoge Ya Teeka? 😢🐶 | 21 | gemini-3.8-flash-lite-tts | needs voices |  | 2027-01-14 21:00 |
 | RK-13 | `rk13_patang_aur_taar` | Sankranti Pe Patang Taar Mein Atki: Lohe Ki Rod Se Nikaaloge? 😱🪁 | 23 | gemini-3.8-flash-lite-tts | storyboard + scenes |  | 2027-01-13 21:00 |
 | RK-14 | `rk14_digital_arrest` | Dadaji Ko Video Call Pe 'Digital Arrest' 😨📱 Paise Bhejoge? | 17 | gemini-3.8-flash-lite-tts | storyboard + scenes |  | 2027-01-15 21:00 |
 | RK-15 | `rk15_sikka_gale_mein` | Gudiya Ne Sikka Nigal Liya 😱 Paani Pilaoge Ya Peeth Pe Thapki? | 17 | gemini-3.8-flash-lite-tts | storyboard + scenes |  | 2027-01-16 21:00 |
@@ -111,27 +111,27 @@ _Updated 2026-12-31 16:43 IST by `tracker.py`. Source of truth for what is made,
 
 | Kind | Files |
 |---|---|
-| alarm_bell | 0 |
+| alarm_bell | 2 |
 | brakes | 0 |
-| cough | 0 |
+| cough | 2 |
 | crash | 0 |
 | crowd | 0 |
-| door_open | 0 |
-| fire | 0 |
-| glass | 0 |
-| horn | 0 |
-| hospital | 0 |
+| door_open | 2 |
+| fire | 1 |
+| glass | 2 |
+| horn | 1 |
+| hospital | 1 |
 | knock | 1 |
 | lift_ding | 0 |
 | lift_hum | 0 |
 | night | 0 |
 | office | 0 |
-| phone_ring | 0 |
-| river | 0 |
-| siren | 0 |
-| splash | 0 |
+| phone_ring | 1 |
+| river | 1 |
+| siren | 2 |
+| splash | 1 |
 | traffic | 0 |
-| wind | 0 |
+| wind | 1 |
 | rain | 2 |
 | storm | 1 |
 | thunder | 1 |

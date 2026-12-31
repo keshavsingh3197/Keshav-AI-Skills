@@ -45,7 +45,7 @@ f.shot(15, sky="storm", set=[{"piece": "rain"}, {"piece": "hills"}],
 f.shot(16, sky="moonlit", set=[{"piece": "river"}, {"piece": "big_moon", "x": 0.8, "y": 0.2}, {"piece": "reeds"}],
        cast=[VAS(0.1, [a(0.3, "walk", to=0.85, dur=4.6)]), BABY(0.08, [a(0.3, "walk", to=0.83, dur=4.6)], y=0.6, scale=0.32)], camera=cam(0.5, 0.5, 0.03, "pan_right"))
 f.shot(17, sky="moonlit", set=[{"piece": "hut", "x": 0.85}, {"piece": "lamp", "x": 0.12}, {"piece": "hills"}],
-       cast=[c("yashoda", "woman", 0.62, "left", {"color": "oxblood", "pose": "lie"}, None), BABY(0.5, [a(1.4, "enter_fade")], y=0.75, scale=0.32), VAS(0.28, [a(0.4, "offer"), a(3.2, "walk", to=-0.2, dur=2)])],
+       cast=[c("yashoda", "yashoda", 0.62, "left", {"pose": "lie"}, None), BABY(0.5, [a(1.4, "enter_fade")], y=0.75, scale=0.32), VAS(0.28, [a(0.4, "offer"), a(3.2, "walk", to=-0.2, dur=2)])],
        camera=cam(0.5, 0.55, 0.05))
 f.shot(18, sky="night", set=JAIL, cast=[KANSA(0.38, [a(0.4, "raise_arm")], "right"), MAYA(0.55, [a(1.4, "fly", to=0.6, y=0.35, dur=2.4)], scale=0.6)], sfx=[{"t": 1.4, "kind": "slit_riser"}], camera=cam(0.5, 0.45))
 f.shot(19, sky="storm", set=[{"piece": "lightning", "at": [0.8]}, {"piece": "clouds", "count": 3}],

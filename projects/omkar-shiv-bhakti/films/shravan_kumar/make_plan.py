@@ -28,8 +28,8 @@ f.shot(4, sky="night", set=SARAYU, cast=[YD(0.05, [a(0.4, "walk", to=0.4, dur=3)
 f.shot(5, sky="day", set=ASHRAM, cast=[SHR(0.2, [a(0.4, "walk", to=0.5, dur=2.4), a(3.4, "bow")])], transition="dissolve", camera=cam(0.5))
 f.shot(6, sky="day", set=ASHRAM, cast=[PITA(0.52), MATA(0.68), SHR(0.32, [a(0.4, "bow"), a(3.0, "offer")])], camera=cam(0.5))
 f.shot(7, sky="dawn", set=FOREST + [{"piece": "sunrise", "x": 0.8, "y": 0.4}],
-       cast=[SHR(0.0, [a(0.4, "walk", to=0.62, dur=4.4), a(5.0, "raise_arm")], opts={"held": "none"}), PITA(-0.15, [a(0.4, "walk", to=0.44, dur=4.4)], "right", opts={"pose": "stand"}),
-             MATA(-0.3, [a(0.4, "walk", to=0.28, dur=4.4)], "right", opts={"pose": "stand"})], sfx=[{"t": 0.3, "kind": "tabla"}], camera=cam(0.45, 0.5, 0.03, "pan_right"))
+       cast=[SHR(0.85, [a(0.4, "walk", to=0.6, dur=1.8), a(2.6, "offer"), a(4.6, "bow")], "left"), PITA(0.26, None, "right"), MATA(0.4, None, "right")],
+       sfx=[{"t": 0.3, "kind": "tabla"}], camera=cam(0.45, 0.5, 0.03))
 f.shot(8, sky="night", set=SARAYU, cast=[SHR(0.15, [a(0.4, "walk", to=0.55, dur=2.6), a(3.4, "kneel", dur=1)])], camera=cam(0.5))
 f.shot(9, sky="night", set=SARAYU, cast=[SHR(0.7, [a(0.4, "kneel", dur=1)]), YD(0.2, [a(2.4, "startle"), a(3.8, "point", dur=1.2)])], camera=cam(0.4))
 f.shot(10, sky="night", set=SARAYU, cast=[YD(0.4, [a(0.4, "draw_bow", dur=1.2), a(1.8, "release"), a(4.2, "startle")])],

@@ -305,6 +305,16 @@ only `x`. In a 16:9 film the engine swaps in the wide drawing of a stage; stages
 Examples: `examples/hanuman_ring.plan.json`, `examples/narasimha.plan.json` (films), `examples/premium.plan.json`, `examples/lineup3.plan.json` (sheets).
 `render.mjs --at <seconds>` draws one still at that film second.
 
+### Pack 5 (`lib/myth5.js`, loaded after myth4.js)
+Brahma (three faces shown, four arms, rides `hamsa`), Narad (veena), Indra (vajra, rides `airavata`: white, four tusks),
+Kamdev (sugarcane bow, flower arrows) and Rati, Balaram (hal, nilambara), Yashoda, the `kirata` hunter and `kirata_shiva`
+(Mahabharata, Kairata Parva); animals `cow`, `calf`, `hamsa`, `airavata`, `boar` (a demon boar only, never Lord Varaha); the
+`shivling` piece. Options any person can use: `garland` (a flower mala, or `"head"`), `quiver: false`; `held: "none"` on a bow type
+hides bow and quiver. `bless` outside the darshan pose on Shiva, Kirata-Shiva or anyone with a long weapon raises the empty
+hand in abhaya while the weapon stays still. Elephant options `tusks` (0/1/2/4) and `tone: "white"`. Names, aliases and the
+granth basis of each figure: `lib/myth5.manifest.json`. Test sheets: `examples/lineup5.plan.json`, `examples/motion5.plan.json`
+(made by `examples/make_myth5_plans.py`).
+
 ## Look constants
 
 The look constants are in `LOOK` in `js/stage.js`:

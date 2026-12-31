@@ -25,7 +25,7 @@ f.shot(7, sky="storm", set=YAJNA + [{"piece": "lightning", "at": [1.0]}], cast=[
 f.shot(8, sky="void", set=DOOR, cast=[NACHI(0.1, [a(0.3, "walk", to=0.55, dur=3.2)])], sfx=[{"t": 0.3, "kind": "drone_tanpura"}], camera=cam(0.5, 0.5, 0.03, "pan_right"))
 f.shot(9, sky="night", set=DOOR + [{"piece": "stars"}, {"piece": "big_moon", "x": 0.25, "y": 0.2}], cast=[NACHI(0.55, [a(0.4, "close_eyes", dur=1.2), a(2.6, "bow")], opts={"pose": "sit"})],
        camera=cam(0.55, 0.55, 0.05))
-f.shot(10, sky="void", set=DOOR, cast=[YAMA(0.78, [a(0.4, "enter_fade"), a(2.4, "bless")]), NACHI(0.45, [a(1.6, "stand", dur=1), a(3.2, "pranam")], opts={"pose": "sit"})],
+f.shot(10, sky="void", set=DOOR, cast=[YAMA(0.78, [a(0.4, "raise_arm"), a(2.4, "bless")]), NACHI(0.45, [a(1.6, "stand", dur=1), a(3.2, "pranam")], opts={"pose": "sit"})],
        sfx=[{"t": 0.4, "kind": "bell"}], camera=cam(0.6))
 f.shot(11, sky="void", set=DOOR, cast=[YAMA(0.7, [a(3.6, "nod")]), NACHI(0.42, [a(0.4, "pranam"), a(1.6, "speak", dur=2)])], camera=cam(0.55))
 f.shot(12, sky="void", set=DOOR + [{"piece": "fire", "x": 0.55}], cast=[YAMA(0.75, [a(0.4, "point", dur=1.6)]), NACHI(0.3, [a(2.4, "raise_arm")])], sfx=[{"t": 0.4, "kind": "fire_crackle"}], camera=cam(0.5))

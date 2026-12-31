@@ -21,8 +21,8 @@ f.shot(1, sky="dawn", set=BOX, title={"hindi": "लव कुश"}, cast=[KUSH(-
        sfx=[{"t": 0.3, "kind": "bansuri"}], camera=cam(0.4, 0.5, 0.04, "pan_right"))
 f.shot(2, sky="dawn", set=ASHRAM, cast=[LUV(0.2, [a(1.6, "bow")]), KUSH(0.32, [a(2.0, "bow")]), SITA(0.5, [a(0.4, "bless")], "left"),
        VAL(0.74, [a(3.2, "nod"), a(4.4, "bless")])], camera=cam(0.45))
-f.shot(3, sky="day", set=ASHRAM, cast=[VAL(0.14, [a(0.4, "raise_arm"), a(4.2, "bless")], "right"), LUV(0.4, [a(1.4, "draw_bow", dur=1.2), a(2.8, "release")], opts={"held": "bow"}),
-       KUSH(0.82, [a(3.2, "raise_arm")], "left", opts={"held": "bow"})], sfx=[{"t": 2.8, "kind": "swish"}], camera=cam(0.45))
+f.shot(3, sky="day", set=ASHRAM, cast=[VAL(0.14, [a(0.4, "raise_arm"), a(4.2, "bless")], "right"), LUV(0.4, [a(1.4, "offer"), a(3.6, "pranam")], opts={"held": "scroll"}),
+       KUSH(0.6, [a(2.4, "raise_arm")], "left")], sfx=[{"t": 0.3, "kind": "sitar"}], camera=cam(0.45))
 f.shot(4, sky="dusk", set=ASHRAM + [{"piece": "lamp", "x": 0.62}], cast=[VAL(0.5, [a(0.4, "raise_arm"), a(3.4, "offer")], "left", opts={"pose": "sit"}),
        LUV(0.2, [a(1.6, "pranam")], opts={"pose": "sitg"}), KUSH(0.32, [a(2.0, "pranam")], opts={"pose": "sitg"})], sfx=[{"t": 0.3, "kind": "drone_tanpura", "end": 6.0}],
        camera=cam(0.4, 0.55, 0.05, "push"))
@@ -53,7 +53,7 @@ f.shot(16, sky="court", set=COURT, cast=[RAM(0.3, [a(0.6, "nod")]), LUV(0.68, [a
 f.shot(17, sky="dawn", set=ASHRAM + [{"piece": "sunrise", "x": 0.5, "y": 0.36}, {"piece": "flowers", "count": 18}],
        cast=[LUV(0.3, [a(1.8, "bow")]), SITA(0.5, [a(0.4, "bless"), a(3.8, "raise_arm")], "right"), KUSH(0.7, [a(2.2, "bow")], "left")],
        transition="slit", sfx=[{"t": 0.3, "kind": "conch"}], camera=cam(0.5, 0.45, 0.05), thumb=True)
-f.shot(18, sky="court", set=COURT, cast=[RAM(0.3, [a(0.4, "walk", to=0.48, dur=1.8), a(2.6, "bless")]), LUV(0.68, [a(1.4, "bow")], "left"), KUSH(0.84, [a(1.8, "bow")], "left")],
+f.shot(18, sky="court", set=COURT, cast=[RAM(0.24, [a(0.4, "raise_arm"), a(1.6, "point", dur=1.2)]), c("doot", "messenger", 0.46, "right", None, [a(1.2, "bow"), a(3.0, "walk", to=1.4, dur=2.4)]), LUV(0.68, None, "left"), KUSH(0.84, None, "left")],
        sfx=[{"t": 0.3, "kind": "sarangi"}], camera=cam(0.55, 0.55, 0.05))
 f.shot(19, sky="sunrise", set=[{"piece": "sunrise", "x": 0.6, "y": 0.38}, {"piece": "hills"}, {"piece": "flowers", "count": 22}],
        cast=[LUV(0.22, [a(0.4, "raise_arm"), a(3.6, "pranam")]), KUSH(0.36, [a(0.6, "raise_arm")]), RAM(0.72, [a(1.6, "bless")], "left")], transition="dissolve", camera=cam(0.5))

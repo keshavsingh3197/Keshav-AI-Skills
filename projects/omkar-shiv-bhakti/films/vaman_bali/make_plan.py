@@ -31,10 +31,10 @@ f.shot(12, sky="kshir", set=[{"piece": "clouds", "count": 4}, {"piece": "stars"}
 f.shot(13, sky="kshir", set=[{"piece": "clouds", "count": 5}, {"piece": "stars"}, {"piece": "big_moon", "x": 0.18, "y": 0.2}], cast=[TRI(0.55, [{"t": 0.4, "do": "raise_arm"}, {"t": 2.4, "do": "bless"}], scale=1.12)],
        camera=cam(0.5, 0.35, 0.05, "rise"))
 f.shot(14, sky="kshir", set=[{"piece": "clouds", "count": 4}, {"piece": "stars"}], cast=[TRI(0.5, [{"t": 0.4, "do": "point", "dur": 1.6}], scale=1.12)], camera=cam(0.5, 0.4))
-f.shot(15, sky="sunset", set=YAJNA, cast=[BALI(0.5, [{"t": 0.4, "do": "pranam"}, {"t": 1.8, "do": "kneel", "dur": 1}, {"t": 3.2, "do": "bow"}])], camera=cam(0.5, 0.55, 0.06))
+f.shot(15, sky="sunset", set=YAJNA, cast=[BALI(0.5, [{"t": 0.4, "do": "offer"}, {"t": 1.8, "do": "kneel", "dur": 1}, {"t": 3.2, "do": "bow"}])], camera=cam(0.5, 0.55, 0.06))
 f.shot(16, sky="dawn", set=[{"piece": "sunrise", "x": 0.5, "y": 0.4}, {"piece": "flowers", "count": 24}],
        cast=[BALI(0.62, [{"t": 0.3, "do": "bow"}], facing="left"), VAM(0.35, [{"t": 1.2, "do": "bless"}])], transition="dissolve", sfx=[{"t": 1.2, "kind": "bell"}], camera=cam(0.5))
-f.shot(17, sky="patal", set=[{"piece": "patal"}], cast=[c("vishnu_g", "vishnu", 0.35, "right", None, [{"t": 0.4, "do": "raise_arm"}], scale=0.95), BALI(0.7, [{"t": 1.8, "do": "pranam"}])],
+f.shot(17, sky="patal", set=[{"piece": "patal"}], cast=[c("vishnu_g", "vishnu", 0.35, "right", None, [{"t": 0.4, "do": "raise_arm"}], scale=0.95), BALI(0.7, [{"t": 1.8, "do": "pranam"}, {"t": 4.4, "do": "bow"}])],
        transition="dissolve", camera=cam(0.5))
 f.shot(18, sky="dawn", set=[{"piece": "sunrise", "x": 0.5, "y": 0.42}, {"piece": "clouds", "count": 3}, {"piece": "flowers", "count": 20}],
        cast=[BALI(0.5, [{"t": 0.4, "do": "pranam"}, {"t": 2.0, "do": "bow"}], facing="right")], camera=cam(0.5, 0.5, 0.05))

@@ -15,7 +15,7 @@ f.thumb("शिव पार्वती")
 f.shot(1, sky="court" if not WIDE else "kailash", set=BOX, title={"hindi": "शिव पार्वती"}, cast=[SHIVA(0.5, [{"t": 1.0, "do": "bless"}], pose="darshan", scale=0.95)], camera=cam(0.5, 0.45, 0.04))
 f.shot(2, sky="kailash", set=[{"piece": "himalaya"}, {"piece": "palace", "x": 0.8}, {"piece": "flowers", "count": 12}],
        cast=[c("himachal", "king", 0.6, "left", {"color": "cream"}, [{"t": 1.6, "do": "bless"}]), PAR(0.35, [{"t": 0.4, "do": "enter_fade"}], scale=0.8)], transition="dissolve", camera=cam(0.5))
-f.shot(3, sky="kailash", set=[{"piece": "himalaya"}, {"piece": "palace", "x": 0.82}], cast=[c("narad", "sage", 0.65, "left", {"held": "staff"}, [{"t": 0.4, "do": "speak", "dur": 2}, {"t": 2.0, "do": "point", "dur": 1.4}]),
+f.shot(3, sky="kailash", set=[{"piece": "himalaya"}, {"piece": "palace", "x": 0.82}], cast=[c("narad", "narad", 0.65, "left", None, [{"t": 0.4, "do": "speak", "dur": 2}, {"t": 2.0, "do": "point", "dur": 1.4}]),
        c("himachal", "king", 0.3, "right", {"color": "cream"}, [{"t": 2.6, "do": "pranam"}])], camera=cam(0.5))
 f.shot(4, sky="dawn", set=FOREST, cast=[PAR(0.15, [{"t": 0.2, "do": "walk", "to": 0.45, "dur": 2.6}, {"t": 3.2, "do": "pranam"}])], camera=cam(0.45))
 f.shot(5, sky="dawn", set=FOREST + [{"piece": "flowers", "count": 10}], cast=[PAR(0.45, [{"t": 0.4, "do": "close_eyes", "dur": 1}, {"t": 2.0, "do": "pranam"}])], camera=cam(0.45, 0.5, 0.05, "pan_left"))

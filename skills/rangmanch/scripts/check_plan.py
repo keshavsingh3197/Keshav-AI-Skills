@@ -99,7 +99,7 @@ def load_engine_names():
 
 
 # actions big enough to count as a visual change for pacing (nod, speak, point, turn, lower_arm are small)
-BIG = {"walk", "rear", "strike", "fall", "enter_rise", "enter_drop", "exit_fade", "kneel", "bow", "stand", "trunk_swing", "raise_arm",
+BIG = {"walk", "rear", "strike", "fall", "enter_rise", "enter_drop", "enter_fade", "exit_fade", "kneel", "bow", "stand", "trunk_swing", "raise_arm",
        "fly", "throw", "sit_up", "draw_bow", "release", "drop_ring",
        "plant", "offer", "bless", "startle", "stagger", "charge", "pound"}
 
@@ -220,6 +220,9 @@ def main():
             elif c.get("rides") and c["rides"] not in RIDEABLE:
                 r.fail(f"{sid}/{cid}: nobody can ride {c['rides']!r}; rideable: {sorted(RIDEABLE)}")
             mounts.setdefault(cid, c.get("rides"))
+            if "rides" not in c and "rides" not in (c.get("opts") or {}) and mounts[cid]:
+                # the engine keeps a figure on its first mount until a shot says rides: null
+                r.warn(f"{sid}/{cid}: still rides {mounts[cid]!r} from its first shot; set rides to it again, or null to dismount")
             if (c["rides"] if "rides" in c else mounts[cid]) in ("rath", "ratha", "chariot"):
                 lo, hi = (0.46, 0.54) if p.get("format", "9x16") != "16x9" else (0.27, 0.73)
                 stops = [float(q["to"]) for q in c.get("actions", []) if isinstance(q.get("to"), (int, float))]

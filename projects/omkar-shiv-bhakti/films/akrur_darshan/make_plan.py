@@ -15,10 +15,9 @@ AKRUR = lambda x=0.3, acts=None, facing="right", **kw: c("akrur", "man", x, faci
 AKRUR_R = lambda x=0.5, acts=None, driver="none", **kw: c("akrur_rath" if driver == "none" else "akrur_rath_k", "man", x, "right",
                                                          {"costume": "dhoti", "color": "cream", "beard": "full", "headwear": "turban", "held": "none"}, acts,
                                                          rides="rath", mount_opts={"driver": driver}, **kw)
-BAL_R = lambda x=0.5, acts=None, **kw: c("balaram_rath", "man", x, "right", {"costume": "dhoti", "color": "white", "headwear": "crown", "skin": "fair", "beard": "none", "held": "none"}, acts,
+BAL_R = lambda x=0.5, acts=None, **kw: c("balaram_rath", "balaram", x, "right", None, acts,
                                          rides="rath", mount_opts={"driver": "krishna"}, **kw)
-BAL = lambda x=0.78, acts=None, facing="left", pose=None, **kw: c("balaram", "man", x, facing, {"costume": "dhoti", "color": "white", "headwear": "crown", "skin": "fair", "beard": "none",
-                                                                                                "held": "none", **({"pose": pose} if pose else {})}, acts, **kw)
+BAL = lambda x=0.78, acts=None, facing="left", pose=None, **kw: c("balaram", "balaram", x, facing, {"pose": pose} if pose else None, acts, **kw)
 KRS = lambda x=0.55, acts=None, facing="left", pose=None, **kw: c("krishna", "krishna", x, facing, {"pose": pose} if pose else None, acts, **kw)
 VISH = lambda x=0.5, acts=None, facing="left", pose="darshan", **kw: c("vishnu", "vishnu", x, facing, {"pose": pose}, acts, **kw)
 KANS = lambda x=0.8, acts=None, facing="left", **kw: c("kans", "king", x, facing, {"color": "black", "headwear": "crown", "beard": "short", "held": "sword"}, acts, **kw)

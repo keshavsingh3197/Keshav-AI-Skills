@@ -10,8 +10,8 @@ SUN = lambda x=0.75, y=0.35: {"piece": "sunrise", "x": x, "y": y}
 HAN = lambda x=0.5, acts=None, facing="right", opts=None, **kw: c("bal_han", "hanuman", x, facing, {"held": "none", **(opts or {})}, acts, **{"scale": 0.6, **kw})
 ANJ = lambda x=0.35, acts=None, facing="right", **kw: c("anjana", "woman", x, facing, {"color": "teal"}, acts, **kw)
 VAYU = lambda x=0.75, acts=None, facing="left", opts=None, **kw: c("vayu", "king", x, facing, {"color": "cream", "held": "none", **(opts or {})}, acts, **kw)
-INDRA = lambda x=0.7, acts=None, facing="left", ride=True, **kw: c("indra", "king", x, facing, {"color": "ochre", "rides": "elephant" if ride else None}, acts, **kw)
-BRAHMA = lambda x=0.4, acts=None, facing="right", **kw: c("brahma", "sage", x, facing, None, acts, **kw)
+INDRA = lambda x=0.7, acts=None, facing="left", ride=True, **kw: c("indra", "indra", x, facing, None, acts, rides="airavata" if ride else None, **kw)
+BRAHMA = lambda x=0.4, acts=None, facing="right", **kw: c("brahma", "brahma", x, facing, None, acts, **kw)
 RAHU = lambda x=0.75, acts=None, **kw: c("rahu", "rahu", x, "left", None, acts, **kw)
 
 f.thumb("बाल हनुमान")

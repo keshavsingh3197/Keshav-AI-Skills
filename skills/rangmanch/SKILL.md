@@ -51,7 +51,10 @@ Hanuman ji at Lanka; a story of friendship -> Krishna and Sudama).
 
 ## Hard rules
 1. **One message with all the start questions.** Never drip questions one by one.
-2. **GRANTH CHECK before any voice.** Every line follows a named granth; nothing from memory alone (step 3).
+2. **GRANTH CHECK before any voice.** Every line follows a named granth with its place; nothing from memory alone,
+   no invented dialogue or events, no folk or TV additions, no story that has only a temple (sthala) telling (step 3).
+   `check_granth.py <film>` must print GRANTH OK; nothing is published while a place is still marked *(verify)*
+   (`--publish`).
 3. **Never spend ElevenLabs credits without a yes in chat** (say the character count first). Gemini TTS: say the
    request and character count (`voice_gemini.py ... --count`) before generating; ask first when it runs on a key the
    user has not set as this computer's default voice (no voice.json), since that may be a paid key. Never print, log
@@ -66,6 +69,11 @@ Hanuman ji at Lanka; a story of friendship -> Krishna and Sudama).
    comic beats or wear mocking faces; nothing is gory, even an asura's end (show the light, the pillar, the blessing,
    not the wound). Feet of the divine are never pointed at the viewer in a slight; a bhakt bows (`pranam`) to them.
    `check_plan.py` FAILS a blocked action on any figure under the respect rules.
+9. **Characters as the granth describes them.** Brahma with four faces on his hamsa, Ganesha Ekadanta with his mouse,
+   Yama dark with noose on his buffalo, Indra with the vajra on Airavata, Narada with his veena, Shiva blessing with the open
+   hand (abhaya) while the trishul stays still. `references/granth_canon.json` lists every role, its true figure and its granth basis;
+   `check_canon.py plan.json` FAILS a wrong figure when the true one exists and WARNS on a stand-in. Add a role
+   there (with its basis) before using a new character.
 
 ## Step 0: setup (first time on a computer)
 `powershell -ExecutionPolicy Bypass -File "$SKILL\scripts\setup.ps1"` prints READY / MISSING for Node, Playwright
@@ -107,7 +115,8 @@ Write `granth_check.md`: one row per line | what the line says | the granth, kan
 the verse or doha when you have it) | verdict keep / fix / drop. Read the source; do not answer from memory. Tellings
 differ (who said what, which herb, how many heads), so keep **one granth per film** and say so at the top ("follows
 Ramcharitmanas, Sundar Kand"); a line from another granth says so in the script ("as the Valmiki Ramayana tells it
-..."). A line that no named granth supports is fixed or dropped, never voiced. A well-known bhakti-tradition telling
+..."). A line that no named granth supports is fixed or dropped, never voiced; the hook and closing teaching are the
+only lines without a place (`check_granth.py` allows "teaching"/"jaikara" only in the last three lines). A well-known bhakti-tradition telling
 that is not in the main granth (for example a lok-parampara prasang sung in kathas) is named as such in the row and
 in the hand-over. Show the table and the changes.
 
@@ -153,6 +162,7 @@ one reverent hero frame of a film. For the vanvas years use `ram_exile` / `laksh
 crown). Devanagari place names go on title plates (`"title": {"hindi": "लंका"}`). Sounds the structure cannot guess
 (a conch on "dawn", a temple bell on darshan, a tanpura bed under a scene, `"swap": {"title": "sitar"}`) are written
 into the plan's `sfx` (plan_rules.md, "Written cues").
+Then `check_canon.py plan.json`: every deity, sage and vahana drawn with its true figure (Hard rule 9).
 (`check_plan.py --sheet` is only for test sheets such as a cast line-up: it skips the film-only rules.)
 
 ## Step 7: STORYBOARD GATE
@@ -164,9 +174,10 @@ look disrespectful (a divine figure cut off at the head, a back turned at darsha
 list (`check_plan.py plan.json --list` prints it: time, join, sky, who is on stage, the words said).
 Ask: "OK to render, or what should change?" **Stop here. Do not render the film until the user says OK.**
 Notes come back: edit plan.json, check it, make stills again (`--shot s05` redoes one shot).
-Also run `sfx_cues.py plan.json --extra <map> --work sound\ --plan-only`: it must print **0 SILENT**. Every cue sounds,
-or the user adds a file for that kind (fire has no bundled file or stand-in: drop it with the plan's
-`"sfx": {"drop": ["fire_crackle"]}` or add a file).
+Also run `sfx_cues.py plan.json --extra <map> --work sound\ --plan-only`: it must print **0 SILENT**. Every cue sounds.
+If a story needs a sound the library lacks, download a CC0 recording (Freesound, licence read on the sound's own page),
+trim and peak-normalise it to OGG as `assets/sfx/<kind>_<maker>.ogg`, add the kind to `sfx_map.json` and a line to
+`CREDITS.txt`. Never Mixkit/Pixabay files inside the skill (they may be used in a video, not redistributed).
 
 ## Step 8: render (only after OK)
 `node "$SKILL\engine\render.mjs" plan.json --out out\film_silent_9x16.mp4 --size 9x16` (and again with
@@ -191,7 +202,10 @@ the skill. Cues written in the plan's `sfx` play too; `--cues cues.json` adds mo
 title=sitar` and `--drop fire_crackle` change or leave out planned kinds (all listed in SOUND.md). Temple sounds
 (CC0, `assets/indian`): beds `drone_tanpura`, `drone_harmonium`; phrases `bansuri` (Krishna), `sarangi`; moments
 `sitar`, `conch` (Vishnu, dawn, the start of battle at Kurukshetra), `conch_dark`, `bell` (darshan, aarti), `dhol`,
-`tabla`, `ghungroo`. The default music bed:
+`tabla`, `ghungroo`. Placed automatically (2026-12-31): `fire_crackle` under fire/yajna/forge pieces, `water_flow`
+by rivers and lakes, `wind` on Himalaya/Kailash/snow, `birds_morning` at sunrise in ashram or forest, `cow_moo` when a
+cow or calf is on stage, `damru` when Shiva enters (enter_fade). Also on hand: `splash`, `sword`, `war_horn`,
+`drums_low`, `wood_clack`, `cloth_swish`, `rope_creak`. The default music bed:
 `--music "$SKILL\assets\indian\drone_tanpura_a.ogg" --music-source "tanpura drone, assets/indian (CC0)" --music-license "CC0 1.0"`.
 The master limits the voice's peaks just enough that loudnorm stays LINEAR (one gain, no pumping) and lands on -14.0;
 SOUND.md says the mode and how many dB the limiter took.
@@ -209,10 +223,14 @@ A whole channel series made with this skill (scripts, granth checks, plans, the 
 hand-off) lives in [`projects/omkar-shiv-bhakti/`](../../projects/omkar-shiv-bhakti/HANDOFF.md): Bhakti Katha on
 OMKAR SHIV Bhakti. Start there to continue it or to copy its set-up for another series.
 
+## Improve the engine every time
+Every film or batch leaves the engine better. Whatever the storyboard could not show truly (a stand-in figure, a
+missing prop, a bug, a sound with no file), fix at least one thing in the engine or library before the next batch,
+test-render it, and log it in [`IMPROVEMENTS.md`](IMPROVEMENTS.md) (date, what, why, which films it fixes). Re-board the
+films it touches. `check_canon.py` WARN lines are the to-do list.
+
 ## Known limits (say them)
-- The bundled CC0 library has no wood clack, rope creak, cloth swish, low war drum, war horn, sword or fire crackle
-  yet. Most play a close real stand-in; fire has none (an aarti or havan flame needs the user's own file, or drop it).
-  `assets/sfx/CREDITS.txt` lists CC0 files on Freesound that fit each kind: download them only after the user says yes.
+- No crowd cheer yet (a CC0 one waits for someone to listen for spoken words); `splash` is a low-fi recording.
 - Granths differ in details; each film follows the one named in its GRANTH CHECK, and the hand-over says which.
 - Gemini word times inside a line are estimated until transcribe.py runs; edge-tts is a test voice; whisper's Hindi
   spelling can be rough (the script supplies the caption text, so only timing depends on it).

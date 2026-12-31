@@ -11,6 +11,7 @@ SLOTS2 = [(380, 1470), (740, 1458)]
 THUMB3 = [(800, 620), (1000, 560), (1190, 530)]
 THUMB2 = [(820, 650), (1110, 610)]
 SIZES = [94, 92, 88]
+ACTOR_SCALE = {1: 1.18, 2: 1.12}  # 3 actors stay as they were (slots would overlap)
 
 
 def build(spec):
@@ -30,6 +31,8 @@ def build(spec):
         for (aid, mood, smood, gest, sgest), (x, y) in zip(ids, slots):
             role = cast[aid][1]
             h = 540 if role == "tree-kid" else 620 if role in ("woman", "elder") else 690 if aid == "naveen" else 645
+            # fewer actors = more room: grow them so faces read on a phone (QA sheets showed tiny figures under empty sky)
+            h = int(h * (ACTOR_SCALE.get(len(ids), 1.0)))
             turn = 0.85 if x < 540 else -0.85
             if len(ids) == 1: turn = 0.0
             actors.append({"id": aid, "x": x, "y": y, "h": h, "turn": turn, "mood": mood, "speakMood": smood, "gesture": gest, "speakGesture": sgest})
@@ -67,6 +70,14 @@ def build(spec):
         assert caps[i]["start"] >= caps[i - 1]["end"], (d, i)
     out = os.path.join(ROOT, d, "storyboard", "episode_plan.json")
     json.dump(plan, open(out, "w", encoding="utf-8"), ensure_ascii=False, indent=2)
+    # story-specific real sounds (phone ring, sad trombone, gasp...): spec "sfx": [[kind, t, length_s?, gain_db?]]
+    extra = os.path.join(ROOT, d, "storyboard", "sfx_extra.json")
+    if spec.get("sfx"):
+        rows = [{"kind": k, "t0": t, "t1": round(t + (r[0] if r else 1.5), 2), "gain": (r[1] if len(r) > 1 else -14)}
+                for k, t, *r in spec["sfx"]]
+        json.dump(rows, open(extra, "w", encoding="utf-8"), indent=1)
+    elif os.path.exists(extra):
+        os.remove(extra)  # spec no longer asks for extras: don't keep stale ones
     print("wrote", out, len(caps), "captions")
 
 

@@ -35,7 +35,7 @@ f.shot(12, sky="moonlit", set=VATIKA + [{"piece": "ring", "x": 0.5, "y": 0.84, "
 f.shot(13, sky="moonlit", set=VATIKA, cast=[SITA(0.4, [a(2.0, "turn")]), HAN_S(0.64, [a(0.4, "raise_arm"), a(1.4, "speak", dur=2.4), a(3.8, "bow")])], sfx=[{"t": 0.4, "kind": "bansuri"}],
        camera=cam(0.55))
 f.shot(14, sky="moonlit", set=VATIKA, cast=[SITA(0.4, [a(0.4, "raise_arm"), a(1.4, "speak", dur=2)]), HAN_S(0.64, [a(3.6, "bow")])], camera=cam(0.5))
-f.shot(15, sky="moonlit", set=VATIKA + [{"piece": "flowers", "count": 16}], cast=[SITA(0.38), HAN(0.85, [a(0.4, "walk", to=0.62, dur=1.6), a(2.4, "kneel", dur=1), a(3.6, "pranam")], scale=0.62)],
+f.shot(15, sky="moonlit", set=VATIKA + [{"piece": "flowers", "count": 16}], cast=[SITA(0.38), HAN(0.85, [a(0.4, "walk", to=0.62, dur=1.6), a(2.4, "kneel", dur=1), a(3.6, "speak", dur=1.6)], scale=0.62)],
        transition="slit", sfx=[{"t": 0.4, "kind": "slit_riser"}, {"t": 2.4, "kind": "bell"}], camera=cam(0.5, 0.55, 0.05), thumb=True)
 f.shot(16, sky="moonlit", set=VATIKA, cast=[SITA(0.38, [a(0.4, "close_eyes", dur=1.4), a(2.4, "bless")]), HAN(0.62, [a(1.4, "bow")], scale=0.62)], camera=cam(0.5, 0.55, 0.06, "push"))
 f.shot(17, sky="dawn", set=VATIKA[2:], cast=[SITA(0.38, [a(0.4, "bless")]), HAN(0.62, [a(1.2, "kneel", dur=1), a(3.4, "bow")], scale=0.62)], transition="dissolve", camera=cam(0.5))

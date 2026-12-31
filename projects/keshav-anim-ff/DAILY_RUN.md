@@ -20,18 +20,23 @@ Run everything in the studio folder (`pov-short-sample`).
    python daily.py --render 2
    ```
    If the voice limit runs out partway, finished lines are saved; run it again the next day.
-5. Update the tracker and commit it:
+5. **Improve every area**: one thing each in characters, visual style, sound, story/script, and screens/thumbnail
+   (start from today's QA sheets) and log each in
+   `skills/safety-kahaani/references/improvements.md`. If a story needs a sound kind with no file:
+   `python fetch_sfx.py --kind <kind>`.
+6. Update the tracker and commit it:
    ```
    python tracker.py --out <Keshav-AI-Skills>/projects/keshav-anim-ff
    ```
 
 ## Plan (IST dates)
 
-New story? `python storyboard.py <slug> --queue YYYY-MM-DD` writes its storyboard and adds it to the queue.
+New story? Check `python storyboard.py --topics` first (every story must be a new concept), then
+`python storyboard.py <slug> --queue YYYY-MM-DD` writes its storyboard, refuses a repeat, and adds it to the queue.
 
 | Day | Check + schedule | Render |
 |---|---|---|
-| 1 Jan | RK-05, RK-06, RK-07 → publish 6, 7, 8 Jan (all three rendered on 31 Dec; check sheets look fine) | RK-08, RK-09 |
+| 1 Jan | RK-05, RK-06, RK-07 → publish 6, 7, 8 Jan (re-rendered 31 Dec; check the new videos). RK-10, RK-11 also rendered: check | RK-12 (resume), RK-08, RK-09 |
 | 2 Jan | RK-08, RK-09 → 9, 10 Jan | RK-10, RK-11 |
 | 3 Jan | RK-10, RK-11 → 11, 12 Jan | RK-12, RK-13 |
 | 4 Jan | RK-12, RK-13 → 13, 14 Jan | RK-14, RK-15 |

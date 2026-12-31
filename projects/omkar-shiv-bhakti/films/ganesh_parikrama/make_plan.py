@@ -33,7 +33,8 @@ f.shot(12, sky="kailash", set=KAIL, cast=[GAN(0.3, [{"t": 0.3, "do": "speak", "d
 f.shot(13, sky="dawn", set=KAIL + [{"piece": "lamp", "x": 0.85}], cast=SEATED() + [GAN(0.2, [{"t": 0.4, "do": "point", "dur": 1.4}, {"t": 2.2, "do": "pranam"}])], camera=cam(0.5))
 f.shot(14, sky="dawn", set=[{"piece": "sunrise", "x": 0.5, "y": 0.42}, {"piece": "clouds", "count": 3}, {"piece": "birds", "count": 4}],
        cast=[GAN(0.5, [{"t": 0.4, "do": "raise_arm"}, {"t": 2.0, "do": "bless"}])], camera=cam(0.5, 0.45, 0.05, "rise"))
-f.shot(15, sky="dawn", set=KAIL + [{"piece": "flowers", "count": 26}], cast=SEATED() + [GAN(0.2, [{"t": 0.4, "do": "bow"}, {"t": 2.0, "do": "pranam"}])], camera=cam(0.45))
+f.shot(15, sky="dawn", set=KAIL + [{"piece": "flowers", "count": 26}], cast=SEATED() + [GAN(0.18, [{"t": 0.4, "do": "pranam"}, {"t": 1.4, "do": "bow"}, {"t": 3.0, "do": "pranam"}, {"t": 4.2, "do": "bow"}])],
+       sfx=[{"t": 1.4, "kind": "bell"}], camera=cam(0.42, 0.6, 0.06))
 f.shot(16, sky="sunrise", set=KAIL + [{"piece": "flowers", "count": 36}], cast=[SHIVA(0.42, [{"t": 0.4, "do": "bless"}], "right", scale=0.95), PAR(0.6, [{"t": 0.8, "do": "bless"}], "left", scale=0.95),
        GAN(0.22, [{"t": 1.6, "do": "pranam"}])], transition="dissolve", sfx=[{"t": 0.4, "kind": "bell"}], camera=cam(0.45, 0.45, 0.04, "rise"))
 f.shot(17, sky="sunrise", set=[{"piece": "palace", "x": 0.5}, {"piece": "lamp", "x": 0.12}, {"piece": "flowers", "count": 30}],

@@ -2,7 +2,7 @@
 
     python -I -X utf8 katha.py voice <slug>          # Gemini lite, Orus; waits out quota limits and retries
     python -I -X utf8 katha.py cards <slug> "<accent words>"
-    python -I -X utf8 katha.py board <slug>          # make_plan.py -> plan.json, check_plan, storyboard
+    python -I -X utf8 katha.py board <slug>          # make_plan.py -> plan.json, check_plan + check_granth + check_canon, storyboard
     python -I -X utf8 katha.py film <slug>           # render, sound, master, QA, thumbnail
     python -I -X utf8 katha.py draft <slug>          # picture only, no voice yet: drafts/<slug>_<fmt>_novoice.mp4
     python -I -X utf8 katha.py remaster <slug>       # master + QA again from out/<slug>_<fmt>_premaster.mp4
@@ -101,6 +101,14 @@ def board(slug):
     for l in out.splitlines():
         if l.startswith(("FAIL", "WARN", "RESULT")):
             print(" ", l)
+    # granth: every line sourced; canon: every character drawn and acting as the granth describes
+    _, go = run(PY + [f"{SKILL}/scripts/check_granth.py", d], log=f"{d}/log.txt", check=False)
+    _, co = run(PY + [f"{SKILL}/scripts/check_canon.py", f"{d}/plan.json"], log=f"{d}/log.txt", check=False)
+    for l in (go + co).splitlines():
+        if l.startswith(("FAIL", "GRANTH", "CANON")):
+            print(" ", l)
+    if "GRANTH FAIL" in go or "CANON FAIL" in co:
+        out = out.replace("RESULT: PASS", "RESULT: FAIL (granth/canon)")
     _, so = run(PY + [f"{SKILL}/scripts/sfx_cues.py", f"{d}/plan.json", "--work", f"{d}/sound", "--plan-only"], log=f"{d}/log.txt", check=False)
     print(" ", [l for l in so.splitlines() if "SILENT" in l][:1])
     f = fmt(d)

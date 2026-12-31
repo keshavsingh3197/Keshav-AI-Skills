@@ -317,5 +317,44 @@
   "trim": 3,
   "fade_out": 0.5,
   "what": "ghungroo ankle bells: a dance, a goddess's steps (3 s)"
+ },
+ "water_flow": {
+  "files": [],
+  "gain_db": -12,
+  "bed": true,
+  "norm": true,
+  "what": "river / stream bed: Yamuna, Ganga, Sarayu banks, ashram by water"
+ },
+ "birds_morning": {
+  "files": [],
+  "gain_db": -14,
+  "bed": true,
+  "norm": true,
+  "what": "morning birdsong bed: ashram, forest, sunrise shots"
+ },
+ "wind": {
+  "files": [],
+  "gain_db": -12,
+  "bed": true,
+  "norm": true,
+  "what": "mountain wind bed: Himalaya, Kailash, tapas shots"
+ },
+ "cow_moo": {
+  "files": [],
+  "gain_db": -20,
+  "lead": 0,
+  "what": "a single cow moo: Gokul, Vraja, Govardhan, Kamadhenu"
+ },
+ "damru": {
+  "files": [],
+  "gain_db": -18,
+  "lead": 0,
+  "what": "Shiva's damaru: Mahadeva appears or blesses"
+ },
+ "splash": {
+  "files": [],
+  "gain_db": -18,
+  "lead": 0,
+  "what": "water splash: something falls or leaps into water"
  }
 }

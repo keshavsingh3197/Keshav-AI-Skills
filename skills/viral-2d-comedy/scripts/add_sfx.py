@@ -8,7 +8,8 @@ Cues come from storyboard/episode_plan.json:
   speedlines act    -> swish_soft       (louder arm-move swish)
   shake + slap      -> chop + thud_soft (slap / hit)
   shake (no slap)   -> hit_low          (shock hit, trimmed)
-  outro act         -> gong             (punchline)
+  outro act         -> badum + laugh    (punchline; the act starting with it adds no whoosh/boing,
+                                         and story sounds are cut off before it)
 Optional storyboard/sfx_extra.json: [{"kind": "dhol"|"ghungroo"|"tabla"|<sfx name>, "t0": s, "t1": s, "gain": dB}]
 for beds such as a wedding dhol.
 
@@ -23,6 +24,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import paths
 SFX = paths.SFX
 IND = paths.SFX_INDIAN
+COM = paths.SFX_COMEDY
 FILES = {
     "whoosh": os.path.join(SFX, "whoosh_cut.ogg"),
     "swish": os.path.join(SFX, "swish_soft.ogg"),
@@ -36,36 +38,60 @@ FILES = {
     "dhol": os.path.join(IND, "dhol_beat.ogg"),
     "ghungroo": os.path.join(IND, "ghungroo_steps.ogg"),
     "tabla": os.path.join(IND, "tabla_loop.ogg"),
+    # real CC0 comedy recordings (assets/sfx/CREDITS.txt): never synthesised
+    "boing": os.path.join(COM, "boing.ogg"),
+    "slap": os.path.join(COM, "slap.ogg"),
+    "laugh": os.path.join(COM, "laugh_crowd.ogg"),
+    "phone": os.path.join(COM, "phone_ring.ogg"),
+    "pop": os.path.join(COM, "pop.ogg"),
+    "slide_down": os.path.join(COM, "slide_down.ogg"),
+    "slide_up": os.path.join(COM, "slide_up.ogg"),
+    "badum": os.path.join(COM, "badum_tss.ogg"),
+    "scratch": os.path.join(COM, "record_scratch.ogg"),
+    "trombone": os.path.join(COM, "sad_trombone.ogg"),
+    "gasp": os.path.join(COM, "gasp_crowd.ogg"),
 }
 
 
 def cues_for(plan, ep):
     cues = []  # (kind, start, trim_seconds, gain_db)
     acts = plan["acts"]
+    # The last story act starts with the outro, so its cut whoosh and speedline boing landed on top of the
+    # ba-dum-tss + laugh (4 sounds in 0.5 s). Keep the punchline clean: only the sting and the laugh there.
+    outro_t = min((float(a["start"]) for a in acts if a.get("bg") == "outro"), default=1e9)
     for i, a in enumerate(acts):
         s = float(a["start"])
+        if a.get("bg") != "outro" and abs(s - outro_t) < 0.35:
+            for st in a.get("stickers", []):
+                cues.append(("pop", float(st["t0"]), 0.15, -8))
+            continue
         if i > 0 and a.get("bg") != "outro":
-            cues.append(("whoosh", max(0.0, s - 0.07), 0.36, -13))
+            cues.append(("whoosh", max(0.0, s - 0.07), 0.3, -17))
         if a.get("bg") == "outro":
-            cues.append(("gong", s, 2.4, -7))
+            # punchline sting, then a short real audience laugh under the last line
+            cues.append(("badum", s, 2.4, -9))
+            cues.append(("laugh", s + 0.5, 4.0, -15))
             continue
         if a.get("speedlines"):
-            cues.append(("swish", max(0.0, s - 0.3), 1.0, -9))
+            cues.append(("boing", max(0.0, s + 0.1), 1.2, -13))
         sh = a.get("shake")
         if sh:
             slap = any("slap" in (x.get("gesture", "") + x.get("speakGesture", "")) for x in a.get("actors", []))
             t = float(sh[0])
             if slap:
-                cues.append(("chop", t, 0.45, -8))
-                cues.append(("thud", t + 0.04, 0.5, -10))
+                cues.append(("slap", t, 0.4, -6))
             else:
-                cues.append(("hit", t, 1.3, -14))
+                cues.append(("scratch", t, 0.9, -13))
         for st in a.get("stickers", []):
-            cues.append(("swish", max(0.0, float(st["t0"]) - 0.3), 0.8, -12))
+            cues.append(("pop", float(st["t0"]), 0.15, -8))
     extra = os.path.join(ep, "storyboard", "sfx_extra.json")
     if os.path.exists(extra):
         for e in json.load(open(extra, encoding="utf-8")):
-            cues.append((e["kind"], float(e["t0"]), float(e["t1"]) - float(e["t0"]), float(e.get("gain", -24))))
+            t0, t1 = float(e["t0"]), float(e["t1"])
+            if t0 < outro_t:
+                t1 = min(t1, outro_t - 0.05)  # story sounds stop before the punchline sting
+            if t1 - t0 >= 0.2:
+                cues.append((e["kind"], t0, round(t1 - t0, 3), float(e.get("gain", -24))))
     return sorted(cues, key=lambda c: c[1])
 
 
@@ -88,12 +114,32 @@ def mix(src, dst, cues):
 
 
 def main():
+    def absent():
+        return [p for p in FILES.values() if not os.path.isfile(p) or os.path.getsize(p) == 0]
+    if absent():
+        print("Some sound effects are missing: downloading them from their CC0 source pages...")
+        subprocess.run([sys.executable, os.path.join(os.path.dirname(os.path.abspath(__file__)), "fetch_sfx.py")])
+    missing = absent()
+    if missing:
+        print("FAIL missing sound effects (nothing mixed):")
+        for p in missing:
+            print("  " + p)
+        print("Re-download each from the CC0 source page listed in CREDITS.txt next to it "
+              "(check the page still says Creative Commons 0), convert to OGG with ffmpeg, then run again.")
+        sys.exit(1)
+    failed = 0
     for ep in sys.argv[1:]:
+        name = os.path.basename(os.path.normpath(ep))
+        videos = glob.glob(os.path.join(ep, "render", "*.mp4"))
+        if not videos:
+            print(f"FAIL {name}: no rendered video in render/ (render first)")
+            failed += 1
+            continue
         plan = json.load(open(os.path.join(ep, "storyboard", "episode_plan.json"), encoding="utf-8"))
         cues = cues_for(plan, ep)
         keep = os.path.join(ep, "verify", "nosfx")
         os.makedirs(keep, exist_ok=True)
-        for f in glob.glob(os.path.join(ep, "render", "*.mp4")):
+        for f in videos:
             clean = os.path.join(keep, os.path.basename(f))
             if not os.path.exists(clean):
                 shutil.copy2(f, clean)
@@ -104,8 +150,9 @@ def main():
         for c in cues:
             kinds[c[0]] = kinds.get(c[0], 0) + 1
         json.dump({"cues": [list(c) for c in cues]}, open(os.path.join(ep, "verify", "sfx_cues.json"), "w"), indent=1)
-        name = os.path.basename(os.path.normpath(ep))
         print(f"SFX {name}: {len(cues)} cues {kinds}")
+    if failed:
+        sys.exit(1)
 
 
 if __name__ == "__main__":

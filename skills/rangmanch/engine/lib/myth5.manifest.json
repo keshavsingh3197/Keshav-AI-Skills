@@ -1,0 +1,75 @@
+{
+  "pack": "devotional pack 5: Brahma, Narad, Indra and Airavata, Kamdev and Rati, Balaram, Yashoda, the Kirata and Shiva as the Kirata, cow and calf, hamsa, boar, and the shivling",
+  "scripts": ["lib/myth5.js"],
+  "respect": {
+    "types": ["brahma", "narad", "indra", "balaram", "yashoda", "kirata_shiva"],
+    "animal_types": ["cow", "calf", "hamsa", "airavata", "airavat", "white_elephant", "gau", "gai", "gomata", "kamadhenu", "bachhda", "vatsa", "swan", "hans"],
+    "blocked_actions": ["fall", "trip", "stagger"],
+    "note": "Same rule as pack 1: gods, sages, the mothers of the avatars, the cow and the vahanas never fall, trip or play comic beats. Kamdev, Rati and the plain kirata are not marked (Kamdev is burnt by Shiva's third eye in the Shiva Purana)."
+  },
+  "rideable": ["hamsa", "swan", "hans", "airavata", "airavat", "white_elephant"],
+  "cast_types": {
+    "brahma": "Chaturmukha Brahma: three of the four faces shown (the near face plus two side faces in profile), golden-red skin, white beard and hair, tall mukut, red dhoti, four arms holding veda (pothi), padma, akshamala and kamandalu (far hand). Granth basis: lotus birth from Vishnu's navel and the four faces (Bhagavata 3.8, 3.12); iconography as in the Vishnudharmottara. Rides the hamsa (rides: 'hamsa'). Respect.",
+    "narad": "Devarshi Narad: saffron dhoti, white sash, shikha topknot, tulsi mala, tilak, the mahati veena on the shoulder (held 'kartal' for the cymbals). Granth basis: Bhagavata 1.6 (the veena given by Vishnu, wandering singing the Name). Aliases narada, narad_muni, naradmuni, devarshi_narad. Respect.",
+    "indra": "Devraj Indra: fair skin, tall mukut, halo, royal red and gold, the vajra in hand. Granth basis: the vajra made from Dadhichi's bones (Bhagavata 6.9-6.10; Rig Veda 1.32 for the vajra against Vritra). Rides 'airavata'. Aliases indradev, devraj, devendra. Respect.",
+    "kamdev": "Kamdev: green and pink garments, small crown, the sugarcane bow (held ikshu_dhanush, green segmented, bee string) and a quiver of five flower arrows (pancha-bana). Granth basis: Shiva Purana, Rudra Samhita (Parvati khanda, the burning of Kama); Kalika Purana. Aliases kama, kamadeva, madan, manmatha.",
+    "rati": "Rati Devi, wife of Kamdev: rose sari, bun with flowers, jewellery. Granth basis: born of Daksha's sweat and given to Kama (Shiva Purana, Rudra Samhita); she pleads for Kama after he is burnt. Alias rati_devi.",
+    "balaram": "Balaram: white complexion, nilambara (blue clothes), crown, halo, the hala (plough) in hand, broad build. Granth basis: Bhagavata 10.2 and 10.65-10.67 (Haladhara, Nilambara); Vishnu Purana 5. Aliases balarama, baldev, balbhadra, balabhadra, haladhar. Respect.",
+    "yashoda": "Yashoda Maiya: ochre sari with a green veil over the head, mother of Gokul. Granth basis: Bhagavata 10.8-10.9 (the visvarupa in the mouth, the damodara lila). Aliases yashoda_maa, yashoda_ma, yashoda_maiya, yasoda. Respect.",
+    "kirata": "a plain mountain hunter: dark skin, leaf-and-feather headband, short beard, brown short dhoti, bow and quiver. Aliases kirat, hunter. Not respect.",
+    "kirata_shiva": "Shiva in the guise of the Kirata who meets Arjun: the hunter's dress and bow, but with the jata bun and crescent, third eye, rudraksha and a faint halo so the audience knows who he is. Granth basis: Mahabharata, Vana Parva, Kairata Parva (3.39-3.41): the asura Muka comes as a boar, both shoot it, they fight, Shiva reveals himself and gives the Pashupatastra. Use 'boar' (alias varaha_boar) for Muka; NEVER use the boar for Lord Varaha. opts.garland draws the flower mala of the story (Arjun's offering lands on the Kirata). Aliases kirat_shiva, kiratarjuniya_shiva. Respect."
+  },
+  "animal_types": {
+    "cow": "the gau: no hump (a hump is the 'bull'), long face, horns, udder, bell on a red cord, four-leg walk. opts.coat: white (default) | brown | spotted | black | kapila; opts.horns: false. Aliases gau, gai, gomata, kamadhenu. Respect.",
+    "calf": "the vatsa: small, no horns, no udder, kapila coat by default (opts.coat as the cow). Aliases bachhda, vatsa. Respect.",
+    "hamsa": "Brahma's (and Saraswati's) hamsa: a white swan with a small crown, pearl collar and a saddle cloth; rideable (rides: 'hamsa'). opts.saddle false hides the saddle, opts.color picks the saddle cloth. Draws large on its own: set scale ~.7 when it stands alone. Aliases swan, hans. Respect.",
+    "airavata": "Indra's white elephant from the samudra manthan (Bhagavata 8.8): ivory, four tusks, royal red trappings; rideable, the rider sits in the howdah. Aliases airavat, white_elephant. Respect.",
+    "boar": "a dark wild boar with bristles and a tusk, four-leg walk: for the asura Muka of the Kirata story or any demon boar. Aliases varaha_boar, wild_boar, sukar. NEVER Lord Varaha (he is an avatar of Vishnu and needs his own figure)."
+  },
+  "animal_opts": {
+    "elephant.tusks": "0 | 1 (default, the profile shows the near tusk) | 2 | 4. Works on the plain elephant too.",
+    "elephant.tone": "'white' turns the grey elephant ivory (airavata uses tone white + tusks 4)."
+  },
+  "person_opts": {
+    "garland": "true (marigold) or a GARL colour ('marigold' | 'jasmine' | 'red') or 'head' for a head mala: a flower mala on ANY person type, including man, kirata and kirata_shiva. Types that already draw a garland keep their own.",
+    "quiver": "false hides the quiver (and the back quiver) on bow-carrying types. held 'none' on a bow type (arjun, ram, kirata ...) now hides the bow AND the quiver unless quiver is set.",
+    "bless": "bless outside the darshan / meditate pose on shiva, kirata_shiva, or anyone holding a long item (trishul, hal, bow, gada, spear, vajra, veena, staff, axe, sword) raises the OTHER, empty hand in abhaya mudra; the weapon hand stays still. Four-armed figures and figures with heldBack keep the old bless."
+  },
+  "held_added": {
+    "veda": "a red pothi (aliases pustak, pustaka, book)",
+    "kamandalu": "a water pot that hangs plumb (alias kamandal)",
+    "akshamala": "prayer beads that hang plumb (aliases japamala, mala)",
+    "veena": "the stick veena with two tumbas, carried upright on the shoulder (alias vina)",
+    "kartal": "a pair of small cymbals",
+    "vajra": "Indra's double-ended thunderbolt",
+    "ikshu_dhanush": "Kamdev's sugarcane bow with a bee string (alias sugarcane_bow)",
+    "hal": "Balaram's plough (aliases hala, plough, plow)"
+  },
+  "headwear_added": {
+    "leafband": "a hunter's band of leaves and feathers (kirata)",
+    "kirata_jata": "the jata bun with crescent over the hunter's band (kirata_shiva)"
+  },
+  "set_pieces": {
+    "shivling": "a black linga on the yoni pitha with its spout (pranala), the tripundra in ash, and bel leaves and flowers on top. x, y (pedestal foot; default the floor), scale, offering (default true), spout 'right' | 'left', glow, layer (default 2). Granth basis: Shiva Purana, Vidyeshvara Samhita (the linga and its worship with bilva). Aliases shivlinga, shiv_ling, shivalinga, shiva_linga, linga, lingam."
+  },
+  "names": {
+    "_about": "names check_plan.py accepts from this pack (types, aliases, animals with aliases, set pieces)",
+    "people": ["brahma", "narad", "indra", "kamdev", "rati", "balaram", "yashoda", "kirata", "kirata_shiva"],
+    "person_aliases": {
+      "brahmaji": "brahma", "brahmadev": "brahma", "pitamah": "brahma",
+      "narada": "narad", "narad_muni": "narad", "naradmuni": "narad", "devarshi_narad": "narad",
+      "indradev": "indra", "devraj": "indra", "devendra": "indra",
+      "kama": "kamdev", "kamadeva": "kamdev", "madan": "kamdev", "manmatha": "kamdev",
+      "rati_devi": "rati",
+      "balarama": "balaram", "baldev": "balaram", "balbhadra": "balaram", "balabhadra": "balaram", "haladhar": "balaram",
+      "yashoda_maa": "yashoda", "yashoda_ma": "yashoda", "yashoda_maiya": "yashoda", "yasoda": "yashoda",
+      "kirat": "kirata", "hunter": "kirata",
+      "kirat_shiva": "kirata_shiva", "kiratarjuniya_shiva": "kirata_shiva"
+    },
+    "animals": ["cow", "calf", "hamsa", "airavata", "boar",
+      "gau", "gai", "gomata", "kamadhenu", "bachhda", "vatsa", "swan", "hans",
+      "airavat", "white_elephant", "varaha_boar", "wild_boar", "sukar"],
+    "pieces": ["shivling"],
+    "piece_aliases": ["shivlinga", "shiv_ling", "shivalinga", "shiva_linga", "linga", "lingam"]
+  }
+}

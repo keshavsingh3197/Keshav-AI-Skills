@@ -1,6 +1,6 @@
 {
  "schema": "keshav-tracker/1",
- "updated": "2026-12-31 16:13 IST",
+ "updated": "2026-12-31 17:54 IST",
  "project": {
   "name": "Bhakti Katha films",
   "skill": "rangmanch",
@@ -584,6 +584,116 @@
    "status": "needs voices",
    "video_id": null,
    "next": "voice (then final render + schedule, automatic)",
+   "length": "-",
+   "qa": "-"
+  },
+  {
+   "n": "BK-52",
+   "slug": "ram_janm",
+   "title": "Ram Janm",
+   "planned": "2027-02-21T07:00:00+05:30",
+   "status": "idea",
+   "video_id": null,
+   "next": "voice",
+   "length": "-",
+   "qa": "-"
+  },
+  {
+   "n": "BK-53",
+   "slug": "putana_moksha",
+   "title": "Putana Moksha",
+   "planned": "2027-02-22T07:00:00+05:30",
+   "status": "idea",
+   "video_id": null,
+   "next": "voice",
+   "length": "-",
+   "qa": "-"
+  },
+  {
+   "n": "BK-54",
+   "slug": "rukmini_vivah",
+   "title": "Rukmini Vivah",
+   "planned": "2027-02-23T07:00:00+05:30",
+   "status": "idea",
+   "video_id": null,
+   "next": "voice",
+   "length": "-",
+   "qa": "-"
+  },
+  {
+   "n": "BK-55",
+   "slug": "brahma_moh",
+   "title": "Brahma Moh",
+   "planned": "2027-02-24T07:00:00+05:30",
+   "status": "idea",
+   "video_id": null,
+   "next": "voice",
+   "length": "-",
+   "qa": "-"
+  },
+  {
+   "n": "BK-56",
+   "slug": "kirat_arjun",
+   "title": "Kirat Arjun",
+   "planned": "2027-02-25T07:00:00+05:30",
+   "status": "idea",
+   "video_id": null,
+   "next": "voice",
+   "length": "-",
+   "qa": "-"
+  },
+  {
+   "n": "BK-57",
+   "slug": "kamdev_dahan",
+   "title": "Kamdev Dahan",
+   "planned": "2027-02-26T07:00:00+05:30",
+   "status": "idea",
+   "video_id": null,
+   "next": "voice",
+   "length": "-",
+   "qa": "-"
+  },
+  {
+   "n": "BK-58",
+   "slug": "ganesh_janm",
+   "title": "Ganesh Janm",
+   "planned": "2027-02-27T07:00:00+05:30",
+   "status": "idea",
+   "video_id": null,
+   "next": "voice",
+   "length": "-",
+   "qa": "-"
+  },
+  {
+   "n": "BK-59",
+   "slug": "narad_moh",
+   "title": "Narad Moh",
+   "planned": "2027-02-28T07:00:00+05:30",
+   "status": "idea",
+   "video_id": null,
+   "next": "voice",
+   "length": "-",
+   "qa": "-"
+  },
+  {
+   "n": "BK-60",
+   "slug": "dadhichi",
+   "title": "Dadhichi",
+   "planned": "2027-03-01T07:00:00+05:30",
+   "status": "idea",
+   "video_id": null,
+   "next": "voice",
+   "length": "-",
+   "qa": "-"
+  },
+  {
+   "n": "BK-61",
+   "slug": "prithu",
+   "title": "Prithu",
+   "planned": "2027-03-02T07:00:00+05:30",
+   "status": "idea",
+   "video_id": null,
+   "next": "voice",
    "length": "-",
    "qa": "-"
   }

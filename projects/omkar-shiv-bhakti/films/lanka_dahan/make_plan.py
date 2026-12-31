@@ -48,13 +48,13 @@ f.shot(13, sky="moonlit", set=VATIKA + [FIRE(0.82, 1.2)], cast=[SITA(0.4, [a(0.4
 f.shot(14, sky="night", set=[{"piece": "palace", "x": 0.88}, {"piece": "torches"}, FIRE(0.38, 1.6), {"piece": "flowers", "count": 14}],
        cast=[HAN(0.58, [a(0.4, "raise_arm"), a(2.2, "nod"), a(4.2, "bless")])], transition="slit", sfx=[{"t": 0.4, "kind": "slit_riser"}, {"t": 2.2, "kind": "bell"}],
        camera=cam(0.55, 0.55, 0.05, "push"))
-f.shot(15, upto="और", sky="ember", set=[{"piece": "palace", "x": 0.85}, {"piece": "chains", "x": 0.35, "y": 0.32}, {"piece": "chains", "x": 0.56, "y": 0.32}, {"piece": "torches"}], cast=[HAN(0.45, [a(0.3, "raise_arm")])],
-       sfx=[{"t": 0.4, "kind": "clack"}], camera=cam(0.45, 0.5, 0.05, "push"))
+f.shot(15, upto="और", sky="ember", set=[{"piece": "palace", "x": 0.85}, {"piece": "chains", "x": 0.35, "y": 0.32}, {"piece": "chains", "x": 0.56, "y": 0.32}, {"piece": "torches"}], cast=[HAN(0.45, [a(0.3, "raise_arm")], scale=0.45)],
+       sfx=[{"t": 0.4, "kind": "swish"}], camera=cam(0.45, 0.5, 0.05, "push"))
 f.shot(15, sky="ember", set=[{"piece": "palace", "x": 0.3}, {"piece": "palace", "x": 0.78}, FIRE(0.3), FIRE(0.78)],
        cast=[HAN_F(0.0, [a(0.3, "fly", to=0.45, y=0.6, dur=2), a(2.6, "fly", to=0.95, y=0.6, dur=2)])], sfx=[{"t": 0.3, "kind": "swish"}],
        camera=cam(0.5, 0.5, 0.03, "pan_right"))
 f.shot(16, sky="fire", set=BURN, cast=[HAN_F(0.05, [a(0.3, "fly", to=0.55, y=0.6, dur=3.6)])], sfx=[{"t": 0.3, "kind": "storm_wind"}], camera=cam(0.5, 0.5, 0.04, "pan_right"), thumb=True)
-f.shot(17, upto="अशोक", sky="night", set=[{"piece": "palace", "x": 0.68}, {"piece": "lamp", "x": 0.45}, FIRE(0.12, 1.5), {"piece": "smoke"}],
+f.shot(17, upto="माता", sky="night", set=[{"piece": "palace", "x": 0.68}, {"piece": "lamp", "x": 0.45}, FIRE(0.12, 1.5), {"piece": "smoke"}],
        cast=[VIBH(0.3, [a(0.4, "offer")], "right")], camera=cam(0.5))
 f.shot(17, sky="moonlit", set=VATIKA, cast=[SITA(0.4, [a(0.3, "bless")], opts={"held": "none"})], transition="dissolve", camera=cam(0.45, 0.55, 0.05, "push"))
 f.shot(18, upto="माता", sky="sea", set=[{"piece": "sea"}, {"piece": "lanka", "x": 0.88, "scale": 0.4}, {"piece": "clouds", "count": 3}],

@@ -1,6 +1,6 @@
 {
  "schema": "keshav-tracker/1",
- "updated": "2026-12-31 15:30 IST",
+ "updated": "2026-12-31 17:50 IST",
  "project": {
   "name": "Viral 2D comedy shorts",
   "channel": {
@@ -24,21 +24,21 @@
   ]
  },
  "summary": {
-  "episodes": 178,
+  "episodes": 206,
   "scheduled": 72,
-  "rendered": 106,
-  "with_sound_effects": 106,
-  "last_planned": "2027-06-25 19:00",
+  "rendered": 134,
+  "with_sound_effects": 134,
+  "last_planned": "2027-07-23 19:00",
   "next_batch": {
-   "first_episode": "EP-179",
-   "first_publish": "2027-06-26 19:00 IST"
+   "first_episode": "EP-207",
+   "first_publish": "2027-07-24 19:00 IST"
   },
   "source_pool": {
    "source_shorts": 746,
-   "used_or_skipped": 360,
-   "left": 386,
-   "left_27s_or_more": 6,
-   "left_unknown_length": 190
+   "used_or_skipped": 425,
+   "left": 321,
+   "left_27s_or_more": 90,
+   "left_unknown_length": 100
   }
  },
  "comedy_shorts": [
@@ -2177,6 +2177,342 @@
    "status": "rendered",
    "video_id": null,
    "next": "upload: run tools/schedule_ep172_to_ep178.ps1 after the 13:30 IST quota reset, then add to channel_manifest.json"
+  },
+  {
+   "n": "EP-179",
+   "slug": "ep179_paanch_chacha_MFdGyUucLac",
+   "title": "Baap Ke Paise Bachao… Chacha Ke Udao! 😂 | Viral 2D Comedy EP-179 #shorts #funny",
+   "source": "https://www.youtube.com/shorts/MFdGyUucLac",
+   "length": "25 s",
+   "sfx": true,
+   "planned": "2027-06-26T19:00:00+05:30",
+   "status": "rendered",
+   "video_id": null,
+   "next": "upload: run tools/schedule_ep179_to_ep185.ps1 after the 13:30 IST quota reset, then add to channel_manifest.json"
+  },
+  {
+   "n": "EP-180",
+   "slug": "ep180_pandrah_august_MR8qzR-cFUU",
+   "title": "15 August… 16 Tareekh Ko! 😂🇮🇳 | Viral 2D Comedy EP-180 #shorts #funny",
+   "source": "https://www.youtube.com/shorts/MR8qzR-cFUU",
+   "length": "25 s",
+   "sfx": true,
+   "planned": "2027-06-27T19:00:00+05:30",
+   "status": "rendered",
+   "video_id": null,
+   "next": "upload: run tools/schedule_ep179_to_ep185.ps1 after the 13:30 IST quota reset, then add to channel_manifest.json"
+  },
+  {
+   "n": "EP-181",
+   "slug": "ep181_insta_phoolwati_N5c9Fu5qs5s",
+   "title": "Insta Pe Purana Pyaar… Ghar Mein Hi! 😂📱 | Viral 2D Comedy EP-181 #shorts #funny",
+   "source": "https://www.youtube.com/shorts/N5c9Fu5qs5s",
+   "length": "25 s",
+   "sfx": true,
+   "planned": "2027-06-28T19:00:00+05:30",
+   "status": "rendered",
+   "video_id": null,
+   "next": "upload: run tools/schedule_ep179_to_ep185.ps1 after the 13:30 IST quota reset, then add to channel_manifest.json"
+  },
+  {
+   "n": "EP-182",
+   "slug": "ep182_sanskari_beta_O8U1BCIOS0I",
+   "title": "Sanskari Beta… Alag Hi Level! 😂📚 | Viral 2D Comedy EP-182 #shorts #funny",
+   "source": "https://www.youtube.com/shorts/O8U1BCIOS0I",
+   "length": "25 s",
+   "sfx": true,
+   "planned": "2027-06-29T19:00:00+05:30",
+   "status": "rendered",
+   "video_id": null,
+   "next": "upload: run tools/schedule_ep179_to_ep185.ps1 after the 13:30 IST quota reset, then add to channel_manifest.json"
+  },
+  {
+   "n": "EP-183",
+   "slug": "ep183_pagal_faisla_Zkx36eCjQh4",
+   "title": "Kaun Pagal Hai? Faisla Ho Gaya! 😂⚖️ | Viral 2D Comedy EP-183 #shorts #funny",
+   "source": "https://www.youtube.com/shorts/Zkx36eCjQh4",
+   "length": "26 s",
+   "sfx": true,
+   "planned": "2027-06-30T19:00:00+05:30",
+   "status": "rendered",
+   "video_id": null,
+   "next": "upload: run tools/schedule_ep179_to_ep185.ps1 after the 13:30 IST quota reset, then add to channel_manifest.json"
+  },
+  {
+   "n": "EP-184",
+   "slug": "ep184_postmortem_jaanch_jNFF6YZQgic",
+   "title": "Saari Jaanch Theek… Toh Postmortem Karwa Le! 😂🩺 | Viral 2D Comedy EP-184 #shorts",
+   "source": "https://www.youtube.com/shorts/jNFF6YZQgic",
+   "length": "26 s",
+   "sfx": true,
+   "planned": "2027-07-01T19:00:00+05:30",
+   "status": "rendered",
+   "video_id": null,
+   "next": "upload: run tools/schedule_ep179_to_ep185.ps1 after the 13:30 IST quota reset, then add to channel_manifest.json"
+  },
+  {
+   "n": "EP-185",
+   "slug": "ep185_santre_khatam_ikUGNj1jcNA",
+   "title": "Papa… Woh Khatam Ho Gaye… Santre! 😂🍊 | Viral 2D Comedy EP-185 #shorts #funny",
+   "source": "https://www.youtube.com/shorts/ikUGNj1jcNA",
+   "length": "26 s",
+   "sfx": true,
+   "planned": "2027-07-02T19:00:00+05:30",
+   "status": "rendered",
+   "video_id": null,
+   "next": "upload: run tools/schedule_ep179_to_ep185.ps1 after the 13:30 IST quota reset, then add to channel_manifest.json"
+  },
+  {
+   "n": "EP-186",
+   "slug": "ep186_rajai_lugai_Ao5xdqncaxA",
+   "title": "Rajai Chahiye… Ya Lugai? 😂 | Viral 2D Comedy EP-186 #shorts #funny",
+   "source": "https://www.youtube.com/shorts/Ao5xdqncaxA",
+   "length": "25 s",
+   "sfx": true,
+   "planned": "2027-07-03T19:00:00+05:30",
+   "status": "rendered",
+   "video_id": null,
+   "next": "upload: run tools/schedule_ep186_to_ep192.ps1 after the 13:30 IST quota reset, then add to channel_manifest.json"
+  },
+  {
+   "n": "EP-187",
+   "slug": "ep187_dost_papa_CcNGp63tURc",
+   "title": "Papa Ab Dost… Bhai Tarachand! 😂💍 | Viral 2D Comedy EP-187 #shorts #funny",
+   "source": "https://www.youtube.com/shorts/CcNGp63tURc",
+   "length": "25 s",
+   "sfx": true,
+   "planned": "2027-07-04T19:00:00+05:30",
+   "status": "rendered",
+   "video_id": null,
+   "next": "upload: run tools/schedule_ep186_to_ep192.ps1 after the 13:30 IST quota reset, then add to channel_manifest.json"
+  },
+  {
+   "n": "EP-188",
+   "slug": "ep188_report_tv_PKWF7txeH58",
+   "title": "Report Mein TB… Papa Bole TV Kahan Hai? 😂📺 | Viral 2D Comedy EP-188 #shorts #funny",
+   "source": "https://www.youtube.com/shorts/PKWF7txeH58",
+   "length": "23 s",
+   "sfx": true,
+   "planned": "2027-07-05T19:00:00+05:30",
+   "status": "rendered",
+   "video_id": null,
+   "next": "upload: run tools/schedule_ep186_to_ep192.ps1 after the 13:30 IST quota reset, then add to channel_manifest.json"
+  },
+  {
+   "n": "EP-189",
+   "slug": "ep189_mama_zameen_vFuPT0NcSKk",
+   "title": "₹10 Na Diye… Toh Zameen De De! 😂🏡 | Viral 2D Comedy EP-189 #shorts #funny",
+   "source": "https://www.youtube.com/shorts/vFuPT0NcSKk",
+   "length": "24 s",
+   "sfx": true,
+   "planned": "2027-07-06T19:00:00+05:30",
+   "status": "rendered",
+   "video_id": null,
+   "next": "upload: run tools/schedule_ep186_to_ep192.ps1 after the 13:30 IST quota reset, then add to channel_manifest.json"
+  },
+  {
+   "n": "EP-190",
+   "slug": "ep190_teen_aurat_qN4g3P4XhXQ",
+   "title": "3 Auratein… Kitni Roti? Zero! 😂🫓 | Viral 2D Comedy EP-190 #shorts #funny",
+   "source": "https://www.youtube.com/shorts/qN4g3P4XhXQ",
+   "length": "23 s",
+   "sfx": true,
+   "planned": "2027-07-07T19:00:00+05:30",
+   "status": "rendered",
+   "video_id": null,
+   "next": "upload: run tools/schedule_ep186_to_ep192.ps1 after the 13:30 IST quota reset, then add to channel_manifest.json"
+  },
+  {
+   "n": "EP-191",
+   "slug": "ep191_snap_film_iJ_3kSE1i9k",
+   "title": "Poori Film… Snap Pe! 😂📱 | Viral 2D Comedy EP-191 #shorts #funny",
+   "source": "https://www.youtube.com/shorts/iJ_3kSE1i9k",
+   "length": "24 s",
+   "sfx": true,
+   "planned": "2027-07-08T19:00:00+05:30",
+   "status": "rendered",
+   "video_id": null,
+   "next": "upload: run tools/schedule_ep186_to_ep192.ps1 after the 13:30 IST quota reset, then add to channel_manifest.json"
+  },
+  {
+   "n": "EP-192",
+   "slug": "ep192_beech_maang_kmj997CReBE",
+   "title": "Beech Ki Maang = Don?! 😂💇 | Viral 2D Comedy EP-192 #shorts #funny",
+   "source": "https://www.youtube.com/shorts/kmj997CReBE",
+   "length": "23 s",
+   "sfx": true,
+   "planned": "2027-07-09T19:00:00+05:30",
+   "status": "rendered",
+   "video_id": null,
+   "next": "upload: run tools/schedule_ep186_to_ep192.ps1 after the 13:30 IST quota reset, then add to channel_manifest.json"
+  },
+  {
+   "n": "EP-193",
+   "slug": "ep193_gas_cylinder_3MmtvDPFQGE",
+   "title": "Ek Subah Mein Do Cylinder Khatam! 😂 | Viral 2D Comedy EP-193 #shorts #funny",
+   "source": "https://www.youtube.com/shorts/3MmtvDPFQGE",
+   "length": "33 s",
+   "sfx": true,
+   "planned": "2027-07-10T19:00:00+05:30",
+   "status": "rendered",
+   "video_id": null,
+   "next": "upload: run tools/schedule_ep193_to_ep199.ps1 after the 13:30 IST quota reset, then add to channel_manifest.json"
+  },
+  {
+   "n": "EP-194",
+   "slug": "ep194_ekant_dost_SNlcqq4lznU",
+   "title": "Ekant Mein Bhi Dost Saath! 😂 | Viral 2D Comedy EP-194 #shorts #funny",
+   "source": "https://www.youtube.com/shorts/SNlcqq4lznU",
+   "length": "30 s",
+   "sfx": true,
+   "planned": "2027-07-11T19:00:00+05:30",
+   "status": "rendered",
+   "video_id": null,
+   "next": "upload: run tools/schedule_ep193_to_ep199.ps1 after the 13:30 IST quota reset, then add to channel_manifest.json"
+  },
+  {
+   "n": "EP-195",
+   "slug": "ep195_nani_khabar_YaccToHV7Qw",
+   "title": "Pehle Khana… Phir Khabar! 😱 | Viral 2D Comedy EP-195 #shorts #funny",
+   "source": "https://www.youtube.com/shorts/YaccToHV7Qw",
+   "length": "26 s",
+   "sfx": true,
+   "planned": "2027-07-12T19:00:00+05:30",
+   "status": "rendered",
+   "video_id": null,
+   "next": "upload: run tools/schedule_ep193_to_ep199.ps1 after the 13:30 IST quota reset, then add to channel_manifest.json"
+  },
+  {
+   "n": "EP-196",
+   "slug": "ep196_bed_saanp_bi9-9SCQgkg",
+   "title": "Bed Ke Neeche Saanp… Beta Bhej Diya! 🐍😂 | Viral 2D Comedy EP-196 #shorts #funny",
+   "source": "https://www.youtube.com/shorts/bi9-9SCQgkg",
+   "length": "27 s",
+   "sfx": true,
+   "planned": "2027-07-13T19:00:00+05:30",
+   "status": "rendered",
+   "video_id": null,
+   "next": "upload: run tools/schedule_ep193_to_ep199.ps1 after the 13:30 IST quota reset, then add to channel_manifest.json"
+  },
+  {
+   "n": "EP-197",
+   "slug": "ep197_bahu_gulam_wxYF5dBN2k8",
+   "title": "Maa Ka Naukar Ya Bahu Ka Gulam? 😵 | Viral 2D Comedy EP-197 #shorts #funny",
+   "source": "https://www.youtube.com/shorts/wxYF5dBN2k8",
+   "length": "25 s",
+   "sfx": true,
+   "planned": "2027-07-14T19:00:00+05:30",
+   "status": "rendered",
+   "video_id": null,
+   "next": "upload: run tools/schedule_ep193_to_ep199.ps1 after the 13:30 IST quota reset, then add to channel_manifest.json"
+  },
+  {
+   "n": "EP-198",
+   "slug": "ep198_bike_zid_z0_0dez1JNo",
+   "title": "Bike Do Warna Roz Been Bajaunga! 🏍️😂 | Viral 2D Comedy EP-198 #shorts #funny",
+   "source": "https://www.youtube.com/shorts/z0_0dez1JNo",
+   "length": "27 s",
+   "sfx": true,
+   "planned": "2027-07-15T19:00:00+05:30",
+   "status": "rendered",
+   "video_id": null,
+   "next": "upload: run tools/schedule_ep193_to_ep199.ps1 after the 13:30 IST quota reset, then add to channel_manifest.json"
+  },
+  {
+   "n": "EP-199",
+   "slug": "ep199_baba_kabadi_glksB7ifNcI",
+   "title": "Pyase Baba Nikle Kabadi Wale! 😂 | Viral 2D Comedy EP-199 #shorts #funny",
+   "source": "https://www.youtube.com/shorts/glksB7ifNcI",
+   "length": "36 s",
+   "sfx": true,
+   "planned": "2027-07-16T19:00:00+05:30",
+   "status": "rendered",
+   "video_id": null,
+   "next": "upload: run tools/schedule_ep193_to_ep199.ps1 after the 13:30 IST quota reset, then add to channel_manifest.json"
+  },
+  {
+   "n": "EP-200",
+   "slug": "ep200_do_puncture_OegALaGFhg4",
+   "title": "Ek Hi Jagah Do Puncture! 😂🛞 | Viral 2D Comedy EP-200 #shorts #funny",
+   "source": "https://www.youtube.com/shorts/OegALaGFhg4",
+   "length": "25 s",
+   "sfx": true,
+   "planned": "2027-07-17T19:00:00+05:30",
+   "status": "rendered",
+   "video_id": null,
+   "next": "upload: run tools/schedule_ep200_to_ep206.ps1 after the 13:30 IST quota reset, then add to channel_manifest.json"
+  },
+  {
+   "n": "EP-201",
+   "slug": "ep201_chacha_bag_C-HnjXprfoE",
+   "title": "Chacha Ka Dharna, Bag Pehle Se Taiyaar! 😂🎒 | Viral 2D Comedy EP-201 #shorts #funny",
+   "source": "https://www.youtube.com/shorts/C-HnjXprfoE",
+   "length": "23 s",
+   "sfx": true,
+   "planned": "2027-07-18T19:00:00+05:30",
+   "status": "rendered",
+   "video_id": null,
+   "next": "upload: run tools/schedule_ep200_to_ep206.ps1 after the 13:30 IST quota reset, then add to channel_manifest.json"
+  },
+  {
+   "n": "EP-202",
+   "slug": "ep202_nadi_seb_vGssijOXWBY",
+   "title": "Nadi Mein Seb Ka Ped, Golu Bana Bandar! 😂🐒 | Viral 2D Comedy EP-202 #shorts #funny",
+   "source": "https://www.youtube.com/shorts/vGssijOXWBY",
+   "length": "22 s",
+   "sfx": true,
+   "planned": "2027-07-19T19:00:00+05:30",
+   "status": "rendered",
+   "video_id": null,
+   "next": "upload: run tools/schedule_ep200_to_ep206.ps1 after the 13:30 IST quota reset, then add to channel_manifest.json"
+  },
+  {
+   "n": "EP-203",
+   "slug": "ep203_reel_dhokha_FFIRVGWUjgo",
+   "title": "Reel Wali Ladki Kaun Hai?! 😂📱 | Viral 2D Comedy EP-203 #shorts #funny",
+   "source": "https://www.youtube.com/shorts/FFIRVGWUjgo",
+   "length": "24 s",
+   "sfx": true,
+   "planned": "2027-07-20T19:00:00+05:30",
+   "status": "rendered",
+   "video_id": null,
+   "next": "upload: run tools/schedule_ep200_to_ep206.ps1 after the 13:30 IST quota reset, then add to channel_manifest.json"
+  },
+  {
+   "n": "EP-204",
+   "slug": "ep204_school_kabadi_cC4c0SrcjwU",
+   "title": "School Chhoda, Pheri Wala Bana! 😂📢 | Viral 2D Comedy EP-204 #shorts #funny",
+   "source": "https://www.youtube.com/shorts/cC4c0SrcjwU",
+   "length": "23 s",
+   "sfx": true,
+   "planned": "2027-07-21T19:00:00+05:30",
+   "status": "rendered",
+   "video_id": null,
+   "next": "upload: run tools/schedule_ep200_to_ep206.ps1 after the 13:30 IST quota reset, then add to channel_manifest.json"
+  },
+  {
+   "n": "EP-205",
+   "slug": "ep205_chacha_love_marriage_yqshT2TvjAA",
+   "title": "Chacha Ko Chahiye Love Marriage! 😂😍 | Viral 2D Comedy EP-205 #shorts #funny",
+   "source": "https://www.youtube.com/shorts/yqshT2TvjAA",
+   "length": "24 s",
+   "sfx": true,
+   "planned": "2027-07-22T19:00:00+05:30",
+   "status": "rendered",
+   "video_id": null,
+   "next": "upload: run tools/schedule_ep200_to_ep206.ps1 after the 13:30 IST quota reset, then add to channel_manifest.json"
+  },
+  {
+   "n": "EP-206",
+   "slug": "ep206_fail_school_dekho_8hUNFui33Jc",
+   "title": "Fail Hua To School Ka Kasoor! 😂📄 | Viral 2D Comedy EP-206 #shorts #funny",
+   "source": "https://www.youtube.com/shorts/8hUNFui33Jc",
+   "length": "22 s",
+   "sfx": true,
+   "planned": "2027-07-23T19:00:00+05:30",
+   "status": "rendered",
+   "video_id": null,
+   "next": "upload: run tools/schedule_ep200_to_ep206.ps1 after the 13:30 IST quota reset, then add to channel_manifest.json"
   }
  ]
 }

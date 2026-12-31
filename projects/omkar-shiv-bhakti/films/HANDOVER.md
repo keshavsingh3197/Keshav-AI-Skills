@@ -81,7 +81,8 @@ python -I -X utf8 _tools/auto.py > _auto.out 2>&1                     # finishes
 - `check_plan` fails a stretch over 7 s with no big action. Count: bless, bow, raise_arm, walk, throw, startle, fly,
   enter_fade, exit_fade, offer, pound. Do NOT count: pranam, nod, point, speak, kneel, sit_up. Add a late
   `{"t": 4.2, "do": "raise_arm"}` to fix one.
-- Exactly one `slit` transition per film. Sfx kinds `splash`, `drum` are invalid; `fire_crackle` has no file.
+- Exactly one `slit` transition per film. Sfx kind `drum` is invalid. Since 2026-12-31 `fire_crackle`, `splash`, `water_flow`, `wind`,
+  `birds_morning`, `cow_moo`, `damru` have real CC0 files (water/wind/birds/cow/damru are placed automatically).
 - `lightning` needs `"at": [seconds]` (a list); a number crashes the render.
 - No stagger/fall on deities, sages, Yama or vahanas.
 - `pillar` (`x`, `at`) splits with light: used as Ahalya's stone. A small `mountain` piece does not render in front.
@@ -97,6 +98,27 @@ python -I -X utf8 _tools/auto.py > _auto.out 2>&1                     # finishes
 - Plans can be written by helpers in parallel (one per 3-4 films); board each with `_tools/board_est.py <slug>` and
   look at every `out/storyboard.jpg` before drafting.
 - Every name the engine knows: `_catalog.txt`.
+
+## Granth fidelity (owner's rule, 2026-12-31)
+- Every line comes from the granth with its place; no invented dialogue, no folk/TV additions; a story with only a
+  temple tradition is dropped (Markandeya–Yama was, for Kirat–Arjun). Characters look as the granth says.
+- `katha.py board` now runs `check_granth.py` and `check_canon.py` (rangmanch scripts) besides check_plan.
+- The autopilot runs `check_granth.py --publish` before the final render: a film with any place still marked
+  *(verify)* is listed in `_auto_stopped.json` ("granth not verified"). Re-read the place, fix the row (or the line),
+  remove the entry, and the next pass finishes it.
+- A wrong figure for a role (Brahma as a sage, a bull as a cow) FAILS once the engine has the true one; the role list
+  is `references/granth_canon.json` in the skill. Each batch also improves the engine; see the skill's IMPROVEMENTS.md.
+- **Full line-by-line audit done 2026-12-31 (films 12-61).** Every row of every granth_check.md was re-read against
+  the online text (vedabase, valmikiramayan.net, sa.wikisource, sanskritdocuments Manas, Ganguli/Gutenberg + GRETIL,
+  Pargiter, Shastri Shiva Purana). 106 lines in 43 films were rewritten from the text; each rewritten row's place cell
+  says "Line rewritten 2026-12-31 ..." and what the old line had added. Folk scenes removed: Vidur's banana peels,
+  Ganesh's broken pen/tusk, Nandi as Shiva's vahan, the Akshay Patra leaf, Shravan's kanwar, the Tandava Stotra in
+  Ravan Kailash (lines 14-15 dropped; the film is now 18 lines), the वक्रतुण्ड verse in Ganesh Janm. Pre-audit files:
+  `_backup_audit1/<slug>/`. All films pass `check_granth.py --publish`; none had a voice, so nothing was re-recorded.
+- True figures (engine pack 5) are in every plan from film 10: brahma (on hamsa when arriving), narad (veena), indra
+  (vajra; airavata when riding), kamdev, rati, balaram, yashoda, cow/calf, kirata_shiva, boar, shivling.
+- `rides` stays on a figure id in later shots until a shot sets `rides=None`; `check_plan` now WARNs when a later shot
+  inherits a mount silently.
 
 ## Files
 `series.json` (order, dates) · `TRACKER.md` (status) · `PENDING_UPLOADS.md` (local only: reconnect notes) ·

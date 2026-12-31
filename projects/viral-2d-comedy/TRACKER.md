@@ -1,17 +1,17 @@
 # Tracker: Viral 2D comedy shorts (KESHAV ANIM FF, 19:00 IST)
 
-Generated 2026-12-31 15:30 IST by `skills/viral-2d-comedy/scripts/comedy_tracker.py`. Don't edit by hand.
+Generated 2026-12-31 17:50 IST by `skills/viral-2d-comedy/scripts/comedy_tracker.py`. Don't edit by hand.
 
 | | |
 |---|---|
-| Episodes made | 178 |
+| Episodes made | 206 |
 | On YouTube (scheduled/published) | 72 |
-| Rendered, waiting for upload | 106 |
+| Rendered, waiting for upload | 134 |
 | Not rendered yet | 0 |
-| With sound effects | 106 |
-| Last planned publish | 2027-06-25 19:00 IST |
-| Next batch starts | EP-179 on 2027-06-26 19:00 IST |
-| Source Shorts left unused | 386 of 746 (6 are 27 s or longer, 190 not measured) |
+| With sound effects | 134 |
+| Last planned publish | 2027-07-23 19:00 IST |
+| Next batch starts | EP-207 on 2027-07-24 19:00 IST |
+| Source Shorts left unused | 321 of 746 (90 are 27 s or longer, 100 not measured) |
 
 ## Upload queue (run in this order, one script per day after the quota reset)
 
@@ -33,6 +33,10 @@ Generated 2026-12-31 15:30 IST by `skills/viral-2d-comedy/scripts/comedy_tracker
 | `schedule_ep158_to_ep164.ps1` | EP-158 – EP-164 | 2027-06-05 → 2027-06-11 |
 | `schedule_ep165_to_ep171.ps1` | EP-165 – EP-171 | 2027-06-12 → 2027-06-18 |
 | `schedule_ep172_to_ep178.ps1` | EP-172 – EP-178 | 2027-06-19 → 2027-06-25 |
+| `schedule_ep179_to_ep185.ps1` | EP-179 – EP-185 | 2027-06-26 → 2027-07-02 |
+| `schedule_ep186_to_ep192.ps1` | EP-186 – EP-192 | 2027-07-03 → 2027-07-09 |
+| `schedule_ep193_to_ep199.ps1` | EP-193 – EP-199 | 2027-07-10 → 2027-07-16 |
+| `schedule_ep200_to_ep206.ps1` | EP-200 – EP-206 | 2027-07-17 → 2027-07-23 |
 
 ## Still to finish
 
@@ -144,6 +148,34 @@ Generated 2026-12-31 15:30 IST by `skills/viral-2d-comedy/scripts/comedy_tracker
 | EP-176 | 2027-06-23 19:00 | rendered | Pair Toote Hain… Par Hal Mere Kandhe Pe! 😂🌾 / Viral 2D Comedy EP-176 #shorts #funny | upload: run tools/schedule_ep172_to_ep178.ps1 after the 13:30 IST quota reset, then add to channel_manifest.json |
 | EP-177 | 2027-06-24 19:00 | rendered | Crore Sunte Hi… Network Gayab! 😂📵 / Viral 2D Comedy EP-177 #shorts #funny | upload: run tools/schedule_ep172_to_ep178.ps1 after the 13:30 IST quota reset, then add to channel_manifest.json |
 | EP-178 | 2027-06-25 19:00 | rendered | Baraat Kal… Taiyari Aaj! 😂🍥 / Viral 2D Comedy EP-178 #shorts #funny | upload: run tools/schedule_ep172_to_ep178.ps1 after the 13:30 IST quota reset, then add to channel_manifest.json |
+| EP-179 | 2027-06-26 19:00 | rendered | Baap Ke Paise Bachao… Chacha Ke Udao! 😂 / Viral 2D Comedy EP-179 #shorts #funny | upload: run tools/schedule_ep179_to_ep185.ps1 after the 13:30 IST quota reset, then add to channel_manifest.json |
+| EP-180 | 2027-06-27 19:00 | rendered | 15 August… 16 Tareekh Ko! 😂🇮🇳 / Viral 2D Comedy EP-180 #shorts #funny | upload: run tools/schedule_ep179_to_ep185.ps1 after the 13:30 IST quota reset, then add to channel_manifest.json |
+| EP-181 | 2027-06-28 19:00 | rendered | Insta Pe Purana Pyaar… Ghar Mein Hi! 😂📱 / Viral 2D Comedy EP-181 #shorts #funny | upload: run tools/schedule_ep179_to_ep185.ps1 after the 13:30 IST quota reset, then add to channel_manifest.json |
+| EP-182 | 2027-06-29 19:00 | rendered | Sanskari Beta… Alag Hi Level! 😂📚 / Viral 2D Comedy EP-182 #shorts #funny | upload: run tools/schedule_ep179_to_ep185.ps1 after the 13:30 IST quota reset, then add to channel_manifest.json |
+| EP-183 | 2027-06-30 19:00 | rendered | Kaun Pagal Hai? Faisla Ho Gaya! 😂⚖️ / Viral 2D Comedy EP-183 #shorts #funny | upload: run tools/schedule_ep179_to_ep185.ps1 after the 13:30 IST quota reset, then add to channel_manifest.json |
+| EP-184 | 2027-07-01 19:00 | rendered | Saari Jaanch Theek… Toh Postmortem Karwa Le! 😂🩺 / Viral 2D Comedy EP-184 #shorts | upload: run tools/schedule_ep179_to_ep185.ps1 after the 13:30 IST quota reset, then add to channel_manifest.json |
+| EP-185 | 2027-07-02 19:00 | rendered | Papa… Woh Khatam Ho Gaye… Santre! 😂🍊 / Viral 2D Comedy EP-185 #shorts #funny | upload: run tools/schedule_ep179_to_ep185.ps1 after the 13:30 IST quota reset, then add to channel_manifest.json |
+| EP-186 | 2027-07-03 19:00 | rendered | Rajai Chahiye… Ya Lugai? 😂 / Viral 2D Comedy EP-186 #shorts #funny | upload: run tools/schedule_ep186_to_ep192.ps1 after the 13:30 IST quota reset, then add to channel_manifest.json |
+| EP-187 | 2027-07-04 19:00 | rendered | Papa Ab Dost… Bhai Tarachand! 😂💍 / Viral 2D Comedy EP-187 #shorts #funny | upload: run tools/schedule_ep186_to_ep192.ps1 after the 13:30 IST quota reset, then add to channel_manifest.json |
+| EP-188 | 2027-07-05 19:00 | rendered | Report Mein TB… Papa Bole TV Kahan Hai? 😂📺 / Viral 2D Comedy EP-188 #shorts #funny | upload: run tools/schedule_ep186_to_ep192.ps1 after the 13:30 IST quota reset, then add to channel_manifest.json |
+| EP-189 | 2027-07-06 19:00 | rendered | ₹10 Na Diye… Toh Zameen De De! 😂🏡 / Viral 2D Comedy EP-189 #shorts #funny | upload: run tools/schedule_ep186_to_ep192.ps1 after the 13:30 IST quota reset, then add to channel_manifest.json |
+| EP-190 | 2027-07-07 19:00 | rendered | 3 Auratein… Kitni Roti? Zero! 😂🫓 / Viral 2D Comedy EP-190 #shorts #funny | upload: run tools/schedule_ep186_to_ep192.ps1 after the 13:30 IST quota reset, then add to channel_manifest.json |
+| EP-191 | 2027-07-08 19:00 | rendered | Poori Film… Snap Pe! 😂📱 / Viral 2D Comedy EP-191 #shorts #funny | upload: run tools/schedule_ep186_to_ep192.ps1 after the 13:30 IST quota reset, then add to channel_manifest.json |
+| EP-192 | 2027-07-09 19:00 | rendered | Beech Ki Maang = Don?! 😂💇 / Viral 2D Comedy EP-192 #shorts #funny | upload: run tools/schedule_ep186_to_ep192.ps1 after the 13:30 IST quota reset, then add to channel_manifest.json |
+| EP-193 | 2027-07-10 19:00 | rendered | Ek Subah Mein Do Cylinder Khatam! 😂 / Viral 2D Comedy EP-193 #shorts #funny | upload: run tools/schedule_ep193_to_ep199.ps1 after the 13:30 IST quota reset, then add to channel_manifest.json |
+| EP-194 | 2027-07-11 19:00 | rendered | Ekant Mein Bhi Dost Saath! 😂 / Viral 2D Comedy EP-194 #shorts #funny | upload: run tools/schedule_ep193_to_ep199.ps1 after the 13:30 IST quota reset, then add to channel_manifest.json |
+| EP-195 | 2027-07-12 19:00 | rendered | Pehle Khana… Phir Khabar! 😱 / Viral 2D Comedy EP-195 #shorts #funny | upload: run tools/schedule_ep193_to_ep199.ps1 after the 13:30 IST quota reset, then add to channel_manifest.json |
+| EP-196 | 2027-07-13 19:00 | rendered | Bed Ke Neeche Saanp… Beta Bhej Diya! 🐍😂 / Viral 2D Comedy EP-196 #shorts #funny | upload: run tools/schedule_ep193_to_ep199.ps1 after the 13:30 IST quota reset, then add to channel_manifest.json |
+| EP-197 | 2027-07-14 19:00 | rendered | Maa Ka Naukar Ya Bahu Ka Gulam? 😵 / Viral 2D Comedy EP-197 #shorts #funny | upload: run tools/schedule_ep193_to_ep199.ps1 after the 13:30 IST quota reset, then add to channel_manifest.json |
+| EP-198 | 2027-07-15 19:00 | rendered | Bike Do Warna Roz Been Bajaunga! 🏍️😂 / Viral 2D Comedy EP-198 #shorts #funny | upload: run tools/schedule_ep193_to_ep199.ps1 after the 13:30 IST quota reset, then add to channel_manifest.json |
+| EP-199 | 2027-07-16 19:00 | rendered | Pyase Baba Nikle Kabadi Wale! 😂 / Viral 2D Comedy EP-199 #shorts #funny | upload: run tools/schedule_ep193_to_ep199.ps1 after the 13:30 IST quota reset, then add to channel_manifest.json |
+| EP-200 | 2027-07-17 19:00 | rendered | Ek Hi Jagah Do Puncture! 😂🛞 / Viral 2D Comedy EP-200 #shorts #funny | upload: run tools/schedule_ep200_to_ep206.ps1 after the 13:30 IST quota reset, then add to channel_manifest.json |
+| EP-201 | 2027-07-18 19:00 | rendered | Chacha Ka Dharna, Bag Pehle Se Taiyaar! 😂🎒 / Viral 2D Comedy EP-201 #shorts #funny | upload: run tools/schedule_ep200_to_ep206.ps1 after the 13:30 IST quota reset, then add to channel_manifest.json |
+| EP-202 | 2027-07-19 19:00 | rendered | Nadi Mein Seb Ka Ped, Golu Bana Bandar! 😂🐒 / Viral 2D Comedy EP-202 #shorts #funny | upload: run tools/schedule_ep200_to_ep206.ps1 after the 13:30 IST quota reset, then add to channel_manifest.json |
+| EP-203 | 2027-07-20 19:00 | rendered | Reel Wali Ladki Kaun Hai?! 😂📱 / Viral 2D Comedy EP-203 #shorts #funny | upload: run tools/schedule_ep200_to_ep206.ps1 after the 13:30 IST quota reset, then add to channel_manifest.json |
+| EP-204 | 2027-07-21 19:00 | rendered | School Chhoda, Pheri Wala Bana! 😂📢 / Viral 2D Comedy EP-204 #shorts #funny | upload: run tools/schedule_ep200_to_ep206.ps1 after the 13:30 IST quota reset, then add to channel_manifest.json |
+| EP-205 | 2027-07-22 19:00 | rendered | Chacha Ko Chahiye Love Marriage! 😂😍 / Viral 2D Comedy EP-205 #shorts #funny | upload: run tools/schedule_ep200_to_ep206.ps1 after the 13:30 IST quota reset, then add to channel_manifest.json |
+| EP-206 | 2027-07-23 19:00 | rendered | Fail Hua To School Ka Kasoor! 😂📄 / Viral 2D Comedy EP-206 #shorts #funny | upload: run tools/schedule_ep200_to_ep206.ps1 after the 13:30 IST quota reset, then add to channel_manifest.json |
 
 ## On YouTube
 

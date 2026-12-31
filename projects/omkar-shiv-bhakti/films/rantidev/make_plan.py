@@ -21,7 +21,7 @@ VRIDDH = lambda x=0.7, acts=None, facing="left", **kw: c("vriddh", "old_man", x,
 PYASA = lambda x=0.7, acts=None, facing="left", **kw: c("pyasa", "man", x, facing, {"costume": "dhoti", "color": "black", "headwear": "none", "held": "none"}, acts, **kw)
 VISHNU = lambda x=0.5, acts=None, **kw: c("narayan", "vishnu", x, "right", {"pose": "darshan"}, acts, **{"scale": 0.9, **kw})
 SHIVA = lambda x=0.78, acts=None, **kw: c("shiva", "shiva", x, "left", {"pose": "stand"}, acts, **{"scale": 0.85, **kw})
-BRAHMA = lambda x=0.22, acts=None, **kw: c("brahma", "sage", x, "right", {"color": "ochre", "held": "manuscript", "headwear": "crown", "beard": "full"}, acts, **{"scale": 0.9, **kw})
+BRAHMA = lambda x=0.22, acts=None, **kw: c("brahma", "brahma", x, "right", None, acts, **{"scale": 0.9, **kw})
 
 f.thumb("दानी रन्तिदेव")
 f.shot(1, sky="dawn", set=BOX, title={"hindi": "राजा रन्तिदेव"},

@@ -6,23 +6,23 @@ Sources cited from the granth (Gita Press numbering) as known when writing, 2026
 
 | # | line | sense | granth, place |
 |---|---|---|---|
-| 1 | जब दो बालक, श्री राम की सभा में, रामायण गाने आए। | Two boys came to sing the Ramayana in Shri Ram's court | Uttara 94 |
-| 2 | वाल्मीकि जी के आश्रम में, माता सीता के, जुड़वाँ पुत्र पले, लव और कुश। | In Valmiki's ashram Sita's twin sons Lava and Kusha grew up | Uttara 66 |
-| 3 | गुरु ने उन्हें, वेद, धनुर्विद्या, और संगीत सिखाया। | The guru taught them Veda, archery and music | Bala 4.5-7 *(verify)* |
-| 4 | और सिखाई, वह कथा, जो उन्होंने स्वयं रची थी, रामायण। | And the katha he had himself composed, the Ramayana | Bala 4.3-6 |
-| 5 | उन दिनों, श्री राम, नैमिषारण्य में, अश्वमेध यज्ञ कर रहे थे। | Then Shri Ram was holding the Ashvamedha at Naimisharanya | Uttara 91-92 |
-| 6 | वाल्मीकि जी, शिष्यों को साथ लेकर, यज्ञ में पहुँचे। | Valmiki came to the yajna with his disciples | Uttara 93.1-4 |
-| 7 | गुरु बोले, जाओ, ऋषियों के बीच, और प्रभु के सामने, यह कथा, मधुर स्वर में गाओ। | The guru: go sing this katha sweetly among the rishis and before the Lord | Uttara 93.5-8 |
-| 8 | धन का लोभ मत करना, तुम, ऋषि कुमार हो। | Do not desire wealth; you are sons of the ashram | Uttara 93.11-12 |
-| 9 | वीणा लेकर, बालक, कथा गाने लगे। | With their vinas the boys began to sing | Uttara 94.1-3 |
-| 10 | उनका स्वर सुनकर, सब, मंत्रमुग्ध हो गए। | All who heard were spellbound | Uttara 94.4-5 |
-| 11 | श्री राम ने, बालकों को, राज सभा में बुलाया। | Shri Ram called the boys into the assembly | Uttara 94.6-10 |
-| 12 | बालकों ने, दिन प्रतिदिन, कथा के सर्ग गाए। | Day after day the boys sang the cantos | Uttara 94.19-21 *(verify)* |
-| 13 | श्री राम ने, उन्हें, अठारह हज़ार स्वर्ण मुद्राएँ देनी चाहीं। | Shri Ram wished to give them eighteen thousand gold coins | Uttara 94.25-26 |
-| 14 | बालक बोले, हम वनवासी हैं, फल फूल खाते हैं, स्वर्ण का क्या करेंगे? | The boys: we live in the forest on fruit; what would we do with gold? | Uttara 94.27-28 |
-| 15 | श्री राम ने पूछा, यह कथा, किसने रची? | Shri Ram asked: who composed this katha? | Uttara 94.29 |
-| 16 | बालक बोले, महर्षि वाल्मीकि ने, जिसमें, आपका ही चरित्र है। | The boys: Maharshi Valmiki; it is your own story | Uttara 94.30-31 |
-| 17 | तब श्री राम ने जाना, ये बालक, माता सीता के, पुत्र हैं। | Then Shri Ram knew them to be Sita's sons | Uttara 95.1-3 |
-| 18 | प्रभु का हृदय, प्रेम से, भर आया। | The Lord's heart filled with love | Uttara 95 |
+| 1 | जब दो बालक, श्री राम की सभा में, रामायण गाने आए। | Two boys came to sing the Ramayana in Shri Ram's court | Valmiki (sa.wikisource) Uttara 94.10-14 |
+| 2 | वाल्मीकि जी के आश्रम में, माता सीता के, जुड़वाँ पुत्र पले, लव और कुश। | In Valmiki's ashram Sita's twin sons Lava and Kusha grew up | Valmiki (sa.wikisource) Uttara 66.1-9 (twins born in Valmiki's ashram, named Kusha and Lava) |
+| 3 | गुरु ने देखा, वे वेदों में निपुण हैं, और संगीत के ज्ञाता हैं। | The guru saw they were proficient in the Vedas and versed in music | Valmiki (valmikiramayan.net) Bala 4.5-6, 4.10 |
+| 4 | और सिखाई, वह कथा, जो उन्होंने स्वयं रची थी, रामायण। | And the katha he had himself composed, the Ramayana | Valmiki (valmikiramayan.net) Bala 4.3-6 |
+| 5 | उन दिनों, श्री राम, नैमिषारण्य में, अश्वमेध यज्ञ कर रहे थे। | Then Shri Ram was holding the Ashvamedha at Naimisharanya | Valmiki (sa.wikisource) Uttara 91.15, 92.2 (Naimisha forest on the Gomati) |
+| 6 | वाल्मीकि जी, शिष्यों को साथ लेकर, यज्ञ में पहुँचे। | Valmiki came to the yajna with his disciples | Valmiki (sa.wikisource) Uttara 93.1-2 |
+| 7 | गुरु बोले, जाओ, ऋषियों के बीच, और प्रभु के सामने, यह कथा, मधुर स्वर में गाओ। | The guru: go sing this katha sweetly among the rishis and before the Lord | Valmiki (sa.wikisource) Uttara 93.5-7, 93.10, 93.16 |
+| 8 | धन का लोभ मत करना, तुम, ऋषि कुमार हो। | Do not desire wealth; you are sons of the ashram | Valmiki (sa.wikisource) Uttara 93.12 |
+| 9 | वीणा लेकर, बालक, कथा गाने लगे। | With their vinas the boys began to sing | Valmiki (sa.wikisource) Uttara 93.14 (strings, tantri), 94.1-3 |
+| 10 | उनका स्वर सुनकर, सब, मंत्रमुग्ध हो गए। | All who heard were spellbound | Valmiki (sa.wikisource) Uttara 94.11-15 |
+| 11 | श्री राम ने, बालकों को, राज सभा में बुलाया। | Shri Ram called the boys into the assembly | Valmiki (sa.wikisource) Uttara 94.4-10 |
+| 12 | बालकों ने, दिन प्रतिदिन, कथा के सर्ग गाए। | Day after day the boys sang the cantos | Valmiki (sa.wikisource) Uttara 93.11 (twenty sargas a day), 94.16-17 (first twenty sargas), 95.1 (Rama heard it many days) |
+| 13 | श्री राम ने, उन्हें, अठारह हज़ार स्वर्ण मुद्राएँ देनी चाहीं। | Shri Ram wished to give them eighteen thousand gold coins | Valmiki (sa.wikisource) Uttara 94.17-18 (Rama tells Lakshmana to give it) |
+| 14 | बालक बोले, हम वनवासी हैं, फल फूल खाते हैं, स्वर्ण का क्या करेंगे? | The boys: we live in the forest on fruit; what would we do with gold? | Valmiki (sa.wikisource) Uttara 94.19-20 |
+| 15 | श्री राम ने पूछा, यह कथा, किसने रची? | Shri Ram asked: who composed this katha? | Valmiki (sa.wikisource) Uttara 94.22-23 |
+| 16 | बालक बोले, महर्षि वाल्मीकि ने, जिसमें, आपका ही चरित्र है। | The boys: Maharshi Valmiki; it is your own story | Valmiki (sa.wikisource) Uttara 94.25-27 ("कृतानि गुरुणास्माकमृषिणा चरितं तव") |
+| 17 | तब श्री राम ने जाना, ये बालक, माता सीता के, पुत्र हैं। | Then Shri Ram knew them to be Sita's sons | Valmiki (sa.wikisource) Uttara 95.2 |
+| 18 | तब श्री राम ने, दूत भेजकर, महर्षि वाल्मीकि को, संदेश भिजवाया। | Then Shri Rama sent envoys with a message to Maharshi Valmiki | Line rewritten 2026-12-31 to follow the text (the old line added: the Lord's heart filling with love.). The text gives no such feeling: knowing them to be Sita's sons, Rama sends envoys to Valmiki asking that Sita take an oath of purity before the assembly the next morning (Valmiki (sa.wikisource) Uttara 95.2-6). |
 | 19 | जो कथा, प्रेम से गाई जाए, वह स्वयं, भगवान तक पहुँचती है। | Teaching | teaching |
 | 20 | जय सियाराम। | Jai Siyaram | jaikara |

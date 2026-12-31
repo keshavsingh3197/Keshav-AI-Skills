@@ -17,8 +17,8 @@ f.shot(2, sky="ember", set=[{"piece": "hills"}, {"piece": "smoke"}, {"piece": "g
              c("sp1", "warrior", 0.25, "right", {"side": "indian"}, [{"t": 1.6, "do": "exit_fade"}]), c("sp2", "warrior", 0.4, "right", {"side": "indian"}, [{"t": 1.8, "do": "exit_fade"}])],
        transition="dissolve", sfx=[{"t": 1.6, "kind": "thud"}], camera=cam(0.5))
 f.shot(3, sky="dusk", set=[{"piece": "hills"}, {"piece": "ground_mist"}], cast=[c("sagar", "king", 0.5, "right", {"color": "indigo"}, [{"t": 0.6, "do": "kneel", "dur": 1}, {"t": 2.4, "do": "raise_arm"}])], camera=cam(0.5))
-f.shot(4, sky="dusk", set=[{"piece": "hills"}, {"piece": "lamp", "x": 0.5}], cast=[c("anshu", "king", 0.3, "right", {"color": "teal"}, [{"t": 0.4, "do": "pranam"}]),
-       c("dilip", "king", 0.7, "left", {"color": "oxblood"}, [{"t": 1.6, "do": "bow"}])], camera=cam(0.5))
+f.shot(4, sky="dusk", set=[{"piece": "hills"}, {"piece": "lamp", "x": 0.5}], cast=[c("anshu", "king", 0.3, "right", {"color": "teal"}, [{"t": 0.4, "do": "pranam"}, {"t": 2.6, "do": "bow"}]),
+       c("dilip", "king", 0.7, "left", {"color": "oxblood"}, [{"t": 1.6, "do": "close_eyes", "dur": 1.4}])], camera=cam(0.5))
 f.shot(5, sky="dawn", set=[{"piece": "palace", "x": 0.85}, {"piece": "hills"}], cast=[BHAG(0.6, [{"t": 0.3, "do": "turn"}, {"t": 0.8, "do": "walk", "to": 0.2, "dur": 2.6}], "left")], transition="dissolve", camera=cam(0.45))
 f.shot(6, sky="predawn", set=KAIL + [{"piece": "sunrise", "x": 0.75, "y": 0.4}], cast=[TAPASVI(0.4, [{"t": 0.6, "do": "close_eyes", "dur": 1}, {"t": 2.0, "do": "pranam"}])],
        camera=cam(0.45, 0.5, 0.05, "pan_left"))

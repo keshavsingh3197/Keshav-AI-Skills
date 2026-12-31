@@ -6,23 +6,23 @@ Sources cited from the granth (Gita Press numbering) as known when writing, 2026
 
 | # | line | sense | granth, place |
 |---|---|---|---|
-| 1 | जब एक पत्ते से, संसार के स्वामी तृप्त हो गए। | The Lord of the world was satisfied by one leaf | Vana Parva, Durvasa episode |
-| 2 | वनवास में, सूर्य देव ने युधिष्ठिर को, एक अक्षय पात्र दिया था। | In exile Surya gave Yudhishthira an inexhaustible vessel | Vana Parva 3 |
-| 3 | जब तक द्रौपदी भोजन न कर लें, उसका अन्न कभी खत्म नहीं होता था। | Its food never ran out until Draupadi had eaten | Vana Parva 3 |
-| 4 | दुर्योधन ने छल सोचा, और ऋषि दुर्वासा को, शिष्यों सहित पांडवों के पास भेजा। | Duryodhana sent Durvasa and his disciples to the Pandavas | Vana Parva, Durvasa episode *(verify)* |
-| 5 | दुर्वासा पहुँचे, तब द्रौपदी भोजन कर चुकी थीं, पात्र खाली था। | They arrived after Draupadi had eaten | same |
-| 6 | ऋषि बोले, हम स्नान करके आते हैं, भोजन तैयार रखना। | We will bathe; keep food ready | same |
-| 7 | द्रौपदी घबरा गईं, भोजन न मिला, तो ऋषि श्राप दे देंगे। | Draupadi feared the sage's curse | same |
-| 8 | उन्होंने मन से पुकारा, हे कृष्ण, हे गोविंद, रक्षा करो। | She called to Krishna in her heart | same |
-| 9 | उसी क्षण, श्री कृष्ण वहाँ आ पहुँचे। | At once Krishna came | same |
-| 10 | बोले, सखी, बड़ी भूख लगी है, पहले मुझे कुछ खिलाओ। | Friend, I am hungry; feed me first | same |
-| 11 | द्रौपदी लज्जा से बोलीं, प्रभु, पात्र में तो कुछ भी नहीं बचा। | Ashamed: nothing is left in the vessel | same |
-| 12 | प्रभु बोले, ज़रा पात्र लाओ तो। | Bring the vessel | same |
-| 13 | पात्र के किनारे, साग का एक पत्ता लगा था। | A leaf of greens clung to its rim | same |
-| 14 | प्रभु ने वही पत्ता खाया, और कहा, विश्व के आत्मा, तृप्त हों। | He ate it: may the Self of the world be satisfied | same |
-| 15 | उधर नदी में, दुर्वासा और सारे शिष्यों के पेट भर गए। | At the river the sage and disciples felt full | same |
-| 16 | किसी को भी, भोजन की इच्छा न रही। | No one wanted food | same |
-| 17 | पांडवों के सामने जाने में लज्जित होकर, वे चुपचाप चले गए। | Ashamed to face the Pandavas, they left quietly | same |
-| 18 | पत्रं पुष्पं फलं तोयं, यो मे भक्त्या प्रयच्छति। | Teaching verse | Bhagavad Gita 9.26 |
-| 19 | जो प्रेम से एक पत्ता भी दे, प्रभु उसे प्रेम से स्वीकार करते हैं। | Meaning | Gita 9.26 |
+| 1 | जब साग और अन्न के, एक कण से, संसार के स्वामी तृप्त हो गए। | When the Lord of the world was satisfied by one particle of greens and rice | Line rewritten 2026-12-31 to follow the text (the old line added: 'एक पत्ते से' (by one leaf)).: Ganguli Vana Sec. CCLXI (vulgate only; the Durvasa episode is not in the Critical Ed.) says Krishna ate 'a particle of rice and vegetable sticking at its rim'; the Lord being satisfied and the sages filled is in the text |
+| 2 | वनवास में, सूर्य देव ने युधिष्ठिर को, एक अक्षय पात्र दिया था। | In exile Surya gave Yudhishthira an inexhaustible vessel | Vana Parva, Ganguli Sec. III: Surya (Vivaswan) appears to Yudhishthira: 'accept this copper-vessel which I give unto thee' |
+| 3 | जब तक द्रौपदी भोजन न कर लें, उसका अन्न कभी खत्म नहीं होता था। | Its food never ran out until Draupadi had eaten | Ganguli Vana Sec. III: 'as long as Panchali will hold this vessel, without partaking of its contents' the food is inexhaustible; after she had eaten, 'the day's food became exhausted' |
+| 4 | दुर्योधन ने छल सोचा, और ऋषि दुर्वासा को, शिष्यों सहित पांडवों के पास भेजा। | Duryodhana sent Durvasa and his disciples to the Pandavas | Ganguli Vana Sec. CCLX: Durvasa (with ten thousand disciples), pleased, offers a boon; Duryodhana asks him to visit Yudhishthira after Draupadi has eaten |
+| 5 | दुर्वासा पहुँचे, तब द्रौपदी भोजन कर चुकी थीं, पात्र खाली था। | They arrived after Draupadi had eaten | Ganguli Vana Sec. CCLXI: Durvasa came when Draupadi 'was reposing herself after her meal'; she later says 'as I have already taken my meal today, there is no food in it now' |
+| 6 | ऋषि बोले, हम स्नान करके आते हैं, भोजन तैयार रखना। | We will bathe; keep food ready | Ganguli Vana Sec. CCLXI: Yudhishthira says 'Return quick... after performing thy diurnal ablutions'; the disciples later say 'Having bade the king make our meals ready, we have come hither for a bath' |
+| 7 | द्रौपदी चिंतित हो गईं, इतने ऋषियों का भोजन, अब कहाँ से आए? | Draupadi grew anxious: where would food for so many rishis come from? | Line rewritten 2026-12-31 to follow the text (the old line added: fear of the sage's curse in Draupadi's mind).: Ganguli Vana Sec. CCLXI says only that she 'was in great anxiety about the food' and found 'means there were none for providing a feast' (the curse framing is Duryodhana's and Karna's, Sec. CCLX) |
+| 8 | उन्होंने मन से पुकारा, हे कृष्ण, हे वासुदेव, रक्षा करो। | She called in her heart: O Krishna, O Vasudeva, protect us | Line rewritten 2026-12-31 to follow the text (the old line added: 'हे गोविंद' in her prayer).: Ganguli Vana Sec. CCLXI: she 'inwardly prayed': 'Krishna, O Krishna, of mighty arms, O son of Devaki... O Vasudeva... I seek thy protection'; the name Govinda is used later by the Pandavas |
+| 9 | उसी क्षण, श्री कृष्ण वहाँ आ पहुँचे। | At once Krishna came | Ganguli Vana Sec. CCLXI: Kesava 'instantly repaired to that place leaving the bed of Rukmini' |
+| 10 | बोले, बड़ी भूख लगी है, पहले मुझे कुछ खिलाओ। | He said: I am very hungry, first give me something to eat | Line rewritten 2026-12-31 to follow the text (the old line added: the address 'सखी' (friend)).: Ganguli Vana Sec. CCLXI: 'I am very much afflicted with hunger, do thou give me some food without delay, and then thou mayst go about thy work' |
+| 11 | द्रौपदी लज्जा से बोलीं, प्रभु, पात्र में तो कुछ भी नहीं बचा। | Ashamed: nothing is left in the vessel | Ganguli Vana Sec. CCLXI: 'Krishna became confused': 'The sun-given vessel remains full till I finish my meal... there is no food in it now' |
+| 12 | प्रभु बोले, ज़रा पात्र लाओ तो। | Bring the vessel | Ganguli Vana Sec. CCLXI: 'go thou quickly to fetch the vessel and show it to me' |
+| 13 | पात्र के किनारे, साग और अन्न का, एक कण लगा था। | A particle of greens and rice clung to the vessel's rim | Line rewritten 2026-12-31 to follow the text (the old line added: 'साग का एक पत्ता' (a leaf of greens)).: Ganguli Vana Sec. CCLXI: 'a particle of rice and vegetable sticking at its rim' |
+| 14 | प्रभु ने वही कण खाया, और कहा, विश्व के आत्मा, श्री हरि, तृप्त हों। | The Lord ate that particle and said: may Hari, soul of the universe, be satisfied | Line rewritten 2026-12-31 to follow the text (the old line added: 'वही पत्ता' (the leaf), see row 13).; the words are supported: Ganguli Vana Sec. CCLXI: 'May it please the god Hari, the soul of the Universe... be satiated with this' |
+| 15 | उधर नदी में, दुर्वासा और सारे शिष्यों के पेट भर गए। | At the river the sage and disciples felt full | Ganguli Vana Sec. CCLXI: in the river the ascetics 'felt their stomachs to be full' |
+| 16 | किसी को भी, भोजन की इच्छा न रही। | No one wanted food | Ganguli Vana Sec. CCLXI: 'how... can we eat anything now, for our stomachs seem to be full to the throat' |
+| 17 | पांडवों के क्रोध से डरकर, वे सब, चुपचाप भाग गए। | Fearing the Pandavas' anger, they all quietly fled | Line rewritten 2026-12-31 to follow the text (the old line added: 'लज्जित होकर ... चुपचाप चले गए' (left quietly, ashamed)).: Ganguli Vana Sec. CCLXI: Durvasa feared the Pandavas ('Would not the Pandavas destroy us...?', 'run away quickly without seeing them'); the disciples 'became greatly afraid of the Pandavas and fled away in all directions' |
+| 18 | पत्रं पुष्पं फलं तोयं, यो मे भक्त्या प्रयच्छति। | Teaching verse | Bhagavad Gita 9.26 (vedabase.io): 'patraṁ puṣpaṁ phalaṁ toyaṁ yo me bhaktyā prayacchati', matches word for word |
+| 19 | जो प्रेम से एक पत्ता भी दे, प्रभु उसे प्रेम से स्वीकार करते हैं। | Meaning | Bhagavad Gita 9.26 (meaning; 'I will accept it') |
 | 20 | जय श्री कृष्ण। | Jai Shri Krishna | jaikara |

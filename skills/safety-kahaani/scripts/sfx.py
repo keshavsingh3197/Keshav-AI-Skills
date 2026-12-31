@@ -39,6 +39,11 @@ BUILTIN = {
     "thunder": ["thunder_rumble.ogg"],
     "knock": ["thud_soft.ogg"],  # a real soft impact, played three times as a knock on a door
     "thud": ["thud_soft.ogg"],
+    "fire": ["fire_crackle_ahriik.ogg"],
+    "splash": ["splash_petenice.ogg"],
+    "river": ["water_flow_burghrecords.ogg"],
+    "wind": ["wind_crashoverride6.ogg"],
+    "phone_ring": [os.path.join("..", "..", "..", "viral-2d-comedy", "assets", "sfx", "phone_ring.ogg")],  # CC0, comedy skill
 }
 # how a kind is played: bed level (RMS while someone speaks / between lines) or one-shot level and repeat pattern
 BEDS = {"rain": (0.020, 0.042), "storm": (0.020, 0.045), "crowd": (0.015, 0.032), "traffic": (0.014, 0.028),
