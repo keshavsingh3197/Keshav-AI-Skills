@@ -28,7 +28,7 @@ description: >-
 
 ## After every change (render, upload, new item)
 
-1. Regenerate with the project's generator (for KESHAV ANIM FF: `python tracker.py --out <repo>/projects/keshav-anim-ff`
+1. Regenerate with the project's generator (safety stories: `python tracker.py --out <repo>/projects/keshav-anim-ff`; comedy: `python skills/viral-2d-comedy/scripts/comedy_tracker.py`;
    from the working folder). Don't hand-edit statuses.
 2. `python -I -X utf8 skills/project-tracker/scripts/tracker_status.py --check` must say `trackers ok`.
 3. Copy changed skill files (stories, storyboards) into `skills/<skill>/`, commit, push. Branch first if on `main`.

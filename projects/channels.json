@@ -9,7 +9,7 @@
       "content": "Animated safety stories and comedy, Hindi",
       "slots": [
         { "time": "12:30", "series": "POV Safety shorts", "format": "9:16 short", "project": "keshav-anim-ff", "series_key": "pov_shorts" },
-        { "time": "19:00", "series": "Viral 2D comedy shorts", "format": "9:16 short", "tracked": "AnimStudio (Keshav-AnimStudio-AI), not in this repo yet" },
+        { "time": "19:00", "series": "Viral 2D comedy shorts", "format": "9:16 short", "project": "viral-2d-comedy", "series_key": "comedy_shorts" },
         { "time": "21:00", "series": "Raat Ki Kahaani", "format": "16:9 long story", "project": "keshav-anim-ff", "series_key": "raat_ki_kahaani" }
       ]
     },

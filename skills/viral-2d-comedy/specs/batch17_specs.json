@@ -1,0 +1,1333 @@
+[
+ {
+  "dir": "ep118_bhookhi_biwi_qH9WsaNqfKU",
+  "n": 118,
+  "slug": "ep118_bhookhi_biwi",
+  "banner": "बाहर भूख हड़ताल… घर में दावत! 😂🍛",
+  "base": "Ep118_ViralSquad_Bhookhi_Biwi_Toon2D",
+  "scene": "scenes/ep01_jijaji/place - Village Gali.png",
+  "cast": {
+   "naveen": [
+    "Naveen",
+    "raccoon",
+    "पति नवीन",
+    "#dc2626",
+    "white polo t-shirt, shorts"
+   ],
+   "meena": [
+    "Meena",
+    "woman",
+    "रूठी मीना",
+    "#0d9488",
+    "teal suit with dupatta over head"
+   ],
+   "dost": [
+    "Bhola",
+    "scholar",
+    "दोस्त भोला",
+    "#a855f7",
+    "pink t-shirt"
+   ]
+  },
+  "captions": [
+   [
+    0.16,
+    6.2,
+    "naveen",
+    "बाबू, चलो घर! 🙏"
+   ],
+   [
+    6.36,
+    12.0,
+    "naveen",
+    "बाबू देखो, चलो प्लीज़… ऐसे मुंह मत फुलाओ! 🥺"
+   ],
+   [
+    12.2,
+    17.6,
+    "naveen",
+    "बाबू, बस पांच रोटी खा लो — मान जाओ ना! 🫓"
+   ],
+   [
+    19.56,
+    24.3,
+    "meena",
+    "मत खाऊंगी! मना है खाना… 😤"
+   ],
+   [
+    24.56,
+    31.0,
+    "dost",
+    "कितने दिन से भाभी ने रोटी ना खाई? 🤔"
+   ],
+   [
+    32.92,
+    37.3,
+    "naveen",
+    "अरे, ना पता… बहुत दिन हो गए! 😩"
+   ],
+   [
+    37.48,
+    46.2,
+    "dost",
+    "तू ना — तेरी दोस्ती की क़सम! बेचारी तेरे मारे घर भूखी बैठी होगी… चल, घर देख के आते हैं! 🏠"
+   ],
+   [
+    46.44,
+    49.0,
+    "naveen",
+    "चल! 🏃"
+   ],
+   [
+    49.16,
+    53.0,
+    "naveen",
+    "अरे… ये क्या?! 😳"
+   ],
+   [
+    53.4,
+    59.4,
+    "meena",
+    "😋 (रोटी, दाल, सब्ज़ी… सब साफ़!) 🍛"
+   ],
+   [
+    59.8,
+    63.1,
+    "outro",
+    "हाहाहा!! बाहर भूख हड़ताल, घर में दावत!! 😂🍛"
+   ]
+  ],
+  "stickers": [
+   [
+    "stk_roti",
+    "5 रोटी खा लो! 🫓",
+    "#7c3aed",
+    "#ffffff"
+   ],
+   [
+    "stk_bhookhi",
+    "बेचारी भूखी होगी… 🥺",
+    "#2563eb",
+    "#ffffff"
+   ],
+   [
+    "stk_dawat",
+    "घर में दावत! 🍛😋",
+    "#facc15",
+    "#111827"
+   ]
+  ],
+  "acts": [
+   {
+    "t": [
+     0.0,
+     24.56
+    ],
+    "who": [
+     [
+      "naveen",
+      "sad",
+      "sad",
+      "plead",
+      "plead"
+     ],
+     [
+      "meena",
+      "angry",
+      "angry",
+      "hands-on-hips",
+      "explain"
+     ]
+    ],
+    "stk": [
+     [
+      "stk_roti",
+      12.5,
+      17.6
+     ]
+    ]
+   },
+   {
+    "t": [
+     24.56,
+     46.44
+    ],
+    "z": [
+     1.04,
+     1.11
+    ],
+    "who": [
+     [
+      "naveen",
+      "sad",
+      "sad",
+      "shrug",
+      "explain"
+     ],
+     [
+      "dost",
+      "neutral",
+      "sad",
+      "think",
+      "explain"
+     ]
+    ],
+    "stk": [
+     [
+      "stk_bhookhi",
+      40.0,
+      46.2
+     ]
+    ]
+   },
+   {
+    "t": [
+     46.44,
+     53.4
+    ],
+    "z": [
+     1.05,
+     1.12
+    ],
+    "speedlines": true,
+    "who": [
+     [
+      "naveen",
+      "surprised",
+      "shock",
+      "wave",
+      "cower"
+     ],
+     [
+      "dost",
+      "surprised",
+      "surprised",
+      "think",
+      "think"
+     ]
+    ]
+   },
+   {
+    "t": [
+     53.4,
+     63.321
+    ],
+    "z": [
+     1.06,
+     1.15
+    ],
+    "p": [
+     -0.03,
+     0.04
+    ],
+    "shake": [
+     53.4,
+     55.0
+    ],
+    "who": [
+     [
+      "naveen",
+      "shock",
+      "shock",
+      "facepalm",
+      "facepalm"
+     ],
+     [
+      "meena",
+      "laugh",
+      "laugh",
+      "laugh",
+      "laugh"
+     ],
+     [
+      "dost",
+      "laugh",
+      "laugh",
+      "laugh",
+      "laugh"
+     ]
+    ],
+    "stk": [
+     [
+      "stk_dawat",
+      53.6,
+      59.4
+     ]
+    ]
+   }
+  ],
+  "thumb": {
+   "lines": [
+    "भूखी बैठी",
+    "होगी…",
+    "दावत! 😂"
+   ],
+   "badge": "बाहर हड़ताल, घर में दावत!!",
+   "actors": [
+    [
+     "naveen",
+     "shock",
+     "cower"
+    ],
+    [
+     "meena",
+     "laugh",
+     "laugh"
+    ]
+   ]
+  },
+  "title": "Biwi Bhookhi Baithi Hogi… Ya Nahi? 😂🍛 | Viral 2D Comedy EP-118 #shorts #funny",
+  "desc": "रूठी मीना खाना ना खाए — नवीन मनाता रहा: 'बाबू, बस पांच रोटी खा लो!' 🫓\nदोस्त बोला — 'बेचारी तेरे मारे घर भूखी बैठी होगी!' — घर पहुंचे तो… दावत चल रही थी! 😂🍛\n\n⏱️ Comedy Beats:\n0:00 बाबू, चलो घर! 🙏\n0:12 पांच रोटी खा लो! 🫓\n0:19 मत खाऊंगी! 😤\n0:37 भूखी बैठी होगी! 🥺\n0:53 घर में दावत! 😋\n\n🎨 Viral Squad 2D Comedy Series ({TAG}) — Subscribe for Daily Viral Comedy Shorts!\n\n#shorts #funny #comedy #2danimation #desicomedy #naveencomedy #husbandwife #indiananimation #hindicomedy #viral",
+  "tags": [
+   "rooth gayi biwi comedy",
+   "husband wife comedy hindi",
+   "desi 2d comedy shorts",
+   "hindi cartoon comedy",
+   "bhookh hadtal comedy",
+   "funny hindi animation",
+   "village couple comedy animation",
+   "viral comedy animation 2027"
+  ]
+ },
+ {
+  "dir": "ep119_papa_khel_n3nCAbBMQ3Q",
+  "n": 119,
+  "slug": "ep119_papa_khel",
+  "banner": "गर्लफ्रेंड मिलवाई… पापा ने खेल बदल दिया! 😂",
+  "base": "Ep119_ViralSquad_Papa_Ne_Khel_Badla_Toon2D",
+  "scene": "scenes/ep01_jijaji/place - Village Car Lane.png",
+  "cast": {
+   "naveen": [
+    "Naveen",
+    "raccoon",
+    "बेटा नवीन",
+    "#dc2626",
+    "black shirt, black pants"
+   ],
+   "pinki": [
+    "Pinki",
+    "woman",
+    "पिंकी",
+    "#db2777",
+    "red suit with dupatta"
+   ],
+   "papa": [
+    "Papa",
+    "elder",
+    "स्मार्ट पापा",
+    "#b45309",
+    "cream kurta, white gamchha"
+   ]
+  },
+  "captions": [
+   [
+    2.72,
+    5.0,
+    "naveen",
+    "चलो, आज पापा से मिलवाता हूं! 😍"
+   ],
+   [
+    5.12,
+    12.0,
+    "pinki",
+    "तुम्हारे पापा मान जाएंगे ना? 🥺"
+   ],
+   [
+    12.2,
+    15.8,
+    "naveen",
+    "अरे टेंशन मत ले! मेरे पापा बहुत कूल हैं! 😎"
+   ],
+   [
+    16.08,
+    19.5,
+    "naveen",
+    "पापा! ज़रा बाहर आना! 📢"
+   ],
+   [
+    19.6,
+    21.8,
+    "papa",
+    "हां? क्या हुआ? 🤨"
+   ],
+   [
+    21.92,
+    25.4,
+    "naveen",
+    "पापा, ये पिंकी है… मुझे इससे शादी करनी है! 💍"
+   ],
+   [
+    25.6,
+    30.0,
+    "pinki",
+    "नमस्ते अंकल जी! 🙏"
+   ],
+   [
+    30.2,
+    38.8,
+    "papa",
+    "अरे वाह! कितनी संस्कारी लड़की है… बेटा, तू ज़रा अंदर जा, हम बात कर लेते हैं! 😏"
+   ],
+   [
+    39.08,
+    41.0,
+    "naveen",
+    "रुको ज़रा… 🤨"
+   ],
+   [
+    41.2,
+    50.5,
+    "naveen",
+    "पापा?! ये क्या खेल चल रहा है?! 😱"
+   ],
+   [
+    51.0,
+    58.0,
+    "papa",
+    "बेटा… पिकनिक पे चल रहे हैं — तू घर संभाल! 😎🧺"
+   ],
+   [
+    58.3,
+    61.3,
+    "outro",
+    "हाहाहा!! पापा ने खेल ही बदल दिया!! 😂"
+   ]
+  ],
+  "stickers": [
+   [
+    "stk_milwa",
+    "पापा से मिलवाऊंगा! 😍",
+    "#db2777",
+    "#ffffff"
+   ],
+   [
+    "stk_sanskari",
+    "कितनी संस्कारी! 😏",
+    "#7c3aed",
+    "#ffffff"
+   ],
+   [
+    "stk_khel",
+    "पापा ने खेल बदला! 😱",
+    "#facc15",
+    "#111827"
+   ]
+  ],
+  "acts": [
+   {
+    "t": [
+     0.0,
+     16.08
+    ],
+    "hearts": true,
+    "who": [
+     [
+      "naveen",
+      "happy",
+      "happy",
+      "nod",
+      "explain"
+     ],
+     [
+      "pinki",
+      "sad",
+      "sad",
+      "plead",
+      "plead"
+     ]
+    ],
+    "stk": [
+     [
+      "stk_milwa",
+      3.0,
+      8.0
+     ]
+    ]
+   },
+   {
+    "t": [
+     16.08,
+     39.08
+    ],
+    "z": [
+     1.04,
+     1.11
+    ],
+    "who": [
+     [
+      "naveen",
+      "happy",
+      "happy",
+      "nod",
+      "explain"
+     ],
+     [
+      "pinki",
+      "happy",
+      "happy",
+      "plead",
+      "plead"
+     ],
+     [
+      "papa",
+      "surprised",
+      "happy",
+      "think",
+      "explain"
+     ]
+    ],
+    "stk": [
+     [
+      "stk_sanskari",
+      30.5,
+      36.0
+     ]
+    ]
+   },
+   {
+    "t": [
+     39.08,
+     61.486
+    ],
+    "z": [
+     1.06,
+     1.15
+    ],
+    "p": [
+     -0.03,
+     0.04
+    ],
+    "shake": [
+     41.2,
+     43.0
+    ],
+    "hearts": true,
+    "who": [
+     [
+      "naveen",
+      "shock",
+      "shock",
+      "facepalm",
+      "facepalm"
+     ],
+     [
+      "papa",
+      "happy",
+      "laugh",
+      "hands-on-hips",
+      "explain"
+     ],
+     [
+      "pinki",
+      "happy",
+      "happy",
+      "wave",
+      "wave"
+     ]
+    ],
+    "stk": [
+     [
+      "stk_khel",
+      41.5,
+      50.0
+     ]
+    ]
+   }
+  ],
+  "thumb": {
+   "lines": [
+    "पापा ने",
+    "खेल बदला!",
+    "😱😂"
+   ],
+   "badge": "पिकनिक पापा के साथ?!",
+   "actors": [
+    [
+     "naveen",
+     "shock",
+     "facepalm"
+    ],
+    [
+     "papa",
+     "happy",
+     "hands-on-hips"
+    ]
+   ]
+  },
+  "title": "Papa Ne Khel Hi Badal Diya! 😂 | Viral 2D Comedy EP-119 #shorts #funny",
+  "desc": "नवीन गर्लफ्रेंड पिंकी को पापा से मिलवाने लाया — 'मेरे पापा बहुत कूल हैं!' 😎\nपापा बोले 'कितनी संस्कारी लड़की है, तू अंदर जा!' — और फिर पापा ही पिकनिक पे निकल गए! 😂\n\n⏱️ Comedy Beats:\n0:02 पापा से मिलवाता हूं! 😍\n0:16 पापा, बाहर आना! 📢\n0:21 इससे शादी करनी है! 💍\n0:30 तू अंदर जा! 😏\n0:41 ये क्या खेल है?! 😱\n\n🎨 Viral Squad 2D Comedy Series ({TAG}) — Subscribe for Daily Viral Comedy Shorts!\n\n#shorts #funny #comedy #2danimation #desicomedy #naveencomedy #papacomedy #indiananimation #hindicomedy #viral",
+  "tags": [
+   "papa ne khel badal diya",
+   "girlfriend papa comedy hindi",
+   "desi 2d comedy shorts",
+   "hindi cartoon comedy",
+   "papa beta comedy",
+   "funny hindi animation",
+   "love comedy animation",
+   "viral comedy animation 2027"
+  ]
+ },
+ {
+  "dir": "ep120_tau_thumka_urSyRV3lobw",
+  "n": 120,
+  "slug": "ep120_tau_thumka",
+  "banner": "क्या नाचती है यार… अरे ये तो ताऊ हैं! 😂💃",
+  "base": "Ep120_ViralSquad_Tau_Ka_Thumka_Toon2D",
+  "scene": "scenes/expansion/place - Shaadi Tent Pandal.png",
+  "cast": {
+   "naveen": [
+    "Naveen",
+    "raccoon",
+    "बाराती नवीन",
+    "#dc2626",
+    "white vest, black pants, white safa"
+   ],
+   "tau": [
+    "Tau",
+    "elder",
+    "नचनिया ताऊ",
+    "#eab308",
+    "yellow saree with ghoonghat, bangles"
+   ],
+   "dost": [
+    "Bhola",
+    "scholar",
+    "बाराती भोला",
+    "#2563eb",
+    "white vest, dhoti"
+   ]
+  },
+  "captions": [
+   [
+    3.0,
+    10.0,
+    "dost",
+    "ओए! आज तो धमाल होगा — शादी का नाच शुरू! 💃🥁"
+   ],
+   [
+    12.0,
+    24.0,
+    "naveen",
+    "🎵 (साड़ी वाली ने तो ठुमके लगा दिए…) 🎵"
+   ],
+   [
+    25.92,
+    30.8,
+    "dost",
+    "अरे वाह, क्या नाचती है यार! 😍"
+   ],
+   [
+    31.12,
+    36.0,
+    "naveen",
+    "नहीं नहीं नहीं… यहां कुछ तो गड़बड़ है! 🤨"
+   ],
+   [
+    36.2,
+    45.5,
+    "naveen",
+    "अबे ये तो ताऊ हैं!! 😱"
+   ],
+   [
+    46.0,
+    49.8,
+    "outro",
+    "हाहाहा!! ताऊ का ठुमका, लाठी का झटका!! 😂🪵"
+   ]
+  ],
+  "stickers": [
+   [
+    "stk_naach",
+    "शादी का नाच! 💃",
+    "#db2777",
+    "#ffffff"
+   ],
+   [
+    "stk_wah",
+    "क्या नाचती है! 😍",
+    "#7c3aed",
+    "#ffffff"
+   ],
+   [
+    "stk_tau",
+    "ये तो ताऊ हैं!! 😱",
+    "#facc15",
+    "#111827"
+   ]
+  ],
+  "acts": [
+   {
+    "t": [
+     0.0,
+     25.92
+    ],
+    "hearts": true,
+    "who": [
+     [
+      "naveen",
+      "laugh",
+      "laugh",
+      "clap",
+      "clap"
+     ],
+     [
+      "tau",
+      "happy",
+      "happy",
+      "wave",
+      "wave"
+     ],
+     [
+      "dost",
+      "laugh",
+      "happy",
+      "clap",
+      "explain"
+     ]
+    ],
+    "stk": [
+     [
+      "stk_naach",
+      4.0,
+      10.0
+     ]
+    ]
+   },
+   {
+    "t": [
+     25.92,
+     36.2
+    ],
+    "z": [
+     1.04,
+     1.12
+    ],
+    "who": [
+     [
+      "naveen",
+      "neutral",
+      "surprised",
+      "think",
+      "think"
+     ],
+     [
+      "tau",
+      "happy",
+      "happy",
+      "wave",
+      "wave"
+     ],
+     [
+      "dost",
+      "happy",
+      "happy",
+      "clap",
+      "explain"
+     ]
+    ],
+    "stk": [
+     [
+      "stk_wah",
+      26.0,
+      30.8
+     ]
+    ]
+   },
+   {
+    "t": [
+     36.2,
+     49.993
+    ],
+    "z": [
+     1.06,
+     1.15
+    ],
+    "p": [
+     -0.03,
+     0.04
+    ],
+    "shake": [
+     36.2,
+     38.5
+    ],
+    "speedlines": true,
+    "who": [
+     [
+      "naveen",
+      "shock",
+      "shock",
+      "cower",
+      "cower"
+     ],
+     [
+      "tau",
+      "angry",
+      "angry",
+      "slap-swing",
+      "slap-swing"
+     ],
+     [
+      "dost",
+      "shock",
+      "shock",
+      "cower",
+      "cower"
+     ]
+    ],
+    "stk": [
+     [
+      "stk_tau",
+      36.5,
+      45.0
+     ]
+    ]
+   }
+  ],
+  "thumb": {
+   "lines": [
+    "क्या नाचती",
+    "है यार…",
+    "ताऊ?! 😂"
+   ],
+   "badge": "ताऊ का ठुमका!! 💃",
+   "actors": [
+    [
+     "naveen",
+     "shock",
+     "cower"
+    ],
+    [
+     "tau",
+     "angry",
+     "hands-on-hips"
+    ]
+   ]
+  },
+  "title": "Kya Naachti Hai Yaar… Ye To Tau Hai! 😂💃 | Viral 2D Comedy EP-120 #shorts #funny",
+  "desc": "शादी में साड़ी वाली ने ऐसे ठुमके लगाए कि बाराती बोले — 'क्या नाचती है यार!' 😍\n…फिर घूंघट हटा तो निकले ताऊ! और फिर चली ताऊ की लाठी! 😂🪵\n\n⏱️ Comedy Beats:\n0:03 नाच शुरू! 💃\n0:12 ठुमके! 🎵\n0:25 क्या नाचती है! 😍\n0:31 कुछ तो गड़बड़ है! 🤨\n0:36 ये तो ताऊ हैं! 😱\n\n🎨 Viral Squad 2D Comedy Series ({TAG}) — Subscribe for Daily Viral Comedy Shorts!\n\n#shorts #funny #comedy #2danimation #desicomedy #naveencomedy #shaadicomedy #indiananimation #hindicomedy #viral",
+  "tags": [
+   "tau ka thumka comedy",
+   "shaadi naach comedy hindi",
+   "desi 2d comedy shorts",
+   "hindi cartoon comedy",
+   "wedding dance comedy",
+   "funny hindi animation",
+   "baraat comedy animation",
+   "viral comedy animation 2027"
+  ]
+ },
+ {
+  "dir": "ep121_tau_bhool_YQbUPp0gPhQ",
+  "n": 121,
+  "slug": "ep121_tau_bhool",
+  "banner": "ताऊ को ताई की याद आई… चप्पल पड़ी! 😂🩴",
+  "base": "Ep121_ViralSquad_Tau_Ki_Bhool_Toon2D",
+  "scene": "scenes/expansion/place - Desi Charpai Room.png",
+  "cast": {
+   "naveen": [
+    "Naveen",
+    "raccoon",
+    "भतीजा नवीन",
+    "#dc2626",
+    "checked shirt, jeans"
+   ],
+   "tau": [
+    "Tau",
+    "elder",
+    "भुलक्कड़ ताऊ",
+    "#b45309",
+    "white kurta, dhoti"
+   ],
+   "amma": [
+    "Amma",
+    "woman",
+    "पड़ोस वाली अम्मा",
+    "#64748b",
+    "grey saree, white hair bun, slipper in hand"
+   ]
+  },
+  "captions": [
+   [
+    8.08,
+    10.0,
+    "naveen",
+    "ताऊ, कहां जा रहे हो? 🤔"
+   ],
+   [
+    10.1,
+    12.2,
+    "tau",
+    "अरे, ज़रा बाहर होके आता हूं! 🚶"
+   ],
+   [
+    12.32,
+    14.3,
+    "naveen",
+    "ठीक है।"
+   ],
+   [
+    17.28,
+    19.4,
+    "naveen",
+    "कहां रह गए ताऊ? अब तक ना आए! 🤨"
+   ],
+   [
+    24.24,
+    26.3,
+    "amma",
+    "नालायक! तुझे शर्म ना आई बुढ़ापे में?! 😠🩴"
+   ],
+   [
+    26.48,
+    28.6,
+    "naveen",
+    "ओए ओए! अरे अम्मा, क्यों मार रही हो मेरे ताऊ को? 😳"
+   ],
+   [
+    28.64,
+    32.1,
+    "amma",
+    "भैया, मैं खाट पे सो रही थी — ये बुड्ढा मुझे अपनी घरवाली समझ के जगाने लगा! 😤"
+   ],
+   [
+    32.32,
+    35.6,
+    "naveen",
+    "छी छी छी ताऊ! तुमने तो हमारी नाक कटवा दी! 🤦"
+   ],
+   [
+    35.76,
+    41.0,
+    "tau",
+    "भैया, मैं भूल गया… मुझे तेरी ताई की याद आ गई, एक लव स्टोरी फ़िल्म देख के! 🥺"
+   ],
+   [
+    41.3,
+    45.7,
+    "outro",
+    "हाहाहा!! ताऊ का रोमांस, अम्मा की चप्पल!! 😂🩴"
+   ]
+  ],
+  "stickers": [
+   [
+    "stk_kahan",
+    "ताऊ कहां गए? 🤨",
+    "#7c3aed",
+    "#ffffff"
+   ],
+   [
+    "stk_chappal",
+    "चप्पल सेवा! 🩴",
+    "#dc2626",
+    "#ffffff"
+   ],
+   [
+    "stk_yaad",
+    "ताई की याद आ गई! 🥺",
+    "#facc15",
+    "#111827"
+   ]
+  ],
+  "acts": [
+   {
+    "t": [
+     0.0,
+     24.24
+    ],
+    "who": [
+     [
+      "naveen",
+      "neutral",
+      "neutral",
+      "think",
+      "explain"
+     ],
+     [
+      "tau",
+      "happy",
+      "happy",
+      "nod",
+      "explain"
+     ]
+    ],
+    "stk": [
+     [
+      "stk_kahan",
+      17.5,
+      22.0
+     ]
+    ]
+   },
+   {
+    "t": [
+     24.24,
+     35.76
+    ],
+    "z": [
+     1.04,
+     1.12
+    ],
+    "shake": [
+     24.24,
+     26.5
+    ],
+    "who": [
+     [
+      "naveen",
+      "shock",
+      "shock",
+      "plead",
+      "explain"
+     ],
+     [
+      "tau",
+      "shock",
+      "shock",
+      "cower",
+      "cower"
+     ],
+     [
+      "amma",
+      "angry",
+      "angry",
+      "slap-swing",
+      "explain"
+     ]
+    ],
+    "stk": [
+     [
+      "stk_chappal",
+      24.5,
+      28.5
+     ]
+    ]
+   },
+   {
+    "t": [
+     35.76,
+     45.929
+    ],
+    "z": [
+     1.06,
+     1.15
+    ],
+    "p": [
+     -0.03,
+     0.04
+    ],
+    "who": [
+     [
+      "naveen",
+      "awkward",
+      "awkward",
+      "facepalm",
+      "facepalm"
+     ],
+     [
+      "tau",
+      "sad",
+      "sad",
+      "plead",
+      "plead"
+     ],
+     [
+      "amma",
+      "angry",
+      "angry",
+      "hands-on-hips",
+      "hands-on-hips"
+     ]
+    ],
+    "stk": [
+     [
+      "stk_yaad",
+      36.0,
+      41.0
+     ]
+    ]
+   }
+  ],
+  "thumb": {
+   "lines": [
+    "ताऊ ये",
+    "क्या किया?!",
+    "🩴😂"
+   ],
+   "badge": "ताई की याद आ गई!!",
+   "actors": [
+    [
+     "naveen",
+     "shock",
+     "facepalm"
+    ],
+    [
+     "amma",
+     "angry",
+     "hands-on-hips"
+    ]
+   ]
+  },
+  "title": "Tau Ko Tai Ki Yaad Aa Gayi! 😂🩴 | Viral 2D Comedy EP-121 #shorts #funny",
+  "desc": "ताऊ 'ज़रा बाहर होके आता हूं' बोलकर गए… और लौटे अम्मा की चप्पल खाकर! 🩴\nलव स्टोरी फ़िल्म देखकर ताऊ को ताई की याद आई — और ग़लत खाट पे ताई समझ बैठे! 😂\n\n⏱️ Comedy Beats:\n0:08 कहां जा रहे हो? 🤔\n0:17 अब तक ना आए! 🤨\n0:24 शर्म ना आई?! 🩴\n0:28 घरवाली समझ लिया! 😤\n0:35 ताई की याद आ गई! 🥺\n\n🎨 Viral Squad 2D Comedy Series ({TAG}) — Subscribe for Daily Viral Comedy Shorts!\n\n#shorts #funny #comedy #2danimation #desicomedy #naveencomedy #tau #indiananimation #hindicomedy #viral",
+  "tags": [
+   "tau comedy hindi",
+   "tai ki yaad comedy",
+   "desi 2d comedy shorts",
+   "hindi cartoon comedy",
+   "chappal comedy",
+   "funny hindi animation",
+   "village tau comedy animation",
+   "viral comedy animation 2027"
+  ]
+ },
+ {
+  "dir": "ep122_shayar_ladka_kUjRwMI5-f4",
+  "n": 122,
+  "slug": "ep122_shayar_ladka",
+  "banner": "रिश्ते में शायरी… शायर लड़का! 😂🎤",
+  "base": "Ep122_ViralSquad_Shayar_Ladka_Toon2D",
+  "scene": "scenes/ep01_jijaji/place - House Aangan Courtyard.png",
+  "cast": {
+   "naveen": [
+    "Naveen",
+    "raccoon",
+    "शायर नवीन",
+    "#dc2626",
+    "kurta with nehru jacket, scarf"
+   ],
+   "papa": [
+    "Papa",
+    "elder",
+    "नवीन के पापा",
+    "#b45309",
+    "white kurta, cap"
+   ],
+   "thakur": [
+    "Thakur Sahab",
+    "king",
+    "लड़की के पिता",
+    "#7c3aed",
+    "cream kurta, shawl, big mustache"
+   ]
+  },
+  "captions": [
+   [
+    6.24,
+    8.6,
+    "thakur",
+    "देखो जी, हमें तुम्हारा लौंडा तो पसंद है — पर ये काम क्या करे जी? 🤔"
+   ],
+   [
+    8.7,
+    13.7,
+    "papa",
+    "हमारा लड़का बहुत बड़ा शायर है जी! बात-बात पे शायरी मार देता! ✍️"
+   ],
+   [
+    13.84,
+    16.3,
+    "thakur",
+    "अरे वाह! ये तो बहुत बढ़िया बात है — एक शायरी हमें भी सुनवा दो! 😊"
+   ],
+   [
+    16.4,
+    18.7,
+    "papa",
+    "चल बेटा, एक शायरी सुना दे! 👉"
+   ],
+   [
+    23.2,
+    28.5,
+    "naveen",
+    "चाय पिला के तेने दिल तो जीत लिया… बाबा-बाबा! अब जान भी लेगी के?! 🎤"
+   ],
+   [
+    28.6,
+    30.4,
+    "thakur",
+    "वाह भाई वाह, बहुत बढ़िया! 👏"
+   ],
+   [
+    30.56,
+    36.5,
+    "naveen",
+    "मुंह फेर के खड़ी होगी… और मुंह पे फूंक मार देगी के?! 🎤😤"
+   ],
+   [
+    37.0,
+    42.8,
+    "outro",
+    "हाहाहा!! शायरी सुनके रिश्ता टूंग-टूंग!! 😂🎤"
+   ]
+  ],
+  "stickers": [
+   [
+    "stk_shayar",
+    "बहुत बड़ा शायर! ✍️",
+    "#7c3aed",
+    "#ffffff"
+   ],
+   [
+    "stk_irshad",
+    "इरशाद! 🎤",
+    "#2563eb",
+    "#ffffff"
+   ],
+   [
+    "stk_wah",
+    "वाह?… वाह?! 😶",
+    "#facc15",
+    "#111827"
+   ]
+  ],
+  "acts": [
+   {
+    "t": [
+     0.0,
+     23.2
+    ],
+    "who": [
+     [
+      "naveen",
+      "happy",
+      "happy",
+      "nod",
+      "nod"
+     ],
+     [
+      "papa",
+      "happy",
+      "happy",
+      "nod",
+      "explain"
+     ],
+     [
+      "thakur",
+      "neutral",
+      "happy",
+      "think",
+      "explain"
+     ]
+    ],
+    "stk": [
+     [
+      "stk_shayar",
+      9.0,
+      13.7
+     ],
+     [
+      "stk_irshad",
+      17.0,
+      22.0
+     ]
+    ]
+   },
+   {
+    "t": [
+     23.2,
+     30.56
+    ],
+    "z": [
+     1.04,
+     1.12
+    ],
+    "who": [
+     [
+      "naveen",
+      "happy",
+      "laugh",
+      "explain",
+      "explain"
+     ],
+     [
+      "thakur",
+      "neutral",
+      "happy",
+      "clap",
+      "clap"
+     ]
+    ]
+   },
+   {
+    "t": [
+     30.56,
+     43.05
+    ],
+    "z": [
+     1.06,
+     1.15
+    ],
+    "p": [
+     -0.03,
+     0.04
+    ],
+    "shake": [
+     36.5,
+     38.0
+    ],
+    "who": [
+     [
+      "naveen",
+      "happy",
+      "laugh",
+      "explain",
+      "explain"
+     ],
+     [
+      "papa",
+      "awkward",
+      "awkward",
+      "facepalm",
+      "facepalm"
+     ],
+     [
+      "thakur",
+      "shock",
+      "shock",
+      "facepalm",
+      "facepalm"
+     ]
+    ],
+    "stk": [
+     [
+      "stk_wah",
+      31.0,
+      36.5
+     ]
+    ]
+   }
+  ],
+  "thumb": {
+   "lines": [
+    "शायर",
+    "लड़का!",
+    "🎤😂"
+   ],
+   "badge": "चाय पिला के…!! ☕",
+   "actors": [
+    [
+     "naveen",
+     "happy",
+     "explain"
+    ],
+    [
+     "thakur",
+     "shock",
+     "facepalm"
+    ]
+   ]
+  },
+  "title": "Rishte Mein Shayar Ladka! 😂🎤 | Viral 2D Comedy EP-122 #shorts #funny",
+  "desc": "ठाकुर साहब: 'लड़का तो पसंद है, पर काम क्या करे?' — पापा: 'बहुत बड़ा शायर है!' ✍️\n'एक शायरी सुनाओ!' — और नवीन ने ऐसी शायरी मारी कि रिश्ता टूंग-टूंग हो गया! 😂🎤\n\n⏱️ Comedy Beats:\n0:06 काम क्या करे? 🤔\n0:08 बहुत बड़ा शायर! ✍️\n0:16 शायरी सुना दे! 🎤\n0:23 चाय पिला के… ☕\n0:30 मुंह फेर के… 😶\n\n🎨 Viral Squad 2D Comedy Series ({TAG}) — Subscribe for Daily Viral Comedy Shorts!\n\n#shorts #funny #comedy #2danimation #desicomedy #naveencomedy #shayari #indiananimation #hindicomedy #viral",
+  "tags": [
+   "shayar ladka comedy",
+   "rishta shayari comedy hindi",
+   "desi 2d comedy shorts",
+   "hindi cartoon comedy",
+   "funny shayari animation",
+   "funny hindi animation",
+   "village rishta comedy",
+   "viral comedy animation 2027"
+  ]
+ }
+]

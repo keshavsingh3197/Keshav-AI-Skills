@@ -1,0 +1,53 @@
+# Hand-off: Viral 2D comedy shorts (KESHAV ANIM FF, 19:00 IST)
+
+Read this first if you pick this series up on another computer, account or AI tool. Nothing important lives only in
+a chat: live state is [`TRACKER.md`](TRACKER.md) / [`tracker.json`](tracker.json) and the site's `tracker.html`
+dashboard (pick "Viral 2D comedy shorts"). How to make episodes: [`skills/viral-2d-comedy/SKILL.md`](../../skills/viral-2d-comedy/SKILL.md).
+
+## What this is
+
+- **Channel:** KESHAV ANIM FF (`UC9k7WYGuPndYSpmdTUWr7eA`, also called "Case of NM / NMFF"). Slots on this channel:
+  12:30 POV safety, **19:00 this comedy**, 21:00 Raat Ki Kahaani (see [`../channels.json`](../channels.json)).
+- **Source:** Shorts from the Naveen Comedy Club channel (@MrNaveenComedian). The owner has the creator's permission
+  to use the audio. Each episode = that audio + a new 2D cartoon (Naveen is the raccoon) + Hindi captions.
+- **Format:** 9:16, 1080×1920, 20–90 s, one per day at 19:00 IST, batches of 7, standalone Shorts (no series parts).
+- **Where the files are:** `Keshav-AnimStudio-AI/storage/channel-packs/mrnaveen-2d/` (not in git: large media):
+  `episodes/ep<N>_<slug>_<sourceId>/` (render, thumbnail, schedule_meta.json), `tools/schedule_*.ps1`,
+  `tools/PENDING_UPLOADS.md`, `channel_manifest.json` (what is on YouTube), `_skipped/` (removed episodes).
+
+## The owner's rules (keep them)
+
+1. **Never recreate or duplicate an episode.** A source id in `source_pool/used_ids.txt` is never used again; the
+   upload scripts also skip any EP tag already on the channel.
+2. **No credit line in descriptions.** "🎙️ Original audio & story: Naveen Comedy Club (@MrNaveenComedian), used with
+   permission." was removed from all descriptions on purpose. Don't add it back.
+3. **Don't reject clips on taste, soften them instead:** no phone numbers, real names or surnames (swap for Bhola,
+   Pinki...); slurs → mild words like "नालायक"; alcohol/theka → food (jalebi, pakode); violence against women → a
+   harmless contest. Skip only what can't be softened: drugs, cigarettes/chillum, black market, guns, toilet humour,
+   near-copies of an earlier episode, and clips too thin to make a story.
+4. **Skip personal events and vlogs** (the creator's family function, chief-guest visits, etc.). If one slipped in,
+   move it to `_skipped/` and renumber (done for the old EP-121/123).
+5. **Sound effects on every episode** (CC0 set in `skills/rangmanch/assets/sfx` + `indian`). The owner can download more
+   (slap, boing, laugh, record scratch, ding would help); add them there.
+6. **Check thumbnails and QA frames** of every batch before writing its schedule script.
+7. **Upload quota is used up, so keep everything local and keep creating.** Upload later, only with the owner's OK for
+   that batch. Commit only when asked; work on a branch.
+
+## Where it stands
+
+See `TRACKER.md` for live numbers. At hand-off (2026-12-31): EP-01–72 are on YouTube (to 2027-03-11); **EP-73–164 are
+rendered, have sound effects, have schedule scripts, and wait for upload** (2027-03-12 → 2027-06-11). The next batch
+is EP-165 from 2027-06-12. About 440 source Shorts are unused but only ~60 measured ones are ≥ 27 s; ~190 are not
+measured yet, so measure lengths (`yt-dlp --print duration`) before picking.
+
+## Resume on a new computer
+
+1. Python 3.11+ with `pillow`, `numpy`; ffmpeg on PATH; `yt-dlp`; Google Chrome (the renderer draws frames in headless Chrome) and `npm ci` in AnimStudio `frontend/` (it needs esbuild);
+   .NET 10 SDK for uploads.
+2. Check out `Keshav-AI-Skills` and `Keshav-AnimStudio-AI` side by side (e.g. `D:\GITHUB\`). Copy the channel pack
+   folder `storage/channel-packs/mrnaveen-2d/` from the old computer (renders aren't in git). Other locations: set
+   `COMEDY_PACK` / `COMEDY_ANIMSTUDIO` or `skills/viral-2d-comedy/scripts/comedy.local.json` (uncommitted).
+3. For uploads, build `backend/AnimStudio.YouTubeCli` once and sign in to the channel's Google account through it; the
+   OAuth token stays on that computer, never in git.
+4. `python -I -X utf8 skills/viral-2d-comedy/scripts/comedy_tracker.py` — it must show the same counts as `TRACKER.md`.
+5. Continue with the tracker's "Upload queue" (when the owner says upload) or "start next 7" (SKILL.md).

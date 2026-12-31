@@ -232,6 +232,20 @@
       t.append(el("b", null, c[s]), el("span", null, LABEL[s] || s));
       box.append(t);
     });
+    // Optional project summary (e.g. viral-2d-comedy): where the next batch starts and how much source is left.
+    const s = d.summary || {};
+    const nb = s.next_batch || {};
+    if (nb.first_episode) {
+      const t = el("div", "tk-tile");
+      t.append(el("b", null, String(nb.first_episode)), el("span", null, "next batch" + (nb.first_publish ? ", from " + nb.first_publish : "")));
+      box.append(t);
+    }
+    const pool = s.source_pool || {};
+    if (typeof pool.left === "number") {
+      const t = el("div", "tk-tile");
+      t.append(el("b", null, String(pool.left)), el("span", null, "source clips left (" + (pool.left_27s_or_more || 0) + " are 27 s or longer)"));
+      box.append(t);
+    }
     $("t-progress").style.width = (total ? Math.round(100 * (c.scheduled || 0) / total) : 0) + "%";
   }
 

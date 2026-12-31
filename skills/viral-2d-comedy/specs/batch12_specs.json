@@ -1,0 +1,1897 @@
+[
+ {
+  "dir": "ep83_kisse_byah_8YlHt21pJc0",
+  "n": 83,
+  "slug": "ep83_kisse_byah",
+  "banner": "मान लो… किससे ब्याह करते? 😂💍",
+  "base": "Ep83_ViralSquad_Kisse_Byah_Karte_Toon2D",
+  "scene": "scenes/ep01_jijaji/place - Village Gali Mid.png",
+  "cast": {
+   "naveen": [
+    "Aashiq Rocket",
+    "raccoon",
+    "आशिक़ नवीन (रॉकेट)",
+    "#dc2626",
+    "white shirt, blue jeans"
+   ],
+   "pinki": [
+    "Pinki",
+    "woman",
+    "पिंकी",
+    "#db2777",
+    "pink suit with dupatta"
+   ]
+  },
+  "captions": [
+   [
+    7.04,
+    14.5,
+    "pinki",
+    "सुनियो! मान लो एक तरफ़ मैं खड़ी होती, और एक तरफ़ कोई सुंदर सी लड़की — तो तुम किससे ब्याह करते? 🤔"
+   ],
+   [
+    14.72,
+    17.5,
+    "naveen",
+    "मैं तो तुझसे ही करता! 😍"
+   ],
+   [
+    17.68,
+    23.3,
+    "pinki",
+    "मान लो मैं गुटखा-तंबाकू खाती, नाली में लोटपोट होती — तो किससे ब्याह करते? 🤨"
+   ],
+   [
+    23.52,
+    32.5,
+    "naveen",
+    "शाबाश! पहले तुझे नाली से निकालता, नहलाता-धुलाता, तेरा नशा-पत्ता छुड़वाता — पर ब्याह तुझसे ही करता! 💪"
+   ],
+   [
+    32.72,
+    37.7,
+    "pinki",
+    "मान लो मैं तुम्हें मिलती ही ना — तो किससे ब्याह करते? 🥺"
+   ],
+   [
+    37.92,
+    44.9,
+    "naveen",
+    "तो तुझे पूरी दुनिया में ढूंढता — पर ब्याह तुझसे ही करता! 🌍💘"
+   ],
+   [
+    45.2,
+    51.2,
+    "pinki",
+    "अच्छा — मान लो मैं पैदा ही ना हुई होती, दुनिया में आई ही ना होती — तब? 🤔"
+   ],
+   [
+    51.44,
+    59.7,
+    "naveen",
+    "हां… ये बात तो जायज़ है! फिर तो उस सुंदर लड़की से ही ब्याह करना पड़ता! 😁"
+   ],
+   [
+    59.92,
+    65.1,
+    "pinki",
+    "मुझे पहले ही पता था — तेरी नज़र दूसरी लड़कियों पे ही रहवे! 😡"
+   ],
+   [
+    65.36,
+    68.4,
+    "naveen",
+    "बड़े ख़तरनाक सवाल हैं! 😱"
+   ],
+   [
+    68.5,
+    69.4,
+    "outro",
+    "हाहाहा!! आख़िरी सवाल में फंस गया!! 😂💍"
+   ]
+  ],
+  "stickers": [
+   [
+    "stk_maan",
+    "मान लो… 🤔",
+    "#7c3aed",
+    "#ffffff"
+   ],
+   [
+    "stk_tujhse",
+    "ब्याह तुझसे ही! 💘",
+    "#db2777",
+    "#ffffff"
+   ],
+   [
+    "stk_jayaz",
+    "बात तो जायज़ है! 😁",
+    "#facc15",
+    "#111827"
+   ]
+  ],
+  "acts": [
+   {
+    "t": [
+     0.0,
+     45.2
+    ],
+    "who": [
+     [
+      "naveen",
+      "happy",
+      "happy",
+      "nod",
+      "explain"
+     ],
+     [
+      "pinki",
+      "neutral",
+      "neutral",
+      "hands-on-hips",
+      "think"
+     ]
+    ],
+    "hearts": true,
+    "stk": [
+     [
+      "stk_maan",
+      8.0,
+      13.0
+     ],
+     [
+      "stk_tujhse",
+      38.5,
+      44.5
+     ]
+    ]
+   },
+   {
+    "t": [
+     45.2,
+     59.92
+    ],
+    "z": [
+     1.05,
+     1.12
+    ],
+    "p": [
+     0.03,
+     -0.02
+    ],
+    "who": [
+     [
+      "naveen",
+      "neutral",
+      "laugh",
+      "think",
+      "shrug"
+     ],
+     [
+      "pinki",
+      "surprised",
+      "neutral",
+      "hands-on-hips",
+      "think"
+     ]
+    ],
+    "stk": [
+     [
+      "stk_jayaz",
+      52.0,
+      58.0
+     ]
+    ]
+   },
+   {
+    "t": [
+     59.92,
+     69.451
+    ],
+    "z": [
+     1.06,
+     1.14
+    ],
+    "p": [
+     -0.03,
+     0.04
+    ],
+    "shake": [
+     59.92,
+     62.5
+    ],
+    "who": [
+     [
+      "naveen",
+      "shock",
+      "shock",
+      "cower",
+      "cower"
+     ],
+     [
+      "pinki",
+      "angry",
+      "angry",
+      "hands-on-hips",
+      "hands-on-hips"
+     ]
+    ]
+   }
+  ],
+  "thumb": {
+   "lines": [
+    "किससे ब्याह",
+    "करते?!",
+    "फंस गया 😂"
+   ],
+   "badge": "बात तो जायज़ है!! 💍",
+   "actors": [
+    [
+     "naveen",
+     "shock",
+     "cower"
+    ],
+    [
+     "pinki",
+     "angry",
+     "hands-on-hips"
+    ]
+   ]
+  },
+  "title": "Maan Lo… Kisse Byah Karte? 😂💍 | Viral 2D Comedy EP-83 #shorts #funny",
+  "desc": "पिंकी के 'मान लो' वाले सवाल — हर बार आशिक़ नवीन (Rocket) का जवाब: 'ब्याह तुझसे ही करता!' 💘\n…फिर आया आख़िरी सवाल: 'मैं पैदा ही ना हुई होती तो?' — और नवीन फंस गया! 😂\n\n⏱️ Comedy Beats:\n0:07 मान लो… 🤔\n0:17 नाली में भी निकाल लूंगा! 💪\n0:37 पूरी दुनिया में ढूंढता! 🌍\n0:45 पैदा ही ना हुई होती तो? 🤔\n0:51 बात तो जायज़ है! 😁\n\n🎨 Viral Squad 2D Comedy Series ({TAG}) — Subscribe for Daily Viral Comedy Shorts!\n\n#shorts #funny #comedy #2danimation #desicomedy #naveencomedy #lovecomedy #indiananimation #hindicomedy #viral #rocket",
+  "tags": [
+   "maan lo comedy",
+   "kisse byah karte comedy 2d",
+   "girlfriend question comedy hindi",
+   "desi 2d comedy shorts",
+   "hindi cartoon comedy",
+   "couple comedy animation",
+   "funny hindi animation",
+   "viral comedy animation 2027"
+  ]
+ },
+ {
+  "dir": "ep84_bada_badmash_8oOJwd9PF2g",
+  "n": 84,
+  "slug": "ep84_bada_badmash",
+  "banner": "एरिया का सबसे बड़ा बदमाश 😂😎",
+  "base": "Ep84_ViralSquad_Area_Ka_Bada_Badmash_Toon2D",
+  "scene": "scenes/ep01_jijaji/place - Village Gali.png",
+  "cast": {
+   "naveen": [
+    "Aashiq Rocket",
+    "raccoon",
+    "आशिक़ नवीन (रॉकेट)",
+    "#dc2626",
+    "white shirt, blue jeans"
+   ],
+   "tau": [
+    "Badmash Tau",
+    "elder",
+    "बदमाश ताऊ",
+    "#475569",
+    "black kurta, sunglasses, thick moustache"
+   ],
+   "khushi": [
+    "Khushi",
+    "woman",
+    "ख़ुशी",
+    "#db2777",
+    "yellow suit"
+   ]
+  },
+  "captions": [
+   [
+    0.65,
+    5.0,
+    "tau",
+    "क्या हुआ भैया? क्यों रो रहा है? 🤨"
+   ],
+   [
+    5.2,
+    9.0,
+    "naveen",
+    "ताऊ, मेरी सेटिंग का बाप मेरा उसके साथ ब्याह ना होने दे रहा! 😭"
+   ],
+   [
+    9.2,
+    15.5,
+    "tau",
+    "किसकी हिम्मत हुई जो मेरे इलाके में ऐसा करे?! इस इलाके का सबसे बड़ा बदमाश हूं मैं! 😎"
+   ],
+   [
+    15.68,
+    19.7,
+    "naveen",
+    "ताऊ, मेरा ब्याह करवा दो — बहुत बड़ा एहसान होगा! 🙏"
+   ],
+   [
+    19.92,
+    24.0,
+    "tau",
+    "चल, मुझे उस लड़की के घर ले चल — देखता हूं उसके बाप को! 💪"
+   ],
+   [
+    34.24,
+    40.6,
+    "naveen",
+    "उतरो ताऊ, यहीं है! 🏠"
+   ],
+   [
+    40.8,
+    49.2,
+    "tau",
+    "ख़ुशी! कहां है तेरा बाप? बुला अपने बाप को — आज एरिया के सबसे बड़े बदमाश को लाया हूं! 😤"
+   ],
+   [
+    49.44,
+    51.2,
+    "naveen",
+    "चुप क्यों खड़ी है? बुला जल्दी से! 😠"
+   ],
+   [
+    51.44,
+    52.7,
+    "tau",
+    "कहां है तेरा पापा?! 🤨"
+   ],
+   [
+    52.88,
+    55.7,
+    "khushi",
+    "यही तो हैं मेरे पापा! 😐"
+   ],
+   [
+    55.92,
+    62.5,
+    "naveen",
+    "जी… ताऊ… तुम?! 😱"
+   ],
+   [
+    62.6,
+    63.5,
+    "outro",
+    "हाहाहा!! बदमाश ताऊ ही निकले ससुर!! 😂"
+   ]
+  ],
+  "stickers": [
+   [
+    "stk_badmash",
+    "सबसे बड़ा बदमाश! 😎",
+    "#111827",
+    "#ffffff"
+   ],
+   [
+    "stk_bulao",
+    "बुला अपने बाप को! 📢",
+    "#dc2626",
+    "#ffffff"
+   ],
+   [
+    "stk_papa",
+    "यही हैं पापा!! 😱",
+    "#facc15",
+    "#111827"
+   ]
+  ],
+  "acts": [
+   {
+    "t": [
+     0.0,
+     34.24
+    ],
+    "who": [
+     [
+      "naveen",
+      "sad",
+      "sad",
+      "plead",
+      "plead"
+     ],
+     [
+      "tau",
+      "neutral",
+      "angry",
+      "hands-on-hips",
+      "explain"
+     ]
+    ],
+    "stk": [
+     [
+      "stk_badmash",
+      10.0,
+      16.0
+     ]
+    ]
+   },
+   {
+    "t": [
+     34.24,
+     52.88
+    ],
+    "z": [
+     1.05,
+     1.12
+    ],
+    "p": [
+     0.03,
+     -0.02
+    ],
+    "who": [
+     [
+      "naveen",
+      "happy",
+      "angry",
+      "nod",
+      "point"
+     ],
+     [
+      "tau",
+      "angry",
+      "angry",
+      "hands-on-hips",
+      "hands-on-hips"
+     ],
+     [
+      "khushi",
+      "neutral",
+      "neutral",
+      "hands-on-hips",
+      "shrug"
+     ]
+    ],
+    "stk": [
+     [
+      "stk_bulao",
+      41.0,
+      47.0
+     ]
+    ]
+   },
+   {
+    "t": [
+     52.88,
+     63.599
+    ],
+    "z": [
+     1.06,
+     1.14
+    ],
+    "p": [
+     -0.03,
+     0.04
+    ],
+    "shake": [
+     52.88,
+     55.5
+    ],
+    "who": [
+     [
+      "naveen",
+      "shock",
+      "shock",
+      "facepalm",
+      "facepalm"
+     ],
+     [
+      "tau",
+      "awkward",
+      "awkward",
+      "shrug",
+      "shrug"
+     ],
+     [
+      "khushi",
+      "neutral",
+      "laugh",
+      "hands-on-hips",
+      "hands-on-hips"
+     ]
+    ],
+    "stk": [
+     [
+      "stk_papa",
+      53.0,
+      59.0
+     ]
+    ]
+   }
+  ],
+  "thumb": {
+   "lines": [
+    "सबसे बड़ा",
+    "बदमाश…",
+    "ससुर निकला 😂"
+   ],
+   "badge": "यही तो हैं मेरे पापा!! 😱",
+   "actors": [
+    [
+     "naveen",
+     "shock",
+     "facepalm"
+    ],
+    [
+     "tau",
+     "awkward",
+     "shrug"
+    ],
+    [
+     "khushi",
+     "laugh",
+     "hands-on-hips"
+    ]
+   ]
+  },
+  "title": "Area Ka Sabse Bada Badmash 😂😎 | Viral 2D Comedy EP-84 #shorts #funny",
+  "desc": "आशिक़ नवीन (Rocket) एरिया के सबसे बड़े बदमाश ताऊ को लेकर सेटिंग के घर पहुंचा — 'बुला अपने बाप को!' 😤\n…ख़ुशी बोली: 'यही तो हैं मेरे पापा!' 😱😂\n\n⏱️ Comedy Beats:\n0:05 ब्याह ना होने दे रहा! 😭\n0:09 सबसे बड़ा बदमाश हूं! 😎\n0:40 बुला अपने बाप को! 📢\n0:52 यही हैं मेरे पापा! 😐\n0:55 ताऊ… तुम?! 😱\n\n🎨 Viral Squad 2D Comedy Series ({TAG}) — Subscribe for Daily Viral Comedy Shorts!\n\n#shorts #funny #comedy #2danimation #desicomedy #naveencomedy #badmash #indiananimation #hindicomedy #viral #rocket",
+  "tags": [
+   "sabse bada badmash comedy",
+   "tau badmash comedy 2d",
+   "setting ka papa comedy hindi",
+   "desi 2d comedy shorts",
+   "hindi cartoon comedy",
+   "twist comedy animation",
+   "funny hindi animation",
+   "viral comedy animation 2027"
+  ]
+ },
+ {
+  "dir": "ep85_laila_papa_IQTF47-Fe8Y",
+  "n": 85,
+  "slug": "ep85_laila_papa",
+  "banner": "बाप-बेटे की लैला 😂📱",
+  "base": "Ep85_ViralSquad_Baap_Bete_Ki_Laila_Toon2D",
+  "scene": "scenes/expansion/place - Desi Charpai Room.png",
+  "cast": {
+   "naveen": [
+    "Beta Rocket",
+    "raccoon",
+    "बेटा नवीन (रॉकेट)",
+    "#dc2626",
+    "red t-shirt, black jeans"
+   ],
+   "papa": [
+    "Papa",
+    "elder",
+    "नवीन के पापा",
+    "#475569",
+    "white kurta, brown shawl"
+   ]
+  },
+  "captions": [
+   [
+    0.16,
+    3.4,
+    "naveen",
+    "पापा, मेरा तो पढ़ाई-लिखाई में मन लगता ना! 📚😩"
+   ],
+   [
+    3.6,
+    8.6,
+    "papa",
+    "तेरी उम्र में मेरा भी पढ़ाई-लिखाई में मन ना लगे था! 😌"
+   ],
+   [
+    8.8,
+    11.1,
+    "naveen",
+    "तुम्हारा क्यों ना लगे था पापा? 🤔"
+   ],
+   [
+    11.36,
+    18.1,
+    "papa",
+    "वो क्या है ना — एक लैला से मेरी सेटिंग थी! दिन-रात उसी के सपने आवें! 😍"
+   ],
+   [
+    19.36,
+    23.5,
+    "naveen",
+    "पापा, मेरी भी तो एक लैला से सेटिंग है! 😁"
+   ],
+   [
+    23.76,
+    25.0,
+    "papa",
+    "अच्छा? 🤨"
+   ],
+   [
+    25.28,
+    41.1,
+    "papa",
+    "तेरे ज़माने में कहां प्यार रखा है! प्यार तो हमारे ज़माने में होवे — लैला के चक्कर में क्या-क्या बेच दिया, तब जाके उसे Nokia का मोबाइल दिलवाया! 📱"
+   ],
+   [
+    41.36,
+    53.8,
+    "naveen",
+    "पापा, मैं भी बिलकुल तुम पे ही गया हूं! मम्मी का हार बेच के लैला को टच वाला मोबाइल दिलवा दिया — बचे पैसों से परसों पिकनिक जा रहे हैं! 😎📱"
+   ],
+   [
+    54.08,
+    55.8,
+    "papa",
+    "अबे…!! 😳"
+   ],
+   [
+    56.0,
+    64.9,
+    "papa",
+    "मैं कब से सोच रहा था — सोने का हार किसने बेच दिया?! 😡🩴"
+   ],
+   [
+    65.0,
+    65.9,
+    "outro",
+    "हाहाहा!! बाप की लैला, बेटे का हार!! 😂📱"
+   ]
+  ],
+  "stickers": [
+   [
+    "stk_laila",
+    "लैला से सेटिंग! 😍",
+    "#db2777",
+    "#ffffff"
+   ],
+   [
+    "stk_nokia",
+    "Nokia वाला प्यार! 📱",
+    "#0ea5e9",
+    "#ffffff"
+   ],
+   [
+    "stk_haar",
+    "मम्मी का हार?! 💍",
+    "#facc15",
+    "#111827"
+   ]
+  ],
+  "acts": [
+   {
+    "t": [
+     0.0,
+     25.28
+    ],
+    "who": [
+     [
+      "naveen",
+      "sad",
+      "happy",
+      "shrug",
+      "explain"
+     ],
+     [
+      "papa",
+      "happy",
+      "laugh",
+      "nod",
+      "explain"
+     ]
+    ],
+    "hearts": true,
+    "stk": [
+     [
+      "stk_laila",
+      12.0,
+      18.0
+     ]
+    ]
+   },
+   {
+    "t": [
+     25.28,
+     54.08
+    ],
+    "z": [
+     1.05,
+     1.12
+    ],
+    "p": [
+     0.03,
+     -0.02
+    ],
+    "who": [
+     [
+      "naveen",
+      "happy",
+      "laugh",
+      "nod",
+      "explain"
+     ],
+     [
+      "papa",
+      "happy",
+      "laugh",
+      "explain",
+      "nod"
+     ]
+    ],
+    "stk": [
+     [
+      "stk_nokia",
+      35.0,
+      41.0
+     ],
+     [
+      "stk_haar",
+      44.0,
+      50.0
+     ]
+    ]
+   },
+   {
+    "t": [
+     54.08,
+     66.014
+    ],
+    "z": [
+     1.06,
+     1.14
+    ],
+    "p": [
+     -0.03,
+     0.04
+    ],
+    "shake": [
+     56.0,
+     59.0
+    ],
+    "who": [
+     [
+      "naveen",
+      "shock",
+      "shock",
+      "cower",
+      "cower"
+     ],
+     [
+      "papa",
+      "angry",
+      "angry",
+      "hands-on-hips",
+      "hands-on-hips"
+     ]
+    ]
+   }
+  ],
+  "thumb": {
+   "lines": [
+    "बाप-बेटे",
+    "की लैला!",
+    "हार गया 😂"
+   ],
+   "badge": "सोने का हार किसने बेचा?! 💍",
+   "actors": [
+    [
+     "naveen",
+     "laugh",
+     "shrug"
+    ],
+    [
+     "papa",
+     "angry",
+     "hands-on-hips"
+    ]
+   ]
+  },
+  "title": "Baap Bete Ki Laila 😂📱 | Viral 2D Comedy EP-85 #shorts #funny",
+  "desc": "पापा ने बेटे नवीन (Rocket) को अपनी लैला के क़िस्से सुनाए — 'उसके लिए Nokia दिलवाया था!' 📱\nबेटा बोला: 'मैं भी तुम पे गया हूं — मम्मी का हार बेच के टच वाला मोबाइल दिलवाया!' 💍😂\n\n⏱️ Comedy Beats:\n0:00 पढ़ाई में मन ना लगे! 📚\n0:11 एक लैला से सेटिंग! 😍\n0:25 Nokia वाला प्यार! 📱\n0:41 मम्मी का हार! 💍\n0:56 हार किसने बेचा?! 😡\n\n🎨 Viral Squad 2D Comedy Series ({TAG}) — Subscribe for Daily Viral Comedy Shorts!\n\n#shorts #funny #comedy #2danimation #desicomedy #naveencomedy #papabeta #indiananimation #hindicomedy #viral #rocket",
+  "tags": [
+   "baap bete ki laila comedy",
+   "papa beta comedy 2d",
+   "laila setting comedy hindi",
+   "desi 2d comedy shorts",
+   "hindi cartoon comedy",
+   "nokia love comedy",
+   "funny hindi animation",
+   "viral comedy animation 2027"
+  ]
+ },
+ {
+  "dir": "ep86_katta_icecream_mUgRBQZD6Po",
+  "n": 86,
+  "slug": "ep86_katta_icecream",
+  "banner": "कट्टा भर गेहूं, ₹5 की आइसक्रीम 😂🍦",
+  "base": "Ep86_ViralSquad_Katta_Bhar_Icecream_Toon2D",
+  "scene": "scenes/ep01_jijaji/place - Village Gali.png",
+  "cast": {
+   "naveen": [
+    "Papa Rocket",
+    "raccoon",
+    "पापा नवीन (रॉकेट)",
+    "#dc2626",
+    "green kurta, white pyjama"
+   ],
+   "munni": [
+    "Munni",
+    "woman",
+    "मुन्नी",
+    "#f472b6",
+    "pink frock, two ponytails"
+   ],
+   "icewala": [
+    "Icecream Baba",
+    "elder",
+    "आइसक्रीम वाले बाबा",
+    "#475569",
+    "white kurta, cap, ice-cream cart"
+   ]
+  },
+  "captions": [
+   [
+    2.88,
+    5.5,
+    "munni",
+    "अरे बाबा! 🍦"
+   ],
+   [
+    5.68,
+    8.0,
+    "munni",
+    "इतने गेहूं में कितनी आइसक्रीम आएंगी? 🌾"
+   ],
+   [
+    8.24,
+    12.0,
+    "icewala",
+    "बेटा, इतने गेहूं में तो ₹5 वाली एक आइसक्रीम आएगी! 🍦"
+   ],
+   [
+    12.24,
+    15.5,
+    "munni",
+    "अच्छा, ठीक है — दे दो! 😋"
+   ],
+   [
+    23.2,
+    28.6,
+    "icewala",
+    "ले बेटा! 😏"
+   ],
+   [
+    32.08,
+    36.8,
+    "naveen",
+    "ओ आइसक्रीम वाले! यहीं रुक जा! ✋😠"
+   ],
+   [
+    36.96,
+    40.4,
+    "naveen",
+    "कितने की आइसक्रीम दी इसे? — ₹5 की?! 🤨"
+   ],
+   [
+    43.6,
+    46.3,
+    "naveen",
+    "ये ले, पकड़ अपने ₹5! 💵"
+   ],
+   [
+    46.48,
+    47.7,
+    "naveen",
+    "कितने गेहूं लेके आई थी? 🌾"
+   ],
+   [
+    47.92,
+    49.3,
+    "munni",
+    "कट्टा भर के लाई! 🧺"
+   ],
+   [
+    49.52,
+    59.0,
+    "naveen",
+    "बाबा, पूरा कट्टा भर गेहूं ले लिया — और ₹5 की बर्फ़ में बालक को बहका रहे हो?! पकड़ा मेरा कट्टा — चलो यहां से! 😤"
+   ],
+   [
+    59.28,
+    63.4,
+    "icewala",
+    "हे प्रभु… अपने साथ क्या हो रहा है?! 😩"
+   ],
+   [
+    63.6,
+    64.8,
+    "outro",
+    "हाहाहा!! ₹5 की आइसक्रीम, कट्टा भर हिसाब!! 😂🍦"
+   ]
+  ],
+  "stickers": [
+   [
+    "stk_5",
+    "₹5 की आइसक्रीम! 🍦",
+    "#0ea5e9",
+    "#ffffff"
+   ],
+   [
+    "stk_katta",
+    "कट्टा भर गेहूं!! 🌾",
+    "#ea580c",
+    "#ffffff"
+   ],
+   [
+    "stk_ruk",
+    "यहीं रुक जा! ✋",
+    "#dc2626",
+    "#ffffff"
+   ]
+  ],
+  "acts": [
+   {
+    "t": [
+     0.0,
+     32.08
+    ],
+    "who": [
+     [
+      "munni",
+      "happy",
+      "happy",
+      "nod",
+      "explain"
+     ],
+     [
+      "icewala",
+      "happy",
+      "laugh",
+      "hands-on-hips",
+      "explain"
+     ]
+    ],
+    "stk": [
+     [
+      "stk_5",
+      9.0,
+      14.0
+     ]
+    ]
+   },
+   {
+    "t": [
+     32.08,
+     49.52
+    ],
+    "z": [
+     1.05,
+     1.12
+    ],
+    "p": [
+     0.03,
+     -0.02
+    ],
+    "speedlines": [
+     32.08,
+     35.0
+    ],
+    "who": [
+     [
+      "naveen",
+      "angry",
+      "angry",
+      "hands-on-hips",
+      "point"
+     ],
+     [
+      "munni",
+      "happy",
+      "neutral",
+      "nod",
+      "nod"
+     ],
+     [
+      "icewala",
+      "awkward",
+      "awkward",
+      "shrug",
+      "shrug"
+     ]
+    ],
+    "stk": [
+     [
+      "stk_ruk",
+      32.2,
+      36.5
+     ],
+     [
+      "stk_katta",
+      47.9,
+      52.0
+     ]
+    ]
+   },
+   {
+    "t": [
+     49.52,
+     64.923
+    ],
+    "z": [
+     1.06,
+     1.14
+    ],
+    "p": [
+     -0.03,
+     0.04
+    ],
+    "shake": [
+     49.52,
+     52.0
+    ],
+    "who": [
+     [
+      "naveen",
+      "angry",
+      "angry",
+      "hands-on-hips",
+      "explain"
+     ],
+     [
+      "munni",
+      "laugh",
+      "laugh",
+      "clap",
+      "clap"
+     ],
+     [
+      "icewala",
+      "sad",
+      "sad",
+      "facepalm",
+      "facepalm"
+     ]
+    ]
+   }
+  ],
+  "thumb": {
+   "lines": [
+    "कट्टा भर गेहूं",
+    "₹5 की",
+    "आइसक्रीम 😂"
+   ],
+   "badge": "हे प्रभु!! 🍦",
+   "actors": [
+    [
+     "naveen",
+     "angry",
+     "hands-on-hips"
+    ],
+    [
+     "munni",
+     "laugh",
+     "clap"
+    ],
+    [
+     "icewala",
+     "sad",
+     "facepalm"
+    ]
+   ]
+  },
+  "title": "Katta Bhar Gehun, ₹5 Ki Icecream 😂🍦 | Viral 2D Comedy EP-86 #shorts #funny",
+  "desc": "मुन्नी कट्टा भर गेहूं लेकर आइसक्रीम लेने गई — बाबा ने दी ₹5 वाली एक! 🍦🌾\nतभी पापा नवीन (Rocket) आ गए — '₹5 पकड़, मेरा कट्टा दे!' 😤😂\n\n⏱️ Comedy Beats:\n0:05 कितनी आइसक्रीम आएंगी? 🌾\n0:08 ₹5 वाली एक! 🍦\n0:32 यहीं रुक जा! ✋\n0:47 कट्टा भर के लाई! 🧺\n0:59 हे प्रभु! 😩\n\n🎨 Viral Squad 2D Comedy Series ({TAG}) — Subscribe for Daily Viral Comedy Shorts!\n\n#shorts #funny #comedy #2danimation #desicomedy #naveencomedy #icecream #indiananimation #hindicomedy #viral #rocket",
+  "tags": [
+   "icecream gehun comedy",
+   "icecream wala comedy 2d",
+   "papa beti comedy hindi",
+   "desi 2d comedy shorts",
+   "hindi cartoon comedy",
+   "gaon icecream comedy",
+   "funny hindi animation",
+   "viral comedy animation 2027"
+  ]
+ },
+ {
+  "dir": "ep87_aata_baba_msMgPWEZ9fU",
+  "n": 87,
+  "slug": "ep87_aata_baba",
+  "banner": "एक कटोरी आटा, पूरा ड्रम ख़ाली 😂🫓",
+  "base": "Ep87_ViralSquad_Ek_Katori_Aata_Toon2D",
+  "scene": "scenes/ep01_jijaji/place - House Aangan Courtyard.png",
+  "cast": {
+   "naveen": [
+    "Bhala Rocket",
+    "raccoon",
+    "नवीन (रॉकेट)",
+    "#dc2626",
+    "vest, lungi, soapy hands"
+   ],
+   "baba": [
+    "Baba",
+    "elder",
+    "बाबा",
+    "#78716c",
+    "patched saffron kurta, big cloth bag"
+   ]
+  },
+  "captions": [
+   [
+    5.2,
+    8.3,
+    "baba",
+    "अरे भैया, कुछ खाने को दे दे! 🙏"
+   ],
+   [
+    8.56,
+    14.2,
+    "naveen",
+    "बाबा, घर में कोई ना है — यहां ख़ुद बर्तन मांजने पड़ रहे हैं! कहीं और से मांग लियो! 🍽️"
+   ],
+   [
+    14.48,
+    16.5,
+    "baba",
+    "अरे कुछ आटा ही दे दे बेटा! 🙏"
+   ],
+   [
+    16.6,
+    22.0,
+    "naveen",
+    "कह तो रहा हूं घर में कोई ना है… अच्छा, रसोई में जाके ख़ुद ले लो! 👉"
+   ],
+   [
+    22.24,
+    29.7,
+    "baba",
+    "बड़ा भला आदमी है — आजकल हम जैसे गरीबों पे कौन भरोसा करे! 😏"
+   ],
+   [
+    36.88,
+    48.2,
+    "naveen",
+    "अरे-अरे! ये क्या किया?! एक कटोरी आटा लेने को कहा — पूरा ड्रम ही ख़ाली कर दिया! 😱"
+   ],
+   [
+    48.4,
+    55.1,
+    "naveen",
+    "पता ना कहां से आ जाते हैं… चल, एक कचौड़ी दे रहा हूं — एहसान मान ले! 😤"
+   ],
+   [
+    55.32,
+    58.9,
+    "naveen",
+    "ले, लेके निकल! 👉"
+   ],
+   [
+    59.12,
+    64.5,
+    "baba",
+    "बड़े ख़तरनाक हैं… चलो यहां से! 🏃"
+   ],
+   [
+    64.6,
+    65.6,
+    "outro",
+    "हाहाहा!! कटोरी कही, ड्रम ले गए!! 😂🫓"
+   ]
+  ],
+  "stickers": [
+   [
+    "stk_rasoi",
+    "रसोई से ख़ुद ले लो! 👉",
+    "#16a34a",
+    "#ffffff"
+   ],
+   [
+    "stk_drum",
+    "पूरा ड्रम ख़ाली!! 🛢️",
+    "#dc2626",
+    "#ffffff"
+   ],
+   [
+    "stk_kachori",
+    "एक कचौड़ी! 🥟",
+    "#facc15",
+    "#111827"
+   ]
+  ],
+  "acts": [
+   {
+    "t": [
+     0.0,
+     36.88
+    ],
+    "who": [
+     [
+      "naveen",
+      "neutral",
+      "neutral",
+      "nod",
+      "explain"
+     ],
+     [
+      "baba",
+      "sad",
+      "sad",
+      "plead",
+      "plead"
+     ]
+    ],
+    "stk": [
+     [
+      "stk_rasoi",
+      17.0,
+      22.0
+     ]
+    ]
+   },
+   {
+    "t": [
+     36.88,
+     59.12
+    ],
+    "z": [
+     1.05,
+     1.12
+    ],
+    "p": [
+     0.03,
+     -0.02
+    ],
+    "shake": [
+     36.88,
+     39.5
+    ],
+    "who": [
+     [
+      "naveen",
+      "shock",
+      "angry",
+      "facepalm",
+      "hands-on-hips"
+     ],
+     [
+      "baba",
+      "awkward",
+      "awkward",
+      "shrug",
+      "shrug"
+     ]
+    ],
+    "stk": [
+     [
+      "stk_drum",
+      37.0,
+      43.0
+     ],
+     [
+      "stk_kachori",
+      50.0,
+      55.0
+     ]
+    ]
+   },
+   {
+    "t": [
+     59.12,
+     65.782
+    ],
+    "z": [
+     1.06,
+     1.14
+    ],
+    "p": [
+     -0.03,
+     0.04
+    ],
+    "speedlines": [
+     59.12,
+     64.5
+    ],
+    "who": [
+     [
+      "naveen",
+      "angry",
+      "angry",
+      "hands-on-hips",
+      "hands-on-hips"
+     ],
+     [
+      "baba",
+      "laugh",
+      "laugh",
+      "wave",
+      "wave"
+     ]
+    ]
+   }
+  ],
+  "thumb": {
+   "lines": [
+    "एक कटोरी",
+    "आटा…",
+    "ड्रम ख़ाली 😂"
+   ],
+   "badge": "पूरा ड्रम ही ख़ाली!! 🛢️",
+   "actors": [
+    [
+     "naveen",
+     "shock",
+     "facepalm"
+    ],
+    [
+     "baba",
+     "laugh",
+     "hands-on-hips"
+    ]
+   ]
+  },
+  "title": "Ek Katori Aata 😂🫓 | Viral 2D Comedy EP-87 #shorts #funny",
+  "desc": "बर्तन मांजते नवीन (Rocket) ने बाबा से कहा — 'रसोई से ख़ुद आटा ले लो!' 👉\n…बाबा एक कटोरी की जगह पूरा ड्रम ही ख़ाली कर गए! 🛢️😂\n\n⏱️ Comedy Beats:\n0:05 कुछ खाने को दे दे! 🙏\n0:16 रसोई से ख़ुद ले लो! 👉\n0:22 बड़ा भला आदमी है! 😏\n0:36 पूरा ड्रम ख़ाली! 😱\n0:59 बड़े ख़तरनाक हैं! 🏃\n\n🎨 Viral Squad 2D Comedy Series ({TAG}) — Subscribe for Daily Viral Comedy Shorts!\n\n#shorts #funny #comedy #2danimation #desicomedy #naveencomedy #aata #indiananimation #hindicomedy #viral #rocket",
+  "tags": [
+   "ek katori aata comedy",
+   "baba aata comedy 2d",
+   "bhalai comedy hindi",
+   "desi 2d comedy shorts",
+   "hindi cartoon comedy",
+   "gaon comedy animation",
+   "funny hindi animation",
+   "viral comedy animation 2027"
+  ]
+ },
+ {
+  "dir": "ep88_copy_page_w5vCM8oSp18",
+  "n": 88,
+  "slug": "ep88_copy_page",
+  "banner": "100 पेज की कॉपी, 50 पेज 😂📓",
+  "base": "Ep88_ViralSquad_Aise_Ginte_Hain_Toon2D",
+  "scene": "scenes/expansion/place - Village Chowk Tea Stall.png",
+  "cast": {
+   "naveen": [
+    "Dukandar Rocket",
+    "raccoon",
+    "दुकानदार नवीन (रॉकेट)",
+    "#dc2626",
+    "white kurta, pencil behind ear"
+   ],
+   "gudiya": [
+    "Gudiya",
+    "woman",
+    "गुड़िया",
+    "#f472b6",
+    "school uniform, two braids"
+   ]
+  },
+  "captions": [
+   [
+    0.88,
+    3.0,
+    "gudiya",
+    "अंकल जी! 👧"
+   ],
+   [
+    3.2,
+    6.3,
+    "gudiya",
+    "एक हिंदी की कॉपी दे दो! 📓"
+   ],
+   [
+    6.48,
+    7.3,
+    "naveen",
+    "ये ले बेटा! 📓"
+   ],
+   [
+    7.52,
+    9.0,
+    "gudiya",
+    "इसमें कितने पेज हैं? 🤔"
+   ],
+   [
+    9.2,
+    10.4,
+    "naveen",
+    "100 पेज हैं बेटी! 💯"
+   ],
+   [
+    10.64,
+    12.9,
+    "gudiya",
+    "रुको, गिन के चेक कर लूं! 🔍"
+   ],
+   [
+    13.12,
+    21.8,
+    "gudiya",
+    "एक… दो… तीन… चार… पांच… छह… उनचास… 📄"
+   ],
+   [
+    22.0,
+    26.1,
+    "gudiya",
+    "पचास! अंकल जी, इसमें तो 50 ही पेज हैं! 😠"
+   ],
+   [
+    26.32,
+    30.8,
+    "naveen",
+    "अरे बेटा, ऐसे ना गिनते! ला, मैं बताऊं कैसे गिनते हैं! 😏"
+   ],
+   [
+    30.9,
+    38.5,
+    "naveen",
+    "देख — पन्ने के दोनों तरफ़ गिनते हैं: एक, दो, तीन, चार, पांच, छह… ऐसे गिना है बेटा! 📄📄"
+   ],
+   [
+    38.72,
+    40.5,
+    "gudiya",
+    "अंकल जी, कितने रुपए हो गए? 💸"
+   ],
+   [
+    40.72,
+    47.8,
+    "naveen",
+    "₹40 हो गए बेटा! 🧾"
+   ],
+   [
+    48.08,
+    52.5,
+    "naveen",
+    "ये क्या है?! बेटा, ये तो ₹20 ही हैं! ऐसे थोड़ी गिनते! 🤨"
+   ],
+   [
+    52.72,
+    54.1,
+    "gudiya",
+    "एक सेकंड, अंकल जी! ☝️"
+   ],
+   [
+    54.32,
+    57.9,
+    "gudiya",
+    "20 इधर गए, 20 इधर गए — हो गए ना 40! 😎💵"
+   ],
+   [
+    58.16,
+    65.1,
+    "naveen",
+    "बड़ी होशियार बन रही है! बालक समझ के पागल बना रही मुझे?! 😤"
+   ],
+   [
+    65.36,
+    68.2,
+    "outro",
+    "हाहाहा!! अंकल का हिसाब, अंकल को वापस!! 😂📓"
+   ]
+  ],
+  "stickers": [
+   [
+    "stk_100",
+    "100 पेज?! 📓",
+    "#0ea5e9",
+    "#ffffff"
+   ],
+   [
+    "stk_50",
+    "सिर्फ़ 50!! 😠",
+    "#dc2626",
+    "#ffffff"
+   ],
+   [
+    "stk_40",
+    "20 + 20 = 40! 😎",
+    "#facc15",
+    "#111827"
+   ]
+  ],
+  "acts": [
+   {
+    "t": [
+     0.0,
+     26.32
+    ],
+    "who": [
+     [
+      "naveen",
+      "happy",
+      "happy",
+      "nod",
+      "explain"
+     ],
+     [
+      "gudiya",
+      "neutral",
+      "surprised",
+      "think",
+      "explain"
+     ]
+    ],
+    "stk": [
+     [
+      "stk_100",
+      9.3,
+      13.0
+     ],
+     [
+      "stk_50",
+      22.0,
+      26.0
+     ]
+    ]
+   },
+   {
+    "t": [
+     26.32,
+     52.72
+    ],
+    "z": [
+     1.05,
+     1.12
+    ],
+    "p": [
+     0.03,
+     -0.02
+    ],
+    "who": [
+     [
+      "naveen",
+      "laugh",
+      "laugh",
+      "explain",
+      "explain"
+     ],
+     [
+      "gudiya",
+      "neutral",
+      "neutral",
+      "nod",
+      "nod"
+     ]
+    ]
+   },
+   {
+    "t": [
+     52.72,
+     68.429
+    ],
+    "z": [
+     1.06,
+     1.14
+    ],
+    "p": [
+     -0.03,
+     0.04
+    ],
+    "shake": [
+     58.16,
+     60.5
+    ],
+    "who": [
+     [
+      "naveen",
+      "angry",
+      "angry",
+      "facepalm",
+      "hands-on-hips"
+     ],
+     [
+      "gudiya",
+      "laugh",
+      "laugh",
+      "hands-on-hips",
+      "explain"
+     ]
+    ],
+    "stk": [
+     [
+      "stk_40",
+      54.4,
+      58.0
+     ]
+    ]
+   }
+  ],
+  "thumb": {
+   "lines": [
+    "100 पेज = 50",
+    "₹40 = ₹20",
+    "😂📓"
+   ],
+   "badge": "20 इधर, 20 इधर = 40!! 😎",
+   "actors": [
+    [
+     "naveen",
+     "shock",
+     "facepalm"
+    ],
+    [
+     "gudiya",
+     "laugh",
+     "hands-on-hips"
+    ]
+   ]
+  },
+  "title": "Aise Ginte Hain! 😂📓 | Viral 2D Comedy EP-88 #shorts #funny",
+  "desc": "दुकानदार नवीन (Rocket) ने 50 पन्नों की कॉपी को '100 पेज' बताया — 'दोनों तरफ़ गिनते हैं बेटा!' 📓\nगुड़िया ने ₹20 देकर कहा — '20 इधर, 20 इधर — हो गए 40!' 😎😂\n\n⏱️ Comedy Beats:\n0:09 100 पेज हैं! 💯\n0:22 सिर्फ़ 50 पेज! 😠\n0:26 ऐसे गिनते हैं! 😏\n0:48 ये तो ₹20 हैं! 🤨\n0:54 20 + 20 = 40! 😎\n\n🎨 Viral Squad 2D Comedy Series ({TAG}) — Subscribe for Daily Viral Comedy Shorts!\n\n#shorts #funny #comedy #2danimation #desicomedy #naveencomedy #dukandar #indiananimation #hindicomedy #viral #rocket",
+  "tags": [
+   "copy page ginti comedy",
+   "dukandar comedy 2d",
+   "smart bachchi comedy hindi",
+   "desi 2d comedy shorts",
+   "hindi cartoon comedy",
+   "hisab comedy animation",
+   "funny hindi animation",
+   "viral comedy animation 2027"
+  ]
+ },
+ {
+  "dir": "ep89_janganana_xyzOJyWnEG8",
+  "n": 89,
+  "slug": "ep89_janganana",
+  "banner": "जनगणना: 12 और एक आने वाला 😂📋",
+  "base": "Ep89_ViralSquad_Janganana_Wale_Babu_Toon2D",
+  "scene": "scenes/ep01_jijaji/place - House Aangan Courtyard.png",
+  "cast": {
+   "naveen": [
+    "Babu Rocket",
+    "raccoon",
+    "जनगणना बाबू नवीन (रॉकेट)",
+    "#dc2626",
+    "khaki shirt, cap, clipboard"
+   ],
+   "dasva": [
+    "Dasva",
+    "scholar",
+    "दसवां (बेटा)",
+    "#16a34a",
+    "green t-shirt, shorts"
+   ]
+  },
+  "captions": [
+   [
+    3.2,
+    10.0,
+    "naveen",
+    "हां जी भाई साहब — मैं सरकार की तरफ़ से जनगणना करने आया हूं! 📋"
+   ],
+   [
+    10.1,
+    15.8,
+    "dasva",
+    "आ जाओ भाई साहब, अंदर आ जाओ! 🏠"
+   ],
+   [
+    16.0,
+    18.0,
+    "naveen",
+    "हां तो — घर में कितने आदमी हो? 📝"
+   ],
+   [
+    18.1,
+    23.8,
+    "dasva",
+    "10 भाई-बहन और दो हमारे मां-बाप — कुल 12 हैं जी! 👨‍👩‍👧‍👦"
+   ],
+   [
+    24.08,
+    26.0,
+    "naveen",
+    "एक बात बताऊं — बुरा तो ना मानोगे? 🤔"
+   ],
+   [
+    26.24,
+    26.9,
+    "dasva",
+    "हां जी, बताओ! 🙂"
+   ],
+   [
+    27.12,
+    33.5,
+    "naveen",
+    "देश में इतनी भुखमरी, इतनी जनसंख्या बढ़ रही है — कम से कम अपने बाप को समझा ही देता! 😤"
+   ],
+   [
+    33.76,
+    39.2,
+    "dasva",
+    "मैं कहां से समझा देता? मैं ख़ुद 10वें नंबर का हूं! 😅"
+   ],
+   [
+    39.44,
+    42.1,
+    "naveen",
+    "चल, कोई बात ना — अपने पापा को बुला दे! 📢"
+   ],
+   [
+    42.32,
+    43.3,
+    "dasva",
+    "पापा यहां ना हैं जी! 🙅"
+   ],
+   [
+    43.52,
+    44.0,
+    "naveen",
+    "कहां गए? 🤨"
+   ],
+   [
+    44.24,
+    46.6,
+    "dasva",
+    "पापा तो हॉस्पिटल गए हैं — मम्मी भर्ती हैं! 🏥"
+   ],
+   [
+    46.8,
+    47.5,
+    "naveen",
+    "क्या हुआ उन्हें? 😟"
+   ],
+   [
+    47.76,
+    54.5,
+    "dasva",
+    "मम्मी प्रेग्नेंट हैं जी — हमारा छोटा भैया आने वाला है! 👶😁"
+   ],
+   [
+    54.6,
+    57.3,
+    "outro",
+    "हाहाहा!! जनगणना चालू, गिनती बढ़ू!! 😂📋"
+   ]
+  ],
+  "stickers": [
+   [
+    "stk_12",
+    "कुल 12 जने! 👨‍👩‍👧‍👦",
+    "#0ea5e9",
+    "#ffffff"
+   ],
+   [
+    "stk_10va",
+    "मैं 10वें नंबर का! 😅",
+    "#7c3aed",
+    "#ffffff"
+   ],
+   [
+    "stk_13",
+    "13वां आने वाला!! 👶",
+    "#facc15",
+    "#111827"
+   ]
+  ],
+  "acts": [
+   {
+    "t": [
+     0.0,
+     24.08
+    ],
+    "who": [
+     [
+      "naveen",
+      "neutral",
+      "neutral",
+      "nod",
+      "explain"
+     ],
+     [
+      "dasva",
+      "happy",
+      "happy",
+      "wave",
+      "explain"
+     ]
+    ],
+    "stk": [
+     [
+      "stk_12",
+      18.0,
+      23.5
+     ]
+    ]
+   },
+   {
+    "t": [
+     24.08,
+     47.76
+    ],
+    "z": [
+     1.05,
+     1.12
+    ],
+    "p": [
+     0.03,
+     -0.02
+    ],
+    "who": [
+     [
+      "naveen",
+      "angry",
+      "angry",
+      "hands-on-hips",
+      "explain"
+     ],
+     [
+      "dasva",
+      "awkward",
+      "laugh",
+      "shrug",
+      "shrug"
+     ]
+    ],
+    "stk": [
+     [
+      "stk_10va",
+      34.0,
+      39.0
+     ]
+    ]
+   },
+   {
+    "t": [
+     47.76,
+     57.562
+    ],
+    "z": [
+     1.06,
+     1.14
+    ],
+    "p": [
+     -0.03,
+     0.04
+    ],
+    "shake": [
+     47.76,
+     50.5
+    ],
+    "who": [
+     [
+      "naveen",
+      "shock",
+      "shock",
+      "facepalm",
+      "facepalm"
+     ],
+     [
+      "dasva",
+      "laugh",
+      "laugh",
+      "clap",
+      "clap"
+     ]
+    ],
+    "stk": [
+     [
+      "stk_13",
+      48.0,
+      54.0
+     ]
+    ]
+   }
+  ],
+  "thumb": {
+   "lines": [
+    "घर में 12…",
+    "13वां आने",
+    "वाला 😂"
+   ],
+   "badge": "मैं ख़ुद 10वें नंबर का!! 😅",
+   "actors": [
+    [
+     "naveen",
+     "shock",
+     "facepalm"
+    ],
+    [
+     "dasva",
+     "laugh",
+     "clap"
+    ]
+   ]
+  },
+  "title": "Janganana Wale Babu 😂📋 | Viral 2D Comedy EP-89 #shorts #funny",
+  "desc": "जनगणना बाबू नवीन (Rocket) ने पूछा — घर में कितने? जवाब: 10 भाई-बहन और मां-बाप! 📋\n'अपने बाप को समझाता!' …'मैं ख़ुद 10वें नंबर का हूं!' और मम्मी हॉस्पिटल में — 13वां आने वाला! 👶😂\n\n⏱️ Comedy Beats:\n0:03 जनगणना करने आया! 📋\n0:16 कुल 12 जने! 👨‍👩‍👧‍👦\n0:27 बाप को समझा देता! 😤\n0:33 मैं 10वें नंबर का! 😅\n0:47 छोटा भैया आने वाला! 👶\n\n🎨 Viral Squad 2D Comedy Series ({TAG}) — Subscribe for Daily Viral Comedy Shorts!\n\n#shorts #funny #comedy #2danimation #desicomedy #naveencomedy #janganana #indiananimation #hindicomedy #viral #rocket",
+  "tags": [
+   "janganana comedy",
+   "census comedy 2d",
+   "bada parivar comedy hindi",
+   "desi 2d comedy shorts",
+   "hindi cartoon comedy",
+   "sarkari babu comedy",
+   "funny hindi animation",
+   "viral comedy animation 2027"
+  ]
+ }
+]

@@ -1,0 +1,58 @@
+---
+name: viral-2d-comedy
+description: >-
+  Makes the daily 19:00 IST "Viral 2D comedy" Shorts for KESHAV ANIM FF: takes a source comedy Short (audio used with
+  the creator's permission), writes a softened Hindi caption + acting spec, renders a 9:16 2D cartoon with the
+  AnimStudio toon renderer, mixes CC0 sound effects, checks the frames, and writes a schedule script (7 per batch, one
+  per day). Keeps projects/viral-2d-comedy/ tracker up to date. Use for "start next 7", "make the next comedy batch",
+  "what comedy episodes are pending upload", "upload the pending comedy shorts", or picking this series up on a new
+  computer or another AI tool.
+---
+
+# Viral 2D comedy shorts
+
+**First read [`projects/viral-2d-comedy/HANDOFF.md`](../../projects/viral-2d-comedy/HANDOFF.md)** (owner's rules,
+where things are) and [`TRACKER.md`](../../projects/viral-2d-comedy/TRACKER.md) (what is done, what is waiting).
+
+The renderer lives in **Keshav-AnimStudio-AI** (`.agent/skills/viral-2d-comedy-factory/`, its original runbook is
+copied in `references/animstudio_factory_SKILL.md`). This skill holds everything else: the batch scripts, every spec
+ever written (`specs/`), and the list of source Shorts already used (`source_pool/`). All paths come from
+`scripts/paths.py` (side-by-side checkout by default; override with `COMEDY_PACK` / `COMEDY_ANIMSTUDIO` or an
+uncommitted `scripts/comedy.local.json`).
+
+Run everything with `PYTHONIOENCODING=utf-8` (Hindi text). `S=skills/viral-2d-comedy/scripts`, `EP=<pack>/episodes`.
+
+## Make the next batch of 7 ("start next 7")
+
+1. **Pick 7 sources.** From `source_pool/all_shorts.txt`, take ids **not** in `source_pool/used_ids.txt`. Prefer ≥ 27 s
+   (`rem_dur.txt` has lengths). Never reuse an id: that is the "never recreate" rule.
+2. **Captions:** `yt-dlp --write-auto-sub --sub-lang hi-orig --skip-download --sub-format vtt -o "<cand>/%(id)s" -- <id>`
+   (sleep ~9 s between ids or YouTube answers HTTP 429). `python $S/vttdump.py <cand>` prints them. Read, and drop
+   unusable ones (see rules). Add every id you looked at, used or skipped, to `source_pool/used_ids.txt`.
+3. **Audio:** into `$EP/ep<N>_<slug>_<id>/source/`: `yt-dlp -f "bestaudio[ext=m4a]/bestaudio" -o original_audio.%(ext)s -- <id>`,
+   copy the vtt there as `subs.hi-orig.vtt`, then
+   `python <AnimStudio>/.agent/skills/viral-2d-comedy-factory/scripts/prep_episode_audio.py <epDir>` (writes
+   `audio/audio_env.json` with `duration`). `python $S/dedupe.py <epDirs>` prints clean timed transcripts.
+4. **Spec:** write `specs/batch<K>_specs.json` (copy the shape of the last batch). Per episode: `dir, n, slug, banner,
+   base, scene, cast{id:[name, role, badge, color, look]}, captions[[s,e,speaker,text]], stickers, acts[{t, who[[id,
+   mood, speakMood, gesture, speakGesture]], z?, p?, shake?, speedlines?, hearts?, stk?}], thumb{lines[3], badge,
+   actors}, title (≤100, contains EP-N), desc, tags`. Acts cover 0 → duration with no gaps, ≤ 3 actors, captions
+   never overlap, last caption speaker `outro`. Moods/gestures allowed: see `scripts/validate.py`.
+5. `python $S/validate.py batch<K>_specs.json` must print OK for all 7, then `python $S/build_plan.py specs/batch<K>_specs.json`.
+6. **Render** (background, ~1 min each): `powershell -File $S/render_checked.ps1 -Dirs <dir1>,<dir2>,...`. It re-renders
+   up to 3× if a video comes out shorter than the audio. Every line must say `OK`.
+7. **Sound effects:** `python $S/add_sfx.py $EP/<dir> ...` (CC0 set from `skills/rangmanch/assets`; clean copies kept in
+   `verify/nosfx/`, so reruns never stack).
+8. **Look at it:** `python $S/sheets.py "$EP/ep16[5-9]_*" 25` → open `_sheets/thumbs25.jpg` and `_sheets/qa25.jpg`. Fix
+   anything wrong (cut-off text, wrong character, empty frame) before going on.
+9. **Schedule script:** `python $S/sched.py batch<K>_specs.json <first date>` (date = tracker's "Next batch starts").
+   Writes `tools/schedule_epA_to_epB.ps1` + rows in `tools/PENDING_UPLOADS.md`. **Uploads nothing.**
+10. `python -I -X utf8 $S/comedy_tracker.py`, then `python -I -X utf8 skills/project-tracker/scripts/tracker_status.py --check`.
+
+## Upload (only with the owner's OK for that batch)
+
+YouTube allows about 6 uploads a day per project; quota resets 13:30 IST. Run the scripts in the order of the
+tracker's "Upload queue" (`powershell -File <pack>/tools/schedule_epA_to_epB.ps1`). Each first lists the channel's
+publications and skips tags already there, and stops on the first error, so re-running is safe. After a success,
+add the episode with its `youtube_video_id` and `scheduled_ist` to `<pack>/channel_manifest.json`, remove its row
+from `PENDING_UPLOADS.md`, and regenerate the tracker.

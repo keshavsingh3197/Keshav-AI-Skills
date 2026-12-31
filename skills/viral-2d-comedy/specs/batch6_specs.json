@@ -1,0 +1,283 @@
+[
+{
+ "dir": "ep41_gajab_bhikhari_B2WFYMd81mY", "n": 41, "slug": "ep41_gajab_bhikhari",
+ "banner": "बड़ा गज़ब भिखारी है 😂🥟", "base": "Ep41_ViralSquad_Gajab_Bhikhari_Toon2D",
+ "scene": "scenes/expansion/place - Village Chowk Tea Stall.png",
+ "cast": {
+  "naveen":   ["Samosa Wala Rocket", "raccoon", "समोसे वाला नवीन (रॉकेट)", "#dc2626", "white shirt, blue jeans"],
+  "bhikhari": ["Bhikhari", "elder", "भिखारी", "#0f766e", "white kurta, white lungi, cap, moustache"],
+  "ramu":     ["Ramu", "tree-kid", "रामू", "#16a34a", "brown"],
+  "grahak":   ["Grahak", "scholar", "ग्राहक", "#ea580c", "orange shirt, blue jeans"]
+ },
+ "captions": [
+  [1.04, 6.50, "bhikhari", "भाई साहब, एक समोसा दे दो — बहुत तेज़ भूख लग रही है! 🙏"],
+  [6.56, 18.20, "naveen", "सुबह से ₹1 की बिक्री ना हुई, और तुझे दे दूं समोसा?! वहां जाके बैठ — मूड खराब मत कर! 😤"],
+  [18.24, 23.05, "ramu", "मालिक, भूखा होएगा — दे दो एक समोसा, कोई बात नहीं! 🥺"],
+  [23.12, 34.75, "naveen", "कहता तू सही है — का पता इसी के भाग से बिक्री हो जा! ले बेटा, खा ले समोसा! 🥟"],
+  [34.80, 39.80, "bhikhari", "भाई साहब, बहुत-बहुत धन्यवाद! तुम्हारा कारोबार बहुत बड़ा होगा! 🙌"],
+  [39.84, 47.55, "naveen", "ऐसे बेटे रोज़ मिलने चाहिए! मुझे लगे अब तो मेरा काम चल ही जाएगा! 😁"],
+  [47.60, 49.40, "grahak", "भैया, 20 समोसे पैक कर दियो! 🥟"],
+  [49.44, 61.90, "naveen", "20 समोसे?! अरे मेरे देवता, तुम तो देवता निकले! हे प्रभु, अब हुई तुम्हारी मेहर! 🙏😍"],
+  [61.92, 74.70, "naveen", "भैया, तुम यहीं बैठे रहा करो — सुबह से शाम तक! रोज़ का खाना मेरी ओर से! 🍛"],
+  [74.72, 80.10, "bhikhari", "भैया, इसकी दुकान पे समोसा मत लो — ये खराब हो रहे हैं! 🤢"],
+  [80.16, 82.60, "grahak", "रहने दे भैया, हम ना ले रहे! 🙅"],
+  [82.64, 93.05, "naveen", "यूं का करा तेने?! हम तुझे समोसा खिला रहे — और तूने हमारी दुकान का ही नाश पीट दिया! 😡"],
+  [93.12, 100.80, "naveen", "मारूं एक?! चल निकल यहां से — इसीलिए भिखारी है तू अभी तक! 😤"],
+  [100.87, 102.40, "outro", "हाहाहाहा!! समोसा खाया, दुकान डुबाई!! 😂🥟"]
+ ],
+ "stickers": [
+  ["stk_1rs",   "₹1 की बिक्री ना हुई! 😩", "#0284c7", "#ffffff"],
+  ["stk_20",    "20 समोसे पैक!! 🥟",       "#facc15", "#111827"],
+  ["stk_devta", "देवता निकले! 🙏",          "#7c3aed", "#ffffff"],
+  ["stk_kharab","समोसे खराब हैं! 🤢",      "#dc2626", "#ffffff"]
+ ],
+ "acts": [
+  {"t": [0.0, 47.6], "who": [["naveen","angry","angry","hands-on-hips","gossip-point"],["ramu","sad","sad","plead","plead"],["bhikhari","sad","sad","plead","plead"]],
+   "stk": [["stk_1rs", 8.0, 15.0]]},
+  {"t": [47.6, 74.72], "z": [1.05, 1.13], "p": [0.05, -0.05], "hearts": true, "speedlines": [49.4, 53.0],
+   "who": [["naveen","laugh","laugh","clap","explain"],["bhikhari","happy","happy","nod","explain"],["grahak","happy","happy","nod","explain"]],
+   "stk": [["stk_20", 48.0, 54.0], ["stk_devta", 55.0, 61.0]]},
+  {"t": [74.72, 100.87], "z": [1.06, 1.14], "p": [-0.04, 0.05], "shake": [82.6, 88.0],
+   "who": [["naveen","shock","angry","facepalm","slap-swing"],["bhikhari","happy","neutral","gossip-point","gossip-point"],["grahak","awkward","awkward","shrug","explain"]],
+   "stk": [["stk_kharab", 75.0, 81.0]]}
+ ],
+ "thumb": {"lines": ["समोसा खिलाया!!", "भिखारी देवता?", "दुकान डुबाई 😂"], "badge": "इसीलिए भिखारी है तू!! 😤",
+  "actors": [["naveen","shock","facepalm"],["bhikhari","happy","gossip-point"],["grahak","awkward","shrug"]]},
+ "title": "Bada Gajab Bhikhari Hai 😂🥟 | Viral 2D Comedy EP-41 #shorts #funny",
+ "desc": "समोसे वाले नवीन (Rocket) ने भूखे भिखारी को समोसा खिलाया — और तुरंत 20 समोसे बिक गए!! 🥟😍\nभिखारी को देवता मान लिया… पर फिर उसी ने ग्राहक से कह दिया — 'यहां के समोसे खराब हैं!' 🤢😂\n\n⏱️ Comedy Beats:\n0:01 एक समोसा दे दो! 🙏\n0:23 ले बेटा, खा ले! 🥟\n0:47 20 समोसे पैक! 📦\n0:49 तुम तो देवता निकले! 🙏\n1:14 यहां के समोसे खराब! 🤢\n\n🎨 Viral Squad 2D Comedy Series ({TAG}) — Subscribe for Daily Viral Comedy Shorts!\n\n#shorts #funny #comedy #2danimation #desicomedy #naveencomedy #samosa #indiananimation #hindicomedy #viral #rocket",
+ "tags": ["gajab bhikhari comedy", "samosa wala comedy", "bhikhari devta comedy", "desi 2d comedy shorts", "hindi cartoon comedy", "dukan comedy 2d", "funny hindi animation", "viral comedy animation 2027"]
+},
+{
+ "dir": "ep42_gyan_prapti_x2EFigIyNJk", "n": 42, "slug": "ep42_gyan_prapti",
+ "banner": "आत्मज्ञान हो गया, काम बंद 😂🧘", "base": "Ep42_ViralSquad_Gyan_Ki_Prapti_Toon2D",
+ "scene": "scenes/expansion/place - Under Construction House.png",
+ "cast": {
+  "naveen":   ["Mazdoor Rocket", "raccoon", "मज़दूर नवीन (रॉकेट)", "#dc2626", "blue kurta, grey trousers"],
+  "mistri":   ["3 Futiya Mistri", "tree-kid", "3 फुटिया मिस्त्री", "#16a34a", "brown"],
+  "thekedar": ["Thekedar", "elder", "ठेकेदार ताऊ", "#0f766e", "white kurta, white lungi, cap, moustache"]
+ },
+ "captions": [
+  [1.68, 8.95, "naveen", "मिस्त्री! मेरे दिमाग में एक सवाल टक्कर मार रहा है जी! 🤔"],
+  [9.04, 13.40, "naveen", "बताओ जी — बाप किसके लिए कमावे? 🤔"],
+  [13.45, 18.25, "naveen", "जब बाप औलाद के लिए कमावे, तो फिर औलाद को काम पे क्यों भेजे जी? 🧐"],
+  [18.32, 22.35, "mistri", "ताकि औलाद अपनी औलाद के लिए कमा सके! 👶"],
+  [22.40, 35.30, "naveen", "आ गई बात समझ में! तुम्हारी औलाद ना, मेरी भी ना — कुंवारा हूं! तो हम कमा किसके लिए रहे?! 💡"],
+  [35.36, 40.25, "mistri", "यू चीज़ तो मैंने सोची नहीं! चल खड़ा हो — आज से काम बंद! 🛑"],
+  [40.32, 44.50, "naveen", "देखा मिस्त्री, मेरे अंदर कितना ज्ञान है! चलो जल्दी! 😎"],
+  [44.56, 46.90, "thekedar", "अरे, कहां जा रहे हो अभी?! 🤨"],
+  [46.96, 51.20, "naveen", "आत्मज्ञान हो गया हमें — अब ना करें हम काम! 🧘"],
+  [51.28, 53.55, "thekedar", "तसला भरो और रोड़ा गेरो! 🧱"],
+  [53.60, 58.90, "naveen", "तसला-रोड़ा तू अपने आप गेरियो! हमारा हिसाब कर — जल्दी! 💵"],
+  [58.96, 60.75, "thekedar", "पैसा ना देने का! 🙅"],
+  [60.80, 74.00, "naveen", "तू ना देगा पैसा?! मारूं एक?! चुपचाप हिसाब कर दे — बदमाश हूं मैं! 😤"],
+  [74.08, 79.60, "thekedar", "मिस्त्री को आत्मज्ञान ना हुआ, इसीलिए 3 फुट का रह गया! इसका पंखा बना दूं? 😏"],
+  [79.68, 81.05, "mistri", "बना दे पंखा, है भाई?! 😤"],
+  [81.12, 85.50, "naveen", "अरे बुड्ढे, तेरा तो पंखा बनाना पड़ेगा!! 😂"],
+  [85.55, 86.87, "outro", "हाहाहाहा!! ज्ञान मिला, काम छूटा!! 😂🧘"]
+ ],
+ "stickers": [
+  ["stk_q",    "बाप किसके लिए कमावे? 🤔", "#0284c7", "#ffffff"],
+  ["stk_kunwara","मैं तो कुंवारा हूं! 💡", "#facc15", "#111827"],
+  ["stk_gyan", "आत्मज्ञान हो गया!! 🧘", "#7c3aed", "#ffffff"],
+  ["stk_hisab","हमारा हिसाब कर! 💵",     "#dc2626", "#ffffff"]
+ ],
+ "acts": [
+  {"t": [0.0, 44.56], "who": [["naveen","neutral","surprised","think","explain"],["mistri","neutral","happy","nod","explain"]],
+   "stk": [["stk_q", 9.5, 16.0], ["stk_kunwara", 27.0, 34.0]]},
+  {"t": [44.56, 86.87], "z": [1.05, 1.13], "p": [0.05, -0.05], "shake": [60.8, 65.0],
+   "who": [["naveen","happy","angry","hands-on-hips","point"],["mistri","happy","angry","nod","hands-on-hips"],["thekedar","angry","angry","hands-on-hips","gossip-point"]],
+   "stk": [["stk_gyan", 47.0, 53.0], ["stk_hisab", 55.0, 61.0]]}
+ ],
+ "thumb": {"lines": ["आत्मज्ञान हुआ!!", "कुंवारा हूं…", "काम बंद 😂🧘"], "badge": "हम कमा किसके लिए रहे?! 💡",
+  "actors": [["naveen","happy","point"],["mistri","happy","nod"],["thekedar","shock","facepalm"]]},
+ "title": "Gyan Ki Prapti Ho Gayi 😂🧘 | Viral 2D Comedy EP-42 #shorts #funny",
+ "desc": "मज़दूर नवीन (Rocket) के दिमाग में आया बड़ा सवाल — 'बाप किसके लिए कमावे?' 🤔\nजवाब मिला 'औलाद के लिए'… पर नवीन तो कुंवारा है!! तो काम ही बंद!! 🧘😂\n\n⏱️ Comedy Beats:\n0:09 बाप किसके लिए कमावे? 🤔\n0:22 मैं तो कुंवारा हूं! 💡\n0:35 आज से काम बंद! 🛑\n0:46 आत्मज्ञान हो गया! 🧘\n1:21 तेरा पंखा बनाना पड़ेगा! 😂\n\n🎨 Viral Squad 2D Comedy Series ({TAG}) — Subscribe for Daily Viral Comedy Shorts!\n\n#shorts #funny #comedy #2danimation #desicomedy #naveencomedy #mistri #indiananimation #hindicomedy #viral #rocket",
+ "tags": ["gyan ki prapti comedy", "atmagyan comedy", "mistri mazdoor comedy", "desi 2d comedy shorts", "hindi cartoon comedy", "kunwara comedy", "funny hindi animation", "viral comedy animation 2027"]
+},
+{
+ "dir": "ep44_badmash_doctor_By__oG4TtV8", "n": 44, "slug": "ep44_badmash_doctor",
+ "banner": "बदमाश की तबीयत खराब 😂🩺", "base": "Ep44_ViralSquad_Badmash_Ki_Tabiyat_Toon2D",
+ "scene": "scenes/expansion/place - Boss Office Cabin.png",
+ "cast": {
+  "naveen": ["Badmash Rocket", "raccoon", "बदमाश नवीन (रॉकेट)", "#dc2626", "black coat, black trousers, black sunglasses"],
+  "chela":  ["Chela", "tung-tung", "चेला", "#92400e", "brown"],
+  "doctor": ["Doctor", "scholar", "डॉक्टर साहब", "#0284c7", "white shirt, blue jeans"]
+ },
+ "captions": [
+  [3.36, 8.50, "chela", "उठ जा भाई, चल ऊपर को — तबीयत खराब हो रही है! 😰"],
+  [8.56, 16.50, "naveen", "ओए, दवाई लेने दे! मेरी सांस ना छूट रही — अभी लिवा दूंगा तुझे दवाई! 😵"],
+  [16.56, 20.65, "doctor", "रुक जा दो मिनट — पहले इन बड़े-बूढ़ों को दवाई दे दूं! 🩺"],
+  [20.72, 30.20, "naveen", "डॉक्टर, बदमाश हूं बता रहा हूं! पहले मुझे इंजेक्शन-दवाई दे! 😤"],
+  [30.24, 32.25, "naveen", "मर गए! पेट! 🤕"],
+  [32.32, 33.40, "doctor", "क्या दिक्कत है, बता? 🩺"],
+  [33.44, 38.75, "naveen", "डॉक्टर, मेरी टांग खड़ी ना हो रही, पेट में दर्द हो रहा! 😩"],
+  [38.80, 42.50, "doctor", "भाई, तू तो सुबह-सुबह ही दारू पी आया — महक आ रही है! 🤢"],
+  [42.56, 52.75, "naveen", "पीनी पड़े है जी! पानी पीने का जी ना करता — दारू पीने का जी करे! 🍾"],
+  [52.80, 60.35, "doctor", "तेरा तो लीवर खराब होगा! परहेज़ करना पड़ेगा, तब ठीक होगा! ⚠️"],
+  [60.40, 66.05, "naveen", "डॉक्टर साहब, मैं सारे परहेज़ करूंगा — मुझे बचा लो! 🙏"],
+  [66.08, 71.25, "doctor", "सुन परहेज़ — बाहर का फ़ास्ट फ़ूड कुछ भी नहीं खाना! 🍔❌"],
+  [71.28, 75.00, "doctor", "रोटी कितनी खाता है? चार? — आज से दो खानी है! 🫓"],
+  [75.04, 81.60, "naveen", "मैं तो एक खाऊंगा डॉक्टर साहब! बस मेरी जान बचा लो! 🙏"],
+  [81.68, 91.05, "doctor", "सबसे ज़रूरी बात — आज से दारू बंद! आज से ही! 🚫🍾"],
+  [91.12, 96.60, "naveen", "चलो भैया… दवाई कहीं और से लेंगे — यहां ना मिले! 🚶"],
+  [96.64, 100.85, "chela", "क्यों? यहां भी तो दवाई मिल जावे! 🤨"],
+  [100.88, 106.75, "naveen", "मारूं एक?! एक रैपट में डॉक्टर बना दूंगा! दिमाग की नसें मत खिला! 😤"],
+  [106.80, 116.00, "naveen", "सुन — शेर दारू ना छोड़ सकता, डॉक्टर बदल देगा! चलो भैया, डॉक्टर बदलेंगे! 😎"],
+  [116.05, 118.89, "outro", "हाहाहाहा!! दारू ना छूटी, डॉक्टर छूट गया!! 😂🩺"]
+ ],
+ "stickers": [
+  ["stk_badmash","बदमाश हूं बता रहा! 😤", "#111827", "#facc15"],
+  ["stk_liver", "लीवर बैठ गया! ⚠️",     "#dc2626", "#ffffff"],
+  ["stk_roti",  "चार से दो रोटी! 🫓",   "#facc15", "#111827"],
+  ["stk_change","डॉक्टर बदलेंगे!! 😎",  "#7c3aed", "#ffffff"]
+ ],
+ "acts": [
+  {"t": [0.0, 30.24], "who": [["chela","shock","shock","plead","plead"],["naveen","sad","angry","cower","point"],["doctor","neutral","neutral","think","explain"]],
+   "stk": [["stk_badmash", 21.0, 28.0]]},
+  {"t": [30.24, 91.12], "z": [1.05, 1.12], "p": [0.05, -0.04],
+   "who": [["naveen","sad","sad","plead","plead"],["doctor","neutral","neutral","hands-on-hips","explain"]],
+   "stk": [["stk_liver", 53.0, 59.0], ["stk_roti", 72.0, 78.0]]},
+  {"t": [91.12, 116.05], "z": [1.06, 1.14], "p": [-0.04, 0.05], "shake": [100.9, 105.0],
+   "who": [["chela","surprised","surprised","shrug","explain"],["naveen","happy","angry","hands-on-hips","point"],["doctor","shock","shock","facepalm","facepalm"]],
+   "stk": [["stk_change", 108.0, 115.0]]}
+ ],
+ "thumb": {"lines": ["दारू बंद करो!!", "डॉक्टर बोले", "डॉक्टर बदला 😂"], "badge": "शेर दारू ना छोड़ सकता!! 😎",
+  "actors": [["naveen","laugh","point"],["doctor","shock","facepalm"],["chela","surprised","shrug"]]},
+ "title": "Badmash Ki Tabiyat Kharab 😂🩺 | Viral 2D Comedy EP-44 #shorts #funny",
+ "desc": "बदमाश नवीन (Rocket) की तबीयत बिगड़ी — डॉक्टर को धमकाया, 'पहले मुझे दवाई दे!' 😤🩺\nफिर डॉक्टर ने परहेज़ बताया — 'आज से दारू बंद!' 🚫 और बदमाश बोला — 'डॉक्टर ही बदल देंगे!' 😂\n\n⏱️ Comedy Beats:\n0:08 सांस ना छूट रही! 😵\n0:20 बदमाश हूं बता रहा! 😤\n0:38 दारू की महक आ रही! 🤢\n1:21 आज से दारू बंद! 🚫\n1:46 डॉक्टर बदलेंगे! 😎\n\n🎨 Viral Squad 2D Comedy Series ({TAG}) — Subscribe for Daily Viral Comedy Shorts!\n\n#shorts #funny #comedy #2danimation #desicomedy #naveencomedy #doctor #indiananimation #hindicomedy #viral #rocket",
+ "tags": ["badmash doctor comedy", "doctor patient comedy", "parhez comedy", "desi 2d comedy shorts", "hindi cartoon comedy", "badmash ki tabiyat comedy", "funny hindi animation", "viral comedy animation 2027"]
+},
+{
+ "dir": "ep45_papa_sapna_KltF1RzVzGM", "n": 45, "slug": "ep45_papa_sapna",
+ "banner": "पापा का सपना, बेटे की ग्रीन टी 😂🍵", "base": "Ep45_ViralSquad_Papa_Ka_Sapna_Toon2D",
+ "scene": "scenes/expansion/place - Desi Charpai Room.png",
+ "cast": {
+  "naveen": ["Papa Rocket", "raccoon", "पापा नवीन (रॉकेट)", "#dc2626", "white kurta, grey trousers"],
+  "beta":   ["Beta", "scholar", "बेटा", "#ea580c", "orange shirt, blue jeans"]
+ },
+ "captions": [
+  [2.08, 9.95, "naveen", "अरे मेरा बेटा पढ़ रहा — मेरा चांद-सितारा! 🌙✨"],
+  [10.00, 23.55, "naveen", "रात के 12 बज रहे और मेरा चांद का टुकड़ा पढ़ रहा! बन जा तू DM-SDM — कर दे नाम रोशन! 📚"],
+  [23.60, 30.75, "naveen", "पांच पुश्तों से गरीबी चलती आ रही — कर दे तू हमें अमीर! 💰"],
+  [30.80, 31.40, "beta", "हो जाएंगे! 😎"],
+  [31.44, 40.10, "naveen", "नज़र ना लग जाए! पर बेटा, तेरे इस मेज़ के ऊपर यूं मेज़ क्यों रख रखी है? 🤔"],
+  [40.16, 43.80, "beta", "हट पापा, इस पे आसानी से पढ़ लूं! 📖"],
+  [43.84, 50.75, "naveen", "हमारे टाइम में तो सब इसी मेज़ पे पढ़े! हटा इसे, चल! 👉"],
+  [50.80, 57.45, "beta", "पापा, इसे मत छेड़ो — सारी गड़बड़ हो जाएगी! नीचे पढ़ूं तो कमर में दर्द होवे! 😬"],
+  [57.52, 70.70, "naveen", "अभी से कमर में दर्द?! सारा कैल्शियम टूट जाएगा! हटा, रहने दे… 😏"],
+  [71.44, 74.90, "naveen", "यूं का भाई? अरे यूं का?! 😳"],
+  [74.95, 79.55, "beta", "ये ग्रीन टी है पापा! 🍵"],
+  [79.60, 88.40, "naveen", "यूं कैसी ग्रीन टी है भैया?! यूं तो दारू है!! 😡"],
+  [88.48, 100.25, "naveen", "तेने तो नाश कर दिया हमारे परिवार का! ओए ओए ओए!! 😭"],
+  [100.32, 116.50, "naveen", "हम तो हो गए गरीब! अरे कमला! चल बाहर को, चल! 😤"],
+  [116.59, 118.12, "outro", "हाहाहाहा!! DM बनना था, ग्रीन टी बन गई!! 😂🍵"]
+ ],
+ "stickers": [
+  ["stk_dm",    "DM-SDM बनेगा! 📚",       "#0284c7", "#ffffff"],
+  ["stk_mez",   "मेज़ पे मेज़?! 🤔",       "#facc15", "#111827"],
+  ["stk_green", "ग्रीन टी है पापा! 🍵",    "#16a34a", "#ffffff"],
+  ["stk_daru",  "यूं तो दारू है!! 😡",     "#dc2626", "#ffffff"]
+ ],
+ "acts": [
+  {"t": [0.0, 71.44], "hearts": true, "who": [["naveen","happy","laugh","clap","explain"],["beta","neutral","happy","think","explain"]],
+   "stk": [["stk_dm", 15.0, 22.0], ["stk_mez", 36.0, 42.0]]},
+  {"t": [71.44, 116.59], "z": [1.06, 1.14], "p": [0.05, -0.05], "shake": [79.6, 85.0], "speedlines": [100.3, 105.0],
+   "who": [["naveen","shock","angry","facepalm","slap-swing"],["beta","awkward","awkward","shrug","plead"]],
+   "stk": [["stk_green", 75.0, 80.0], ["stk_daru", 81.0, 88.0]]}
+ ],
+ "thumb": {"lines": ["बेटा DM बनेगा!!", "पर ग्रीन टी…", "निकली दारू 😂"], "badge": "ये ग्रीन टी है पापा!! 🍵",
+  "actors": [["naveen","shock","facepalm"],["beta","awkward","shrug"]]},
+ "title": "Papa Ka Sapna Aur Bete Ki Green Tea 😂🍵 | Viral 2D Comedy EP-45 #shorts #funny",
+ "desc": "रात के 12 बजे बेटा पढ़ रहा — पापा नवीन (Rocket) बोले 'मेरा DM-SDM बनेगा!' 📚✨\nपर मेज़ के ऊपर मेज़ क्यों? …और वो 'ग्रीन टी' निकली दारू!! 🍵😡😂\n\n⏱️ Comedy Beats:\n0:02 मेरा चांद-सितारा! 🌙\n0:10 बन जा DM-SDM! 📚\n0:31 मेज़ पे मेज़?! 🤔\n1:14 ग्रीन टी है पापा! 🍵\n1:19 यूं तो दारू है!! 😡\n\n🎨 Viral Squad 2D Comedy Series ({TAG}) — Subscribe for Daily Viral Comedy Shorts!\n\n#shorts #funny #comedy #2danimation #desicomedy #naveencomedy #papa #indiananimation #hindicomedy #viral #rocket",
+ "tags": ["papa ka sapna comedy", "green tea comedy", "papa beta comedy 2d", "desi 2d comedy shorts", "hindi cartoon comedy", "padhai comedy", "funny hindi animation", "viral comedy animation 2027"]
+},
+{
+ "dir": "ep46_damad_M2YYDXgF6pU", "n": 46, "slug": "ep46_damad",
+ "banner": "दामाद जी की बाइक स्टार्ट ना हो 😂🏍️", "base": "Ep46_ViralSquad_Damad_Ji_Ki_Bike_Toon2D",
+ "scene": "scenes/ep01_jijaji/place - Village Gali Mid.png",
+ "cast": {
+  "naveen": ["Damad Rocket", "raccoon", "दामाद नवीन (रॉकेट)", "#dc2626", "yellow kurta, maroon trousers"],
+  "sasur":  ["3 Futiya Sasur", "tree-kid", "ससुर जी (3 फुटिया)", "#16a34a", "brown"]
+ },
+ "captions": [
+  [0.24, 5.20, "naveen", "अच्छा ससुर जी, हम चलें — राम राम जी! 🙏"],
+  [5.28, 9.15, "naveen", "देख लो ससुर जी… ऐसा लग रहा जैसे तुम कुछ भूल रहे हो! 🤔"],
+  [9.20, 18.35, "sasur", "कुछ भी ना भूल रहे दामाद जी! देख लो जी, कुछ भी ना! 🤷"],
+  [18.40, 21.05, "sasur", "दामाद जी, यूं मोटरसाइकिल स्टार्ट क्यों ना हो रही? 🏍️"],
+  [21.12, 31.60, "naveen", "पता ना जी! मैंने तो ठीक खड़ी करी — लगे किसी बालक ने छेड़ दी, तेल बंद कर दिया! 🤨"],
+  [31.68, 33.30, "sasur", "तेल तो बिल्कुल ठीक है जी! ⛽"],
+  [33.36, 44.80, "naveen", "तो धक्का लगाओ इस मोटरसाइकिल पे! पीछे से लगाइयो! …यूं तो ना हो रही! 💪"],
+  [44.88, 49.95, "naveen", "मेरी बात सुनो — तुम कुछ भूल रहे हो! इसी मारे ना हो रही! 😏"],
+  [50.00, 52.90, "sasur", "हां… दामाद जी, भूल रहे हैं कुछ! 💡"],
+  [52.96, 55.15, "sasur", "और लो — इन्हें रख लो! 💵"],
+  [55.20, 62.25, "naveen", "अरे ससुर जी, इनकी क्या ज़रूरत थी? …अच्छा जी, रख लेते हैं! 😁"],
+  [62.32, 69.20, "naveen", "अरे तीन फुटिया! टाइम से याद कर लेता, तो अब तक मोटरसाइकिल स्टार्ट हो जाती! 😂"],
+  [69.28, 74.50, "naveen", "अच्छा तो ससुर जी, चलें हम — राम राम जी! 🏍️💨"],
+  [74.55, 76.42, "outro", "हाहाहाहा!! शगुन मिला, बाइक चली!! 😂🏍️"]
+ ],
+ "stickers": [
+  ["stk_bhool", "कुछ भूल रहे हो! 🤔",   "#7c3aed", "#ffffff"],
+  ["stk_dhakka","धक्का लगाओ! 💪",       "#0284c7", "#ffffff"],
+  ["stk_shagun","शगुन मिल गया! 💵",     "#16a34a", "#ffffff"],
+  ["stk_start", "बाइक स्टार्ट!! 🏍️",    "#facc15", "#111827"]
+ ],
+ "acts": [
+  {"t": [0.0, 44.88], "who": [["naveen","neutral","happy","hands-on-hips","explain"],["sasur","awkward","neutral","shrug","explain"]],
+   "stk": [["stk_bhool", 5.5, 11.0], ["stk_dhakka", 34.0, 41.0]]},
+  {"t": [44.88, 74.55], "z": [1.05, 1.12], "p": [0.05, -0.04], "hearts": true, "speedlines": [69.3, 74.0],
+   "who": [["naveen","happy","laugh","nod","explain"],["sasur","sad","neutral","plead","explain"]],
+   "stk": [["stk_shagun", 53.5, 60.0], ["stk_start", 69.5, 74.0]]}
+ ],
+ "thumb": {"lines": ["बाइक ना चली!!", "ससुर कुछ भूले", "शगुन दिया 😂"], "badge": "तुम कुछ भूल रहे हो!! 🤔",
+  "actors": [["naveen","happy","point"],["sasur","awkward","shrug"]]},
+ "title": "Damad Ji Ki Bike Start Na Ho 😂🏍️ | Viral 2D Comedy EP-46 #shorts #funny",
+ "desc": "दामाद नवीन (Rocket) ससुराल से विदा हो रहे थे… पर बाइक स्टार्ट ही ना हो!! 🏍️\n'ससुर जी, तुम कुछ भूल रहे हो!' — शगुन मिलते ही बाइक चल पड़ी!! 💵😂\n\n⏱️ Comedy Beats:\n0:00 राम राम ससुर जी! 🙏\n0:05 कुछ भूल रहे हो! 🤔\n0:33 धक्का लगाओ! 💪\n0:52 इन्हें रख लो! 💵\n1:09 बाइक चल पड़ी! 🏍️\n\n🎨 Viral Squad 2D Comedy Series ({TAG}) — Subscribe for Daily Viral Comedy Shorts!\n\n#shorts #funny #comedy #2danimation #desicomedy #naveencomedy #damad #indiananimation #hindicomedy #viral #rocket",
+ "tags": ["damad ji comedy", "sasur damad comedy", "bike start comedy", "desi 2d comedy shorts", "hindi cartoon comedy", "shagun comedy", "funny hindi animation", "viral comedy animation 2027"]
+},
+{
+ "dir": "ep47_bete_ka_baap_R58g0dC3akQ", "n": 47, "slug": "ep47_bete_ka_baap",
+ "banner": "लड़के का बाप ही लड़का निकला 😂💍", "base": "Ep47_ViralSquad_Chacha_Hi_Ladka_Toon2D",
+ "scene": "scenes/ep01_jijaji/place - House Aangan Courtyard.png",
+ "cast": {
+  "naveen": ["Bhaiya Rocket", "raccoon", "भैया नवीन (रॉकेट)", "#dc2626", "white shirt, blue jeans"],
+  "lali":   ["Lali", "woman", "लाली", "#db2777", "pink saree"],
+  "chacha": ["Chacha", "elder", "चाचा", "#0f766e", "white kurta, white lungi, cap, moustache"]
+ },
+ "captions": [
+  [0.24, 8.95, "lali", "आ जाओ जल्दी! भैया आ रहे हैं तुम्हें देखने — कोई ऐसा काम मत करियो जिससे रिश्ता टूट जाए! 🙏"],
+  [9.04, 12.10, "naveen", "राम राम जी! और जी, ठीक हो? 🙂"],
+  [12.16, 13.15, "chacha", "बढ़िया जी, आप कैसे हैं? 🙂"],
+  [13.20, 23.15, "naveen", "बस जी, हम भी बढ़िया! अकेले ही आए हो? लड़का कहां है, चाचा? 🤔"],
+  [23.20, 36.05, "naveen", "कोई बात नहीं, लड़का ना आया! पर हमारी शर्त है — लड़के में नशे-पत्ते का कोई ऐब ना चाहिए! ☝️"],
+  [36.08, 39.40, "naveen", "कैसे हो गए चाचा? …शर्मा रहे हैं! 😄"],
+  [39.44, 53.00, "naveen", "वाह लाली! जिसके पापा नशे का नाम सुन के इतना शर्माएं, वो लड़का कितना बढ़िया होगा! रिश्ता मंज़ूर! 🤝"],
+  [53.04, 58.50, "naveen", "लो चाचा, लड़के के नाम का ₹500 का शगुन पकड़ो! 💵"],
+  [58.56, 68.75, "naveen", "लाली, बीच में मत बोल — दो बड़े बात कर रहे हों तो बालक नहीं बोलते! लड़के को दे दियो! 🤫"],
+  [68.80, 72.45, "lali", "भैया… यही है लड़का! इन्हीं से प्यार करूं मैं! 💕"],
+  [72.48, 86.60, "naveen", "यूं लड़का?! यूं तो चाचा है!! लाली, तेरी आंखों पे पत्थर पड़ गए?! 😱"],
+  [86.64, 97.40, "naveen", "मेरे आगे बैठा है — तेरे में तो चप्पल बजेगी! 🩴😡"],
+  [97.44, 102.25, "chacha", "भैया जी… हम दोनों एक-दूसरे से बेपनाह मोहब्बत करते हैं! 💕"],
+  [102.32, 111.45, "naveen", "तुझसे मोहब्बत तो तेरे बालों ने भी ना करी! चल निकल हमारे घर से! 👉"],
+  [111.52, 118.50, "naveen", "अरे ₹500 कौन देगा?! ₹500 देकर जा — चल निकल! 😤💵"],
+  [118.56, 119.89, "outro", "हाहाहाहा!! लड़के का बाप ही लड़का!! 😂💍"]
+ ],
+ "stickers": [
+  ["stk_shart", "नशे का ऐब ना चाहिए! ☝️", "#0284c7", "#ffffff"],
+  ["stk_500",   "₹500 का शगुन! 💵",        "#16a34a", "#ffffff"],
+  ["stk_ladka", "यही है लड़का!! 😱",       "#dc2626", "#ffffff"],
+  ["stk_wapas", "₹500 वापस दे!! 😤",       "#facc15", "#111827"]
+ ],
+ "acts": [
+  {"t": [0.0, 68.8], "who": [["naveen","happy","happy","nod","explain"],["lali","happy","happy","clap","plead"],["chacha","awkward","happy","nod","explain"]],
+   "stk": [["stk_shart", 30.0, 36.0], ["stk_500", 53.5, 60.0]]},
+  {"t": [68.8, 118.56], "z": [1.06, 1.14], "p": [0.05, -0.05], "shake": [72.5, 78.0],
+   "who": [["naveen","angry","angry","hands-on-hips","slap-swing"],["lali","sad","sad","plead","plead"],["chacha","awkward","happy","cower","plead"]],
+   "stk": [["stk_ladka", 69.0, 75.0], ["stk_wapas", 112.0, 118.0]]}
+ ],
+ "thumb": {"lines": ["लड़का कहां है?!", "चाचा ही लड़का!!", "₹500 गए 😂"], "badge": "यही है लड़का भैया!! 💕",
+  "actors": [["naveen","shock","facepalm"],["lali","happy","plead"],["chacha","awkward","cower"]]},
+ "title": "Ladke Ka Baap Hi Ladka Nikla 😂💍 | Viral 2D Comedy EP-47 #shorts #funny",
+ "desc": "लाली का रिश्ता देखने 'लड़के के चाचा' आए — भैया नवीन (Rocket) ने ₹500 का शगुन भी दे दिया!! 💵🤝\nफिर पता चला… चाचा ही तो लड़का है!! 😱😂\n\n⏱️ Comedy Beats:\n0:13 लड़का कहां है? 🤔\n0:23 नशे का ऐब ना चाहिए! ☝️\n0:53 ₹500 का शगुन! 💵\n1:08 यही है लड़का! 😱\n1:51 ₹500 देकर जा!! 😤\n\n🎨 Viral Squad 2D Comedy Series ({TAG}) — Subscribe for Daily Viral Comedy Shorts!\n\n#shorts #funny #comedy #2danimation #desicomedy #naveencomedy #rishta #indiananimation #hindicomedy #viral #rocket",
+ "tags": ["rishta comedy", "chacha hi ladka comedy", "bhai behan comedy 2d", "desi 2d comedy shorts", "hindi cartoon comedy", "shagun 500 comedy", "funny hindi animation", "viral comedy animation 2027"]
+}
+]
