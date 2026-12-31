@@ -1,4 +1,4 @@
-// rangmanch MYTHOLOGY PACK 2 (cast): Vishnu, Lakshmi, Garuda, Yama, Urmila, Nidra Devi, Ketu, Mohini, Luv, Kush,
+// rangmanch DEVOTIONAL PACK 2 (cast): Vishnu, Lakshmi, Garuda, Yama, Urmila, Nidra Devi, Ketu, Mohini, Luv, Kush,
 // Valmiki, Shani, Shiva, Parvati, Ganesha, Krishna in profile, plus their held items, heads and garments.
 // Loads after lib/myth.js, myth_sets.js and myth_war.js and only ADDS: every wrapper captures the function it
 // replaces at load time and falls through to it, so pack 1 behaves exactly as before.

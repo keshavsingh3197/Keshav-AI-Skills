@@ -1,4 +1,4 @@
-# Builds the three mythology test plans (lineup, scenes, motion) for the engine.
+# Builds the three devotional-pack test plans (lineup, scenes, motion) for the engine.
 import json, io, os
 HERE = os.path.dirname(os.path.abspath(__file__))
 def save(name, plan):
@@ -25,7 +25,7 @@ for i, (sid, label, c) in enumerate(L):
     else:
         s["sky"] = "dusk"; s["set"] = [{"piece": "clouds", "count": 3}, {"piece": "pushpak", "x": .5, "y": .52, "scale": 1.1}]
     shots.append(s)
-save("lineup.plan.json", {"title": "Mythology pack line-up", "format": "9x16", "fps": 30, "duration": len(L) * 2.0,
+save("lineup.plan.json", {"title": "Devotional pack line-up", "format": "9x16", "fps": 30, "duration": len(L) * 2.0,
      "captions": {"mode": "none", "cards": []}, "shots": shots, "end": {"type": "none"}})
 
 # ---- the four scenes ----
@@ -64,7 +64,7 @@ scene("setu", "Ram Setu", 9, 12, "dusk",
        {"id": "v5", "type": "vanara", "x": .26, "y": .62, "layer": 1, "scale": .6, "opts": {"held": "none"}, "actions": [{"t": 0, "do": "walk", "to": .45}]},
        {"id": "v6", "type": "vanara", "x": .66, "y": .62, "layer": 1, "scale": .6, "actions": [{"t": .1, "do": "walk", "to": .84}]}],
       "A bridge across the sea.", camera={"move": "pan_right", "amount": .03})
-save("scenes.plan.json", {"title": "Mythology pack scenes", "format": "9x16", "fps": 30, "duration": 12,
+save("scenes.plan.json", {"title": "Devotional pack scenes", "format": "9x16", "fps": 30, "duration": 12,
      "captions": {"mode": "en_smallcaps", "cards": cards}, "shots": S, "end": {"type": "none"}})
 
 # ---- 5 s motion test: heads sway, Hanuman flies across, Ram draws the bow ----
@@ -74,6 +74,6 @@ M = [{"id": "motion", "start": 0, "end": 5, "sky": "dusk", "transition_in": "cut
                 "actions": [{"t": 0, "do": "fly", "to": 1.25, "y": .3, "dur": 5}]},
                {"id": "ram", "type": "ram", "x": .2, "facing": "right", "scale": .92, "actions": [{"t": .6, "do": "draw_bow", "dur": 1.4}, {"t": 4.0, "do": "release"}]},
                {"id": "ravan", "type": "ravan", "x": .7, "facing": "left", "scale": .64}]}]
-save("motion.plan.json", {"title": "Mythology motion test", "format": "9x16", "fps": 30, "duration": 5,
+save("motion.plan.json", {"title": "Devotional motion test", "format": "9x16", "fps": 30, "duration": 5,
      "captions": {"mode": "none", "cards": []}, "shots": M, "end": {"type": "none"}})
 print("wrote lineup / scenes / motion plans")

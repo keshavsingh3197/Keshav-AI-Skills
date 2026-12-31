@@ -417,7 +417,7 @@
    "transition_in": "glide",
    "set": [
     {
-     "piece": "folk_box",
+     "piece": "katha_box",
      "at": 0.5
     }
    ],
@@ -667,12 +667,11 @@
    "id": "s07",
    "start": 26,
    "end": 33.4,
-   "sky": "naya_din",
+   "sky": "asur_hall",
    "transition_in": "glide",
    "set": [
     {
-     "piece": "festival_hall",
-     "at": 0.8
+     "piece": "asur_hall"
     }
    ],
    "cast": [

@@ -1,4 +1,4 @@
-// rangmanch MYTHOLOGY PACK 2 (rigs): the FRONT-FACING darshan figure (symmetrical, frontal face, four arms on
+// rangmanch DEVOTIONAL PACK 2 (rigs): the FRONT-FACING darshan figure (symmetrical, frontal face, four arms on
 // their own pins, halo, lotus pedestal), Shiva's seated meditation, Vishnu reclining, the SERPENT rigs (Sheshnag's
 // coils + a 5 or 7 hood fan, Vasuki, Rahu) and the new animals (buffalo, bull, Nandi, mouse, crocodile, crow,
 // Jatayu, Gajendra). Loads after lib/myth2.js. Wrappers fall through for every other pose and type.

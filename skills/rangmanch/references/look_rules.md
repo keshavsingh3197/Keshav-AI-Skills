@@ -57,19 +57,18 @@ Skies: `amber` (day, the default warm stage), `dusk` (arrival, endings), `night`
 
 ## Captions
 - 2-5 words a card; the spoken word gold #f2be55 with a glow, said words ivory #f3e4c0, upcoming words ivory at 40 %.
-  Small caps 66 px (9:16) / 54 px (16:9); Urdu Nastaliq 76 px / 64 px. Font per mode: `caption_modes.md`.
+  Small caps 66 px (9:16) / 54 px (16:9) for `hinglish` and `en_smallcaps`. Font per mode: `caption_modes.md`.
 - Cards sit low (78 % of the height) or high (16 %), wherever no face is; they never run into the closing curtain.
 - Hindi (`hindi` mode): smaller cards inside the picture, Tiro Devanagari Hindi 58 px (9:16) / 46 px (16:9), 2-4 words,
   one gold accent word #f2be55 with a glow, on a soft dark oval. The engine picks the band per card: low 65.5 %, top
   18.5 %, foot 76.5 % or high 43 % of the height, whichever crosses no puppet or hung piece (a title plate owns the top).
 
 ## Title plate
-- On the first shot at a new place: the place name in Urdu Nastaliq (large) and one English small-caps line under it
-  (`JHELUM · 326 BC`). Nastaliq must be shaped (joined letters); check it on the storyboard.
+- On the first shot at a new place: the place name, and optionally one English small-caps line (`"en": "LANKA"`).
 - Hindi films: the place in Devanagari (`"title": {"hindi": "कैलाश"}`) in Yatra One, gold, on a stepped toran-top plate
   (`"font": "sans"` = Poppins Devanagari Bold). Keep hung moons and flying birds out of its way.
 
-## Mythology look
+## Devotional look
 - Gods are drawn calm and dignified: steady eyes, no comic faces, gold used for crowns, weapons and halos only.
 - Darshan: the one front-facing hero frame (Vishnu, Shiva or Krishna), centred, never mirrored, nothing in front of it.
 - Exile: for the forest years and the Lanka war, prefer the exile look (`ram_exile`, `lakshman_exile`: jata, bark

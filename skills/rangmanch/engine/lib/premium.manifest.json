@@ -1,12 +1,10 @@
 {
- "pack": "premium stages (18 full backgrounds) + character pack 3: Arjun, Karna, Durga Maa, Narasimha, Prahlad, Hiranyakashipu, Mahishasur, Porus, Sikandar, the war chariot",
+ "pack": "premium stages (10 full backgrounds) + character pack 3: Arjun, Karna, Durga Maa, Narasimha, Prahlad, Hiranyakashipu, Mahishasur, the war chariot",
  "scripts": [
   "lib/show.js",
   "lib/show_cast.js",
   "lib/show_court.js",
-  "lib/show_war.js",
-  "lib/show_war_v.js",
-  "lib/show_war_v2.js",
+  "lib/stage_kit.js",
   "lib/show_han_v.js",
   "lib/premium.js",
   "lib/myth4.js"
@@ -70,7 +68,7 @@
    ],
    "shows": "Ram's throne hall with the great sun (name)"
   },
-  "folk_box": {
+  "katha_box": {
    "piece": "kaavad_v",
    "sky": [
     "court"
@@ -78,7 +76,7 @@
    "formats": [
     "9x16"
    ],
-   "shows": "a painted story box that opens (at = when it opens)"
+   "shows": "a painted katha box (kaavad) that opens (at = when it opens)"
   },
   "patal_shaft": {
    "piece": "patal_v",
@@ -119,90 +117,6 @@
     "9x16"
    ],
    "shows": "the great wheel of the four yugas"
-  },
-  "river_morning": {
-   "piece": "kinara_v",
-   "sky": [
-    "subah",
-    "bhor"
-   ],
-   "formats": [
-    "9x16"
-   ],
-   "shows": "a river bank with snow peaks and a morning sun"
-  },
-  "river_armies": {
-   "piece": "jhelum_v",
-   "sky": [
-    "jhelum"
-   ],
-   "formats": [
-    "9x16",
-    "16x9"
-   ],
-   "shows": "a wide river at sunset with two forts"
-  },
-  "storm_boat": {
-   "piece": "toofan_v",
-   "sky": [
-    "toofan"
-   ],
-   "formats": [
-    "9x16",
-    "16x9"
-   ],
-   "shows": "a boat in a night storm (flash: [seconds]); people stand in it with the boat act"
-  },
-  "battlefield": {
-   "piece": "maidan_v",
-   "sky": [
-    "maidan"
-   ],
-   "formats": [
-    "9x16"
-   ],
-   "shows": "two armies with spears and flying arrows (len)"
-  },
-  "evening_field": {
-   "piece": "sanjh_v",
-   "sky": [
-    "sanjh"
-   ],
-   "formats": [
-    "9x16"
-   ],
-   "shows": "the quiet field after a battle"
-  },
-  "royal_tent": {
-   "piece": "shahi_tent_v",
-   "sky": [
-    "shivir"
-   ],
-   "formats": [
-    "9x16",
-    "16x9"
-   ],
-   "shows": "a striped royal tent"
-  },
-  "arch_hall": {
-   "piece": "jawab_v",
-   "sky": [
-    "shivir"
-   ],
-   "formats": [
-    "9x16"
-   ],
-   "shows": "one great arch with the evening sun behind the speaker"
-  },
-  "festival_hall": {
-   "piece": "raj_v",
-   "sky": [
-    "naya_din"
-   ],
-   "formats": [
-    "9x16"
-   ],
-   "shows": "a palace yard with a flag that rises (at)"
   },
   "kurukshetra": {
    "piece": "kurukshetra",
@@ -252,9 +166,7 @@
   "narasimha": "lion face with a three-row golden mane on a god's body, crown, four arms with chakra and conch; roar opens the mouth",
   "prahlad": "a small boy with a topknot, tilak and garland, hands joined",
   "hiranyakashipu": "asura king: plum armour, tall crown, moustache, mace on the shoulder",
-  "mahishasur": "buffalo-horned asura: green armour, wild hair, mace",
-  "porus": "Indian king: dark skin, full beard, crown, blue dhoti, red cloak",
-  "sikandar": "Alexander: bronze helmet with a red plume, white armour, red cloak"
+  "mahishasur": "buffalo-horned asura: green armour, wild hair, mace"
  },
  "animal_types": {
   "sher": "Durga Maa's lion in festival cloth (rides: \"sher\"; aliases durga_lion, simha)",
@@ -269,13 +181,11 @@
   "stagger": "sways, wounded or shocked, stays on his feet (never on a respect type)",
   "charge": "leans in with the weapon (riders)",
   "pound": "strikes the ground",
-  "boat": "sways with the storm_boat"
+  "boat": "sways as if in a boat on the water"
  },
  "names": {
   "_about": "Machine-readable: names this pack adds (check_plan.py reads it).",
   "people": [
-   "porus",
-   "sikandar",
    "arjun",
    "karna",
    "durga",
@@ -315,7 +225,6 @@
   "skies": [
    "ayodhya",
    "court",
-   "jhelum",
    "toofan",
    "shivir",
    "subah",
@@ -334,18 +243,7 @@
    "ram_sabha",
    "dust",
    "crack_light",
-   "jhelum",
-   "toofan",
-   "shahi_tent",
-   "jhelum_v",
-   "toofan_v",
-   "shahi_tent_v",
    "nameplate",
-   "kinara_v",
-   "maidan_v",
-   "sanjh_v",
-   "jawab_v",
-   "raj_v",
    "dwar_v",
    "kaavad_v",
    "ayodhya_v",
@@ -363,19 +261,11 @@
    "palace_gate",
    "ayodhya",
    "ram_court",
-   "folk_box",
+   "katha_box",
    "patal_shaft",
    "vasuki_court",
    "ring_mountain",
    "yuga_wheel",
-   "river_morning",
-   "river_armies",
-   "storm_boat",
-   "battlefield",
-   "evening_field",
-   "royal_tent",
-   "arch_hall",
-   "festival_hall",
    "falling_ring",
    "kurukshetra_field",
    "dharmakshetra",

@@ -1,4 +1,4 @@
-// rangmanch MYTHOLOGY PACK 2 (sets): Kshir Sagar (the ocean of milk), Kailash, the palace door at night
+// rangmanch DEVOTIONAL PACK 2 (sets): Kshir Sagar (the ocean of milk), Kailash, the palace door at night
 // (Ram's door, where Hanuman stands guard and Yama arrives) and the lotus lake (Gajendra). Plus four skies.
 // Each piece returns { layer, nodes, anim?, ground?, extra? } like library/props.js; front water/milk comes as an
 // `extra` piece on layer 3 so it passes in front of the cast's feet.

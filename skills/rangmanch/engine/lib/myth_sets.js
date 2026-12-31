@@ -1,4 +1,4 @@
-// rangmanch MYTHOLOGY PACK, part 2: the golden deer and the Ramayana sets (Lanka, the throne room, the forest
+// rangmanch DEVOTIONAL PACK, part 2: the golden deer and the Ramayana sets (Lanka, the throne room, the forest
 // ashram, Ram Setu, the Pushpak vimana). Loads after lib/myth.js. Only ADDS ANIMALS / PROPS / PROP_ALIAS entries.
 'use strict';
 

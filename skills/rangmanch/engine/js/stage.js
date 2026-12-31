@@ -64,7 +64,7 @@ function normalizePlan(plan, sizeOverride) {
   const end = plan.end && typeof plan.end === 'object' ? { ...plan.end } : (plan.end === false ? null : { type: 'curtain_close' });
   if (end && end.type && end.type !== 'curtain_close' && end.type !== 'none') warn(`end.type "${end.type}" unknown; using curtain_close`);
   const caps = plan.captions && typeof plan.captions === 'object' ? plan.captions : { mode: 'none', cards: [] };
-  const mode = ['en_smallcaps', 'roman_urdu', 'urdu', 'hindi', 'none'].includes(caps.mode) ? caps.mode : (warn(`captions.mode "${caps.mode}" unknown; using en_smallcaps`), 'en_smallcaps');
+  const mode = ['en_smallcaps', 'hinglish', 'hindi', 'none'].includes(caps.mode) ? caps.mode : (warn(`captions.mode "${caps.mode}" unknown; using en_smallcaps`), 'en_smallcaps');
   const cards = (Array.isArray(caps.cards) ? caps.cards : []).filter(c => c && Array.isArray(c.words) && c.words.length).map(c => {
     const words = c.words.map(w => ({ w: String(w.w ?? w.word ?? ''), start: +w.start, end: +w.end, accent: !!w.accent })).filter(w => w.w);
     words.forEach((w, i) => { if (!(w.start >= 0)) w.start = i ? words[i - 1].end : +c.start || 0; if (!(w.end > w.start)) w.end = w.start + .35; });
@@ -310,7 +310,7 @@ async function buildShot(s) {
   if (!hasGround) pieces.push({ ...PROPS.bank({}, STAGE, 'ag.', rnd), lk: 1, name: 'ground' });
   // stage lip (front planks; a 'foreground' set piece replaces it) and the title plate
   if (!pieces.some(p => p.fore)) pieces.push({ lk: 3, name: 'lip', nodes: [A(`<g filter="url(#sfx)"><rect x="${STAGE.xl - 80}" y="${H * .83}" width="${STAGE.xr - STAGE.xl + 160}" height="${H * .6}" fill="url(#pPlank)"/><rect x="${STAGE.xl - 80}" y="${H * .83}" width="${STAGE.xr - STAGE.xl + 160}" height="${H * .6}" fill="url(#tex)" opacity=".7"/><path d="M${STAGE.xl - 80},${H * .83} H${STAGE.xr + 80}" stroke="#d8a443" stroke-width="4" opacity=".7"/></g>`)] });
-  if (s.title && (s.title.urdu || s.title.hindi || s.title.en)) pieces.push(titlePlate(s.title, rnd));
+  if (s.title && (s.title.hindi || s.title.en)) pieces.push(titlePlate(s.title, rnd));
   // static back layer -> one canvas
   const box = [STAGE.xl - 40, -H * .2, STAGE.xr + 40, H * 1.15];
   const back = mk(Math.ceil(box[2] - box[0]), Math.ceil(box[3] - box[1])), bx = back.getContext('2d');
@@ -364,7 +364,7 @@ function titlePlate(title, rnd) {
   const arch = `M${r1(l)},${r1(b)} L${r1(l)},${r1(t + 70 * U)} C${r1(l)},${r1(t + 30 * U)} ${r1(l + 40 * U)},${r1(t + 22 * U)} ${r1(l + 66 * U)},${r1(t + 26 * U)} C${r1(l + 80 * U)},${r1(t)} ${r1(x - 40 * U)},${r1(t - 14 * U)} ${r1(x)},${r1(t - 36 * U)} C${r1(x + 40 * U)},${r1(t - 14 * U)} ${r1(rr - 80 * U)},${r1(t)} ${r1(rr - 66 * U)},${r1(t + 26 * U)} C${r1(rr - 40 * U)},${r1(t + 22 * U)} ${r1(rr)},${r1(t + 30 * U)} ${r1(rr)},${r1(t + 70 * U)} L${r1(rr)},${r1(b)} Z`;
   const k = 14 * U, inset = `M${r1(l + k)},${r1(b - k)} L${r1(l + k)},${r1(t + 74 * U)} C${r1(l + k)},${r1(t + 44 * U)} ${r1(l + 44 * U)},${r1(t + 38 * U)} ${r1(l + 72 * U)},${r1(t + 42 * U)} C${r1(l + 86 * U)},${r1(t + 16 * U)} ${r1(x - 40 * U)},${r1(t + 2 * U)} ${r1(x)},${r1(t - 18 * U)} C${r1(x + 40 * U)},${r1(t + 2 * U)} ${r1(rr - 86 * U)},${r1(t + 16 * U)} ${r1(rr - 72 * U)},${r1(t + 42 * U)} C${r1(rr - 44 * U)},${r1(t + 38 * U)} ${r1(rr - k)},${r1(t + 44 * U)} ${r1(rr - k)},${r1(t + 74 * U)} L${r1(rr - k)},${r1(b - k)} Z`;
   // a Devanagari plate gets a stepped temple-gate (toran) top instead of the arch; title.shape 'arch' | 'toran' forces one
-  const temple = title.shape === 'toran' || (title.shape !== 'arch' && !!title.hindi && !title.urdu);
+  const temple = title.shape === 'toran' || (title.shape !== 'arch' && !!title.hindi);
   const toran = k => { const T0 = t + k, a = l + w * .24, c = l + w * .38, d = rr - w * .38, e = rr - w * .24;
     return `M${r1(l + k)},${r1(b - k)} L${r1(l + k)},${r1(T0 + 46 * U)} L${r1(a + k)},${r1(T0 + 46 * U)} L${r1(a + k)},${r1(T0 + 20 * U)} L${r1(c + k)},${r1(T0 + 20 * U)} L${r1(c + k)},${r1(T0 - 6 * U)} L${r1(d - k)},${r1(T0 - 6 * U)} L${r1(d - k)},${r1(T0 + 20 * U)} L${r1(e - k)},${r1(T0 + 20 * U)} L${r1(e - k)},${r1(T0 + 46 * U)} L${r1(rr - k)},${r1(T0 + 46 * U)} L${r1(rr - k)},${r1(b - k)} Z`; };
   const shapeD = temple ? toran(0) : arch, insetD = temple ? toran(k) : inset, pinY = t + (temple ? 66 : 34) * U;
@@ -374,8 +374,7 @@ function titlePlate(title, rnd) {
     pin(l + 40 * U, pinY, 7) + pin(rr - 40 * U, pinY, 7) +
     (title.en ? `<path d="M${r1(x - 92 * U)},${r1(b - 64 * U)} H${r1(x - 20 * U)} M${r1(x + 20 * U)},${r1(b - 64 * U)} H${r1(x + 92 * U)}" stroke="#c99a48" stroke-width="2"/><path d="M${r1(x)},${r1(b - 72 * U)} l7,8 -7,8 -7,-8 Z" fill="#d8a443"/>` : '') + `</g>`);
   const text = Lv(ctx => {
-    if (title.urdu) { ctx.save(); ctx.font = `${Math.round(118 * U * (title.scale || 1))}px Nast`; ctx.direction = 'rtl'; ctx.textAlign = 'center'; const g = ctx.createLinearGradient(0, y + h * .2, 0, y + h * .7); g.addColorStop(0, '#f1cd7c'); g.addColorStop(.55, '#c88f34'); g.addColorStop(1, '#8d5d1f'); ctx.lineWidth = 2.4 * U; ctx.strokeStyle = '#3b2608'; ctx.strokeText(title.urdu, x, y + h * (title.en ? .6 : .7)); ctx.fillStyle = g; ctx.fillText(title.urdu, x, y + h * (title.en ? .6 : .7)); ctx.restore(); }
-    if (title.hindi && !title.urdu) { ctx.save(); const tf = s2 => title.font === 'sans' ? `700 ${s2}px Deva` : `${s2}px Yatra`; let fsz = Math.round((title.font === 'sans' ? 104 : 116) * U * (title.scale || 1)); ctx.font = tf(fsz); const tw = ctx.measureText(title.hindi).width; if (tw > w * .84) { fsz = Math.floor(fsz * w * .84 / tw); ctx.font = tf(fsz); } ctx.textAlign = 'center'; const g = ctx.createLinearGradient(0, y + h * .2, 0, y + h * .7); g.addColorStop(0, '#f1cd7c'); g.addColorStop(.55, '#c88f34'); g.addColorStop(1, '#8d5d1f'); ctx.lineWidth = 2.4 * U; ctx.strokeStyle = '#3b2608'; const ty = y + h * (title.en ? .62 : .7); ctx.strokeText(title.hindi, x, ty); ctx.fillStyle = g; ctx.fillText(title.hindi, x, ty); ctx.restore(); }
+    if (title.hindi) { ctx.save(); const tf = s2 => title.font === 'sans' ? `700 ${s2}px Deva` : `${s2}px Yatra`; let fsz = Math.round((title.font === 'sans' ? 104 : 116) * U * (title.scale || 1)); ctx.font = tf(fsz); const tw = ctx.measureText(title.hindi).width; if (tw > w * .84) { fsz = Math.floor(fsz * w * .84 / tw); ctx.font = tf(fsz); } ctx.textAlign = 'center'; const g = ctx.createLinearGradient(0, y + h * .2, 0, y + h * .7); g.addColorStop(0, '#f1cd7c'); g.addColorStop(.55, '#c88f34'); g.addColorStop(1, '#8d5d1f'); ctx.lineWidth = 2.4 * U; ctx.strokeStyle = '#3b2608'; const ty = y + h * (title.en ? .62 : .7); ctx.strokeText(title.hindi, x, ty); ctx.fillStyle = g; ctx.fillText(title.hindi, x, ty); ctx.restore(); }
     if (title.en) { ctx.save(); ctx.fillStyle = '#eadbb7'; drawSmallCaps(ctx, title.en, x, b - 26 * U, 30 * U * (title.scale || 1), { align: 'center', spacing: 3 * U }); ctx.restore(); }
   });
   return { lk: 'hang', name: 'title', nodes: [J('ttl', x, STAGE.flyY, 0, [art, text])], anim: (tt, p) => { const drop = clamp((tt - .15) / .9, 0, 1); p.ttl = { a: 1.2 * Math.sin(2 * Math.PI * tt / 3.4) + (1 - drop) * 3, y: -(1 - easeBack(drop)) * (b + 120 * U) }; } };
@@ -548,12 +547,11 @@ function post(ctx, t, f, sky) {
 }
 
 // ---------- captions ----------
-// Scripts whose letters join or carry vowel signs (Devanagari, Urdu / Arabic, Bengali, Gurmukhi, Tamil ...) must be drawn as
+// Scripts whose letters join or carry vowel signs (Devanagari, Bengali, Gurmukhi, Tamil ...) must be drawn as
 // one run: letter by letter they fall apart. Returns the font for such a text, or null for Latin.
-const JOINED = /[\u0590-\u08FF\u0900-\u0DFF\u0E00-\u109F\uFB50-\uFDFF\uFE70-\uFEFF]/;
+const JOINED = /[\u0900-\u0DFF\u0E00-\u109F]/;
 function joinedFont(text, size) {
   const s = String(text); if (!JOINED.test(s)) return null;
-  if (/[\u0590-\u08FF\uFB50-\uFDFF\uFE70-\uFEFF]/.test(s)) return { font: `${Math.round(size * .92)}px Nast, "Noto Nastaliq Urdu", serif`, rtl: true, dy: -size * .12 };
   return { font: `${Math.round(size * 1.12)}px Yatra, "Nirmala UI", "Noto Sans Devanagari", sans-serif`, rtl: false, dy: size * .02 };
 }
 function drawSmallCaps(ctx, text, x, y, size, o = {}) {
@@ -576,8 +574,8 @@ function drawSmallCaps(ctx, text, x, y, size, o = {}) {
 function capLayout() {
   const v = STAGE.fmt === '16x9';
   if (PLAN && PLAN.captions && PLAN.captions.mode === 'hindi') // small Devanagari cards in the middle / lower-middle of the picture
-    return { lowY: v ? .80 * H : .655 * H, highY: v ? .5 * H : .43 * H, topY: v ? .2 * H : .185 * H, footY: v ? .9 * H : .765 * H, baseY: v ? (PREMIUM_FILM ? .977 : .945) * H : .79 * H, size: v ? (PREMIUM_FILM ? 50 : 46) : 58, usize: 58, maxW: W - (v ? 520 : 200) * (v ? 1 : U) };
-  return { lowY: v ? .865 * H : .78 * H, highY: v ? .17 * H : .16 * H, size: v ? 54 : 66, usize: v ? 64 : 76, maxW: W - (v ? 360 : 150) * (v ? 1 : U) };
+    return { lowY: v ? .80 * H : .655 * H, highY: v ? .5 * H : .43 * H, topY: v ? .2 * H : .185 * H, footY: v ? .9 * H : .765 * H, baseY: v ? (PREMIUM_FILM ? .977 : .945) * H : .79 * H, size: v ? (PREMIUM_FILM ? 50 : 46) : 58, maxW: W - (v ? 520 : 200) * (v ? 1 : U) };
+  return { lowY: v ? .865 * H : .78 * H, highY: v ? .17 * H : .16 * H, size: v ? 54 : 66, maxW: W - (v ? 360 : 150) * (v ? 1 : U) };
 }
 const CAP_POS = new Map();
 // Hindi card placement: the card's text box is tested against the screen box of every puppet part (bodies, legs,
@@ -712,36 +710,35 @@ function drawCaptions(ctx, t) {
   const idx = cap.cards.findIndex(c => t >= c.start - .06 && t < c.end + .12); if (idx < 0) return;
   const card = cap.cards[idx], Lc = capLayout(), pos = cardPos(card, idx);
   const fadeIn = clamp((t - card.start + .06) / .12, 0, 1), fadeOut = clamp((card.end + .12 - t) / .12, 0, 1), al = Math.min(fadeIn, fadeOut);
-  const urdu = cap.mode === 'urdu', size = (cap.size || (urdu ? Lc.usize : Lc.size)) * (STAGE.fmt === '16x9' ? 1 : U);
+  const size = (cap.size || Lc.size) * (STAGE.fmt === '16x9' ? 1 : U);
   ctx.save(); ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.globalAlpha = 1;
   // measure words
   const words = card.words.map(w => {
-    let wd; if (urdu) { ctx.font = `${size}px Nast`; ctx.direction = 'rtl'; wd = ctx.measureText(w.w).width; ctx.direction = 'ltr'; }
-    else wd = drawSmallCaps(ctx, w.w, 0, 0, size, { measure: true, font: cap.font });
+    const wd = drawSmallCaps(ctx, w.w, 0, 0, size, { measure: true, font: cap.font });
     return { ...w, wd };
   });
-  const space = size * (urdu ? .34 : .3), lines = [[]]; let lw = 0;
+  const space = size * .3, lines = [[]]; let lw = 0;
   for (const w of words) { if (lines[lines.length - 1].length && lw + space + w.wd > Lc.maxW) { lines.push([]); lw = 0; } lines[lines.length - 1].push(w); lw += (lw ? space : 0) + w.wd; }
-  const lh = size * (urdu ? 1.55 : 1.12), y0 = (pos === 'high' ? Lc.highY : Lc.lowY) - (lines.length - 1) * lh / 2 + (urdu ? size * .1 : 0);
+  const lh = size * 1.12, y0 = (pos === 'high' ? Lc.highY : Lc.lowY) - (lines.length - 1) * lh / 2;
   // soft dark band behind the words
   const bandW = Math.min(W * .95, Lc.maxW * 1.05), bandH = lh * lines.length + size * 1.2, cy = y0 + (lines.length - 1) * lh / 2 - size * .3;
   const g = ctx.createRadialGradient(W / 2, cy, 0, W / 2, cy, bandW * .55); g.addColorStop(0, 'rgba(6,4,2,.55)'); g.addColorStop(1, 'rgba(6,4,2,0)');
   ctx.save(); ctx.translate(W / 2, cy); ctx.scale(1, bandH / bandW); ctx.translate(-W / 2, -cy); ctx.globalAlpha = al; ctx.fillStyle = g; ctx.fillRect(W / 2 - bandW, cy - bandW, bandW * 2, bandW * 2); ctx.restore();
   const widest = Math.max(...lines.map(ln => ln.reduce((q, w) => q + w.wd, 0) + space * (ln.length - 1)));
-  const tb = [W / 2 - widest / 2 - size * .3, y0 - size * (urdu ? 1.15 : .95), W / 2 + widest / 2 + size * .3, y0 + (lines.length - 1) * lh + size * (urdu ? .6 : .35)], bright = capBright(card, idx, pos, tb); drawPill(ctx, tb, bright, al);
+  const tb = [W / 2 - widest / 2 - size * .3, y0 - size * .95, W / 2 + widest / 2 + size * .3, y0 + (lines.length - 1) * lh + size * .35], bright = capBright(card, idx, pos, tb); drawPill(ctx, tb, bright, al);
   lines.forEach((ln, li) => {
     const tot = ln.reduce((s, w) => s + w.wd, 0) + space * (ln.length - 1), y = y0 + li * lh;
-    let x = urdu ? W / 2 + tot / 2 : W / 2 - tot / 2;
+    let x = W / 2 - tot / 2;
     for (const w of ln) {
       const state = t >= w.end ? 'said' : t >= w.start ? 'now' : 'next';
       const col = state === 'now' ? '#f2be55' : '#f3e4c0';
       ctx.globalAlpha = al * (state === 'next' ? lerp(.4, .6, bright) : 1);
       ctx.shadowColor = 'rgba(0,0,0,.95)'; ctx.shadowBlur = 16 * U; ctx.shadowOffsetY = 2 * U; ctx.fillStyle = col;
-      const draw = () => { if (urdu) { ctx.font = `${size}px Nast`; ctx.direction = 'rtl'; ctx.textAlign = 'right'; ctx.fillText(w.w, x, y); ctx.direction = 'ltr'; } else drawSmallCaps(ctx, w.w, x, y, size, { font: cap.font }); };
+      const draw = () => drawSmallCaps(ctx, w.w, x, y, size, { font: cap.font });
       draw(); ctx.shadowBlur = 4 * U; draw();
       if (state === 'now') { ctx.shadowColor = 'rgba(242,170,60,.55)'; ctx.shadowBlur = 26 * U; ctx.shadowOffsetY = 0; draw(); }
       ctx.shadowColor = 'transparent'; ctx.shadowBlur = 0; ctx.shadowOffsetY = 0;
-      x += urdu ? -(w.wd + space) : (w.wd + space);
+      x += w.wd + space;
     }
   });
   ctx.restore();
@@ -846,8 +843,8 @@ function renderFrame(f) {
 
 // ---------- public API ----------
 PS.ready = (async function init() {
-  await Promise.all([document.fonts.load('700 66px Corm'), document.fonts.load('900 40px Cinz'), document.fonts.load('80px Nast', 'جہلم یہ'), document.fonts.load('700 80px Deva', 'लंका'), document.fonts.load('80px DevaSerif', 'लक्ष्मण संजीवनी'), document.fonts.load('80px Yatra', 'संजीवनी')]);
-  PS.fontsOK = { Deva: document.fonts.check('700 80px Deva', 'लंका'), DevaSerif: document.fonts.check('80px DevaSerif', 'लक्ष्मण'), Yatra: document.fonts.check('80px Yatra', 'संजीवनी'), Nast: document.fonts.check('80px Nast', 'جہلم') };
+  await Promise.all([document.fonts.load('700 66px Corm'), document.fonts.load('900 40px Cinz'), document.fonts.load('700 80px Deva', 'लंका'), document.fonts.load('80px DevaSerif', 'लक्ष्मण संजीवनी'), document.fonts.load('80px Yatra', 'संजीवनी')]);
+  PS.fontsOK = { Deva: document.fonts.check('700 80px Deva', 'लंका'), DevaSerif: document.fonts.check('80px DevaSerif', 'लक्ष्मण'), Yatra: document.fonts.check('80px Yatra', 'संजीवनी') };
   initDefs();
   return true;
 })();

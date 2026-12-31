@@ -1,4 +1,4 @@
-// rangmanch MYTHOLOGY PACK 3: the Mahabharata (Arjun, Karna), Durga Maa with her eight arms and her lion, Narasimha and
+// rangmanch DEVOTIONAL PACK 4: the Mahabharata (Arjun, Karna), Durga Maa with her eight arms and her lion, Narasimha and
 // Prahlad, and the two asura kings those stories need (Hiranyakashipu, Mahishasur). Also: festival dress for the gods of
 // packs 1 and 2. Loads after the show_*.js files and only ADDS: every wrapper falls through to the function it replaces.
 // Gods, heroes and Durga's lion carry respect:true (they never fall, trip or stagger). Our own cut-paper designs.

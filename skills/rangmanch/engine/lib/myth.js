@@ -1,4 +1,4 @@
-// rangmanch MYTHOLOGY PACK (Ramayana): characters, the golden deer, sets and held items.
+// rangmanch DEVOTIONAL PACK (Ramayana): characters, the golden deer, sets and held items.
 // Loads after library/people.js, animals.js, props.js and only ADDS to them: new PERSON_TYPES / SKIN / CLOTH /
 // ANIMALS / PROPS entries, and wrappers around headTree, headwear, heldArt, torsoArt, lowerArt, legTree, armTree,
 // buildPerson and personRest that fall through to the originals for every non-myth character.

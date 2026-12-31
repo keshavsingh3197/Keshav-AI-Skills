@@ -1,6 +1,6 @@
 """Check a plan.json before any render: schema words, timing, pacing and captions.
 
-    python -I -X utf8 check_plan.py plan.json [--action-clock shot|absolute] [--forbid porus:kneel] [--curtain 2.6]
+    python -I -X utf8 check_plan.py plan.json [--action-clock shot|absolute] [--forbid ravan:pranam] [--curtain 2.6]
     python -I -X utf8 check_plan.py lineup.plan.json --sheet     # a test sheet (line-up, set or motion test), not a film
 
 FAIL = the engine may refuse it or the film breaks a hard rule. WARN = allowed, but look again.
@@ -8,7 +8,7 @@ Exit code 1 when anything FAILs.
 
 Hard rules checked:
   every value is one the engine knows (sky, type, piece, action, camera move, transition, caption mode); the names
-  come from engine/plan.schema.json, library/props.js and every engine/lib/*.manifest.json (the mythology pack)
+  come from engine/plan.schema.json, library/props.js and every engine/lib/*.manifest.json (the devotional packs)
   a premium stage is alone in its shot and drawn for the film's format (most are 9:16 only)
   no blocked action (fall, trip, stagger) on a character marked respect (deities, sages, divine serpents and vahanas)
   shots run from 0 to the end with no gaps or overlaps; every action falls inside its shot
@@ -36,11 +36,11 @@ ACTIONS = {"raise_arm", "lower_arm", "point", "bow", "kneel", "stand", "walk", "
            "rear", "enter_rise", "enter_drop", "exit_fade", "speak"}
 CAMERA = {"push", "pan_left", "pan_right", "rise", "sink"}
 TRANSITIONS = {"curtain_open", "cut", "dissolve", "slit", "glide"}
-MODES = {"en_smallcaps", "roman_urdu", "urdu", "none"}
+MODES = {"en_smallcaps", "hinglish", "hindi", "none"}
 FORMATS = {"9x16", "16x9", "both"}
 # Engine v2 additions (engine/README.md); the engine's own plan.schema.json and library/props.js are read too when present.
 SKIES |= {"sea", "day", "storm", "teal", "sunset", "fire", "battle", "black", "dark"}
-PEOPLE |= {"indian_warrior", "macedonian", "soldier", "woman", "oldman", "old_man", "man", "boy", "girl", "archer", "hoplite"}
+PEOPLE |= {"indian_warrior", "soldier", "woman", "oldman", "old_man", "man", "boy", "girl", "archer"}
 PIECES |= {"star", "clouds", "hills", "mountains", "waves", "sea", "bank", "ground", "floor", "boat", "brazier", "camp", "army",
            "spears", "smoke", "rain", "storm", "lightning", "ground_mist"}
 ACTIONS |= {"enter_fade", "roar", "flap", "idle"}
@@ -71,7 +71,7 @@ def load_engine_names():
         m = re.search(r"PROP_ALIAS\s*=\s*\{([^}]*)\}", js)
         if m:
             PIECES.update(re.findall(r"([a-z_]+)\s*:", m.group(1)))
-    # library packs (engine/lib/*.manifest.json, e.g. the mythology pack): the names they add, and their respect rules
+    # library packs (engine/lib/*.manifest.json, e.g. the devotional packs): the names they add, and their respect rules
     for man in sorted(glob.glob(os.path.join(SKILL_DIR, "engine", "lib", "*.manifest.json"))):
         with open(man, encoding="utf-8") as f:
             mj = json.load(f)
@@ -135,7 +135,7 @@ def main():
     ap.add_argument("plan")
     ap.add_argument("--action-clock", choices=["shot", "absolute"], default="shot",
                     help="whether action t is seconds from the shot start (engine default) or film time")
-    ap.add_argument("--forbid", action="append", default=[], help="id:action that must never happen, e.g. porus:kneel")
+    ap.add_argument("--forbid", action="append", default=[], help="id:action that must never happen, e.g. ravan:pranam")
     ap.add_argument("--curtain", type=float, default=2.4, help="closing curtain (1.4 s) + CTA hold (1.0 s) in the engine; end.at overrides")
     ap.add_argument("--max-static", type=float, default=7.0)
     ap.add_argument("--list", action="store_true", help="also print the shot list (time, join, sky, cast, words said) for the storyboard")
@@ -256,8 +256,9 @@ def main():
                 if d in BIG:
                     events.append((ft, f"{sid}/{cid} {d}"))
         title = s.get("title")
-        if title and title.get("urdu") and not any("؀" <= ch <= "ۿ" for ch in title["urdu"]):
-            r.warn(f"{sid}: title.urdu has no Urdu letters")
+        extra = sorted(set(title or {}) - {"hindi", "en", "x", "y", "scale", "font", "shape"})
+        if extra:
+            r.fail(f"{sid}: title has unknown field(s) {', '.join(extra)}; use title.hindi (Devanagari) and/or title.en")
         if title and title.get("hindi") and not any("ऀ" <= ch <= "ॿ" for ch in title["hindi"]):
             r.warn(f"{sid}: title.hindi has no Devanagari letters")
         for cue in s.get("sfx", []) or []:

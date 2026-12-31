@@ -1,55 +1,57 @@
 # Script formula
 
-A puppet story film is one breath long: 30-60 seconds. Five beats, in this order.
+A katha film is one breath long: 30-60 seconds. Five beats, in this order.
 
 | beat | where | what it does | test |
 |---|---|---|---|
-| 1. Hook | 0-4 s | a surprising line that makes the viewer ask "how?" or "why?" | under 4 s spoken (about 8 words); no greeting, no "in this video" |
-| 2. Fast story | to ~60 % | who, where, what happened, one fact per line | each line is one picture; no line over ~12 words |
-| 3. The "but" | 60-80 % | the turn: the thing nobody expected | starts with But / Lekin / Magar or is plainly the turn |
-| 4. Lesson | after the turn | one line the viewer can repeat | one sentence, under 10 words |
-| 5. CTA | last line or the curtain | follow / comment ask, or just the handle on the curtain | the handle is the user's own |
+| 1. Opening | 0-4 s | one line that draws the viewer into the prasang ("why did Hanuman ji go down into Patal?") | under 4 s spoken (about 8 words); no greeting, no "in this video" |
+| 2. The katha | to ~60 % | who, where, what happened, one moment per line, as the granth tells it | each line is one picture; no line over ~12 words |
+| 3. The turn | 60-80 % | where grace, bhakti or dharma shows itself (the pillar opens, the ring heap appears) | starts with Tab / Lekin / But or is plainly the turn |
+| 4. Teaching | after the turn | the bhav of the katha in one line, ideally a line or its sense from the granth | one sentence, under 10 words |
+| 5. CTA | last line or the curtain | "Jai Shri Ram" or a follow ask, or just the handle on the curtain | the handle is the user's own |
 
-**Length:** words = seconds x 2.1 (a calm narrator, about 126 words a minute). 45 s is about 95 words; leave room for
-pauses: a held beat before the "but" line and before the lesson.
+**Length:** words = seconds x 2.1 (a calm kathavachak, about 126 words a minute). 45 s is about 95 words; leave room
+for pauses: a held beat before the turn and before the teaching.
 
 **Lines:** write one spoken line per text line in `script.txt`. Each line becomes a voice part, and usually a shot.
 `{pause 0.6}` inside a line adds 0.6 s of silence (not spoken, not captioned).
 
-## Story types
-- **History:** every claim goes through the FACT CHECK (SKILL.md step 3) against a named source you have read
-  (Arrian, Plutarch, Ibn Battuta, Babur's own memoir, a university or museum page). Dates and numbers come from the source.
-- **Sufi tales:** name where the tale comes from (Rumi's Masnavi, Attar's Conference of the Birds, a saint's tazkira) and
-  keep its point. Retell in your own words.
-- **Folk stories:** name the region and the version (Heer Ranjha in Waris Shah's telling, a Sindhi or Pashto tale).
-- **Mythology:** only when the user asks. Respectful, no jokes about sacred figures, and the same source check as history.
+## Sources (the GRANTH CHECK, SKILL.md step 3)
+- **Ramayana:** Valmiki Ramayana (kand and sarga) or Ramcharitmanas (kand and doha / chaupai).
+- **Shri Krishna:** Bhagavata Purana (skandha and adhyay), Harivamsha; the Gita by adhyay and shloka.
+- **Mahabharata:** by parva and adhyay.
+- **Mahadev, Mata Parvati, Ganesh ji:** Shiva Purana (samhita and adhyay), Ganesha Purana.
+- **Durga Maa:** Devi Mahatmya (Durga Saptashati, adhyay), Devi Bhagavata.
+- **Vishnu's avatars, Narasimha and Prahlad, Gajendra:** Bhagavata Purana, Vishnu Purana.
+- **Hanuman ji:** Valmiki Ramayana (Sundar Kand), Ramcharitmanas, Hanuman Chalisa for the bhav.
+A prasang sung in the katha tradition but not in the main granth (for example Ram's ring in Patal Lok) is named as
+such in the check, never presented as from a granth it is not in.
 
 ## Language
-- **Urdu:** simple spoken Urdu, not literary. Keep tech or English words the audience uses in English.
-  Write numbers as digits (326, 200); the voice reads them, and the caption shows digits.
-- **Hindi:** the same rules, Devanagari or Roman as the user wants; captions follow `caption_modes.md`.
-- **English:** short words, present-tense energy, no filler.
+- **Hindi:** simple spoken Hindi with the respectful forms (Shri Ram, Mata Sita, Hanuman ji, Bhagwan Shri Krishna,
+  Mahadev). Devanagari or Hinglish as the user wants; captions follow `caption_modes.md`. Sanskrit names spelled as
+  the granth does; check how the voice says them (SKILL.md step 4, `--say`).
+- **English:** short words, calm and reverent, no slang; keep the Sanskrit names (Shri Ram, not "Rama the hero").
+- Never "myth", "legend", "mythology", "story character" or "fictional": say katha, leela, prasang, avatar.
 
 ## Checklist before showing the script
-- [ ] Hook under 4 s and it raises a question.
-- [ ] The "but" lands between 60 % and 80 % of the running time.
-- [ ] One-line lesson; the CTA is the user's.
+- [ ] Opening under 4 s and it draws the viewer in.
+- [ ] The turn lands between 60 % and 80 % of the running time.
+- [ ] One-line teaching; the CTA is the user's.
 - [ ] Word count within 10 % of seconds x 2.1.
-- [ ] Every factual line has a row in `factcheck.md`.
-- [ ] Nothing a puppet would have to do that the library cannot show (see `plan_rules.md`).
+- [ ] Every line has a row in `granth_check.md`, with the granth and where in it.
+- [ ] Nothing a figure would have to do that the library cannot show, and nothing irreverent (see `plan_rules.md`).
 
-## Example (the test film, 79 words, 42.5 s voiced)
+## Example (Prahlad and Narasimha, Bhagavata Purana, skandha 7; about 85 words)
 ```
-The man who conquered half the world stopped at one river.        <- hook, 3.4 s
-Jhelum. {pause 0.45} 326 BC.
-On the far bank stood King Porus, with two hundred war elephants.
-Alexander crossed at night, in a storm.
-The battle lasted for hours.
-Porus was wounded. {pause 0.7} But he would not kneel.             <- the "but" (at 54 %; a later turn
-They brought him to Alexander.                                         comes with "gave him back")
-Alexander asked, how should I treat you?
-Porus said, like a king treats a king.
-And Alexander gave him back his kingdom.
-{pause 0.5} Sometimes respect wins what swords cannot.             <- lesson
+एक बालक ने कहा, भगवान हर जगह हैं।                                   <- opening
+उसके पिता हिरण्यकशिपु ने भगवान को अपना शत्रु माना था।
+उसने प्रह्लाद को डराया, {pause 0.4} पर प्रह्लाद नारायण का नाम जपता रहा।
+क्रोध में राजा ने पूछा, क्या तेरा भगवान इस खंभे में भी है?
+प्रह्लाद ने कहा, हाँ पिताजी। {pause 0.6}
+तब खंभा फटा, {pause 0.5} और भगवान नरसिंह प्रकट हुए।              <- the turn
+न मनुष्य, न पशु, न दिन, न रात।
+भगवान ने अपने भक्त की रक्षा की।
+{pause 0.5} जो सच्चे मन से पुकारे, भगवान उसके पास हैं।              <- teaching
 ```
-(CTA is the handle on the closing curtain.)
+(CTA is the handle on the closing curtain.) The matching plan is `engine/examples/narasimha.plan.json`.

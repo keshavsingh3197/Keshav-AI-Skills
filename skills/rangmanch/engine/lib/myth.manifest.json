@@ -1,5 +1,5 @@
 {
-  "pack": "mythology: the Ramayana (pack 1, incl. the Lanka war and Sanjeevani) + character pack 2 (Vishnu, Shiva, Krishna and the wider cast)",
+  "pack": "devotional: the Ramayana (pack 1, incl. the Lanka war and Sanjeevani) + character pack 2 (Vishnu, Shiva, Krishna and the wider cast)",
   "scripts": [
     "lib/myth.js",
     "lib/myth_sets.js",

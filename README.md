@@ -5,7 +5,7 @@ including the checks and stops a careful person would add. The showcase site let
 
 | skill | what it makes | folder |
 |---|---|---|
-| **Rangmanch** (रंगमंच) | Short story films on a hand-made paper stage: script, fact check, voice, word-timed captions, a storyboard gate, render, real sound, −14 LUFS master and a QA score. Urdu, Hindi or English, 9:16 and/or 16:9. | [`skills/rangmanch`](skills/rangmanch) |
+| **Rangmanch** (रंगमंच) | Short devotional katha films on a hand-made paper stage: script, Granth check, voice, word-timed captions, a storyboard gate, render, real sound, −14 LUFS master and a QA score. Hindi or English, 9:16 and/or 16:9. | [`skills/rangmanch`](skills/rangmanch) |
 
 ## Install a skill
 1. Download `<skill>.zip` from the showcase site (or build it yourself, see below).

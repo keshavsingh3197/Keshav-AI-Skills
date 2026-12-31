@@ -1,19 +1,21 @@
 # Rangmanch · रंगमंच
 
-Short story films on a hand-made paper stage, in a 2D jointed cut-out style: flat paper puppets with brass pins, props on strings, a warm backlit
-stage, a curtain that opens and closes. Everything is drawn in code, so there are no video-model credits.
-Urdu-first (Urdu, Hindi or English voice; English small caps, Roman Urdu, Urdu Nastaliq, Hindi Devanagari or no
-captions), for any story: history, Sufi tales, folk stories, and mythology when you ask for it: a respectful Ramayana
-and gods cast (Ram, Sita, Hanuman, Ravan, Vishnu, Lakshmi, Shiva, Parvati, Ganesha, Krishna, Durga Maa on her lion,
-Narasimha, Arjun and Karna with a war chariot, Yama and more, with front-facing darshan poses and the exile look), eighteen full
-backgrounds (Ayodhya, Ram's court, Patal, Kurukshetra and more; see `engine/examples/stills/premium_stages.jpg`), Hindi title plates and CC0 Indian instruments (tanpura, bansuri,
+Short devotional katha films on a hand-made paper stage, in a 2D jointed cut-out style: flat paper figures with brass
+pins, props on strings, a warm backlit stage, a curtain that opens and closes. Everything is drawn in code, so there
+are no video-model credits.
+Only sacred katha, told as the granths tell them: Shri Ram and the Ramayana, Hanuman ji, Shri Krishna and the
+Bhagavata, the Mahabharata and the Gita, Mahadev and Mata Parvati, Ganesh ji, Durga Maa, Narasimha and Prahlad,
+Vishnu and Lakshmi, Yama, Garuda and more, with front-facing darshan poses and the vanvas look. Hindi first: Hindi or
+English voice; captions in Hindi Devanagari, Hinglish, English small caps or none. Ten full painted backgrounds
+(Ayodhya, Ram's court, Patal Lok, Kurukshetra, Hiranyakashipu's hall and more; see
+`engine/examples/stills/premium_stages.jpg`), Hindi title plates and CC0 temple instruments (tanpura, bansuri,
 sarangi, conch, bells).
 
 ## Start with one line
-> make a rangmanch story about Alexander and Porus at the Jhelum
+> make a rangmanch katha about Prahlad and Narasimha
 
-Claude asks all its questions in one message, then: script -> fact check (for mythology also the GRANTH CHECK: which
-telling each line follows) -> voice -> word timing -> plan ->
+Claude asks all its questions in one message, then: script -> GRANTH CHECK (which granth, and where in it, each line
+follows) -> voice -> word timing -> plan ->
 **storyboard (it stops and waits for your OK)** -> render -> sound -> QA -> the final MP4 in 9:16, 16:9 or both.
 
 ## Setup on Windows 11
@@ -28,13 +30,13 @@ telling each line follows) -> voice -> word timing -> plan ->
    ```powershell
    powershell -ExecutionPolicy Bypass -File "$env:USERPROFILE\.claude\skills\rangmanch\scripts\setup.ps1" -Install
    ```
-   It prints READY / MISSING for each part. Whisper models are not downloaded here: Urdu and Hindi timing uses
+   It prints READY / MISSING for each part. Whisper models are not downloaded here: Hindi timing uses
    `large-v3-turbo` (1.6 GB); Claude asks before any download. Only if there is no Chrome or Chromium at all does
    `-Install` add Chromium (about 150 MB) with `npx playwright-core install chromium`.
 
 ## What you need for a film
 - **A voice.** Pick one per film:
-  - **Gemini TTS** (natural Urdu, Hindi and English voices). Set your key once in your own terminal:
+  - **Gemini TTS** (natural Hindi and English voices). Set your key once in your own terminal:
     `setx GEMINI_API_KEY "<your key from aistudio.google.com>"` (open a new terminal after). Or route it through a
     local AnimStudio install so the key stays in that app.
   - Your own recording (one file per script line, or one file).
@@ -47,8 +49,8 @@ telling each line follows) -> voice -> word timing -> plan ->
   write `"via": "animstudio"` plus `"animstudio_cli"` (the CLI's .csproj path) and `"animstudio_user"`.
   `scripts\voice_gemini.py --show-config` shows what is in force.
 - **A music track** (calm, longer than the film). Music cannot ship inside a skill, so bring your own or download one
-  Claude suggests (Mixkit's free licence allows it in videos). For a mythology or Indian story, the bundled CC0 tanpura
-  or harmonium drone can be the music bed.
+  Claude suggests (Mixkit's free licence allows it in videos). For a katha, the bundled CC0 tanpura or harmonium drone
+  can be the music bed.
 - **Your handle** for the closing curtain.
 
 ## Folder
@@ -61,7 +63,7 @@ scripts/              setup.ps1, catalog.py (every name the engine knows), voice
 assets/sfx/           CC0 sound effects + CREDITS.txt + sfx_map.json (the sound kinds)
 assets/indian/        CC0 Indian instruments (drones, bansuri, sarangi, sitar, conch, bells, dhol, tabla, ghungroo) + CREDITS.txt
 engine/, library/     the renderer and the puppet/prop library (node engine/render.mjs plan.json ...);
-                      engine/lib/ = the mythology pack, engine/fonts/ = the fonts and their OFL licences,
+                      engine/lib/ = the devotional packs, engine/fonts/ = the fonts and their OFL licences,
                       engine/examples/ = example plans and small stills
 ```
 
@@ -81,10 +83,7 @@ engine/, library/     the renderer and the puppet/prop library (node engine/rend
 ## Credits
 - Workflow ideas (one message of start questions, the script beats, a hard storyboard gate before rendering, a final score
   against measured ranges) were studied from public puppet-style skills; all text and code here are our own.
-- The fact-check gate (a claim with no source is fixed or dropped before voicing) and the GRANTH CHECK for mythology
-  (name the telling, e.g. Valmiki or Ramcharitmanas, for every line) follow an idea credited to
-  i-amraj/mytho-animator-skill (MIT licence).
-- Fonts (all SIL Open Font Licence 1.1, see `engine/fonts/FONTS.txt`): Cormorant Garamond, Cinzel, Noto Nastaliq Urdu,
+- Fonts (all SIL Open Font Licence 1.1, see `engine/fonts/FONTS.txt`): Cormorant Garamond, Cinzel,
   Tiro Devanagari Hindi (Hindi captions), Yatra One (Hindi title plates), Poppins (Devanagari, the sans option).
 - Sound effects: `assets/sfx/CREDITS.txt`; Indian instruments: `assets/indian/CREDITS.txt` (all CC0).
 

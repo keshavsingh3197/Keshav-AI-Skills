@@ -25,13 +25,13 @@ FFMPEG = os.environ.get("FFMPEG", "ffmpeg")
 
 CLIPS = [  # (name, plan, from, to)
     ("preview-hanuman", "hanuman_ring.plan.json", 0, 22),
-    ("preview-alexander", "alexander.plan.json", 0, 18),
+    ("preview-narasimha", "narasimha.plan.json", 0, 20),
 ]
 SHEETS = [  # (folder in _tmp, plan)
     ("premium", "premium.plan.json"),
     ("hanstills", "hanuman_ring.plan.json"),
-    ("alex", "alexander.plan.json"),
     ("nara", "narasimha.plan.json"),
+    ("lineup3", "lineup3.plan.json"),
 ]
 # film frames worth showing: (folder, still, caption)
 FILM = [
@@ -41,12 +41,11 @@ FILM = [
     ("hanstills", "s07", "Ram's ring · down to Patal"),
     ("hanstills", "s08", "Ram's ring · Vasuki's court"),
     ("hanstills", "s10", "Ram's ring · the wheel of yugas"),
-    ("alex", "s02", "Porus · Jhelum title plate"),
-    ("alex", "s05", "Porus · night crossing in rain"),
-    ("alex", "s06", "Porus · the battle"),
-    ("alex", "s12", "Porus · a king's treatment"),
-    ("nara", "s01", "Narasimha · the asura hall"),
-    ("nara", "s04", "Narasimha · the pillar"),
+    ("nara", "s01", "Narasimha · Hiranyakashipu's hall"),
+    ("nara", "s03", "Narasimha · Prahlad before the king"),
+    ("nara", "s05", "Narasimha · the pillar opens"),
+    ("nara", "s07", "Narasimha · the blessing"),
+    ("premium", "p09", "The Gita · Arjun at Kurukshetra"),
 ]
 CAST = [
     ("myth_pack1_sheet.jpg", "Cast sheet · the Ramayana"),
@@ -128,7 +127,7 @@ def main():
         items.append({"kind": "cast", "thumb": f"media/rangmanch/cast/{fn}", "full": f"media/rangmanch/cast/{fn}",
                       "caption": caption, "wide": fn.endswith("sheet.jpg")})
 
-    jpg(os.path.join(TMP, "alex", "storyboard.jpg"), os.path.join(MEDIA, "storyboard-alexander.jpg"), 1600, q=3)
+    jpg(os.path.join(TMP, "nara", "storyboard.jpg"), os.path.join(MEDIA, "storyboard-narasimha.jpg"), 1600, q=3)
     shutil.copy2(os.path.join(EX, "stills", "darshan_16x9.jpg"), os.path.join(MEDIA, "darshan_16x9.jpg"))
 
     os.makedirs(DATA, exist_ok=True)

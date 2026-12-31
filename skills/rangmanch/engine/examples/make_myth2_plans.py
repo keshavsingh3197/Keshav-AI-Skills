@@ -44,7 +44,7 @@ for i, (sid, label, cast) in enumerate(L):
     for k, c in enumerate(cast):
         s["cast"].append({"id": f"{sid}_{k}", "x": .5, "scale": 1.3, "facing": "right", **c})
     shots.append(s)
-save("lineup2.plan.json", {"title": "Mythology pack 2 line-up", "format": "9x16", "fps": 30, "duration": len(L) * 2.0,
+save("lineup2.plan.json", {"title": "Devotional pack 2 line-up", "format": "9x16", "fps": 30, "duration": len(L) * 2.0,
      "captions": {"mode": "none", "cards": []}, "shots": shots, "end": {"type": "none"}})
 
 # ---- darshan: Vishnu, Shiva and Krishna front-facing, side by side (16x9 hero frame) ----
@@ -105,7 +105,7 @@ scene("gajendra", "Gajendra Moksha", 9, 12, "lotus",
       [{"id": "gaja", "type": "gajendra", "x": .56, "y": .74, "scale": .8, "facing": "right"},
        {"id": "croc", "type": "crocodile", "x": .22, "y": .68, "scale": .82, "facing": "right", "opts": {"bite": True}}],
       "गजेन्द्र ने कमल उठाकर पुकारा", title={"hindi": "गजेन्द्र मोक्ष", "x": .5, "y": .08, "scale": .8})
-save("scenes2.plan.json", {"title": "Mythology pack 2 sets", "format": "9x16", "fps": 30, "duration": 12,
+save("scenes2.plan.json", {"title": "Devotional pack 2 sets", "format": "9x16", "fps": 30, "duration": 12,
      "captions": {"mode": "hindi", "cards": cards}, "shots": S, "end": {"type": "none"}})
 
 # ---- 6 s motion test: Sheshnag's hoods sway, Vishnu's four arms (darshan), Garuda's wings ----
@@ -115,7 +115,7 @@ M = [{"id": "motion2", "start": 0, "end": 6, "sky": "kshir", "transition_in": "c
                 "actions": [{"t": 0, "do": "fly", "to": 1.22, "y": .32, "dur": 6}]},
                {"id": "shesh", "type": "sheshnag", "x": .64, "y": .76, "scale": .62, "facing": "left"},
                {"id": "vishnu", "type": "vishnu", "x": .28, "y": .78, "scale": .8, "layer": 3, "opts": {"pose": "darshan"}}]}]
-save("motion2.plan.json", {"title": "Mythology pack 2 motion test", "format": "9x16", "fps": 30, "duration": 6,
+save("motion2.plan.json", {"title": "Devotional pack 2 motion test", "format": "9x16", "fps": 30, "duration": 6,
      "captions": {"mode": "none", "cards": []}, "shots": M, "end": {"type": "none"}})
 
 # ---- respect: a fall on Vishnu and on Sheshnag must both be skipped with a warning ----

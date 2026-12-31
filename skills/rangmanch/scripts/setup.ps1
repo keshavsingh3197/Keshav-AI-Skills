@@ -130,11 +130,11 @@ if (Test-Path $hub) {
     $models = Get-ChildItem $hub -Directory -Filter 'models--*whisper*' -ErrorAction SilentlyContinue |
         ForEach-Object { ($_.Name -replace '^models--', '') -replace '--', '/' }
 }
-$hasUrdu = $models | Where-Object { $_ -match 'large-v3|whisper-medium$|faster-whisper-medium$' -and $_ -notmatch '\.en$' }
-Add-Row 'Whisper model for Urdu/Hindi' ([bool]$hasUrdu) $(if ($models) { ($models -join ', ') } else { 'none cached' }) 'ask the user first: large-v3-turbo ~1.6 GB, large-v3 ~3 GB, medium ~1.5 GB'
+$hasHindi = $models | Where-Object { $_ -match 'large-v3|whisper-medium$|faster-whisper-medium$' -and $_ -notmatch '\.en$' }
+Add-Row 'Whisper model for Hindi' ([bool]$hasHindi) $(if ($models) { ($models -join ', ') } else { 'none cached' }) 'ask the user first: large-v3-turbo ~1.6 GB, large-v3 ~3 GB, medium ~1.5 GB'
 
 $rows | Format-Table -AutoSize -Wrap | Out-String -Width 220 | Write-Host
 Write-Host "Venv python: $venvPy"
 Write-Host 'Run scripts as:  & "<venv python>" -I -X utf8 scripts\<name>.py ...'
-$missing = @($rows | Where-Object { $_.Status -eq 'MISSING' -and $_.Item -notin @('Whisper model for Urdu/Hindi', 'Gemini voice (optional)') })
+$missing = @($rows | Where-Object { $_.Status -eq 'MISSING' -and $_.Item -notin @('Whisper model for Hindi', 'Gemini voice (optional)') })
 if ($missing.Count -eq 0) { Write-Host 'ALL READY'; exit 0 } else { Write-Host ("MISSING: " + (($missing | ForEach-Object Item) -join ', ')); exit 1 }

@@ -1,10 +1,10 @@
 r"""Word timings from a voice recording with faster-whisper (Windows-safe).
 
-    python -I -X utf8 transcribe.py voice.mp3 --lang ur --script script.txt --out words.json
+    python -I -X utf8 transcribe.py voice.mp3 --lang hi --script script.txt --out words.json
     python -I -X utf8 transcribe.py voice.mp3 --lang en --out words.json
 
---lang      en | ur | hi  (the language SPOKEN in the file)
---model     default: small.en for English; large-v3-turbo for Urdu/Hindi (medium or large-v3 also work).
+--lang      hi | en  (the language SPOKEN in the file)
+--model     default: small.en for English; large-v3-turbo for Hindi (medium or large-v3 also work).
 --script    the exact script. Its opening is passed to whisper as a hint for spelling. The caption TEXT always
             comes from the script later (make_cards.py), so rough whisper spelling only matters for timing.
 
@@ -14,8 +14,8 @@ refused unless --allow-download is given: the skill must ask the user first.
 Notes from use on this kind of material:
 - Audio is decoded with ffmpeg into memory, not with PyAV (some PyAV releases break faster-whisper's loader).
 - Speech is cut at silences into pieces of up to 18 s (VAD), with condition_on_previous_text off,
-  so long Urdu takes do not loop or drop whole stretches.
-- Urdu output may come back in Urdu script, Roman letters or a mix. That is fine: only the times are used.
+  so long Hindi takes do not loop or drop whole stretches.
+- Hindi output may come back in Devanagari, Roman letters or a mix. That is fine: only the times are used.
 """
 import argparse
 import json
@@ -51,7 +51,7 @@ def load_audio(path, sr=16000):
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("audio")
-    ap.add_argument("--lang", default="en", choices=["en", "ur", "hi"])
+    ap.add_argument("--lang", default="hi", choices=["hi", "en"])
     ap.add_argument("--model")
     ap.add_argument("--script")
     ap.add_argument("--out", required=True)

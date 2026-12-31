@@ -1,5 +1,5 @@
-// The Hanuman film in 9:16 (pixels of a 1080 x 1920 frame; picture 80..1420, captions on the lip). Loads after show_war_v2.js.
-// dwar_v = Ram's door (time: 'raat' | 'moon' | 'sun') · kaavad_v = the folk-tale box · ayodhya_v = the city (time) · sabha_v = Ram's hall
+// The Hanuman film in 9:16 (pixels of a 1080 x 1920 frame; picture 80..1420, captions on the lip). Loads after stage_kit.js
+// dwar_v = Ram's door (time: 'raat' | 'moon' | 'sun') · kaavad_v = the painted katha box · ayodhya_v = the city (time) · sabha_v = Ram's hall
 // patal_v = the way down · vasuki_v = Vasuki shows the thali · rings_v = the heap up close · yug_v = the wheel of the four ages
 'use strict';
 {
@@ -61,7 +61,7 @@
     const lip = lipV(P), F = 1290, cx = 540, W2 = 262, top = 470, at = o.at ?? .5;
     const wall = piece(RR(-80, 60, 1160, 1440), '#171b40', { card: false, sh: false, extra: `<rect x="-80" y="60" width="1240" height="1380" fill="${fabric('buti', 'night_c')}" opacity=".75"/><ellipse cx="540" cy="800" rx="620" ry="700" fill="#ffb75a" opacity=".16" filter="url(#soft20)"/>` });
     const drape = (x, d) => piece(`M${x},80 C${x + d * 150},330 ${x + d * 170},640 ${x + d * 40},900 C${x + d * 90},1060 ${x + d * 80},1240 ${x + d * 96},${F + 60} L${x - d * 80},${F + 60} L${x - d * 80},80 Z`, 'url(#sRed)', { cw: 7, card: '#f3cd7a', trim: '#f3cd7a', tw: 12, extra: `<path d="M${x + d * 30},80 C${x + d * 100},360 ${x + d * 90},660 ${x + d * 4},900 C${x + d * 44},1060 ${x + d * 26},1240 ${x + d * 40},${F + 60} M${x + d * 80},80 C${x + d * 140},360 ${x + d * 130},640 ${x + d * 22},890" fill="none" stroke="#3a0c10" stroke-width="6" opacity=".55"/>` }) + piece(RR(Math.min(x - d * 80, x + d * 62), 882, Math.max(x - d * 80, x + d * 62), 916, 8), GOLD, { cw: 4 });
-    const floor = piece(RR(-80, F, 1160, 1480), 'url(#sPol)', { card: false, sh: false }) + piece(`M40,${F + 26} L1040,${F + 26} L1140,1420 L-60,1420 Z`, fabric('lozenge', 'mac_red'), { cw: 6, trim: '#1f5a62', tw: 30, extra: `<path d="M84,${F + 44} L996,${F + 44} L1070,1404 L10,1404 Z" fill="none" stroke="#f3cd7a" stroke-width="5"/>` }) + `<path d="M-80,${F} H1160" stroke="#f3cd7a" stroke-width="5"/>`;
+    const floor = piece(RR(-80, F, 1160, 1480), 'url(#sPol)', { card: false, sh: false }) + piece(`M40,${F + 26} L1040,${F + 26} L1140,1420 L-60,1420 Z`, fabric('lozenge', 'war_red'), { cw: 6, trim: '#1f5a62', tw: 30, extra: `<path d="M84,${F + 44} L996,${F + 44} L1070,1404 L10,1404 Z" fill="none" stroke="#f3cd7a" stroke-width="5"/>` }) + `<path d="M-80,${F} H1160" stroke="#f3cd7a" stroke-width="5"/>`;
     // the middle: a lit niche with its own small sun
     const op = foil(cx, W2 - 44, F - 60, top + 322, 206, 11);
     let niche = `<rect x="${cx - W2}" y="${top}" width="${2 * W2}" height="${F - top}" fill="#7a2420"/><rect x="${cx - W2}" y="${top}" width="${2 * W2}" height="${F - top}" fill="${fabric('buti', 'kaav')}" opacity=".7"/>` + bigSun(cx, 812, 168, 32, 1.36);
@@ -75,7 +75,7 @@
       else { cell(0, '#1d2f66', (x, y) => ringArt(x, y - 84, 40)); cell(1, '#1f6f64', (x, y) => `<path d="M${x - 50},${y - 24} C${x + 40},${y - 10} ${x + 46},${y - 62} ${x - 6},${y - 66} C${x - 50},${y - 70} ${x - 40},${y - 112} ${x},${y - 114}" fill="none" stroke="#f3cd7a" stroke-width="17" stroke-linecap="round"/><path d="M${x - 24},${y - 112} C${x - 34},${y - 150} ${x + 34},${y - 150} ${x + 24},${y - 112} Z" fill="#f3cd7a"/><circle cx="${x}" cy="${y - 128}" r="6" fill="#a93a2e"/>`); cell(2, '#a93a2e', (x, y) => [-38, 0, 38].map(d => `<path d="M${x},${y - 30} C${x + d * 1.5 - 24},${y - 76} ${x + d * 1.3},${y - 120} ${x + d * 1.5},${y - 132} C${x + d * 1.7 + 6},${y - 112} ${x + d * 1.5 + 24},${y - 76} ${x},${y - 30} Z" fill="${d ? '#f7b9b0' : '#fff0c4'}" stroke="#5a1c18" stroke-width="2.4"/>`).join('')); }
       return a; };
     return { layer: 0, static: true, ground: true, nodes: [A(wall), A(fx(drape(6, 1) + drape(1074, -1)))], extra: [
-      { layer: 1, ground: true, fore: true, nodes: [A(floor), J(P + 'lf', cx - W2 - 2, 800, 0, [A(fx(leaf(-1)))]), J(P + 'rl', cx + W2 + 2, 800, 0, [A(fx(leaf(1)))]), A(fx(box + roof + base)), ...board(cx, top + 22, 400, 88, o.name || 'लोककथा', 62), liveGlow(cx, 830, 360, '#ffc46a', .34, P, P + 'G')],
+      { layer: 1, ground: true, fore: true, nodes: [A(floor), J(P + 'lf', cx - W2 - 2, 800, 0, [A(fx(leaf(-1)))]), J(P + 'rl', cx + W2 + 2, 800, 0, [A(fx(leaf(1)))]), A(fx(box + roof + base)), ...board(cx, top + 22, 400, 88, o.name || 'कथा', 62), liveGlow(cx, 830, 360, '#ffc46a', .34, P, P + 'G')],
         anim: (t, p) => { const u = smoother((t - at) / 1.25), k = .06 + .94 * u; p[P + 'lf'] = { a: 0, x: 0, y: 0, sx: k, sy: 1 }; p[P + 'rl'] = { a: 0, x: 0, y: 0, sx: k, sy: 1 }; p[P + 'G'] = .75 + .25 * u + .05 * Math.sin(t * 2.1); } },
       { layer: 3, nodes: [motes(26, 15, [120, 420, 960, 1300], '#ffe2a0')] }, { layer: 'front', nodes: lip.nodes, anim: lip.anim }] };
   };

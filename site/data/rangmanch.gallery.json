@@ -8,9 +8,9 @@
   },
   {
    "kind": "stage",
-   "thumb": "media/rangmanch/stages/folk_box.jpg",
-   "full": "media/rangmanch/stages/folk_box@2x.jpg",
-   "caption": "folk box"
+   "thumb": "media/rangmanch/stages/katha_box.jpg",
+   "full": "media/rangmanch/stages/katha_box@2x.jpg",
+   "caption": "katha box"
   },
   {
    "kind": "stage",
@@ -50,51 +50,15 @@
   },
   {
    "kind": "stage",
-   "thumb": "media/rangmanch/stages/river_morning.jpg",
-   "full": "media/rangmanch/stages/river_morning@2x.jpg",
-   "caption": "river morning"
+   "thumb": "media/rangmanch/stages/kurukshetra.jpg",
+   "full": "media/rangmanch/stages/kurukshetra@2x.jpg",
+   "caption": "kurukshetra"
   },
   {
    "kind": "stage",
-   "thumb": "media/rangmanch/stages/river_armies.jpg",
-   "full": "media/rangmanch/stages/river_armies@2x.jpg",
-   "caption": "river armies"
-  },
-  {
-   "kind": "stage",
-   "thumb": "media/rangmanch/stages/storm_boat.jpg",
-   "full": "media/rangmanch/stages/storm_boat@2x.jpg",
-   "caption": "storm boat"
-  },
-  {
-   "kind": "stage",
-   "thumb": "media/rangmanch/stages/battlefield.jpg",
-   "full": "media/rangmanch/stages/battlefield@2x.jpg",
-   "caption": "battlefield"
-  },
-  {
-   "kind": "stage",
-   "thumb": "media/rangmanch/stages/evening_field.jpg",
-   "full": "media/rangmanch/stages/evening_field@2x.jpg",
-   "caption": "evening field"
-  },
-  {
-   "kind": "stage",
-   "thumb": "media/rangmanch/stages/royal_tent.jpg",
-   "full": "media/rangmanch/stages/royal_tent@2x.jpg",
-   "caption": "royal tent"
-  },
-  {
-   "kind": "stage",
-   "thumb": "media/rangmanch/stages/arch_hall.jpg",
-   "full": "media/rangmanch/stages/arch_hall@2x.jpg",
-   "caption": "arch hall"
-  },
-  {
-   "kind": "stage",
-   "thumb": "media/rangmanch/stages/festival_hall.jpg",
-   "full": "media/rangmanch/stages/festival_hall@2x.jpg",
-   "caption": "festival hall"
+   "thumb": "media/rangmanch/stages/asur_hall.jpg",
+   "full": "media/rangmanch/stages/asur_hall@2x.jpg",
+   "caption": "asur hall"
   },
   {
    "kind": "film",
@@ -134,39 +98,33 @@
   },
   {
    "kind": "film",
-   "thumb": "media/rangmanch/film/alex-s02.jpg",
-   "full": "media/rangmanch/film/alex-s02@2x.jpg",
-   "caption": "Porus · Jhelum title plate"
-  },
-  {
-   "kind": "film",
-   "thumb": "media/rangmanch/film/alex-s05.jpg",
-   "full": "media/rangmanch/film/alex-s05@2x.jpg",
-   "caption": "Porus · night crossing in rain"
-  },
-  {
-   "kind": "film",
-   "thumb": "media/rangmanch/film/alex-s06.jpg",
-   "full": "media/rangmanch/film/alex-s06@2x.jpg",
-   "caption": "Porus · the battle"
-  },
-  {
-   "kind": "film",
-   "thumb": "media/rangmanch/film/alex-s12.jpg",
-   "full": "media/rangmanch/film/alex-s12@2x.jpg",
-   "caption": "Porus · a king's treatment"
-  },
-  {
-   "kind": "film",
    "thumb": "media/rangmanch/film/nara-s01.jpg",
    "full": "media/rangmanch/film/nara-s01@2x.jpg",
-   "caption": "Narasimha · the asura hall"
+   "caption": "Narasimha · Hiranyakashipu's hall"
   },
   {
    "kind": "film",
-   "thumb": "media/rangmanch/film/nara-s04.jpg",
-   "full": "media/rangmanch/film/nara-s04@2x.jpg",
-   "caption": "Narasimha · the pillar"
+   "thumb": "media/rangmanch/film/nara-s03.jpg",
+   "full": "media/rangmanch/film/nara-s03@2x.jpg",
+   "caption": "Narasimha · Prahlad before the king"
+  },
+  {
+   "kind": "film",
+   "thumb": "media/rangmanch/film/nara-s05.jpg",
+   "full": "media/rangmanch/film/nara-s05@2x.jpg",
+   "caption": "Narasimha · the pillar opens"
+  },
+  {
+   "kind": "film",
+   "thumb": "media/rangmanch/film/nara-s07.jpg",
+   "full": "media/rangmanch/film/nara-s07@2x.jpg",
+   "caption": "Narasimha · the blessing"
+  },
+  {
+   "kind": "film",
+   "thumb": "media/rangmanch/film/premium-p09.jpg",
+   "full": "media/rangmanch/film/premium-p09@2x.jpg",
+   "caption": "The Gita · Arjun at Kurukshetra"
   },
   {
    "kind": "cast",

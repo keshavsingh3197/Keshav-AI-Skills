@@ -6,23 +6,22 @@ The schema is fixed and shared with the render engine (`engine/render.mjs`). Use
 ## Shape
 ```json
 {
-  "title": "Alexander and Porus at the Jhelum",
+  "title": "Prahlad and Narasimha",
   "format": "9x16",            // "9x16" | "16x9" | "both"
   "fps": 30,
   "duration": 45.5,            // seconds; the last shot ends here
-  "captions": {"mode": "en_smallcaps", "cards": [
-    {"start": 0.36, "end": 1.58, "words": [{"w": "The", "start": 0.36, "end": 0.52}]}]},
+  "captions": {"mode": "hindi", "cards": [
+    {"start": 0.36, "end": 1.58, "words": [{"w": "एक", "start": 0.36, "end": 0.52}]}]},
   "shots": [{
-    "id": "s01", "start": 0.0, "end": 4.32, "sky": "amber",
-    "set": [{"piece": "dunes", "layer": 0, "x": 0.5},
-            {"piece": "sun", "hang": true, "x": 0.74, "y": 0.15}],
-    "cast": [{"id": "alexander", "type": "king", "rides": "horse", "x": 0.32, "facing": "right",
-              "opts": {"headwear": "helmet_plume", "held": "sword"},
-              "actions": [{"t": 1.08, "do": "raise_arm", "side": "front"},
-                          {"t": 0.5, "do": "walk", "to": 0.5}]}],
-    "camera": {"move": "push", "amount": 0.04},
+    "id": "s01", "start": 0.0, "end": 4.32, "sky": "asur_hall",
+    "set": [{"piece": "asur_hall"}],
+    "cast": [{"id": "prahlad", "type": "prahlad", "x": 0.30, "facing": "right",
+              "opts": {"held": "none"},
+              "actions": [{"t": 1.08, "do": "pranam"}]},
+             {"id": "hiranyakashipu", "type": "hiranyakashipu", "x": 0.80, "facing": "left"}],
+    "camera": {"move": "push", "amount": 0.04, "focus": [0.3, 0.6]},
     "transition_in": "curtain_open",
-    "title": {"urdu": "جہلم", "en": "JHELUM · 326 BC"}
+    "title": {"hindi": "हिरण्यकशिपु का महल"}
   }],
   "end": {"type": "curtain_close", "cta": "your_handle"}
 }
@@ -30,9 +29,9 @@ The schema is fixed and shared with the render engine (`engine/render.mjs`). Use
 - `x` is across the stage (0 = left edge, 1 = right edge). `y` (hung pieces) is down from the top.
 - `layer` for set pieces: 0 = back, 1 = middle, 2 = front.
 - Action `t` is **seconds from the shot's start** (check_plan.py `--action-clock shot`, the default).
-- `title` is optional: a plate with an Urdu line (Nastaliq) and an English line, for the first shot at a new place.
+- `title` is optional: a plate with a Hindi line (`hindi`, Devanagari) and/or an English line (`en`), for the first shot at a new place.
 - Keep the same `id` for the same character in every shot.
-- **A character keeps the mount, type and opts of its FIRST shot.** Once `porus` rides an elephant, every later shot
+- **A character keeps the mount, type and opts of its FIRST shot.** Once `yama` rides his buffalo, every later shot
   shows him on it unless that cast entry says `"rides": null`. Write `"rides": null` on every on-foot shot of a
   character who rode earlier, and look for it on the storyboard.
 - Room on a 9:16 stage is tight: a horse is about half the width, an elephant about 0.6. Two big animals or three
@@ -42,13 +41,13 @@ The schema is fixed and shared with the render engine (`engine/render.mjs`). Use
 
 ## Names the engine knows
 The full, current list is `engine/README.md` and `engine/plan.schema.json` (check_plan.py reads both, plus the piece
-names in `library/props.js` and the `names` block of every `engine/lib/*.manifest.json`: the mythology pack below).
+names in `library/props.js` and the `names` block of every `engine/lib/*.manifest.json`: the devotional packs below).
 The core set:
 
 | field | values |
 |---|---|
 | sky | amber, night, sea, dusk, ember, void (aliases: day, storm, teal, sunset, fire, battle, black, dark) |
-| people (`type`) | king, warrior, queen, sage, child, villager, messenger, indian_warrior, macedonian |
+| people (`type`) | king, warrior, queen, sage, child, villager, messenger, indian_warrior |
 | animals (`type` or `rides`) | horse, elephant, camel, lion, eagle, snake (riding: horse, elephant, camel) |
 | set `piece` | sun, moon, star(s), cloud(s), river, reeds, palm, tree, mountain(s), hills, dunes, tent, hut, palace, city_gate, arch, banner, torch, fire, ship, throne, chains, lamp, camp, army, smoke, rain, storm, lightning, ground_mist |
 | actions (`do`) | raise_arm, lower_arm, point, bow, kneel, stand, walk (`to`), turn, nod, strike, fall, trunk_swing, rear, enter_rise, enter_drop, enter_fade, exit_fade, speak, roar, flap, idle |
@@ -61,8 +60,9 @@ People `opts` (from `library/people.js`; anything left out takes the type's defa
 sage / ochre / cream / brown / black / white, `pattern` buti / lozenge / stripes / checks / leaf / scale / dots / plain,
 `skin` light / fair / medium / olive / brown / dark.
 
-**Armies:** a `warrior` is Macedonian (bronze helmet, plume) by default. For Indian soldiers set
-`"opts": {"side": "indian"}` (turban, dhoti, bow, no plume; add `"held": "spear"` for a spear). Dress each army the
+**Armies:** a `warrior` is an Indian soldier (turban, dhoti, spear) by default. For armoured soldiers set
+`"opts": {"side": "armoured"}` (scale armour, plumed helmet). For the Lanka war use the devotional cast instead
+(`vanara`, `rakshasa`). Dress each army the
 same way in every shot; the first shot fixes it.
 
 **Weather:** `{"piece": "rain", "heavy": true, "lightning": [0.7, 2.1]}` draws paper rain on strings, and a bolt and a
@@ -72,9 +72,9 @@ thunder 0.3 s after every flash.
 
 **Palace** is an ancient pillared hall (no domes, no spires), standing back at the horizon.
 
-## Premium stages (use these first for mythology and for Alexander and Porus)
-Eighteen full backgrounds: sky, sun, buildings, ground and the lamp-lit front are all in the one piece. They look far
-richer than separate pieces, so build a mythology film from them and use the older pieces only for a place that is not here.
+## Premium stages (use these first)
+Ten full backgrounds: sky, sun, buildings, ground and the lamp-lit front are all in the one piece. They look far
+richer than separate pieces, so build a katha film from them and use the older pieces only for a place that is not here.
 
 **Three rules.** (1) One stage per shot, and it is the only background: add no ground, hills, sun or palace to it.
 (2) Give each cast member only `x` and `facing`: the stage puts the feet on its floor and picks the size. Leave `y` and
@@ -85,23 +85,15 @@ richer than separate pieces, so build a mythology film from them and use the old
 | `palace_gate` | Ram's palace gate with a lit path; `time`: "raat" / "moon" / "sun", `petals`: 40 | ayodhya (bhor by day) | .27 and .79 | both |
 | `ayodhya` | the city of Ayodhya and its river; `time`: "sun" | bhor | .30 and .68 | 9:16 |
 | `ram_court` | Ram's throne hall with the great sun; `name`: "अयोध्या महल" | court | .30 and .80 | both |
-| `folk_box` | a painted story box that opens at `at`: a character is introduced | court | .49, one person | 9:16 |
+| `katha_box` | a painted kaavad (katha box) that opens at `at`: a character is introduced | court | .49, one person | 9:16 |
 | `patal_shaft` | the shaft down to Patal, a naga city below | naglok | .55, one person flying down: `"opts": {"pose": "fly", "flyAngle": 118}`, `"y": 0.2`, `"scale": 0.5`, action `fly` to `y` 0.47 | 9:16 |
 | `vasuki_court` | the serpent king Vasuki over a thali of rings (he is part of the stage) | naglok | .165, one person | 9:16 |
 | `ring_mountain` | a mountain of rings | naglok | .118, one person | 9:16 |
 | `yuga_wheel` | the great wheel of the four yugas | naglok | .50, one person | 9:16 |
-| `river_morning` | a river bank, snow peaks, morning sun (good for Durga Maa and any journey) | subah | .35, one person or rider | 9:16 |
-| `river_armies` | a wide river at sunset, two forts | jhelum | .24 and .74 | both |
-| `storm_boat` | a boat in a night storm; `flash`: [0.9, 2.1] | toofan | .20, .50 and .65, each with the act `boat` | both |
-| `battlefield` | two armies, spears, flying arrows (Sikandar's soldiers left, Indian soldiers right) | maidan | .25 and .77 | 9:16 |
-| `evening_field` | the quiet field after a battle, a big setting sun | sanjh | .50 | 9:16 |
-| `royal_tent` | a striped royal tent | shivir | .25 and .77 | both |
-| `arch_hall` | one great arch, the evening sun behind the speaker | shivir | .50 | 9:16 |
-| `festival_hall` | a palace yard, a flag rises at `at` | naya_din | .20 and .80 | 9:16 |
 | `kurukshetra` | the two armies of the Mahabharata face to face; `calm`: true (nobody moves: the Gita), `arrows`: true | kurukshetra | .27 and .74, a chariot at .50 | both |
 | `asur_hall` | Hiranyakashipu's dark hall with fire bowls | asur_hall | .22 and .80 | both |
 
-"9:16" stages FAIL in a 16:9 film (check_plan.py says which to use instead). In a Hindi film `palace_gate` shows the board राम का द्वार and `folk_box` लोककथा: set `"name"` to your own words, or `"name": false` on
+"9:16" stages FAIL in a 16:9 film (check_plan.py says which to use instead). In a Hindi film `palace_gate` shows the board राम का द्वार and `katha_box` कथा: set `"name"` to your own words, or `"name": false` on
 the gate for no board. Small pieces that may be added to a stage:
 `pillar` (`x`, `at`: a stone pillar that splits with light at that second; without `at` it stays whole), `nameplate` (`text`, `sub`,
 `x`, `y`, `at`, `w`), `dust` (`x`, `y` .722, `at`), `floor_crack` with `crack_light` (`x`, `y` .70, `at`), `falling_ring` (`x0`, `y0`,
@@ -109,7 +101,7 @@ the gate for no board. Small pieces that may be added to a stage:
 
 **Small acts** (actions like any other, best on the premium stages): `pranam` (joined hands; use `"opts": {"held": "none"}`), `bless` (the open
 hand rises), `offer` (the hand opens towards something), `plant` (a step, and the mace or spear is planted), `startle` (a sudden step back), `stagger`
-(shocked or wounded but on his feet; never on a god), `charge` (a rider leans in with the weapon), `pound`, `boat` (sways with the storm_boat).
+(shocked or wounded but on his feet; never on a god), `charge` (a rider leans in with the weapon), `pound`, `boat` (sways as if on water).
 `t` is when it starts, `dur` how long; one act per person per shot.
 
 **Movement in a premium film:** `curtain_open`, then `glide` for most joins, a `dissolve` when the place stays the same, exactly one
@@ -123,9 +115,9 @@ A person walks in from off stage with `"x": -0.1` and `walk` `to` the table's x.
  "camera": {"move": "push", "amount": 0.05, "focus": [0.55, 0.6]}}
 ```
 
-## Mythology cast (only when the user asks for a mythology story)
+## Devotional cast
 Loaded from `engine/lib/` (catalogue: `engine/lib/myth.manifest.json`). Use the ids; the aliases in brackets also work.
-Every person here takes the people `opts` above plus the myth opts below.
+Every person here takes the people `opts` above plus the devotional opts below.
 
 **Ramayana (pack 1)**
 | `type` | look and options |
@@ -178,7 +170,6 @@ a lotus in his trunk).
 | `prahlad` (prahlada) | a small boy, topknot, tilak, garland, hands joined |
 | `hiranyakashipu` (hiranyakashyap) | the asura king: plum armour, tall crown, moustache, mace on the shoulder |
 | `mahishasur` (mahishasura) | the buffalo-horned asura: green armour, wild hair, mace |
-| `porus`, `sikandar` | the Indian king (crown, blue dhoti, red cloak) and Alexander (bronze helmet, red plume); history, not mythology |
 Mounts: `sher` (durga_lion, simha), `rath` (chariot; `mount_opts`: `driver` krishna / charioteer / none, `flag` hanuman / sun, `color`, `coat`).
 A chariot or a rider takes the middle of a 9:16 stage: one per shot. A chariot stands at x .5 (its horses reach far ahead);
 it rolls in from x -.5 and leaves to 1.5, and the next shot on foot needs `"rides": null`. Two archers who draw their bows stand at x .18 and .84 with
@@ -186,7 +177,7 @@ it rolls in from x -.5 and leaves to 1.5, and the next shot on foot needs `"ride
 
 **How a slaying is told (Narasimha, Durga Maa, Karna, Ravan).** Raise the weapon or open the pillar, let light fill the stage, let the
 asura `stagger` and `exit_fade`, then show the calm after it: the god's `bless`, the devotee's `pranam`. Never a wound, blood,
-claws on a body or a fallen body. For Karna: the chariot wheel in the ground, Arjun's `draw_bow`, then `evening_field` with nobody in it.
+claws on a body or a fallen body. For Karna: the chariot wheel in the ground, Arjun's `draw_bow`, then `kurukshetra` with `"calm": true` and nobody in it.
 ```json
 {"id": "s05", "start": 18, "end": 22, "sky": "asur_hall", "transition_in": "slit", "set": [{"piece": "asur_hall"}, {"piece": "pillar", "x": 0.5, "at": 0.9}],
  "cast": [{"id": "narasimha", "type": "narasimha", "x": 0.5, "facing": "right", "actions": [{"t": 1.1, "do": "enter_fade"}, {"t": 2.0, "do": "roar"}]},
@@ -197,7 +188,7 @@ claws on a body or a fallen body. For Karna: the chariot wheel in the ground, Ar
 **Festival dress.** Gods and heroes wear it by themselves: a glowing halo, jewels, a flower garland, a flowing scarf. `"opts": {"halo": false}`
 hides the halo (when a face stands in front of a big sun); `"rich": false` gives the plain older dress.
 
-**Myth opts** (on top of the people opts): `pose` stand / sit / sitg (on the ground) / lie (on the back; `lieAngle`,
+**Devotional opts** (on top of the people opts): `pose` stand / sit / sitg (on the ground) / lie (on the back; `lieAngle`,
 `lieDy`) / lift / fly (`flyAngle`) / darshan / meditate / recline; `held` dhanush, gada, mountain, rock, chandrahas, axe,
 shield, bow_x, shakti, herb_pouch, herb, shankh, chakra, padma (lotus), modak, kalash (amrit), pasha (noose), manuscript
 (palm_leaf), trishul, damru, ring (anguthi), plus the library items; `heldBack` (an item in the far hand); `eyes` open / closed / half
@@ -210,7 +201,7 @@ their own pins (Vishnu's four arms with shankh, chakra, gada and padma; Shiva's 
 held across). A front-facing figure is never mirrored: `facing` is ignored. Use it for the one reverent hero frame of a
 film (a blessing, an appearance), centred, with nothing crossing in front.
 
-**Myth actions:** `fly` `{t, do, to, y, dur}` (a glide with a gentle bob; any actor), `draw_bow` `{t, dur}`, `release`,
+**Devotional actions:** `fly` `{t, do, to, y, dur}` (a glide with a gentle bob; any actor), `draw_bow` `{t, dur}`, `release`,
 `throw` (the held item leaves the hand), `sit_up` `{t, dur}` (from lying to sitting), `open_eyes` / `close_eyes` `{t, dur}`,
 `drop_ring` `{t, to, dur}` (the held `ring` slips from the hand, bounces and goes into the shot's `floor_crack`; with no crack
 it comes to rest on the floor at x = `to`).
@@ -219,10 +210,10 @@ it comes to rest on the floor at x = `to`).
 hand by itself, and bows with the weapon at rest, so the weapon never crosses the face. Keep `strike` and `draw_bow` for
 real fights. Two armed figures stand at least 0.4 apart.
 
-**Myth skies:** dawn (sunrise, first_light), predawn (before_dawn), moonlit (moonlight, moon), kshir (kshir_sagar, milk,
+**Devotional skies:** dawn (sunrise, first_light), predawn (before_dawn), moonlit (moonlight, moon), kshir (kshir_sagar, milk,
 vaikuntha), kailash (himalaya_night, snow), lotus (lake), patal (patal_lok, underworld, cave).
 
-**Myth set pieces:** `lanka` (golden city on a three-peaked hill; x, y, scale), `lanka_hall` (throne-room wall and floor;
+**Devotional set pieces:** `lanka` (golden city on a three-peaked hill; x, y, scale), `lanka_hall` (throne-room wall and floor;
 columns, frieze), `lanka_throne` (x, seat, stool), `parnakuti` (ashram, leaf_hut, panchavati), `banyan`, `flowers`
 (count, x0, x1), `setu` (ram_setu, bridge; y = walking surface), `pushpak` (vimana; hangs and bobs), `himalaya`,
 `dronagiri` (herbs, herbScale, glow), `herbs` (herb_field, sanjeevani), `herb`, `foreground` (fg, front; kind grass /
@@ -281,7 +272,7 @@ ignored with a warning.
 ## How the sound pass reads the plan
 `sfx_cues.py` turns the plan into sound cues, so a good plan also sounds right:
 curtain_open / curtain_close -> curtain swoosh; cut -> short whoosh 2 frames early; dissolve and glide -> very soft swish;
-pillar -> a swell and a deep hit as it splits; storm_boat -> rain, wind and thunder; plant / pound -> thud;
+pillar -> a swell and a deep hit as it splits; plant / pound -> thud;
 slit -> a swell that ends on the reveal + whoosh; a title plate -> deep hit; raise_arm / point / bow -> small swish;
 drop_ring -> swish, then a clack as the ring lands;
 strike -> air chop (+ sword if the user has one); rear on a horse -> whinny + hooves; trunk_swing -> elephant trumpet;
@@ -302,7 +293,7 @@ A shot's `sfx` times are seconds from the shot start; `sfx.cues` are film second
 leaves a planned kind out (listed in SOUND.md). Written cues play exactly the kind they name. check_plan.py checks every
 kind and time. The same can be passed on the command line: `sfx_cues.py --cues cues.json --swap title=sitar --drop fire_crackle`.
 
-**Indian instruments** (CC0, `assets/indian/`), for mythology and Indian stories; never placed automatically:
+**Indian instruments** (CC0, `assets/indian/`), for every katha; never placed automatically:
 beds `drone_tanpura`, `drone_harmonium` (cue with an `end`; loops, dips under the voice); music phrases `bansuri`,
 `sarangi` (up to 8 s with fades, dip under the voice; for a flight, night, grief, the moral line); moments `sitar` (a
 title pluck), `conch` (a god arrives, dawn; it leads by 0.95 s so the call lands on the cue), `conch_dark` (an omen, a

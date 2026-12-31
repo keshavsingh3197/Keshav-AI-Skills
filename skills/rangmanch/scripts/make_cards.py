@@ -2,16 +2,16 @@
 
     python -I -X utf8 make_cards.py --words voice/words.json --script script.txt --mode en_smallcaps --out captions.json
 
-The SCRIPT gives the text (spelling, punctuation, Urdu letters). The timings come from words.json (edge-tts
+The SCRIPT gives the text (spelling, punctuation, Devanagari letters). The timings come from words.json (edge-tts
 word boundaries or faster-whisper). Script words are matched to timed words; where they do not match
-(numbers read out, whisper's rough Urdu, Roman Urdu script against Urdu-letter whisper output) the times are
+(numbers read out, whisper's rough spelling, a Hinglish script against Devanagari whisper output) the times are
 shared out by letter count inside the matching stretch of speech.
 
-Cards: 2-5 words, a new card after punctuation (. , ? ! ; : and Urdu ۔ ، ؟), after a pause of more than
+Cards: 2-5 words, a new card after punctuation (. , ? ! ; : and the danda । ॥), after a pause of more than
 --pause-break seconds, at the end of a script line, and at 5 words. A one-word card is merged into a
 neighbour when that keeps the card at 5 words or fewer.
 
---mode   en_smallcaps | roman_urdu | urdu | hindi | none   (none writes an empty card list)
+--mode   en_smallcaps | hinglish | hindi | none   (none writes an empty card list)
 --offset seconds added to every time (use it when the voice does not start at 0 in the film)
 
 hindi (Devanagari, drawn in Tiro Devanagari Hindi): cards split only on spaces, 2-4 words, never across a script
@@ -31,15 +31,13 @@ import sys
 import unicodedata
 
 PAUSE_RE = re.compile(r"\{pause\s+[0-9.]+\}", re.I)
-BREAK_PUNCT = tuple(".,?!;:—…۔،؟")  # . , ? ! ; : em dash ellipsis, Urdu full stop, comma, question
-ARABIC_MAP = str.maketrans({"ي": "ی", "ى": "ی", "ك": "ک", "ه": "ہ",
-                            "ة": "ہ", "ۀ": "ہ", "أ": "ا", "إ": "ا", "آ": "ا"})
-DIGITS = str.maketrans("۰۱۲۳۴۵۶۷۸۹٠١٢٣٤٥٦٧٨٩", "01234567890123456789")
+BREAK_PUNCT = tuple(".,?!;:—…।॥")  # . , ? ! ; : em dash ellipsis, danda, double danda
+DIGITS = str.maketrans("०१२३४५६७८९", "0123456789")  # Devanagari digits match Latin ones
 
 
 def norm(tok):
-    t = unicodedata.normalize("NFKC", tok).translate(ARABIC_MAP).translate(DIGITS).lower()
-    t = "".join(ch for ch in t if unicodedata.category(ch)[0] in "LN")  # drops punctuation, harakat (Mn), ZWJ/ZWNJ, tatweel
+    t = unicodedata.normalize("NFKC", tok).translate(DIGITS).lower()
+    t = "".join(ch for ch in t if unicodedata.category(ch)[0] in "LN")  # drops punctuation, combining marks (Mn), ZWJ/ZWNJ
     return t
 
 
@@ -98,7 +96,7 @@ def align(tokens, words, pause_gap):
     ratio = matched / max(1, len(tokens))
     runs = speech_runs(words, pause_gap)
     if ratio < 0.5:
-        # No word-for-word match (e.g. Roman Urdu script, Urdu-letter whisper). Split the timed words at the
+        # No word-for-word match (e.g. a Hinglish script against Devanagari whisper output). Split the timed words at the
         # (lines - 1) widest pauses so each script line starts where the speaker paused, then share each line's
         # stretch out by letter count.
         nlines = len({t["line"] for t in tokens})
@@ -106,9 +104,9 @@ def align(tokens, words, pause_gap):
         def boundary_score(k):  # a pause, or sentence punctuation in whisper's own text, marks a line end
             prev = str(words[k - 1]["w"]).strip()
             s = words[k]["start"] - words[k - 1]["end"]
-            if prev.endswith((".", "?", "!", "۔", "؟")):
+            if prev.endswith((".", "?", "!", "।", "॥")):
                 s += 0.3
-            elif prev.endswith((",", "،")):
+            elif prev.endswith((",",)):
                 s += 0.1
             return s
         ranked = sorted(range(1, len(words)), key=boundary_score, reverse=True)[:max(0, nlines - 1)]
@@ -268,7 +266,7 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--words", required=True)
     ap.add_argument("--script", required=True)
-    ap.add_argument("--mode", default="en_smallcaps", choices=["en_smallcaps", "roman_urdu", "urdu", "hindi", "none"])
+    ap.add_argument("--mode", default="en_smallcaps", choices=["en_smallcaps", "hinglish", "hindi", "none"])
     ap.add_argument("--out", required=True)
     ap.add_argument("--max-words", type=int, default=5)
     ap.add_argument("--pause-break", type=float, default=0.35)
@@ -317,7 +315,7 @@ def main():
             for t in g:
                 text = t["w"]
                 if a.strip_punct:
-                    text = text.rstrip(",.;:،۔") or text
+                    text = text.rstrip(",.;:") or text
                 ws.append({"w": text, "start": round(t["start"] + a.offset, 3), "end": round(t["end"] + a.offset, 3)})
             cards.append({"start": round(start + a.offset, 3), "end": round(end + a.offset, 3), "words": ws})
         res = {"mode": a.mode, "cards": cards}

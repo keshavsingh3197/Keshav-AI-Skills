@@ -6,7 +6,7 @@ const PERSON_FOOT = 232;
 
 const PERSON_TYPES = {
   king: { costume: 'robe', headwear: 'crown', beard: 'full', held: 'staff', pattern: 'buti', color: 'indigo', skin: 'olive', sash: true },
-  warrior: { costume: 'armor', headwear: 'helmet_plume', beard: 'none', held: 'spear', pattern: 'scale', color: 'oxblood', skin: 'fair', scale: .97 },
+  warrior: { costume: 'dhoti', headwear: 'turban', turbanColor: 'terracotta', beard: 'short', held: 'spear', pattern: 'plain', color: 'white', border: 'oxblood', skin: 'brown', sashColor: 'oxblood', scale: .97 },
   queen: { costume: 'dress', headwear: 'veil', beard: 'none', held: 'none', pattern: 'leaf', color: 'terracotta', skin: 'medium', female: true, tiara: true, scale: .95 },
   sage: { costume: 'robe', headwear: 'turban', beard: 'full', beardColor: 'white', held: 'staff', pattern: 'plain', color: 'white', skin: 'medium', shawl: true, stoop: 7, old: true },
   child: { costume: 'tunic', headwear: 'none', beard: 'none', held: 'none', pattern: 'stripes', color: 'ochre', skin: 'medium', scale: .64, headScale: 1.32, child: true },
@@ -14,24 +14,23 @@ const PERSON_TYPES = {
   messenger: { costume: 'tunic', headwear: 'cap', beard: 'none', held: 'scroll', pattern: 'stripes', color: 'teal', skin: 'medium', scale: .96 },
 };
 // warrior sides: opts.side picks a whole preset (any other opt still overrides it).
-//   indian     = turban, bare chest + sash, white dhoti with a red border, long bow, short beard, brown skin, no plume
-//   macedonian = bronze helmet with red crest + plume, linen-and-scale armour, spear (the default warrior)
+//   indian     = turban, bare chest + sash, white dhoti with a red border, long bow, short beard, brown skin
+//   armoured   = scale armour and a plumed helmet over the same build, spear
 const WARRIOR_SIDES = {
   indian: { costume: 'dhoti', headwear: 'turban', turbanColor: 'terracotta', beard: 'short', held: 'bow', pattern: 'plain', color: 'white', border: 'oxblood', skin: 'brown', sashColor: 'oxblood', scale: .97 },
-  macedonian: { costume: 'armor', headwear: 'helmet_plume', beard: 'none', held: 'spear', pattern: 'scale', color: 'oxblood', skin: 'fair', scale: .97 },
+  armoured: { costume: 'armor', headwear: 'helmet_plume', beard: 'short', held: 'spear', pattern: 'scale', color: 'oxblood', skin: 'brown', scale: .97 },
 };
-const SIDE_ALIAS = { india: 'indian', paurava: 'indian', porus: 'indian', local: 'indian', greek: 'macedonian', greeks: 'macedonian', macedon: 'macedonian', alexander: 'macedonian', hoplite: 'macedonian' };
+const SIDE_ALIAS = { india: 'indian', local: 'indian', armor: 'armoured', armored: 'armoured' };
 PERSON_TYPES.indian_warrior = { ...WARRIOR_SIDES.indian };
-PERSON_TYPES.macedonian = { ...WARRIOR_SIDES.macedonian };
 const PERSON_ALIAS = { soldier: 'warrior', woman: 'queen', oldman: 'sage', old_man: 'sage', man: 'villager', boy: 'child', girl: 'child',
-  indian_soldier: 'indian_warrior', archer: 'indian_warrior', macedonian_soldier: 'macedonian', greek_soldier: 'macedonian', hoplite: 'macedonian' };
+  indian_soldier: 'indian_warrior', archer: 'indian_warrior' };
 function personOpts(type, opts = {}) {
   const t = PERSON_ALIAS[type] || type; let base = PERSON_TYPES[t] || PERSON_TYPES.villager;
   const side = opts.side ? (SIDE_ALIAS[opts.side] || opts.side) : null;
-  if (side && WARRIOR_SIDES[side]) base = t === 'warrior' || t === 'indian_warrior' || t === 'macedonian' ? { ...WARRIOR_SIDES[side] }
+  if (side && WARRIOR_SIDES[side]) base = t === 'warrior' || t === 'indian_warrior' ? { ...WARRIOR_SIDES[side] }
     : { ...base, ...(side === 'indian' ? { skin: base.skin === 'fair' ? 'brown' : base.skin } : {}) }; // non-warriors keep their costume
   const o = { ...base, ...opts, type: t };
-  if (t === 'indian_warrior' || t === 'macedonian') o.type = 'warrior';
+  if (t === 'indian_warrior') o.type = 'warrior';
   if (type === 'woman') { o.tiara = opts.tiara ?? false; o.pattern = opts.pattern ?? 'dots'; o.color = opts.color ?? 'teal'; }
   if (type === 'girl') { o.female = true; o.headwear = opts.headwear ?? 'veil'; o.costume = opts.costume ?? 'dress'; o.tiara = false; }
   if (o.headwear === 'helmet') o.headwear = 'helmet_plume';

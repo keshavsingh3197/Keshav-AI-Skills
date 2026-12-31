@@ -11,13 +11,13 @@ engine/
   js/stage.js         plan -> shots -> frames: cast, actions, camera, light passes, captions, curtains, CTA
   plan.schema.json    the plan contract (JSON Schema, with an example)
   package.json        npm install here = playwright-core 1.49.1
-  lib/                the mythology pack, loaded after the library (adds names, replaces none):
+  lib/                the devotional packs, loaded after the library (adds names, replaces none):
                       myth.js, myth_sets.js, myth_war.js (pack 1: the Ramayana, the Lanka war, Sanjeevani),
                       myth2.js, myth2_rigs.js, myth2_sets.js (pack 2: Vishnu, Shiva, Krishna and the wider cast),
                       myth.manifest.json (the catalogue + the machine-readable names check_plan.py reads)
-  fonts/              Cormorant Garamond, Cinzel Black, Noto Nastaliq Urdu, Tiro Devanagari Hindi, Yatra One,
+  fonts/              Cormorant Garamond, Cinzel Black, Tiro Devanagari Hindi, Yatra One,
                       Poppins Devanagari Bold (all SIL OFL, licences beside them)
-  examples/           alexander.plan.json, library_sheet.plan.json; mythology test plans (lineup, lineup2, darshan,
+  examples/           narasimha.plan.json, hanuman_ring.plan.json, library_sheet.plan.json; devotional test plans (lineup, lineup2, darshan,
                       scenes, scenes2, motion, motion2, respect_test, respect2, deva_test) and their builders
                       make_myth_plans.py / make_myth2_plans.py; out/ holds small example stills
 library/
@@ -96,17 +96,15 @@ node render.mjs plan.json --out film.mp4 --maxrate 6M --crf 20 --preset slow    
 
 ## Captions
 
-- `en_smallcaps` and `roman_urdu`: serif small caps, 2-5 words a card. The spoken word is gold, said words are
-  cream, and words still to come are dim.
-- `urdu`: Noto Nastaliq, right to left, with letters joined by the browser shaper. Each word is drawn as a
-  whole, so joins inside a word are always correct.
+- `en_smallcaps` and `hinglish`: serif small caps, 2-5 words a card (Hinglish = Hindi in Roman letters). The
+  spoken word is gold, said words are cream, and words still to come are dim.
 - Cards sit low (0.78 H) or high (0.16 H) on 9:16, and the engine picks the side away from faces.
 - `hindi`: Devanagari in Tiro Devanagari Hindi (58 px at 9:16, 46 at 16:9), 2-4 words, one gold accent word
   (`words[i].accent`), the word being said a touch brighter, on a soft dark oval inside the picture. Each card is
   tested against every puppet part and hung piece at five moments and goes low (0.655 H), top (0.185 H), foot
   (0.765 H) or, last, high (0.43 H), whichever crosses nothing; a shot with a title plate keeps cards out of the top.
 - Shot `title` gives an optional plate that drops in on strings. Example:
-  `{"urdu": "جہلم", "en": "JHELUM · 326 BC"}`.
+  `{"hindi": "लंका", "en": "LANKA"}`.
 
 ## Library catalogue
 
@@ -115,28 +113,27 @@ node render.mjs plan.json --out film.mp4 --maxrate 6M --crf 20 --preset slow    
 | type | look |
 |---|---|
 | `king` | robe, crown, full beard, staff |
-| `warrior` | Macedonian by default; set `opts.side` to change |
+| `warrior` | Indian by default (dhoti, turban, spear); set `opts.side` to change |
 | `queen` | dress, veil + tiara |
 | `sage` | white robe, turban, white beard, staff, stoops |
 | `child` | |
 | `villager` | tunic, turban, short beard |
 | `messenger` | tunic, cap, scroll |
 | `indian_warrior` | the Indian preset |
-| `macedonian` | the Macedonian preset |
 
-Aliases: `soldier`, `woman`, `oldman`, `man`, `boy`, `girl`, `archer` (= indian_warrior), `hoplite` (= macedonian).
+Aliases: `soldier`, `woman`, `oldman`, `man`, `boy`, `girl`, `archer` and `indian_soldier` (= indian_warrior).
 
-**Warrior sides (`opts.side`).** This is the easy switch per army. Any other opt still overrides the preset.
+**Warrior sides (`opts.side`).** This is the easy switch per army (for example the vanar sena against Lanka's rakshasas). Any other opt still overrides the preset.
 
 | side | look |
 |---|---|
 | `indian` | turban (`turbanColor`, default terracotta), bare chest with a red sash and gold collar, white `dhoti` with a red border (`border`), gold armlets, sandals, long `bow` (or set `held: "spear"`/`"sword"`), short beard, brown skin, **no plume** |
-| `macedonian` (or `greek`) | bronze helmet with red crest and white plume, linen and scale armour, greaves, spear |
+| `armoured` (or `armor`) | scale armour and a plumed helmet over the same build, spear |
 
 ```json
 {"id": "a1", "type": "warrior", "opts": {"side": "indian"}}
 {"id": "a2", "type": "warrior", "opts": {"side": "indian", "held": "spear", "turbanColor": "white"}}
-{"id": "g1", "type": "warrior", "opts": {"side": "macedonian", "held": "sword", "cloak": true}}
+{"id": "g1", "type": "warrior", "opts": {"side": "armoured", "held": "sword", "cloak": true}}
 {"id": "r1", "type": "warrior", "opts": {"side": "indian", "held": "spear"}, "rides": "elephant"}
 ```
 
@@ -279,10 +276,10 @@ horizon so people stand in front of it.
 Aliases: gate, flag, bonfire, campfire, mist, desert, hall, court, darbar and others; see `PROP_ALIAS` in
 `props.js`.
 
-No gods, no religious figures and no religious buildings are in the base library. The mythology pack in `lib/`
-adds them, for stories the user asks for:
+No gods, no religious figures and no religious buildings are in the base library. The devotional packs in `lib/`
+add them, with the respect rules below:
 
-### Mythology pack (`lib/`)
+### Devotional packs (`lib/`)
 
 The catalogue with every type, option, action, sky and piece is `lib/myth.manifest.json` (and, written for plan
 writers, `references/plan_rules.md`). In short:
@@ -300,8 +297,8 @@ writers, `references/plan_rules.md`). In short:
   them with a warning (check_plan.py fails the plan first).
 
 ### Premium stages and pack 3 (`lib/show*.js`, `lib/premium.js`, `lib/myth4.js`)
-18 full backgrounds (`palace_gate`, `ram_court`, `kurukshetra`, `asur_hall` ...), 9 people (Arjun, Karna, Durga Maa, Narasimha, Prahlad,
-Hiranyakashipu, Mahishasur, Porus, Sikandar), two mounts (`sher`, `rath`), the `pillar` that opens, nine small acts, the `glide` join
+10 full backgrounds (`palace_gate`, `katha_box`, `ayodhya`, `ram_court`, `patal_shaft`, `vasuki_court`, `ring_mountain`, `yuga_wheel`,
+`kurukshetra`, `asur_hall`), 7 people (Arjun, Karna, Durga Maa, Narasimha, Prahlad, Hiranyakashipu, Mahishasur), two mounts (`sher`, `rath`), the `pillar` that opens, nine small acts, the `glide` join
 and festival dress for the gods. The names, skies and shapes are in `lib/premium.manifest.json`; how to use them is in
 `references/plan_rules.md` ("Premium stages"). A stage places the cast by itself (`STAND` in premium.js: feet line and size), so a plan gives
 only `x`. In a 16:9 film the engine swaps in the wide drawing of a stage; stages without one are refused by check_plan.py.

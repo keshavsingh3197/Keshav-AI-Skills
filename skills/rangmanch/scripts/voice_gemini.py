@@ -1,6 +1,6 @@
 r"""Gemini TTS voice, one part per script line: the same files as voice_edge.py, so every later step is unchanged.
 
-    python -I -X utf8 voice_gemini.py script.txt --out voice\ --lang ur [--voice Orus] [--style "..."] [--via auto]
+    python -I -X utf8 voice_gemini.py script.txt --out voice\ --lang hi [--voice Orus] [--style "..."] [--via auto]
 
 Two routes to Gemini (--via):
   animstudio  through a local AnimStudio install (`AnimStudio.YouTubeCli tts-batch`): the API key, quota tracking and
@@ -17,7 +17,7 @@ Per-computer defaults live OUTSIDE the skill, so the skill can be shared without
 `--show-config` prints the defaults in force (never a key). Flags always win over voice.json.
 
 script.txt: one spoken line per text line; blank lines and # lines skipped; {pause 0.7} adds silence there.
-Names the voice says wrongly: --say "Jhelum=Jay-lum" / --say-file say.json (voice only; captions keep the script).
+Names the voice says wrongly: --say "Prahlad=Prahlaad" / --say-file say.json (voice only; captions keep the script).
 
 Writes into --out (same as voice_edge.py):
     parts/NN.txt, parts/NN.wav   exact text and audio of each line (parts/NN.say.txt when a respelling changed it)
@@ -49,9 +49,8 @@ API_BASE = "https://generativelanguage.googleapis.com/v1beta"
 DEFAULT_MODEL = "gemini-3.8-flash-tts"
 DEFAULT_VOICE = "Orus"
 STYLES = {
-    "ur": "warm, unhurried Urdu storyteller (dastango), clear diction, expressive but never theatrical",
-    "hi": "warm, unhurried Hindi storyteller, clear diction, expressive but never theatrical",
-    "en": "warm, unhurried storyteller, clear diction, expressive but never theatrical",
+    "hi": "devout, warm and unhurried Hindi kathavachak telling a sacred katha, clear diction, reverent, never theatrical",
+    "en": "devout, warm and unhurried storyteller telling a sacred story, clear diction, reverent, never theatrical",
 }
 MAX_STYLE = 300
 MAX_TEXT = 2000
@@ -222,7 +221,7 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("script", nargs="?")
     ap.add_argument("--out")
-    ap.add_argument("--lang", choices=["ur", "hi", "en"], default=cfg.get("lang", "ur"), help="language spoken")
+    ap.add_argument("--lang", choices=["hi", "en"], default=cfg.get("lang", "hi"), help="language spoken")
     ap.add_argument("--voice", default=cfg.get("voice", DEFAULT_VOICE), help="Gemini prebuilt voice, e.g. Orus, Charon, Kore, Puck, Leda")
     ap.add_argument("--style", help="delivery note for the voice (default: a calm storyteller in --lang)")
     ap.add_argument("--model", help=f"Gemini TTS model (default {DEFAULT_MODEL}, or voice.json's model)")
@@ -232,7 +231,7 @@ def main():
     ap.add_argument("--margin-out", type=float, default=0.15)
     ap.add_argument("--lead", type=float, default=0.30)
     ap.add_argument("--tail", type=float, default=1.20)
-    ap.add_argument("--say", action="append", default=[], help='respelling for the voice only, e.g. "Jhelum=Jay-lum"')
+    ap.add_argument("--say", action="append", default=[], help='respelling for the voice only, e.g. "Prahlad=Prahlaad"')
     ap.add_argument("--say-file")
     ap.add_argument("--count", action="store_true", help="only print how many Gemini requests this script needs")
     ap.add_argument("--show-config", action="store_true", help="print the defaults in force (never a key) and exit")

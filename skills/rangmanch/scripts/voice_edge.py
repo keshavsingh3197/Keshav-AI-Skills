@@ -7,7 +7,7 @@ Use only for tests and drafts. The recommended voice is the user's own recording
 script.txt: one spoken line per text line. Blank lines and lines starting with # are skipped.
 Inside a line, {pause 0.7} adds 0.7 s of silence at that point (the token is not spoken and not captioned).
 
-Names the voice says wrongly: --say "Jhelum=Jay-lum" (repeatable) or --say-file say.json ({"Jhelum": "Jay-lum"}).
+Names the voice says wrongly: --say "Prahlad=Prahlaad" (repeatable) or --say-file say.json ({"Prahlad": "Prahlaad"}).
 The respelling goes to the TTS only. parts/NN.txt, words.json and so the captions keep the script's spelling;
 parts/NN.say.txt holds what the voice was actually given.
 
@@ -109,8 +109,8 @@ def main():
     ap.add_argument("--margin-out", type=float, default=0.18, help="audio kept after the last word of a piece")
     ap.add_argument("--lead", type=float, default=0.30, help="silence before the first word, seconds")
     ap.add_argument("--tail", type=float, default=1.20, help="silence after the last line, seconds")
-    ap.add_argument("--say", action="append", default=[], help='respelling for the voice only, e.g. "Jhelum=Jay-lum"')
-    ap.add_argument("--say-file", help='JSON {"Jhelum": "Jay-lum"} of respellings for the voice only')
+    ap.add_argument("--say", action="append", default=[], help='respelling for the voice only, e.g. "Prahlad=Prahlaad"')
+    ap.add_argument("--say-file", help='JSON {"Prahlad": "Prahlaad"} of respellings for the voice only')
     a = ap.parse_args()
     say = {}
     if a.say_file:

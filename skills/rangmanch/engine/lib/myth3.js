@@ -1,4 +1,4 @@
-// rangmanch MYTHOLOGY PACK 3: Ram's ring and Patal Lok (the lok katha of the ring that fell through a crack).
+// rangmanch DEVOTIONAL PACK 3: Ram's ring and Patal Lok (the katha of the ring that fell through a crack).
 // Adds: held item `ring` (held up by the fingers, always level), set pieces `patal`, `ring`, `ring_heap`,
 // `floor_crack`, the sky `patal`, and safer resting poses for a mace in flight. The `drop_ring` action itself lives in
 // js/stage.js (the ring leaves the hand, falls and slips into the shot's floor_crack).

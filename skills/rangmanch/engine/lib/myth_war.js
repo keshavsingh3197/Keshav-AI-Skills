@@ -1,4 +1,4 @@
-// rangmanch MYTHOLOGY PACK, part 3: the Lanka war and the Sanjeevani episode.
+// rangmanch DEVOTIONAL PACK, part 3: the Lanka war and the Sanjeevani episode.
 // Loads after lib/myth.js and lib/myth_sets.js. Like the other pack files it only ADDS entries (PERSON_TYPES,
 // CLOTH, SKIES, PROPS, PROP_ALIAS) and wraps headwear / headTree / heldArt / torsoArt / personRest / personOpts
 // / faceExtra, falling through to the previous version for everything else.
