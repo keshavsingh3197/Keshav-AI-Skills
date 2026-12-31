@@ -13,6 +13,11 @@ description: >-
 
 **Read → do the next step → regenerate → commit.** Never trust memory of a chat over the tracker.
 
+## Which channel?
+
+`projects/channels.json` maps every YouTube channel to its time slots and the project that tracks each slot. Every
+`tracker.json` names its `project.channel`. Never upload a video to a channel other than the one its tracker names.
+
 ## Pick up work
 
 1. `python -I -X utf8 skills/project-tracker/scripts/tracker_status.py` lists every project's still-to-finish items,
@@ -31,8 +36,14 @@ description: >-
 ## See it
 
 `python -I -X utf8 tools/build_site.py` then `python -I -m http.server 8000 --directory _site` and open
-`http://127.0.0.1:8000/tracker.html`: totals by status, a progress bar, "still to finish", per-series tables with
-YouTube links, filters, and sound-folder coverage. The published site shows the same page after a push to `main`.
+`http://127.0.0.1:8000/tracker.html`: channel cards with their time slots, a next-7-days calendar across all channels,
+then per channel: totals, "still to finish", per-series tables with YouTube links, filters, and sound folders. The published site shows the same page after a push to `main`.
+
+## Import a tracker kept elsewhere
+
+The Bhakti films keep their own `TRACKER.md` in the films folder. Copy it to `projects/omkar-shiv-bhakti/TRACKER.md`
+and run `python -I -X utf8 skills/project-tracker/scripts/import_films_tracker.py projects/omkar-shiv-bhakti/TRACKER.md
+--out projects/omkar-shiv-bhakti`.
 
 ## New project
 

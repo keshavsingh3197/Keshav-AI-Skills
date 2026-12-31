@@ -1,0 +1,26 @@
+{
+  "about": "Every YouTube channel the owner runs, and which series goes out on it at which time. The tracker page draws this as the channel overview. 'project' names the folder in projects/ that tracks that series; 'tracked' says where else it is tracked when there is no folder here.",
+  "channels": [
+    {
+      "name": "KESHAV ANIM FF",
+      "handle": "@keshav-anim-ff",
+      "id": "UC9k7WYGuPndYSpmdTUWr7eA",
+      "also_called": "Case of NM / NMFF",
+      "content": "Animated safety stories and comedy, Hindi",
+      "slots": [
+        { "time": "12:30", "series": "POV Safety shorts", "format": "9:16 short", "project": "keshav-anim-ff", "series_key": "pov_shorts" },
+        { "time": "19:00", "series": "Viral 2D comedy shorts", "format": "9:16 short", "tracked": "AnimStudio (Keshav-AnimStudio-AI), not in this repo yet" },
+        { "time": "21:00", "series": "Raat Ki Kahaani", "format": "16:9 long story", "project": "keshav-anim-ff", "series_key": "raat_ki_kahaani" }
+      ]
+    },
+    {
+      "name": "OMKAR SHIV Bhakti",
+      "handle": "@omkarshivbhakti",
+      "id": "UChEkPFnexqQTL0aPqcmwlMw",
+      "content": "Devotional katha films only (Rangmanch), Hindi. Never safety or comedy videos here.",
+      "slots": [
+        { "time": "07:00", "series": "Bhakti Katha", "format": "16:9 (9:16 when under 2 min)", "project": "omkar-shiv-bhakti", "series_key": "bhakti_katha" }
+      ]
+    }
+  ]
+}

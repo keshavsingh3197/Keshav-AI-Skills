@@ -44,7 +44,9 @@ def summary(name, data):
                                  status=r["status"], planned=r.get("planned", ""), next=r.get("next", "")))
     rows.sort(key=lambda r: r["planned"] or "~")
     missing_sound = sorted(k for k, v in (data.get("sound_kinds") or {}).items() if not v)
+    ch = (data.get("project") or {}).get("channel") or {}
     return dict(project=name, name=(data.get("project") or {}).get("name", name), updated=data.get("updated", ""),
+                channel=dict(name=ch.get("name", ""), handle=ch.get("handle", ""), id=ch.get("id", "")),
                 handoff=(data.get("project") or {}).get("handoff", ""), counts=counts, todo=rows,
                 missing_sound=missing_sound)
 
@@ -93,7 +95,8 @@ def main():
         return 1 if bad else 0
     for s in results:
         total = sum(s["counts"].values())
-        print(f"== {s['name']} ({s['project']}) · updated {s['updated']}")
+        ch = s["channel"]
+        print(f"== {ch['name'] or '?'} {ch['handle']} · {s['name']} ({s['project']}) · updated {s['updated']}")
         print("   " + " · ".join(f"{st}: {s['counts'][st]}" for st in ORDER if st in s["counts"]) + f" · total {total}")
         if s["handoff"]:
             print(f"   hand-off: {s['handoff']}")

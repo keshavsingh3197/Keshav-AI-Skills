@@ -93,9 +93,10 @@ def main():
     os.makedirs(a.out, exist_ok=True)
     now = dt.datetime.now(dt.timezone(dt.timedelta(hours=5, minutes=30))).strftime("%Y-%m-%d %H:%M IST")
     L, S, X = long_rows(), short_rows(), sfx_rows()
-    project = dict(name="KESHAV ANIM FF", skill="safety-kahaani", handoff="projects/keshav-anim-ff/HANDOFF.md",
-                   series=dict(raat_ki_kahaani="Raat Ki Kahaani · long stories · 21:00 IST",
-                               pov_shorts="POV Safety shorts · 12:30 IST"),
+    project = dict(name="Safety stories", skill="safety-kahaani", handoff="projects/keshav-anim-ff/HANDOFF.md",
+                   channel=dict(name="KESHAV ANIM FF", handle="@keshav-anim-ff", id="UC9k7WYGuPndYSpmdTUWr7eA"),
+                   series=dict(raat_ki_kahaani=dict(name="Raat Ki Kahaani", slot="21:00 IST", format="16:9 long story, 2-5 min"),
+                               pov_shorts=dict(name="POV Safety shorts", slot="12:30 IST", format="9:16 short, 60-80 s")),
                    statuses=["idea", "storyboard + scenes", "needs voices", "rendered", "scheduled"])
     json.dump(dict(schema="keshav-tracker/1", updated=now, project=project, raat_ki_kahaani=L, pov_shorts=S, sound_kinds=dict(X)), open(os.path.join(a.out, "tracker.json"), "w", encoding="utf-8"),
               ensure_ascii=False, indent=1)

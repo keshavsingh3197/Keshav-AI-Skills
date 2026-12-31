@@ -307,3 +307,62 @@ footer .wrap { display: flex; flex-wrap: wrap; gap: 10px 24px; justify-content: 
 .tag.tk-have { background: rgba(60, 154, 95, .2); border-color: rgba(60, 154, 95, .6); color: #c4ecd2; }
 .tag.tk-missing { background: transparent; border-style: dashed; border-color: var(--line); color: var(--dim); }
 .tk-error { color: #ffb4a8; }
+
+/* tracker: channels, week, tabs */
+.tk-ch0 { --ch: #2fa7c8; }
+.tk-ch1 { --ch: #f08a24; }
+.tk-ch2 { --ch: #b06fe0; }
+.tk-ch3, .tk-ch9 { --ch: #9aa5b1; }
+.tk-legend { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 8px 22px; font-size: 13px; color: var(--muted); }
+.tk-legend li { display: flex; gap: 8px; align-items: center; }
+.tk-channels { display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 16px; }
+.tk-channel { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 18px; border-top: 5px solid var(--ch); }
+.tk-channel-head { display: flex; gap: 14px; align-items: center; }
+.tk-channel-head h3, .tk-viewing-mid h3 { margin: 0; font-family: var(--display); font-size: 22px; letter-spacing: .03em; }
+.tk-avatar { flex: none; width: 46px; height: 46px; border-radius: 50%; display: grid; place-items: center; font: 900 20px var(--display); color: #120c08; background: var(--ch); }
+.tk-channel-sub { display: flex; flex-wrap: wrap; gap: 4px 14px; align-items: center; color: var(--dim); font-size: 13px; }
+.tk-channel-what { color: var(--muted); font-size: 14px; margin: 10px 0 4px; }
+.tk-slots { list-style: none; padding: 0; margin: 10px 0 0; display: grid; gap: 8px; }
+.tk-slot { display: flex; gap: 12px; align-items: center; background: var(--bg-2); border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px; }
+.tk-slot-mid { flex: 1; display: grid; gap: 3px; min-width: 0; }
+.tk-dim { color: var(--dim); font-size: 13px; }
+.tk-elsewhere { font-style: italic; }
+.tk-time { flex: none; font: 700 13px var(--mono); color: #120c08; background: var(--gold-hi); border-radius: 8px; padding: 3px 8px; }
+.tk-time-lg { font-size: 18px; padding: 6px 12px; }
+.tk-open { padding: 6px 12px; font-size: 13px; }
+.tk-mini { height: 6px; background: var(--panel-2); border-radius: 999px; overflow: hidden; max-width: 260px; }
+.tk-mini span { display: block; height: 100%; background: linear-gradient(90deg, #3c9a5f, #7fd19b); }
+.tk-ch { display: inline-block; white-space: nowrap; font-weight: 700; font-size: 12px; letter-spacing: .03em; color: #120c08; background: var(--ch); border-radius: 6px; padding: 2px 8px; }
+.tk-ch-sm { font-size: 11px; padding: 1px 7px; }
+.tk-week { display: grid; gap: 8px; }
+.tk-day { display: grid; grid-template-columns: 130px 1fr; gap: 14px; background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 10px 14px; }
+.tk-today { border-color: var(--gold); box-shadow: 0 0 0 1px var(--gold) inset; }
+.tk-day-label { display: grid; align-content: start; }
+.tk-day-label b { font-size: 16px; }
+.tk-day-label span { color: var(--dim); font-size: 12px; }
+.tk-day-items { list-style: none; padding: 0; margin: 0; display: grid; gap: 6px; }
+.tk-day-item { display: flex; flex-wrap: wrap; gap: 6px 10px; align-items: center; font-size: 14px; }
+.tk-day-item .tk-title { flex: 1 1 260px; font-weight: 500; }
+.tk-warn .tk-title { color: #ffd9a8; }
+.tk-tabs { margin-bottom: 14px; }
+.tk-tab { display: inline-flex; gap: 8px; align-items: center; padding: 8px 14px; font-size: 14px; }
+.tk-tab[aria-selected="true"] { background: var(--panel-2); color: var(--text); border-color: var(--gold); }
+.tk-viewing-card { display: flex; flex-wrap: wrap; gap: 16px; align-items: center; background: var(--panel); border: 1px solid var(--line); border-left: 6px solid var(--ch); border-radius: var(--radius); padding: 16px 18px; margin-bottom: 14px; }
+.tk-viewing-mid { flex: 1 1 300px; display: grid; gap: 2px; }
+.tk-viewing-acts { display: flex; gap: 8px; flex-wrap: wrap; }
+.tk-h3 { margin: 28px 0 12px; font-size: 19px; }
+.tk-bar2 { margin-top: 10px; }
+.tk-bar2 .tk-h3 { margin: 18px 0 6px; }
+.tk-more { margin-top: 10px; }
+.tk-series-head { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; margin-bottom: 12px; }
+.tk-series-title { flex: 1 1 280px; }
+.tk-series-title h4 { margin: 0 0 3px; font-size: 18px; }
+.tk-series-score { display: grid; justify-items: end; gap: 3px; min-width: 140px; }
+.tk-series-score b { font-size: 20px; }
+.tk-series-score span { color: var(--dim); font-size: 12px; }
+.tk-series-score .tk-mini { width: 140px; }
+@media (max-width: 640px) {
+  .tk-day { grid-template-columns: 1fr; gap: 6px; }
+  .tk-channels { grid-template-columns: 1fr; }
+  .tk-series-score { justify-items: start; }
+}

@@ -1,13 +1,26 @@
 {
  "schema": "keshav-tracker/1",
- "updated": "2026-12-31 14:14 IST",
+ "updated": "2026-12-31 14:21 IST",
  "project": {
-  "name": "KESHAV ANIM FF",
+  "name": "Safety stories",
   "skill": "safety-kahaani",
   "handoff": "projects/keshav-anim-ff/HANDOFF.md",
+  "channel": {
+   "name": "KESHAV ANIM FF",
+   "handle": "@keshav-anim-ff",
+   "id": "UC9k7WYGuPndYSpmdTUWr7eA"
+  },
   "series": {
-   "raat_ki_kahaani": "Raat Ki Kahaani · long stories · 21:00 IST",
-   "pov_shorts": "POV Safety shorts · 12:30 IST"
+   "raat_ki_kahaani": {
+    "name": "Raat Ki Kahaani",
+    "slot": "21:00 IST",
+    "format": "16:9 long story, 2-5 min"
+   },
+   "pov_shorts": {
+    "name": "POV Safety shorts",
+    "slot": "12:30 IST",
+    "format": "9:16 short, 60-80 s"
+   }
   },
   "statuses": [
    "idea",
