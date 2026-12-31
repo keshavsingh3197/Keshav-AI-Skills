@@ -1,10 +1,10 @@
 # KESHAV ANIM FF — production tracker
 
-_Updated 2026-12-31 16:04 IST by `tracker.py`. Source of truth for what is made, what is left and what is scheduled._
+_Updated 2026-12-31 16:12 IST by `tracker.py`. Source of truth for what is made, what is left and what is scheduled._
 
 ## At a glance
 
-- **21:00 Raat Ki Kahaani:** 4 scheduled (up to 2027-01-05), 25 still to finish.
+- **21:00 Raat Ki Kahaani:** 4 scheduled (up to 2027-01-05), 27 still to finish.
 - **12:30 POV Safety shorts:** 16 scheduled (up to 2027-01-17).
 - **19:00 Viral 2D Comedy:** made in AnimStudio, scheduled up to 2027-02-20 (EP-53).
 - **Sound folders still empty:** alarm_bell, brakes, cough, crash, crowd, door_open, fire, glass, horn, hospital, lift_ding, lift_hum, night, office, phone_ring, river, siren, splash, traffic, wind (see `sfx/NEEDED.md`).
@@ -38,6 +38,8 @@ _Updated 2026-12-31 16:04 IST by `tracker.py`. Source of truth for what is made,
 | RK-27 | 'Aaj Raat 9:30 Bijli Kategi' SMS! Officer Ka Number? 😨⚡ | storyboard + scenes | voices + render | 2027-01-28 21:00 |
 | RK-28 | Bas 5 Minute... Band Gaadi Mein Bachchi! 😱🚗 Sheesha Todoge? | storyboard + scenes | voices + render | 2027-01-29 21:00 |
 | RK-29 | Dadaji Ki 25 Lakh Ki Lottery! Pehle Tax Bhejo? 🤑😨 | storyboard + scenes | voices + render | 2027-01-30 21:00 |
+| RK-30 | Sirf Ek Balti Paani... 2 Saal Ki Chinki! 😱🪣 Ulta Latkaoge? | storyboard + scenes | voices + render | 2027-01-31 21:00 |
+| RK-31 | Raat 11 Baje Auto Ne Raasta Badla! 😨🛺 Chup Rahogi Ya...? | storyboard + scenes | voices + render | 2027-02-01 21:00 |
 
 ## Raat Ki Kahaani (long, 16:9, 21:00 IST)
 
@@ -72,6 +74,8 @@ _Updated 2026-12-31 16:04 IST by `tracker.py`. Source of truth for what is made,
 | RK-27 | `rk27_aaj_raat_bijli_kategi` | 'Aaj Raat 9:30 Bijli Kategi' SMS! Officer Ka Number? 😨⚡ | 14 | gemini-3.8-flash-lite-tts | storyboard + scenes |  | 2027-01-28 21:00 |
 | RK-28 | `rk28_band_gaadi_mein_gudiya` | Bas 5 Minute... Band Gaadi Mein Bachchi! 😱🚗 Sheesha Todoge? | 17 | gemini-3.8-flash-lite-tts | storyboard + scenes |  | 2027-01-29 21:00 |
 | RK-29 | `rk29_25_lakh_ki_lottery` | Dadaji Ki 25 Lakh Ki Lottery! Pehle Tax Bhejo? 🤑😨 | 14 | gemini-3.8-flash-lite-tts | storyboard + scenes |  | 2027-01-30 21:00 |
+| RK-30 | `rk30_balti_bhar_paani` | Sirf Ek Balti Paani... 2 Saal Ki Chinki! 😱🪣 Ulta Latkaoge? | 14 | gemini-3.8-flash-lite-tts | storyboard + scenes |  | 2027-01-31 21:00 |
+| RK-31 | `rk31_raat_ka_auto` | Raat 11 Baje Auto Ne Raasta Badla! 😨🛺 Chup Rahogi Ya...? | 14 | gemini-3.8-flash-lite-tts | storyboard + scenes |  | 2027-02-01 21:00 |
 
 ## POV Safety (shorts, 9:16, 12:30 IST)
 

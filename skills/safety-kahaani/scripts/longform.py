@@ -1084,12 +1084,43 @@ def snake(d, cx, by, s, t, gone=False):
         d.ellipse((hx - 18 * s, hy - 12 * s, hx + 10 * s, hy + 12 * s), fill="#5a3d1e", outline="#1d140a", width=3)
         d.line([(hx - 18 * s, hy), (hx - 34 * s, hy - 4 * s)], fill="#d22", width=max(2, int(3 * s)))
 
+def balti(d, cx, by, s, t, splash=False, colour="#2f7fd1"):
+    """A plain plastic bucket full to the brim with water; splash=True throws a few drops up."""
+    d.polygon([(cx - 110 * s, by - 220 * s), (cx + 110 * s, by - 220 * s), (cx + 85 * s, by), (cx - 85 * s, by)], fill=colour, outline="#111")
+    d.ellipse((cx - 110 * s, by - 240 * s, cx + 110 * s, by - 200 * s), fill="#6fb6e8", outline="#111", width=4)
+    d.arc((cx - 112 * s, by - 290 * s, cx + 112 * s, by - 160 * s), 200, 340, fill="#111", width=max(2, int(6 * s)))  # handle
+    if splash:
+        for k in range(6):
+            ph = (t * 1.5 + k / 6) % 1.0
+            x = cx + (k - 2.5) * 40 * s
+            y = by - 240 * s - 120 * s * math.sin(ph * math.pi)
+            d.ellipse((x - 9 * s, y - 12 * s, x + 9 * s, y + 12 * s), fill=(150, 205, 245, 220))
+
+
+def auto(d, cx, by, s, t, moving=False, flip=False):
+    """An auto-rickshaw seen from the side: yellow-green body, black canopy, three wheels; flip faces it left."""
+    sx = -1 if flip else 1
+    bob = 3 * math.sin(t * 10) if moving else 0
+    y = by + bob
+    X = lambda v: cx + sx * v * s
+    body = [(X(-230), y - 40 * s), (X(-230), y - 200 * s), (X(120), y - 200 * s), (X(230), y - 120 * s), (X(240), y - 40 * s)]
+    d.polygon(body, fill="#2e8b3e", outline="#111", width=max(3, int(5 * s)))
+    d.polygon([(X(-230), y - 40 * s), (X(-230), y - 110 * s), (X(240), y - 110 * s), (X(240), y - 40 * s)], fill="#f2c230", outline="#111")
+    d.polygon([(X(-250), y - 200 * s), (X(-240), y - 290 * s), (X(150), y - 290 * s), (X(130), y - 200 * s)], fill="#1b1b1b", outline="#111")  # canopy
+    d.polygon([(X(-200), y - 195 * s), (X(-60), y - 195 * s), (X(-60), y - 120 * s), (X(-200), y - 120 * s)], fill="#1c2a44")  # open side
+    d.text((X(10), y - 75 * s), "DL 1R 0000", font=E.F("ariblk.ttf", max(10, int(26 * s))), fill="#111", anchor="mm")
+    for wx in (X(-160), X(170)):
+        r = 44 * s
+        d.ellipse((wx - r, y - 40 * s - r, wx + r, y - 40 * s + r), fill="#151515", outline="#111", width=4)
+        d.ellipse((wx - r * 0.4, y - 40 * s - r * 0.4, wx + r * 0.4, y - 40 * s + r * 0.4), fill="#8a8a8a")
+    d.ellipse((X(228) - 12 * s, y - 100 * s, X(228) + 12 * s, y - 76 * s), fill="#fff6c8")
+
 
 LPROPS = {"car": car_side, "torch": torch, "gps": gps_phone, "rope": lambda d, x, y, s, t, **o: rope(d, x, y, o["x1"], o["y1"], s, t),
           "flames": flames, "truck": fire_truck, "dupatta": dupatta, "phonelight": phone_light,
           "towels": lambda d, x, y, s, t, **o: towels(d, x, y, s, t, o["x1"]),
           "glare": glare, "barrier": barrier, "stick": stick, "bottle": bottle, "peephole": peephole_ring, "balloons": balloons, "angithi": angithi, "lorry": lorry, "bucket": bucket_rod, "puppy": puppy, "kite": kite, "iron_rod": iron_rod,
-          "stool": stool, "shuttle": shuttle, "pills": pills, "earbuds": earbuds, "heater": heater, "gas_smell": gas_smell, "snake": snake}
+          "stool": stool, "shuttle": shuttle, "pills": pills, "earbuds": earbuds, "heater": heater, "gas_smell": gas_smell, "snake": snake, "balti": balti, "auto": auto}
 
 
 # =========================================================================== overlays

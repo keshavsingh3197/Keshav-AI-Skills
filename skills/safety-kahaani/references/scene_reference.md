@@ -23,7 +23,7 @@
 `front-seats`, `dash`, `balcony-rail`, `bushes`, `rail-near`
 
 ## Props
-`car`, `torch`, `gps`, `rope`, `flames`, `truck`, `dupatta`, `phonelight`, `towels`, `glare`, `barrier`, `stick`, `bottle`, `peephole`, `balloons`, `angithi`, `lorry`, `bucket`, `puppy`, `kite`, `iron_rod`, `stool`, `shuttle`, `pills`, `earbuds` (opts `ear`, `music`), `heater` (opt `on`), `gas_smell` (opt `k`), `snake` (opt `gone`)
+`car`, `torch`, `gps`, `rope`, `flames`, `truck`, `dupatta`, `phonelight`, `towels`, `glare`, `barrier`, `stick`, `bottle`, `peephole`, `balloons`, `angithi`, `lorry`, `bucket`, `puppy`, `kite`, `iron_rod`, `stool`, `shuttle`, `pills`, `earbuds` (opts `ear`, `music`), `heater` (opt `on`), `gas_smell` (opt `k`), `snake` (opt `gone`), `balti` (opts `splash`, `colour`), `auto` (opts `moving`, `flip`)
 
 ## Cast (Gemini voice)
 | style | voice | voice brief | outfit |

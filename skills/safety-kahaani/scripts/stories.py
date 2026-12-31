@@ -3009,3 +3009,166 @@ LOTTERY = dict(slug="rk29_25_lakh_ki_lottery", thumb=dict(scene=1, face=("kaka",
           "senior citizen scam", "1930 helpline", "cyber fraud hindi", "family story hindi", "moral story hindi"]))
 
 STORIES.append(LOTTERY)
+
+
+# --------------------------------------------------------------------------- RK-30  toddler and a full bucket of water (storyboard: storyboards/rk30_balti_bhar_paani.md)
+def gusalkhana(*actors, splash=False):
+    """bathroom with a full bucket on the floor."""
+    return [("bg", "bathroom"), ("prop", "balti", 1100, 1000, 0.9, {"splash": splash}), *actors]
+
+
+BALTI = dict(slug="rk30_balti_bhar_paani", thumb=dict(scene=2, face=("mummy", "shock", 1660, 600, 1.0),
+                                                    text=[("SIRF EK BALTI...", "white", 130), ("2 SAAL KI CHINKI!", RED, 130)]),
+             scenes=[
+    dict(kind="story", layers=gusalkhana(("actor", "mummy", 620, 600, 0.62, "happy", (1, 0.2), {"pose": "open"}),
+                                         ("actor", "beti", 900, 720, 0.36, "happy", (-1, 0.2), {"pose": "point", "dir": 1})),
+         cam=(1.0, 1.05, 0.5, 0.6), chips=[("SUBAH 10 BAJE · KAPDE DHONE KA DIN", "white", "#111", 0)],
+         title=[("SUBAH 10 BAJE", "white", 110), ("BALTI BHAR GAYI...", YEL, 110)],
+         lines=[("mummy", "Mummy", "बाल्टी भर गई, अब कपड़े भिगोती हूँ। चिंकी, पानी में हाथ मत डालना!", ["BALTI bhar gayi, ab kapde bhigoti hoon.", "Chinki, PAANI mein haath mat daalna!"], "mother busy, cheerful"),
+                ("beti", "Chinki", "पानी! छप छप!", ["PAANI!", "Chhap CHHAP!"], "two-year-old toddler babbling happily")]),
+    dict(kind="story", layers=gusalkhana(("actor", "mummy", 400, 600, 0.62, "worried", (-1, 0.2), {"pose": "phone"}),
+                                         ("actor", "beti", 980, 720, 0.36, "happy", (1, 0.2), {"pose": "point", "dir": 1})),
+         cam=(1.0, 1.06, 0.55, 0.6), chips=[("DARWAAZE PAR COURIER · 'BAS EK MINUTE'", YEL, "#111", 0)], fx=[("knock", 0.2)],
+         lines=[("mummy", "Mummy", "आई भैया! चिंकी, यहीं बैठी रहना, मम्मी बस एक मिनट में आई।", ["AAYI bhaiya!", "Chinki, yahin baithi rehna, bas EK MINUTE."], "mother hurrying to the door")]),
+    dict(kind="story", layers=gusalkhana(("actor", "beta", 700, 610, 0.6, "shock", (1, 0.2), {"pose": "stop"}),
+                                         ("actor", "beti", 1060, 760, 0.36, "shock", (1, 0.2), {"rot": 60}), splash=True),
+         shake=(6, 1.2), red=True, cam=(1.04, 1.12, 0.55, 0.65), chips=[("SIR AAGE · PAIR HAWA MEIN", RED, "white", 0)], fx=[("splash", 0.3)],
+         lines=[("beta", "Rahul", "चिंकी! मम्मी! चिंकी बाल्टी में गिर गई!", ["CHINKI! MUMMY!", "Chinki BALTI mein gir gayi!"], "teenage brother screaming, running")]),
+    dict(kind="choice", hold=2.8, a=("ULTA LATKAAO, HILAAO", "paani nikalega"), b=("SAANS DEKHO, 108", "saans nahi to CPR"),
+         lines=[("narr", "", "आप क्या करते? बच्ची को उल्टा लटकाकर हिलाते... या साँस देखते और एक सौ आठ बुलाते?",
+                 ["Aap kya karte?", "ULTA latkaate... ya SAANS dekhte aur 108?"], ASK)]),
+    dict(kind="story", layers=gusalkhana(("actor", "mummy", 560, 600, 0.62, "shock", (1, 0.2), {"pose": "phone"}),
+                                         ("actor", "beta", 820, 610, 0.6, "worried", (1, 0.2), {"pose": "clasp"}),
+                                         ("actor", "beti", 1060, 760, 0.36, "sad", (-1, 0.2), {"rot": 80, "still": True})),
+         cam=(1.0, 1.06, 0.55, 0.6), chips=[("108 PAR CALL · SAANS CHAL RAHI HAI", YEL, "#111", 0)],
+         lines=[("beta", "Rahul", "मम्मी, एक सौ आठ लगाओ! मैंने निकाल ली, खाँस रही है, साँस चल रही है। उल्टा नहीं लटकाना, करवट पे लिटाता हूँ।",
+                 ["Mummy, 108 lagao! Khaans rahi hai, SAANS chal rahi hai.", "ULTA nahi latkaana, KARWAT pe litata hoon."], "brother, fast and steady"),
+                ("mummy", "Mummy", "हे भगवान... मैं बस एक मिनट के लिए गई थी...", ["He bhagwan...", "...main bas EK MINUTE ke liye gayi thi..."], "mother crying, shaking")]),
+    dict(kind="story", layers=[("bg", "hospital"),
+                               ("actor", "doctor", 700, 600, 0.62, "happy", (1, 0.2), {"pose": "open"}),
+                               ("actor", "mummy", 940, 600, 0.62, "sad", (-1, 0.2), {"pose": "clasp"}),
+                               ("actor", "beti", 1140, 720, 0.36, "happy", (-1, 0.2))],
+         cam=(1.0, 1.04, 0.5, 0.5), chips=[("HOSPITAL · NIGRAANI MEIN · THEEK", "white", "#111", 0)],
+         lines=[("doctor", "Doctor", "छोटा बच्चा दो इंच पानी में भी डूब सकता है, और चुपचाप, बिना आवाज़। सिर भारी होता है, बाल्टी में गिरे तो ख़ुद नहीं निकल पाता।",
+                 ["Chhota bachcha DO INCH paani mein bhi doob sakta hai,", "CHUPCHAAP. Sir bhaari, khud nahi nikal paata."], "doctor, serious and kind"),
+                ("doctor", "Doctor", "साँस न चले तो उल्टा लटकाना नहीं, तुरंत एक सौ आठ और सी पी आर। आज भाई की फुर्ती ने बचा लिया।",
+                 ["Saans na chale to ULTA nahi, turant 108 aur CPR.", "Aaj BHAI ki phurti ne bacha liya."], "doctor, warm")]),
+    dict(kind="choice", hold=2.8, a=("BHARI BALTI RAKHO", "dhyan rakhenge"), b=("KHAALI KARO, ULTI RAKHO", "darwaaza band, dhakkan"),
+         lines=[("narr", "", "और घर में छोटा बच्चा हो तो? भरी बाल्टी रखते और ध्यान रखते... या काम होते ही ख़ाली करके उल्टी रखते?",
+                 ["Aur ghar mein chhota BACHCHA ho to?", "BHARI balti... ya KHAALI karke ULTI?"], ASK)]),
+    dict(kind="story", layers=[("bg", "bathroom"), ("prop", "balti", 1100, 1000, 0.9, {"colour": "#e04848"}),
+                               ("actor", "mummy", 600, 600, 0.62, "happy", (1, 0.2), {"pose": "point", "dir": 1}),
+                               ("actor", "beta", 860, 610, 0.6, "happy", (1, 0.2)),
+                               ("actor", "beti", 380, 720, 0.36, "happy", (1, 0.2))],
+         cam=(1.0, 1.04, 0.5, 0.6), chips=[("AGLE HAFTE · BALTI KHAALI · DARWAAZE PE KUNDI", "white", "#111", 0)],
+         lines=[("mummy", "Mummy", "काम ख़त्म, बाल्टी ख़ाली और उल्टी! और बाथरूम के दरवाज़े पे ऊपर कुंडी लगवा दी।", ["Kaam khatam, balti KHAALI aur ULTI!", "Aur bathroom ke darwaaze pe upar KUNDI."], "mother, confident"),
+                ("beta", "Rahul", "और कोई भी बुलाए, चिंकी को गोद में लेकर जाना है, अकेला नहीं!", ["Aur koi bhi bulaaye, Chinki ko GOD mein le ke jaana hai,", "AKELA nahi!"], "brother, proud")]),
+    dict(kind="steps", steps_title="BACHCHA + PAANI: YAAD RAKHO",
+         steps=["2 INCH PAANI BHI KHATARNAAK", "EK MINUTE BHI AKELA NAHI", "BALTI / TUB KAAM KE BAAD KHAALI",
+                "BATHROOM DARWAAZE PE UPAR KUNDI", "ULTA MAT LATKAAO", "SAANS NAHI? 108 + CPR"],
+         lines=[("narr", "", "छोटा बच्चा दो इंच पानी में भी, चुपचाप डूब सकता है। पानी के पास उसे एक मिनट के लिए भी अकेला मत छोड़ो, दरवाज़े पर जाना हो तो गोद में ले जाओ। बाल्टी, टब या ड्रम काम होते ही ख़ाली करके उल्टा रखो, और बाथरूम के दरवाज़े पर ऊपर कुंडी लगाओ। बच्चा पानी में गिरे, तो तुरंत निकालो, उल्टा मत लटकाओ। साँस देखो, न चले तो एक सौ आठ बुलाओ और सी पी आर शुरू करो।",
+                 ["2 inch paani bhi KHATARNAAK.", "Ek minute bhi AKELA nahi.", "Balti / tub kaam ke baad KHAALI.",
+                  "Bathroom darwaaze pe upar KUNDI.", "ULTA mat latkaao.", "Saans nahi? 108 + CPR."], None)]),
+    dict(kind="outro", layers=[("bg", "flat-day"),
+                               ("actor", "papa", 420, 610, 0.6, "happy", (1, 0.2), {"pose": "open"}),
+                               ("actor", "mummy", 620, 610, 0.6, "happy", (1, 0.2)),
+                               ("actor", "beta", 820, 620, 0.58, "happy", (1, 0.2), {"pose": "stop"}),
+                               ("actor", "beti", 1000, 720, 0.36, "happy", (1, 0.2))],
+         cam=(1.04, 1.0, 0.45, 0.6), outro_title=[("GHAR MEIN CHHOTA BACHCHA?", "white", 90), ("SHARE KARO", YEL, 130)],
+         lines=[("narr", "", "आपके घर में छोटा बच्चा है? ये वीडियो हर माँ-बाप और दादा-दादी को भेजो, और कमेंट में बताओ।",
+                 ["Ghar mein chhota BACHCHA hai?", "Ye video har MAA-BAAP aur DADA-DADI ko bhejo."], None)]),
+], seo=dict(
+    title="Sirf Ek Balti Paani... 2 Saal Ki Chinki! 😱🪣 Ulta Latkaoge? | Raat Ki Kahaani",
+    description=("कपड़े धोने के लिए भरी बाल्टी, दरवाज़े पर कूरियर, मम्मी 'बस एक मिनट' के लिए गईं… "
+                 "और दो साल की चिंकी सिर के बल बाल्टी में। आप क्या करते?\n\n"
+                 "✅ छोटे बच्चे और पानी:\n"
+                 "1. बच्चा दो इंच पानी में भी, बिना आवाज़ डूब सकता है\n"
+                 "2. पानी के पास एक मिनट भी अकेला नहीं — दरवाज़े पर भी गोद में ले जाओ\n"
+                 "3. बाल्टी, टब, ड्रम काम के बाद ख़ाली और उल्टे; ढक्कन लगाओ\n"
+                 "4. बाथरूम के दरवाज़े पर ऊपर कुंडी\n"
+                 "5. बच्चा गिरे: तुरंत निकालो, उल्टा मत लटकाओ\n"
+                 "6. साँस न चले: 108 और CPR\n\n"
+                 "🎭 कहानी और किरदार काल्पनिक हैं; सुरक्षा सलाह असली है।\n"
+                 "🌙 Raat Ki Kahaani — har kahaani mein ek sabak. Subscribe karein!\n\n"
+                 "#hindistory #animatedstory #raatkikahaani #childsafety #drowning #2danimation"),
+    tags=["toddler drowning bucket", "raat ki kahani", "hindi animated story", "child safety at home", "baby safety hindi",
+          "parenting tips hindi", "cpr child", "108 ambulance", "suspense story hindi", "moral story hindi"]))
+
+STORIES.append(BALTI)
+
+
+# --------------------------------------------------------------------------- RK-31  alone in an auto late at night (storyboard: storyboards/rk31_raat_ka_auto.md)
+AUTO = dict(slug="rk31_raat_ka_auto", thumb=dict(scene=2, face=("aurat", "shock", 1660, 600, 1.0),
+                                               text=[("RAAT 11 BAJE AUTO", "white", 120), ("GALAT RAASTA?", RED, 150)]),
+            scenes=[
+    dict(kind="story", layers=[("bg", "road-night"), ("prop", "auto", 1300, 960, 1.0, {}),
+                               ("actor", "aurat", 760, 630, 0.6, "worried", (1, 0.2), {"pose": "phone"})],
+         cam=(1.0, 1.05, 0.5, 0.6), chips=[("RAAT 10:50 · OFFICE KE BAAHAR", "white", "#111", 0)],
+         title=[("RAAT 10:50", "white", 110), ("AAKHRI AUTO...", YEL, 110)],
+         lines=[("aurat", "Neha", "ऐप पर कोई कैब नहीं मिल रही। सड़क वाला ऑटो ही ले लेती हूँ। भैया, सेक्टर बारह चलोगे?", ["App par koi CAB nahi mil rahi.", "Sadak wala AUTO hi le leti hoon. Bhaiya, Sector 12?"], "young woman, tired, a little uneasy")]),
+    dict(kind="story", layers=close("aurat", "shock", "road-night:blur", {"pose": "phone"}), red=True, cam=(1.04, 1.1, 0.5, 0.5),
+         chips=[("MAIN ROAD CHHOD KE ANDHERI GALI", RED, "white", 0)],
+         lines=[("ajnabi", "Auto wala", "मैडम, मेन रोड पे जाम है, शॉर्टकट से ले चलता हूँ।", ["Madam, main road pe JAAM hai,", "SHORTCUT se le chalta hoon."], "auto driver, casual, flat voice"),
+                ("aurat", "Neha", "ये तो अँधेरी गली है... मैप में तो ये रास्ता नहीं...", ["Ye to ANDHERI gali hai...", "...MAP mein to ye raasta nahi..."], "young woman whispering, scared")]),
+    dict(kind="choice", hold=2.8, a=("CHUPCHAAP BAITHI RAHO", "jhagda na ho"), b=("LOCATION SHARE + ZOR SE CALL", "auto number batao"),
+         lines=[("narr", "", "आप क्या करतीं? चुपचाप बैठी रहतीं... या लाइव लोकेशन भेजकर ज़ोर से घर फ़ोन करतीं?",
+                 ["Aap kya kartin?", "CHUPCHAAP baithi... ya LOCATION bhej ke ZOR se call?"], ASK)]),
+    dict(kind="story", layers=close("aurat", "worried", "road-night:blur", {"pose": "phone"}), cam=(1.0, 1.06, 0.5, 0.5),
+         chips=[("LIVE LOCATION · AUTO NUMBER · ZOR SE", YEL, "#111", 0)],
+         lines=[("aurat", "Neha", "हाँ भैया! मेरी लाइव लोकेशन भेज दी है, ऑटो नंबर डी एल वन आर ज़ीरो ज़ीरो ज़ीरो ज़ीरो। पाँच मिनट में पहुँच रही हूँ, गेट पे आ जाओ!",
+                 ["Haan bhaiya! LIVE LOCATION bhej di hai,", "auto number DL 1R 0000. Paanch minute mein, GATE pe aa jao!"], "young woman on phone, loud and clear on purpose"),
+                ("aurat", "Neha", "भैया, मेन रोड पे वापस चलिए। आगे पेट्रोल पंप पे रोकिए।", ["Bhaiya, MAIN ROAD pe waapas chaliye.", "Aage PETROL PUMP pe rokiye."], "young woman, firm and calm")]),
+    dict(kind="story", layers=[("bg", "road-night"), ("prop", "auto", 1200, 960, 1.0, {"flip": True}),
+                               ("actor", "aurat", 700, 630, 0.6, "worried", (1, 0.2), {"pose": "phone"})],
+         cam=(1.0, 1.05, 0.5, 0.6), chips=[("AUTO MUDA... PAR DHEERE", "white", "#111", 0)],
+         lines=[("ajnabi", "Auto wala", "अरे मैडम, ठीक है, मेन रोड से ही चलते हैं...", ["Arre madam, theek hai,", "MAIN ROAD se hi chalte hain..."], "auto driver, grumbling")]),
+    dict(kind="choice", hold=2.8, a=("CHALTE AUTO SE KOODO", "jaldi bhaago"), b=("112 / SOS DABAO", "bheed wali jagah utro"),
+         lines=[("narr", "", "और अगर वो न रुकता? चलते ऑटो से कूदतीं... या एक सौ बारह और एस ओ एस दबातीं?",
+                 ["Aur agar wo na RUKTA?", "Chalte auto se KOODTIN... ya 112 aur SOS?"], ASK)]),
+    dict(kind="story", layers=[("bg", "chowki"),
+                               ("actor", "police", 620, 610, 0.62, "happy", (1, 0.2), {"pose": "open"}),
+                               ("actor", "aurat", 880, 630, 0.6, "worried", (-1, 0.2)),
+                               ("actor", "beta", 1100, 630, 0.6, "worried", (-1, 0.2))],
+         cam=(1.0, 1.04, 0.5, 0.55), chips=[("POLICE · 112 INDIA APP · SOS", "white", "#111", 0)],
+         lines=[("police", "Inspector", "आपने बिल्कुल सही किया। लोकेशन, नंबर और ज़ोर से बात, ये तीन चीज़ें बड़ी हिम्मत देती हैं। चलते ऑटो से कूदना नहीं, चोट लगेगी।",
+                 ["Aapne bilkul SAHI kiya. LOCATION, NUMBER aur ZOR se baat.", "Chalte auto se KOODNA nahi, chot lagegi."], "police officer, reassuring"),
+                ("police", "Inspector", "एक सौ बारह इंडिया ऐप रखिए, पावर बटन तीन बार दबाने से एस ओ एस जाता है। हम रास्ते पे गाड़ी भेज देते हैं।",
+                 ["112 INDIA app rakhiye, POWER button teen baar = SOS.", "Hum raaste pe GAADI bhej dete hain."], "police officer, helpful")]),
+    dict(kind="story", layers=[("bg", "office-night"),
+                               ("actor", "aurat", 700, 630, 0.6, "happy", (1, 0.2), {"pose": "phone"}),
+                               ("actor", "mummy", 960, 600, 0.62, "happy", (-1, 0.2))],
+         cam=(1.0, 1.04, 0.5, 0.55), chips=[("AGLE HAFTE · OFFICE CAB · TRUSTED CONTACTS", "white", "#111", 0)],
+         lines=[("aurat", "Neha", "अब देर हो तो ऑफ़िस की कैब, या ऐप वाली राइड, और ट्रस्टेड कॉन्टैक्ट में मम्मी!", ["Ab der ho to OFFICE ki cab, ya APP wali ride,", "aur TRUSTED contact mein Mummy!"], "young woman, confident"),
+                ("mummy", "Mummy", "और बैठते ही नंबर प्लेट की फ़ोटो मुझे भेजना। हमेशा।", ["Aur baithte hi NUMBER PLATE ki photo mujhe bhejna.", "HAMESHA."], "mother, warm and firm")]),
+    dict(kind="steps", steps_title="RAAT KA SAFAR: YAAD RAKHO",
+         steps=["APP / PREPAID / OFFICE CAB", "NUMBER PLATE KI PHOTO BHEJO", "LIVE LOCATION SHARE KARO",
+                "GALAT RAASTA? ZOR SE CALL", "112 INDIA APP · POWER x3 = SOS", "CHALTE AUTO SE KOODO MAT"],
+         lines=[("narr", "", "रात को सफ़र करना हो, तो ऐप वाली राइड, प्रीपेड ऑटो या ऑफ़िस की कैब लो। बैठते ही गाड़ी की नंबर प्लेट की फ़ोटो घर भेजो और लाइव लोकेशन शेयर करो। रास्ता ग़लत लगे, तो ज़ोर से फ़ोन पर बात करो, गाड़ी का नंबर बोलो, और भीड़ वाली जगह पर रुकने को कहो। एक सौ बारह इंडिया ऐप रखो, पावर बटन तीन बार दबाने से एस ओ एस जाता है। और चलती गाड़ी से कभी मत कूदो।",
+                 ["APP / prepaid / office CAB.", "NUMBER PLATE ki photo bhejo.", "LIVE LOCATION share karo.",
+                  "Galat raasta? ZOR se call.", "112 India app, POWER x3 = SOS.", "Chalte auto se KOODO mat."], None)]),
+    dict(kind="outro", layers=[("bg", "flat-night"),
+                               ("actor", "papa", 420, 610, 0.6, "happy", (1, 0.2), {"pose": "open"}),
+                               ("actor", "mummy", 620, 610, 0.6, "happy", (1, 0.2)),
+                               ("actor", "aurat", 820, 620, 0.58, "happy", (1, 0.2), {"pose": "stop"}),
+                               ("actor", "beta", 1020, 620, 0.58, "happy", (1, 0.2))],
+         cam=(1.04, 1.0, 0.45, 0.6), outro_title=[("BEHEN, BETI, DOST KO", "white", 100), ("SHARE KARO", YEL, 130)],
+         lines=[("narr", "", "आपकी बहन, बेटी या दोस्त रात को अकेले सफ़र करती है? ये वीडियो उन्हें ज़रूर भेजो, और कमेंट में बताओ।",
+                 ["Behen, beti ya dost raat ko AKELE safar karti hai?", "Ye video unhe zaroor BHEJO, aur COMMENT karo."], None)]),
+], seo=dict(
+    title="Raat 11 Baje Auto Ne Raasta Badla! 😨🛺 Chup Rahogi Ya...? | Raat Ki Kahaani",
+    description=("ऑफ़िस से देर, ऐप पर कोई कैब नहीं, सड़क से ऑटो… और ड्राइवर ने मेन रोड छोड़कर अँधेरी गली पकड़ ली। "
+                 "'मैडम, शॉर्टकट है।' आप क्या करतीं?\n\n"
+                 "✅ रात के सफ़र में:\n"
+                 "1. ऐप वाली राइड, प्रीपेड ऑटो या ऑफ़िस कैब लो\n"
+                 "2. बैठते ही नंबर प्लेट की फ़ोटो घर भेजो\n"
+                 "3. लाइव लोकेशन शेयर करो\n"
+                 "4. रास्ता ग़लत लगे: ज़ोर से फ़ोन पर बात, गाड़ी नंबर बोलो, भीड़ वाली जगह रुकवाओ\n"
+                 "5. 112 India ऐप — पावर बटन 3 बार = SOS\n"
+                 "6. चलती गाड़ी से कभी मत कूदो\n\n"
+                 "🎭 कहानी और किरदार काल्पनिक हैं; सुरक्षा सलाह असली है।\n"
+                 "🌙 Raat Ki Kahaani — har kahaani mein ek sabak. Subscribe karein!\n\n"
+                 "#hindistory #animatedstory #raatkikahaani #womensafety #112india #2danimation"),
+    tags=["women safety tips", "raat ki kahani", "hindi animated story", "night travel safety", "auto safety hindi",
+          "112 india app", "live location share", "safety tips hindi", "suspense story hindi", "moral story hindi"]))
+
+STORIES.append(AUTO)
