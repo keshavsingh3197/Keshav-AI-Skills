@@ -14,7 +14,7 @@ foreach ($d in $Dirs) {
     # Keep each try's output: a failure used to print only "no HD video" and hide the reason.
     $log = "$root\$d\verify\render_log_try$try.txt"
     New-Item -ItemType Directory -Force "$root\$d\verify" | Out-Null
-    python ".agent\skills\viral-2d-comedy-factory\scripts\render_viral_episode.py" "$root\$d\storyboard\episode_plan.json" *> $log
+    python "$PSScriptRoot\..\renderer\render_viral_episode.py" "$root\$d\storyboard\episode_plan.json" *> $log
     $f = Get-ChildItem "$root\$d\render\*_HD.mp4" -ErrorAction SilentlyContinue | Select-Object -First 1
     if (-not $f) {
       $why = Select-String -Path $log -Pattern '^\w*(Error|Exception):' | Where-Object { $_.Line -notmatch 'ConnectionReset' } | Select-Object -Last 1

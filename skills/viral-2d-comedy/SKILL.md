@@ -14,8 +14,14 @@ description: >-
 **First read [`projects/viral-2d-comedy/HANDOFF.md`](../../projects/viral-2d-comedy/HANDOFF.md)** (owner's rules,
 where things are) and [`TRACKER.md`](../../projects/viral-2d-comedy/TRACKER.md) (what is done, what is waiting).
 
-The renderer lives in **Keshav-AnimStudio-AI** (`.agent/skills/viral-2d-comedy-factory/`, its original runbook is
-copied in `references/animstudio_factory_SKILL.md`). This skill holds everything else: the batch scripts, every spec
+The renderer is versioned here in **`renderer/`** (`render_viral_episode.py`, `prep_episode_audio.py`); it was an
+untracked folder in Keshav-AnimStudio-AI (`.agent/skills/viral-2d-comedy-factory/`, original runbook in
+`references/animstudio_factory_SKILL.md`). It still draws characters with AnimStudio's toon engine
+(`frontend/src/app/features/video-cartoon/`, bundled with esbuild from `frontend/node_modules`). Character motion it
+adds on top of the plan, automatically: between acts on the same background a character who stays glides (or walks)
+to the new spot, a new one walks in from the nearer edge, one who leaves walks out; arms ease over 0.25 s when a
+gesture changes; standing characters breathe. A change of background is a hard cut (new place). Footsteps (real CC0)
+are added by `add_sfx.py` at those walks. This skill also holds the batch scripts, every spec
 ever written (`specs/`), and the list of source Shorts already used (`source_pool/`). All paths come from
 `scripts/paths.py` (side-by-side checkout by default; override with `COMEDY_PACK` / `COMEDY_ANIMSTUDIO` or an
 uncommitted `scripts/comedy.local.json`).

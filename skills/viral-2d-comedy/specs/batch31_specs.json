@@ -1,0 +1,1690 @@
+[
+ {
+  "dir": "ep214_murga_matar_paneer_dCzboTsX_DQ",
+  "n": 214,
+  "slug": "ep214_murga_matar_paneer",
+  "banner": "मुर्गा नहीं, मटर पनीर बना लो! 🐓😂",
+  "base": "Ep214_ViralSquad_Murga_Matar_Paneer_Toon2D",
+  "scene": "scenes/ep01_jijaji/place - House Aangan Courtyard.png",
+  "cast": {
+   "naveen": [
+    "Master Naveen",
+    "raccoon",
+    "मास्टर नवीन",
+    "#2563eb",
+    "white shirt, spectacles, stick"
+   ],
+   "pinki": [
+    "Pinki",
+    "woman",
+    "भोली पिंकी",
+    "#db2777",
+    "school uniform, two plaits"
+   ],
+   "golu": [
+    "Golu",
+    "scholar",
+    "गोलू",
+    "#16a34a",
+    "school uniform, red tie"
+   ]
+  },
+  "captions": [
+   [
+    3.12,
+    5.5,
+    "naveen",
+    "चलो बच्चों, लिख लिया होमवर्क? 📝"
+   ],
+   [
+    5.6,
+    6.8,
+    "golu",
+    "यस सर! 🙋"
+   ],
+   [
+    6.88,
+    9.7,
+    "naveen",
+    "कल होमवर्क करके आइयो, नहीं तो मुर्गा बनाऊंगा! 🐓😠"
+   ],
+   [
+    9.76,
+    12.4,
+    "pinki",
+    "सर, मैं मुर्गा तो खाती नहीं… 🙅"
+   ],
+   [
+    12.4,
+    14.3,
+    "pinki",
+    "मटर पनीर बना लेना! 🍛😇"
+   ],
+   [
+    14.4,
+    19.5,
+    "outro",
+    "हाहाहा!! सज़ा वाला मुर्गा, मेन्यू वाला पनीर!! 😂🐓"
+   ]
+  ],
+  "stickers": [
+   [
+    "stk_hw",
+    "होमवर्क टाइम 📝",
+    "#2563eb",
+    "#ffffff"
+   ],
+   [
+    "stk_murga",
+    "मुर्गा बनाऊंगा! 🐓",
+    "#dc2626",
+    "#ffffff"
+   ],
+   [
+    "stk_paneer",
+    "मटर पनीर प्लीज़ 🍛",
+    "#16a34a",
+    "#ffffff"
+   ]
+  ],
+  "acts": [
+   {
+    "t": [
+     0.0,
+     5.6
+    ],
+    "who": [
+     [
+      "naveen",
+      "neutral",
+      "neutral",
+      "explain",
+      "explain"
+     ],
+     [
+      "pinki",
+      "neutral",
+      "neutral",
+      "think",
+      "think"
+     ],
+     [
+      "golu",
+      "neutral",
+      "happy",
+      "nod",
+      "wave"
+     ]
+    ],
+    "stk": [
+     [
+      "stk_hw",
+      0.6,
+      5.4
+     ]
+    ]
+   },
+   {
+    "t": [
+     5.6,
+     9.76
+    ],
+    "who": [
+     [
+      "naveen",
+      "angry",
+      "angry",
+      "point",
+      "point"
+     ],
+     [
+      "pinki",
+      "neutral",
+      "neutral",
+      "think",
+      "think"
+     ],
+     [
+      "golu",
+      "awkward",
+      "awkward",
+      "cower",
+      "cower"
+     ]
+    ],
+    "z": [
+     1.03,
+     1.1
+    ],
+    "stk": [
+     [
+      "stk_murga",
+      7.2,
+      9.6
+     ]
+    ]
+   },
+   {
+    "t": [
+     9.76,
+     14.4
+    ],
+    "who": [
+     [
+      "naveen",
+      "surprised",
+      "surprised",
+      "facepalm",
+      "facepalm"
+     ],
+     [
+      "pinki",
+      "happy",
+      "happy",
+      "explain",
+      "explain"
+     ]
+    ],
+    "z": [
+     1.05,
+     1.13
+    ],
+    "stk": [
+     [
+      "stk_paneer",
+      12.2,
+      14.3
+     ]
+    ]
+   },
+   {
+    "t": [
+     14.4,
+     19.551
+    ],
+    "who": [
+     [
+      "naveen",
+      "shock",
+      "shock",
+      "facepalm",
+      "facepalm"
+     ],
+     [
+      "pinki",
+      "laugh",
+      "laugh",
+      "clap",
+      "clap"
+     ]
+    ],
+    "speedlines": true
+   }
+  ],
+  "sfx": [
+   [
+    "trombone",
+    12.5,
+    1.8,
+    -16
+   ]
+  ],
+  "thumb": {
+   "lines": [
+    "मुर्गा बनाऊंगा!",
+    "पिंकी: मुर्गा",
+    "ना खाती 🐓"
+   ],
+   "badge": "मटर पनीर बना लेना! 🍛😂",
+   "actors": [
+    [
+     "naveen",
+     "angry",
+     "point"
+    ],
+    [
+     "pinki",
+     "happy",
+     "explain"
+    ]
+   ]
+  },
+  "title": "Murga Nahi, Matar Paneer Bana Lo! 😂🐓 | Viral 2D Comedy EP-214 #shorts #funny",
+  "desc": "मास्टर जी: होमवर्क नहीं किया तो मुर्गा बनाऊंगा! 🐓😠\nपिंकी: सर, मैं मुर्गा नहीं खाती — मटर पनीर बना लेना! 🍛😂\n\n⏱️ Comedy Beats:\n0:00 होमवर्क टाइम 📝\n0:06 मुर्गा बनाऊंगा 🐓\n0:09 मुर्गा नहीं खाती 🙅\n0:12 मटर पनीर 🍛\n0:14 हाहाहा 😂\n\n🎨 Viral Squad 2D Comedy Series ({TAG}) — Subscribe for Daily Viral Comedy Shorts!\n\n#shorts #funny #comedy #2danimation #desicomedy #naveencomedy #teacher #school #indiananimation #hindicomedy #viral",
+  "tags": [
+   "teacher student comedy hindi",
+   "murga punishment comedy",
+   "school comedy desi",
+   "desi 2d comedy shorts",
+   "hindi cartoon comedy",
+   "funny hindi animation",
+   "viral comedy animation 2027"
+  ]
+ },
+ {
+  "dir": "ep215_biscuit_zameen_K9ThS4PKgGc",
+  "n": 215,
+  "slug": "ep215_biscuit_zameen",
+  "banner": "एक बिस्कुट पे ज़मीन का बंटवारा! 🍪😂",
+  "base": "Ep215_ViralSquad_Biscuit_Zameen_Toon2D",
+  "scene": "scenes/expansion/place - Desi Charpai Room.png",
+  "cast": {
+   "naveen": [
+    "Naveen",
+    "raccoon",
+    "छोटा नवीन",
+    "#dc2626",
+    "red t-shirt, shorts"
+   ],
+   "bunty": [
+    "Bunty",
+    "scholar",
+    "बड़ा भाई बंटी",
+    "#2563eb",
+    "blue t-shirt, biscuit packet"
+   ],
+   "papa": [
+    "Papa",
+    "elder",
+    "पापा",
+    "#b45309",
+    "white kurta, cap"
+   ]
+  },
+  "captions": [
+   [
+    5.84,
+    9.3,
+    "papa",
+    "ओए, क्या कर रहे हो तुम दोनों? अरे हटो! 😠"
+   ],
+   [
+    9.44,
+    11.6,
+    "naveen",
+    "पापा, हमारी ज़मीन का बंटवारा करवा दो! 📜"
+   ],
+   [
+    11.68,
+    13.0,
+    "papa",
+    "बंटवारा? क्यों भाई?! 🤨"
+   ],
+   [
+    13.12,
+    16.5,
+    "naveen",
+    "आज ये एक बिस्कुट ना दे रहा… कल को ज़मीन देगा?! 🍪😤"
+   ],
+   [
+    16.6,
+    21.4,
+    "outro",
+    "हाहाहा!! एक बिस्कुट पे ज़मीन का बंटवारा!! 😂🍪"
+   ]
+  ],
+  "stickers": [
+   [
+    "stk_biscuit",
+    "आखिरी बिस्कुट! 🍪",
+    "#f59e0b",
+    "#111827"
+   ],
+   [
+    "stk_batwara",
+    "ज़मीन का बंटवारा! 📜",
+    "#111827",
+    "#fde047"
+   ],
+   [
+    "stk_kal",
+    "आज बिस्कुट नहीं… कल ज़मीन? 🍪",
+    "#dc2626",
+    "#ffffff"
+   ]
+  ],
+  "acts": [
+   {
+    "t": [
+     0.0,
+     5.84
+    ],
+    "who": [
+     [
+      "naveen",
+      "angry",
+      "angry",
+      "point",
+      "point"
+     ],
+     [
+      "bunty",
+      "laugh",
+      "laugh",
+      "laugh",
+      "laugh"
+     ]
+    ],
+    "shake": [
+     2.0,
+     2.6
+    ],
+    "stk": [
+     [
+      "stk_biscuit",
+      0.8,
+      5.5
+     ]
+    ]
+   },
+   {
+    "t": [
+     5.84,
+     11.68
+    ],
+    "who": [
+     [
+      "naveen",
+      "sad",
+      "sad",
+      "plead",
+      "explain"
+     ],
+     [
+      "bunty",
+      "awkward",
+      "awkward",
+      "shrug",
+      "shrug"
+     ],
+     [
+      "papa",
+      "angry",
+      "angry",
+      "hands-on-hips",
+      "point"
+     ]
+    ],
+    "stk": [
+     [
+      "stk_batwara",
+      9.6,
+      11.5
+     ]
+    ]
+   },
+   {
+    "t": [
+     11.68,
+     16.6
+    ],
+    "who": [
+     [
+      "naveen",
+      "angry",
+      "angry",
+      "explain",
+      "explain"
+     ],
+     [
+      "bunty",
+      "awkward",
+      "awkward",
+      "cower",
+      "cower"
+     ],
+     [
+      "papa",
+      "shock",
+      "shock",
+      "facepalm",
+      "facepalm"
+     ]
+    ],
+    "z": [
+     1.05,
+     1.13
+    ],
+    "shake": [
+     13.2,
+     13.9
+    ],
+    "stk": [
+     [
+      "stk_kal",
+      13.4,
+      16.4
+     ]
+    ]
+   },
+   {
+    "t": [
+     16.6,
+     21.432
+    ],
+    "who": [
+     [
+      "naveen",
+      "angry",
+      "angry",
+      "hands-on-hips",
+      "hands-on-hips"
+     ],
+     [
+      "bunty",
+      "sad",
+      "sad",
+      "facepalm",
+      "facepalm"
+     ],
+     [
+      "papa",
+      "laugh",
+      "laugh",
+      "laugh",
+      "laugh"
+     ]
+    ],
+    "speedlines": true
+   }
+  ],
+  "thumb": {
+   "lines": [
+    "एक बिस्कुट",
+    "के लिए",
+    "ज़मीन का बंटवारा!"
+   ],
+   "badge": "आज बिस्कुट नहीं, कल ज़मीन? 🍪",
+   "actors": [
+    [
+     "naveen",
+     "angry",
+     "point"
+    ],
+    [
+     "papa",
+     "shock",
+     "facepalm"
+    ]
+   ]
+  },
+  "title": "Ek Biscuit Pe Zameen Ka Batwara! 😂🍪 | Viral 2D Comedy EP-215 #shorts #funny",
+  "desc": "बड़े भाई ने आखिरी बिस्कुट नहीं दिया… 🍪\nछोटा नवीन सीधा पापा के पास — ज़मीन का बंटवारा करवा दो! आज बिस्कुट नहीं देता, कल ज़मीन देगा? 📜😂\n\n⏱️ Comedy Beats:\n0:00 आखिरी बिस्कुट 🍪\n0:05 पापा की एंट्री 😠\n0:09 बंटवारा करवा दो 📜\n0:13 कल ज़मीन देगा? 😤\n0:16 हाहाहा 😂\n\n🎨 Viral Squad 2D Comedy Series ({TAG}) — Subscribe for Daily Viral Comedy Shorts!\n\n#shorts #funny #comedy #2danimation #desicomedy #naveencomedy #bhai #biscuit #indiananimation #hindicomedy #viral",
+  "tags": [
+   "bhai bhai comedy hindi",
+   "papa beta comedy",
+   "biscuit comedy",
+   "desi 2d comedy shorts",
+   "hindi cartoon comedy",
+   "funny hindi animation",
+   "viral comedy animation 2027"
+  ]
+ },
+ {
+  "dir": "ep216_prasad_line_-kLDylYvm-4",
+  "n": 216,
+  "slug": "ep216_prasad_line",
+  "banner": "एक ही लाइन में फ़ोन पे प्रसाद! 📞🛕",
+  "base": "Ep216_ViralSquad_Prasad_Line_Toon2D",
+  "scene": "scenes/expansion/place - Village Bus Stand.png",
+  "cast": {
+   "naveen": [
+    "Naveen",
+    "raccoon",
+    "भक्त नवीन",
+    "#ea580c",
+    "saffron kurta, phone"
+   ],
+   "bhola": [
+    "Bhola",
+    "scholar",
+    "आलसी दोस्त भोला",
+    "#16a34a",
+    "green kurta, phone"
+   ]
+  },
+  "captions": [
+   [
+    2.96,
+    5.1,
+    "bhola",
+    "हेलो नवीन, कहां है तू? 📞"
+   ],
+   [
+    5.2,
+    6.4,
+    "naveen",
+    "मंदिर आया हूं! 🛕"
+   ],
+   [
+    6.4,
+    7.6,
+    "bhola",
+    "वहां क्या कर रहा है? 🤔"
+   ],
+   [
+    7.68,
+    9.8,
+    "naveen",
+    "प्रसाद लेने आया — लाइन में लगा हूं! 🙏"
+   ],
+   [
+    9.92,
+    11.8,
+    "bhola",
+    "थोड़ा सा प्रसाद मेरे लिए भी ले लीजिए! 🍬"
+   ],
+   [
+    11.92,
+    14.5,
+    "bhola",
+    "मैं भी लाइन में तेरे पीछे ही खड़ा हूं! 😇"
+   ],
+   [
+    14.6,
+    20.6,
+    "outro",
+    "हाहाहा!! एक ही लाइन में फ़ोन पे प्रसाद की सेटिंग!! 😂📞"
+   ]
+  ],
+  "stickers": [
+   [
+    "stk_line",
+    "मंदिर की लाइन 🛕",
+    "#ea580c",
+    "#ffffff"
+   ],
+   [
+    "stk_prasad",
+    "प्रसाद मेरे लिए भी! 🍬",
+    "#7c3aed",
+    "#ffffff"
+   ],
+   [
+    "stk_peeche",
+    "पीछे ही खड़ा हूं! 😇",
+    "#16a34a",
+    "#ffffff"
+   ]
+  ],
+  "acts": [
+   {
+    "t": [
+     0.0,
+     5.2
+    ],
+    "who": [
+     [
+      "naveen",
+      "happy",
+      "happy",
+      "nod",
+      "explain"
+     ]
+    ],
+    "p": [
+     -0.08,
+     0.0
+    ],
+    "stk": [
+     [
+      "stk_line",
+      0.5,
+      2.9
+     ]
+    ]
+   },
+   {
+    "t": [
+     5.2,
+     11.92
+    ],
+    "who": [
+     [
+      "naveen",
+      "happy",
+      "happy",
+      "explain",
+      "explain"
+     ]
+    ],
+    "p": [
+     0.0,
+     0.08
+    ],
+    "z": [
+     1.05,
+     1.12
+    ],
+    "stk": [
+     [
+      "stk_prasad",
+      10.0,
+      11.8
+     ]
+    ]
+   },
+   {
+    "t": [
+     11.92,
+     14.6
+    ],
+    "who": [
+     [
+      "naveen",
+      "shock",
+      "shock",
+      "facepalm",
+      "facepalm"
+     ],
+     [
+      "bhola",
+      "happy",
+      "happy",
+      "wave",
+      "wave"
+     ]
+    ],
+    "z": [
+     1.04,
+     1.1
+    ],
+    "stk": [
+     [
+      "stk_peeche",
+      12.3,
+      14.5
+     ]
+    ]
+   },
+   {
+    "t": [
+     14.6,
+     20.619
+    ],
+    "who": [
+     [
+      "naveen",
+      "angry",
+      "angry",
+      "hands-on-hips",
+      "hands-on-hips"
+     ],
+     [
+      "bhola",
+      "laugh",
+      "laugh",
+      "laugh",
+      "laugh"
+     ]
+    ],
+    "speedlines": true
+   }
+  ],
+  "sfx": [
+   [
+    "phone",
+    1.8,
+    1.0,
+    -15
+   ]
+  ],
+  "thumb": {
+   "lines": [
+    "प्रसाद मेरे",
+    "लिए भी ले लो!",
+    "पीछे ही खड़ा हूं 😇"
+   ],
+   "badge": "एक ही लाइन, फ़ोन पे सेटिंग! 📞",
+   "actors": [
+    [
+     "naveen",
+     "shock",
+     "facepalm"
+    ],
+    [
+     "bhola",
+     "happy",
+     "wave"
+    ]
+   ]
+  },
+  "title": "Ek Hi Line Mein Phone Pe Prasad! 😂📞 | Viral 2D Comedy EP-216 #shorts #funny",
+  "desc": "नवीन मंदिर की लाइन में प्रसाद लेने खड़ा है 🛕\nदोस्त का फ़ोन — मेरे लिए भी ले लेना… मैं तेरे पीछे ही खड़ा हूं! 😇😂\n\n⏱️ Comedy Beats:\n0:00 मंदिर की लाइन 🛕\n0:02 दोस्त का फ़ोन 📞\n0:09 मेरे लिए भी 🍬\n0:11 पीछे ही खड़ा हूं 😇\n0:14 हाहाहा 😂\n\n🎨 Viral Squad 2D Comedy Series ({TAG}) — Subscribe for Daily Viral Comedy Shorts!\n\n#shorts #funny #comedy #2danimation #desicomedy #naveencomedy #mandir #dost #indiananimation #hindicomedy #viral",
+  "tags": [
+   "dost comedy hindi",
+   "mandir prasad comedy",
+   "phone call comedy",
+   "desi 2d comedy shorts",
+   "hindi cartoon comedy",
+   "funny hindi animation",
+   "viral comedy animation 2027"
+  ]
+ },
+ {
+  "dir": "ep217_mama_samosa_88dGGWHEpvw",
+  "n": 217,
+  "slug": "ep217_mama_samosa",
+  "banner": "भांजे ने ली मामा की क्लास! 🥟😂",
+  "base": "Ep217_ViralSquad_Mama_Samosa_Toon2D",
+  "scene": "scenes/expansion/place - Village Chowk Tea Stall.png",
+  "cast": {
+   "naveen": [
+    "Naveen",
+    "raccoon",
+    "भांजा नवीन",
+    "#0891b2",
+    "blue t-shirt, shorts"
+   ],
+   "mama": [
+    "Mama",
+    "elder",
+    "ज्ञानी मामा",
+    "#b45309",
+    "white kurta, plate of jalebi"
+   ]
+  },
+  "captions": [
+   [
+    0.4,
+    5.7,
+    "naveen",
+    "मामा! मामा! ₹10 दे दो, समोसा खाना है! 🥟"
+   ],
+   [
+    5.84,
+    11.5,
+    "mama",
+    "बेटा, समोसे ना खाया करते — तेल होवे, तला-भुना खाने से सेहत खराब हो जावे! ☝️"
+   ],
+   [
+    11.6,
+    15.5,
+    "naveen",
+    "और तुम जो रोज़ जलेबी-पकौड़े ठूंसते हो… उससे कौन सा पहलवान बन जाओगे?! 😏"
+   ],
+   [
+    15.6,
+    20.8,
+    "outro",
+    "हाहाहा!! भांजे ने मामा की ही क्लास ले ली!! 😂🥟"
+   ]
+  ],
+  "stickers": [
+   [
+    "stk_samosa",
+    "₹10 = एक समोसा 🥟",
+    "#f59e0b",
+    "#111827"
+   ],
+   [
+    "stk_gyan",
+    "मामा का ज्ञान ☝️",
+    "#2563eb",
+    "#ffffff"
+   ],
+   [
+    "stk_jalebi",
+    "मामा की जलेबी-पकौड़े 😏",
+    "#dc2626",
+    "#ffffff"
+   ]
+  ],
+  "acts": [
+   {
+    "t": [
+     0.0,
+     5.84
+    ],
+    "who": [
+     [
+      "naveen",
+      "happy",
+      "happy",
+      "plead",
+      "plead"
+     ],
+     [
+      "mama",
+      "neutral",
+      "neutral",
+      "think",
+      "think"
+     ]
+    ],
+    "stk": [
+     [
+      "stk_samosa",
+      1.0,
+      5.6
+     ]
+    ]
+   },
+   {
+    "t": [
+     5.84,
+     11.6
+    ],
+    "who": [
+     [
+      "naveen",
+      "sad",
+      "sad",
+      "shrug",
+      "shrug"
+     ],
+     [
+      "mama",
+      "happy",
+      "happy",
+      "explain",
+      "explain"
+     ]
+    ],
+    "z": [
+     1.03,
+     1.11
+    ],
+    "stk": [
+     [
+      "stk_gyan",
+      6.5,
+      11.4
+     ]
+    ]
+   },
+   {
+    "t": [
+     11.6,
+     15.6
+    ],
+    "who": [
+     [
+      "naveen",
+      "happy",
+      "happy",
+      "gossip-point",
+      "gossip-point"
+     ],
+     [
+      "mama",
+      "shock",
+      "shock",
+      "facepalm",
+      "facepalm"
+     ]
+    ],
+    "z": [
+     1.05,
+     1.14
+    ],
+    "shake": [
+     13.6,
+     14.3
+    ],
+    "stk": [
+     [
+      "stk_jalebi",
+      12.6,
+      15.4
+     ]
+    ]
+   },
+   {
+    "t": [
+     15.6,
+     20.828
+    ],
+    "who": [
+     [
+      "naveen",
+      "laugh",
+      "laugh",
+      "laugh",
+      "laugh"
+     ],
+     [
+      "mama",
+      "awkward",
+      "awkward",
+      "facepalm",
+      "facepalm"
+     ]
+    ],
+    "speedlines": true
+   }
+  ],
+  "thumb": {
+   "lines": [
+    "समोसा ना खा…",
+    "और मामा की",
+    "जलेबी? 😏"
+   ],
+   "badge": "भांजे ने ली क्लास! 😂",
+   "actors": [
+    [
+     "naveen",
+     "happy",
+     "gossip-point"
+    ],
+    [
+     "mama",
+     "shock",
+     "facepalm"
+    ]
+   ]
+  },
+  "title": "Samosa Mat Kha, Aur Mama Ki Jalebi? 😂🥟 | Viral 2D Comedy EP-217 #shorts #funny",
+  "desc": "भांजा: मामा, ₹10 दे दो, समोसा खाना है! 🥟\nमामा का ज्ञान — तला-भुना मत खा! भांजा: और तुम्हारी जलेबी-पकौड़े? 😏😂\n\n⏱️ Comedy Beats:\n0:00 ₹10 दे दो 🥟\n0:05 मामा का ज्ञान ☝️\n0:11 भांजे का जवाब 😏\n0:15 हाहाहा 😂\n\n🎨 Viral Squad 2D Comedy Series ({TAG}) — Subscribe for Daily Viral Comedy Shorts!\n\n#shorts #funny #comedy #2danimation #desicomedy #naveencomedy #mama #samosa #indiananimation #hindicomedy #viral",
+  "tags": [
+   "mama bhanja comedy hindi",
+   "samosa comedy",
+   "desi family comedy",
+   "desi 2d comedy shorts",
+   "hindi cartoon comedy",
+   "funny hindi animation",
+   "viral comedy animation 2027"
+  ]
+ },
+ {
+  "dir": "ep218_bike_handle_ulta_of0zuAAhEEQ",
+  "n": 218,
+  "slug": "ep218_bike_handle_ulta",
+  "banner": "हैंडल टूटा? उल्टा बैठ जा! 🏍️😂",
+  "base": "Ep218_ViralSquad_Bike_Handle_Toon2D",
+  "scene": "scenes/ep01_jijaji/place - Village Car Lane.png",
+  "cast": {
+   "naveen": [
+    "Naveen",
+    "raccoon",
+    "परेशान नवीन",
+    "#dc2626",
+    "black jacket, jeans, helmet"
+   ],
+   "tau": [
+    "Tau",
+    "elder",
+    "जुगाड़ू ताऊ",
+    "#b45309",
+    "white kurta, turban"
+   ]
+  },
+  "captions": [
+   [
+    0.16,
+    3.3,
+    "naveen",
+    "ताऊ! कोई बाइक का हैंडल तोड़ के चला गया! 🏍️😭"
+   ],
+   [
+    3.36,
+    7.0,
+    "tau",
+    "अरे बेटा, मैंने कही थी अकेला मत जा, मुझे साथ लेके जा! ☝️"
+   ],
+   [
+    7.12,
+    9.35,
+    "naveen",
+    "वो सब छोड़ो! अब बताओ करना क्या है? 😩"
+   ],
+   [
+    9.44,
+    12.9,
+    "tau",
+    "तू ऐसा कर — बाइक पे पीछे को घूम के बैठ जा, सब ठीक हो जाएगा! 🔄"
+   ],
+   [
+    13.0,
+    19.6,
+    "outro",
+    "हाहाहा!! हैंडल टूटा? उल्टा बैठ जाओ!! 😂🏍️"
+   ]
+  ],
+  "stickers": [
+   [
+    "stk_handle",
+    "हैंडल गायब! 🏍️",
+    "#dc2626",
+    "#ffffff"
+   ],
+   [
+    "stk_kya",
+    "अब क्या करें? 🤔",
+    "#2563eb",
+    "#ffffff"
+   ],
+   [
+    "stk_ulta",
+    "उल्टा बैठ जा! 🔄",
+    "#f59e0b",
+    "#111827"
+   ]
+  ],
+  "acts": [
+   {
+    "t": [
+     0.0,
+     3.36
+    ],
+    "who": [
+     [
+      "naveen",
+      "sad",
+      "sad",
+      "plead",
+      "plead"
+     ],
+     [
+      "tau",
+      "surprised",
+      "surprised",
+      "think",
+      "think"
+     ]
+    ],
+    "stk": [
+     [
+      "stk_handle",
+      0.6,
+      3.2
+     ]
+    ]
+   },
+   {
+    "t": [
+     3.36,
+     7.12
+    ],
+    "who": [
+     [
+      "naveen",
+      "sad",
+      "sad",
+      "shrug",
+      "shrug"
+     ],
+     [
+      "tau",
+      "angry",
+      "angry",
+      "point",
+      "explain"
+     ]
+    ],
+    "z": [
+     1.03,
+     1.1
+    ]
+   },
+   {
+    "t": [
+     7.12,
+     9.44
+    ],
+    "who": [
+     [
+      "naveen",
+      "angry",
+      "angry",
+      "plead",
+      "plead"
+     ],
+     [
+      "tau",
+      "neutral",
+      "neutral",
+      "think",
+      "think"
+     ]
+    ],
+    "stk": [
+     [
+      "stk_kya",
+      7.4,
+      9.3
+     ]
+    ]
+   },
+   {
+    "t": [
+     9.44,
+     13.0
+    ],
+    "who": [
+     [
+      "naveen",
+      "surprised",
+      "shock",
+      "think",
+      "think"
+     ],
+     [
+      "tau",
+      "happy",
+      "happy",
+      "explain",
+      "explain"
+     ]
+    ],
+    "z": [
+     1.05,
+     1.14
+    ],
+    "stk": [
+     [
+      "stk_ulta",
+      10.0,
+      12.8
+     ]
+    ]
+   },
+   {
+    "t": [
+     13.0,
+     19.667
+    ],
+    "who": [
+     [
+      "naveen",
+      "shock",
+      "shock",
+      "facepalm",
+      "facepalm"
+     ],
+     [
+      "tau",
+      "laugh",
+      "laugh",
+      "nod",
+      "nod"
+     ]
+    ],
+    "speedlines": true
+   }
+  ],
+  "sfx": [
+   [
+    "slide_up",
+    9.6,
+    1.3,
+    -16
+   ]
+  ],
+  "thumb": {
+   "lines": [
+    "बाइक का",
+    "हैंडल टूटा!",
+    "ताऊ का जुगाड़ 🔄"
+   ],
+   "badge": "उल्टा बैठ जा! 😂",
+   "actors": [
+    [
+     "naveen",
+     "shock",
+     "facepalm"
+    ],
+    [
+     "tau",
+     "happy",
+     "explain"
+    ]
+   ]
+  },
+  "title": "Handle Toota? Ulta Baith Ja! 😂🏍️ | Viral 2D Comedy EP-218 #shorts #funny",
+  "desc": "कोई बाइक का हैंडल तोड़ गया! 🏍️😭\nताऊ का जुगाड़ — बाइक पे पीछे को घूम के बैठ जा, सब ठीक हो जाएगा! 🔄😂\n\n⏱️ Comedy Beats:\n0:00 हैंडल गायब 🏍️\n0:03 अकेला क्यों गया ☝️\n0:07 अब क्या करें 🤔\n0:09 उल्टा बैठ जा 🔄\n0:13 हाहाहा 😂\n\n🎨 Viral Squad 2D Comedy Series ({TAG}) — Subscribe for Daily Viral Comedy Shorts!\n\n#shorts #funny #comedy #2danimation #desicomedy #naveencomedy #bike #tau #indiananimation #hindicomedy #viral",
+  "tags": [
+   "tau comedy hindi",
+   "bike comedy",
+   "jugaad comedy",
+   "desi 2d comedy shorts",
+   "hindi cartoon comedy",
+   "funny hindi animation",
+   "viral comedy animation 2027"
+  ]
+ },
+ {
+  "dir": "ep219_aag_taap_aWCA3IQwUfM",
+  "n": 219,
+  "slug": "ep219_aag_taap",
+  "banner": "जान जो करे, वही नवीन करे! 🔥😂",
+  "base": "Ep219_ViralSquad_Aag_Taap_Toon2D",
+  "scene": "scenes/ep01_jijaji/place - Village Gali.png",
+  "cast": {
+   "naveen": [
+    "Naveen",
+    "raccoon",
+    "कॉपी-पेस्ट आशिक़ नवीन",
+    "#db2777",
+    "pink shirt, phone, shawl"
+   ],
+   "bhola": [
+    "Bhola",
+    "scholar",
+    "हैरान दोस्त भोला",
+    "#2563eb",
+    "blue jacket, muffler"
+   ]
+  },
+  "captions": [
+   [
+    0.16,
+    3.2,
+    "naveen",
+    "अरे मेरी जान, क्या कर रही हो? 📞😍"
+   ],
+   [
+    3.2,
+    6.4,
+    "naveen",
+    "अच्छा, आग ताप रही हो? मैं भी आग ही ताप रहा हूं! 🔥"
+   ],
+   [
+    6.48,
+    9.9,
+    "naveen",
+    "हैं? आग ना ताप रही? लो… तो मैं भी ना ताप रहा! 😅"
+   ],
+   [
+    10.0,
+    20.3,
+    "outro",
+    "हाहाहा!! जान जो करे, वही नवीन करे — कॉपी-पेस्ट आशिक़!! 😂🔥"
+   ]
+  ],
+  "stickers": [
+   [
+    "stk_jaan",
+    "जान का फ़ोन 😍",
+    "#db2777",
+    "#ffffff"
+   ],
+   [
+    "stk_aag",
+    "मैं भी आग ताप रहा 🔥",
+    "#ea580c",
+    "#ffffff"
+   ],
+   [
+    "stk_na",
+    "मैं भी ना ताप रहा! 😅",
+    "#2563eb",
+    "#ffffff"
+   ]
+  ],
+  "acts": [
+   {
+    "t": [
+     0.0,
+     3.2
+    ],
+    "who": [
+     [
+      "naveen",
+      "happy",
+      "happy",
+      "explain",
+      "explain"
+     ]
+    ],
+    "hearts": true,
+    "stk": [
+     [
+      "stk_jaan",
+      0.4,
+      3.0
+     ]
+    ]
+   },
+   {
+    "t": [
+     3.2,
+     6.48
+    ],
+    "who": [
+     [
+      "naveen",
+      "happy",
+      "happy",
+      "explain",
+      "explain"
+     ],
+     [
+      "bhola",
+      "neutral",
+      "neutral",
+      "think",
+      "think"
+     ]
+    ],
+    "stk": [
+     [
+      "stk_aag",
+      3.6,
+      6.3
+     ]
+    ]
+   },
+   {
+    "t": [
+     6.48,
+     10.0
+    ],
+    "who": [
+     [
+      "naveen",
+      "awkward",
+      "awkward",
+      "shrug",
+      "shrug"
+     ],
+     [
+      "bhola",
+      "shock",
+      "shock",
+      "facepalm",
+      "facepalm"
+     ]
+    ],
+    "z": [
+     1.05,
+     1.13
+    ],
+    "shake": [
+     6.6,
+     7.3
+    ],
+    "stk": [
+     [
+      "stk_na",
+      7.0,
+      9.8
+     ]
+    ]
+   },
+   {
+    "t": [
+     10.0,
+     20.317
+    ],
+    "who": [
+     [
+      "naveen",
+      "happy",
+      "happy",
+      "explain",
+      "explain"
+     ],
+     [
+      "bhola",
+      "laugh",
+      "laugh",
+      "laugh",
+      "laugh"
+     ]
+    ],
+    "speedlines": true
+   }
+  ],
+  "thumb": {
+   "lines": [
+    "जान आग ताप रही?",
+    "मैं भी!",
+    "नहीं? मैं भी नहीं! 😅"
+   ],
+   "badge": "कॉपी-पेस्ट आशिक़ 😂",
+   "actors": [
+    [
+     "naveen",
+     "happy",
+     "explain"
+    ],
+    [
+     "bhola",
+     "shock",
+     "facepalm"
+    ]
+   ]
+  },
+  "title": "Jaan Jo Kare, Wahi Naveen Kare! 😂🔥 | Viral 2D Comedy EP-219 #shorts #funny",
+  "desc": "नवीन का जान को फ़ोन — आग ताप रही हो? मैं भी! 🔥😍\nनहीं ताप रही? तो मैं भी नहीं! कॉपी-पेस्ट आशिक़ देखकर दोस्त भी हैरान! 😅😂\n\n⏱️ Comedy Beats:\n0:00 जान का फ़ोन 😍\n0:03 मैं भी आग ताप रहा 🔥\n0:06 मैं भी ना ताप रहा 😅\n0:10 हाहाहा 😂\n\n🎨 Viral Squad 2D Comedy Series ({TAG}) — Subscribe for Daily Viral Comedy Shorts!\n\n#shorts #funny #comedy #2danimation #desicomedy #naveencomedy #lovers #jaan #indiananimation #hindicomedy #viral",
+  "tags": [
+   "aashiq comedy hindi",
+   "girlfriend phone comedy",
+   "copy paste lover",
+   "desi 2d comedy shorts",
+   "hindi cartoon comedy",
+   "funny hindi animation",
+   "viral comedy animation 2027"
+  ]
+ },
+ {
+  "dir": "ep220_doctor_nurse_M6QULq7fQTE",
+  "n": 220,
+  "slug": "ep220_doctor_nurse",
+  "banner": "डॉक्टर की नहीं, पति की टेंशन! 🩺😂",
+  "base": "Ep220_ViralSquad_Doctor_Nurse_Toon2D",
+  "scene": "scenes/expansion/place - Boss Office Cabin.png",
+  "cast": {
+   "naveen": [
+    "Dr Naveen",
+    "raccoon",
+    "शरीफ़ डॉक्टर नवीन",
+    "#2563eb",
+    "white coat, stethoscope"
+   ],
+   "biwi": [
+    "Biwi",
+    "woman",
+    "चौकस बीवी",
+    "#7c3aed",
+    "purple saree, bindi"
+   ]
+  },
+  "captions": [
+   [
+    2.72,
+    4.8,
+    "biwi",
+    "डॉक्टर साहब, ज़रा मेरे पति को बुला लीजिए! 🙏"
+   ],
+   [
+    4.88,
+    7.4,
+    "naveen",
+    "अरे-अरे, टेंशन मत लो! मैं बहुत शरीफ़ डॉक्टर हूं! 😇🩺"
+   ],
+   [
+    7.52,
+    11.0,
+    "biwi",
+    "अरे नहीं, वो बात नहीं… आपकी नर्स बाहर अकेली है ना — मेरा पति बहुत… 😒"
+   ],
+   [
+    11.1,
+    18.5,
+    "outro",
+    "हाहाहा!! डॉक्टर की नहीं, पति की टेंशन!! 😂🩺"
+   ]
+  ],
+  "stickers": [
+   [
+    "stk_pati",
+    "पति को बुलाओ! 🙏",
+    "#7c3aed",
+    "#ffffff"
+   ],
+   [
+    "stk_sharif",
+    "शरीफ़ डॉक्टर 😇",
+    "#2563eb",
+    "#ffffff"
+   ],
+   [
+    "stk_nurse",
+    "नर्स बाहर अकेली! 😳",
+    "#dc2626",
+    "#ffffff"
+   ]
+  ],
+  "acts": [
+   {
+    "t": [
+     0.0,
+     4.88
+    ],
+    "who": [
+     [
+      "naveen",
+      "neutral",
+      "neutral",
+      "think",
+      "think"
+     ],
+     [
+      "biwi",
+      "sad",
+      "sad",
+      "plead",
+      "plead"
+     ]
+    ],
+    "stk": [
+     [
+      "stk_pati",
+      3.0,
+      4.8
+     ]
+    ]
+   },
+   {
+    "t": [
+     4.88,
+     7.52
+    ],
+    "who": [
+     [
+      "naveen",
+      "happy",
+      "happy",
+      "explain",
+      "explain"
+     ],
+     [
+      "biwi",
+      "awkward",
+      "awkward",
+      "shrug",
+      "shrug"
+     ]
+    ],
+    "z": [
+     1.03,
+     1.1
+    ],
+    "stk": [
+     [
+      "stk_sharif",
+      5.2,
+      7.4
+     ]
+    ]
+   },
+   {
+    "t": [
+     7.52,
+     11.1
+    ],
+    "who": [
+     [
+      "naveen",
+      "surprised",
+      "surprised",
+      "think",
+      "think"
+     ],
+     [
+      "biwi",
+      "angry",
+      "angry",
+      "gossip-point",
+      "gossip-point"
+     ]
+    ],
+    "z": [
+     1.05,
+     1.14
+    ],
+    "stk": [
+     [
+      "stk_nurse",
+      9.0,
+      11.0
+     ]
+    ]
+   },
+   {
+    "t": [
+     11.1,
+     18.599
+    ],
+    "who": [
+     [
+      "naveen",
+      "laugh",
+      "laugh",
+      "laugh",
+      "laugh"
+     ],
+     [
+      "biwi",
+      "angry",
+      "angry",
+      "hands-on-hips",
+      "hands-on-hips"
+     ]
+    ],
+    "speedlines": true
+   }
+  ],
+  "sfx": [
+   [
+    "gasp",
+    9.2,
+    1.4,
+    -17
+   ]
+  ],
+  "thumb": {
+   "lines": [
+    "पति को",
+    "बुलाओ!",
+    "नर्स अकेली है 😳"
+   ],
+   "badge": "डॉक्टर की नहीं, पति की टेंशन! 😂",
+   "actors": [
+    [
+     "biwi",
+     "angry",
+     "gossip-point"
+    ],
+    [
+     "naveen",
+     "surprised",
+     "think"
+    ]
+   ]
+  },
+  "title": "Doctor Ki Nahi, Pati Ki Tension! 😂🩺 | Viral 2D Comedy EP-220 #shorts #funny",
+  "desc": "बीवी: डॉक्टर साहब, मेरे पति को बुला लीजिए! 🙏\nडॉक्टर: मैं शरीफ़ हूं! बीवी: वो बात नहीं — आपकी नर्स बाहर अकेली है! 😳😂\n\n⏱️ Comedy Beats:\n0:00 पति को बुलाओ 🙏\n0:04 शरीफ़ डॉक्टर 😇\n0:07 नर्स अकेली 😳\n0:11 हाहाहा 😂\n\n🎨 Viral Squad 2D Comedy Series ({TAG}) — Subscribe for Daily Viral Comedy Shorts!\n\n#shorts #funny #comedy #2danimation #desicomedy #naveencomedy #doctor #husbandwife #indiananimation #hindicomedy #viral",
+  "tags": [
+   "doctor comedy hindi",
+   "husband wife comedy",
+   "nurse joke hindi",
+   "desi 2d comedy shorts",
+   "hindi cartoon comedy",
+   "funny hindi animation",
+   "viral comedy animation 2027"
+  ]
+ }
+]

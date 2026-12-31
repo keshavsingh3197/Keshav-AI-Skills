@@ -42,9 +42,10 @@ dashboard (pick "Viral 2D comedy shorts"). How to make episodes: [`skills/viral-
 
 ## Where it stands
 
-See `TRACKER.md` for live numbers. Last update 2026-12-31: EP-01–72 are on YouTube (to 2027-03-11); **EP-73–213 are
-rendered, have sound effects, have schedule scripts, and wait for upload** (2027-03-12 → 2027-07-30). The next batch
-is EP-214 from 2027-07-31. Source pool: 2 reserve clips left (EP-207–213 used 4 of the 27–90 s clips; most of the rest were songs, alcohol or too thin) (see `source_pool/skipped.md`); `rem_dur.txt` now has
+See `TRACKER.md` for live numbers. Last update 2026-12-31: EP-01–72 are on YouTube (to 2027-03-11); **EP-73–220 are
+rendered, have sound effects, have schedule scripts, and wait for upload** (2027-03-12 → 2027-08-06). The next batch
+is EP-221 from 2027-08-07. EP-214–220 are the first with the new motion (characters walk in/out and glide
+between acts, footsteps sound); EP-73–213 could be re-rendered with it before upload. Source pool: 6 reserve clips listed in `skipped.md` (EP-214–220 came from the 18–22 s clips; of 30 checked, 19 were skipped and 4 kept as reserves) (see `source_pool/skipped.md`); `rem_dur.txt` now has
 lengths for all unused clips (`scripts/measure_pool.py` fills any gap). Of 321 unused: 144 are "( part - N )" series
 parts (skipped); of the standalone ones, **22 are 27–90 s: use those first** (e.g. B1MQm_ZBgYM 85 s, SXPXfRivWQQ 72 s,
 sM9hisQE24k 61 s), then 39 of 20–26 s.

@@ -3,6 +3,32 @@
 Owner's rule: every batch must improve something in how the videos are made. Read this before a batch; add a dated
 line after it (newest first). Say what changed, where, and why.
 
+## 2026-12-31 (EP-214 to EP-220)
+
+Owner's request: characters must not vanish and pop back between acts; they should move smoothly and act out what
+the plan says.
+
+Video (character animation)
+- **No more popping between acts.** In `renderer/render_viral_episode.py`, when the next act is on the same
+  background (and neither is the outro): actors who stay glide from where they stood to their new spot (walking
+  with a stride and facing the way they move if it is more than 60 px); actors who leave walk out to the nearer
+  edge; new actors walk in from the nearer edge. Before, every act cut straight to a new layout.
+- **Gesture blending.** Arms ease from the previous gesture over 0.25 s instead of snapping.
+- **Breathing.** Standing actors scale by about 1% on a slow cycle so nobody looks frozen.
+- **Listeners face the speaker,** with the turn smoothed over about 0.3 s so heads don't flick.
+- First used in this batch: EP-215 (papa walks in), EP-216 (Bhola walks in behind Naveen for the reveal),
+  EP-219 (the friend walks in), EP-214 (Golu leaves before Pinki's answer).
+
+Generation
+- **The renderer is now part of the skill.** `renderer/render_viral_episode.py` and `renderer/prep_episode_audio.py`
+  were copied from an untracked AnimStudio folder into the skill, so changes like the above are versioned.
+  `paths.FACTORY` points there; the esbuild entry is generated at runtime in the temp folder.
+
+Sound
+- **Footsteps.** New CC0 `footsteps.ogg` (JohnsonBrandEditing on Freesound, see CREDITS). `add_sfx.py` adds a short,
+  quiet (-21 dB) step cue when an actor walks in, walks out or crosses the stage between acts. It is left out at the
+  punchline so the joke lands clean.
+
 ## 2026-12-31 (EP-207 to EP-213)
 
 Video
@@ -90,3 +116,5 @@ Sound
 - A classroom background scene for teacher/student clips (now the courtyard stands in), and a shop/market scene.
 - A colour-covered look for a character after Holi (the cast look can't change mid-episode yet).
 - `fireworks_bed.ogg` is 30 s; a looping option in `add_sfx.py` would let it run under a whole long episode.
+- Re-render EP-73–213 with the new motion (renders are local and not uploaded yet, so this is possible).
+- The outro meme act is never drawn: the last story act overlaps its start and `find()` picks the story act.
