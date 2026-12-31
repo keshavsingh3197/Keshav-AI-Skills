@@ -1,13 +1,13 @@
 # KESHAV ANIM FF — production tracker
 
-_Updated 2026-12-31 16:43 IST by `tracker.py`. Source of truth for what is made, what is left and what is scheduled._
+_Updated 2026-12-31 17:10 IST by `tracker.py`. Source of truth for what is made, what is left and what is scheduled._
 
 ## At a glance
 
 - **21:00 Raat Ki Kahaani:** 4 scheduled (up to 2027-01-05), 31 still to finish.
 - **12:30 POV Safety shorts:** 16 scheduled (up to 2027-01-17).
 - **19:00 Viral 2D Comedy:** made in AnimStudio, scheduled up to 2027-02-20 (EP-53).
-- **Sound folders still empty:** alarm_bell, brakes, cough, crash, crowd, door_open, fire, glass, horn, hospital, lift_ding, lift_hum, night, office, phone_ring, river, siren, splash, traffic, wind (see `sfx/NEEDED.md`).
+- **Sound folders still empty:** alarm_bell, brakes, cough, crash, crowd, door_open, glass, horn, hospital, lift_ding, lift_hum, night, office, siren, traffic (see `sfx/NEEDED.md`).
 
 ## What still needs doing (in order)
 
@@ -117,7 +117,7 @@ _Updated 2026-12-31 16:43 IST by `tracker.py`. Source of truth for what is made,
 | crash | 0 |
 | crowd | 0 |
 | door_open | 0 |
-| fire | 0 |
+| fire | 1 |
 | glass | 0 |
 | horn | 0 |
 | hospital | 0 |
@@ -126,12 +126,12 @@ _Updated 2026-12-31 16:43 IST by `tracker.py`. Source of truth for what is made,
 | lift_hum | 0 |
 | night | 0 |
 | office | 0 |
-| phone_ring | 0 |
-| river | 0 |
+| phone_ring | 1 |
+| river | 1 |
 | siren | 0 |
-| splash | 0 |
+| splash | 1 |
 | traffic | 0 |
-| wind | 0 |
+| wind | 1 |
 | rain | 2 |
 | storm | 1 |
 | thunder | 1 |

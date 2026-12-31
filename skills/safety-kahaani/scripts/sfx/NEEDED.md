@@ -1,5 +1,8 @@
 # Sound effects for Raat Ki Kahaani / POV Safety
 
+**Quickest:** `python fetch_sfx.py` downloads suitable free recordings for every empty folder from Wikimedia
+Commons and writes the credits to `sfx/CREDITS.md`. Listen to them before a render goes out.
+
 Drop real recordings (`.ogg`, `.wav`, `.mp3`, `.flac`) into the folder named for the sound. The renderer
 (`sfx.py`) picks them up on the next render; nothing else to change. A folder with no file stays silent.
 Use files you are allowed to use in YouTube videos (CC0 from Freesound, Mixkit, Pixabay sound effects, YouTube Audio

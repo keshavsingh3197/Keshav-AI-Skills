@@ -21,13 +21,20 @@ after 13:30 IST run `python daily.py` in the studio folder (also in `skills/safe
 ## The owner's rules (keep them)
 
 1. **Characters speak the story.** Narrator only asks the two "aap kya karte?" questions and reads the lesson at the end.
-2. **Vary the feel:** thriller, emotion, suspense, drama, light comedy. Never two stories on the same topic.
-3. **Real sound only.** Recorded effects from `scripts/sfx/<kind>/` or the CC0 Rangmanch set. Never synthesized
-   whooshes or thuds ("dhoos dhoos" / "fus fus" was rejected). A missing kind stays silent.
+2. **Every story is a new concept** and the feel varies (thriller, emotion, suspense, drama, light comedy). Run
+   `python storyboard.py --topics` before inventing one; `storyboard.py` refuses a repeat (same main topic, or two
+   shared specific tags). `--allow-similar` only when the owner asks for a sequel.
+3. **Real sound only.** Recorded effects from `scripts/sfx/<kind>/` or the CC0 files bundled in this repo (Rangmanch
+   and comedy skills). Never synthesized whooshes or thuds ("dhoos dhoos" / "fus fus" was rejected). **If a kind a story
+   needs is empty, download it** with `python fetch_sfx.py` (Wikimedia Commons; public domain / CC0 first, CC BY with
+   the credit in `sfx/CREDITS.md` and the video description). Listen before using. Nothing suitable = it stays silent.
 4. **Scenes must match:** day scenes show a day window and no night clock. Poses read naturally (no "hands up").
 5. **Storyboard and frame check before every render**, then look at `qa_sheet.png` and `thumb.jpg`.
 6. **Nothing is uploaded or scheduled without the owner's OK** for that batch.
-7. Safety advice must be correct and current (helplines: 112, 108, 101, 1930 cyber, 1912 electricity).
+7. Safety advice must be correct and current (helplines: 112, 108, 101, 1930 cyber, 1912 electricity, 1906 LPG).
+8. **Improve the generator every run.** Fix or add one thing per session (start from the latest `qa_sheet.png`), fix
+   the cause in the scripts, and log it in
+   [`skills/safety-kahaani/references/improvements.md`](../../skills/safety-kahaani/references/improvements.md).
 
 ## Resume on a new computer
 
@@ -59,6 +66,10 @@ dotnet run --no-build --project <cli csproj> -- schedule --channel <channel id> 
   --video out/<slug>/video.mp4 --thumb out/<slug>/thumb.jpg --meta out/<slug>/schedule_meta.json \
   --publish-at 2027-01-15T21:00:00+05:30 > out/<slug>/schedule_result.txt
 python tracker.py --out <Keshav-AI-Skills>/projects/keshav-anim-ff
+python daily.py [--render 2]                   # today's checks / schedule commands / next renders
+python storyboard.py --topics                  # every story's concept (read before a new idea)
+python storyboard.py <slug> --queue YYYY-MM-DD # storyboard + uniqueness check + add to the 21:00 queue
+python fetch_sfx.py [--dry-run] [--kind horn]  # fill empty sound folders (Commons, credits kept)
 ```
 
 After every render or upload: run `tracker.py`, copy any changed `stories.py` / storyboards into
@@ -66,8 +77,17 @@ After every render or upload: run `tracker.py`, copy any changed `stories.py` / 
 
 ## Adding the next story
 
-1. Pick a topic not already in `TRACKER.md` (all titles are listed there).
-2. Write `storyboards/<slug>.md`, then the scenes in `stories.py` (copy the shape of the last story; helpers `ghar`,
-   `flat`, `close`, `call`, `room`, `roof`...). Backgrounds and props are listed in
-   `skills/safety-kahaani/references/scene_reference.md`.
-3. Add it to `longform_manifest.json` with the next free 21:00 date, run `--stills`, check, then queue the render.
+1. Read `python storyboard.py --topics` and pick a concept that is not there (new hazard, place and people).
+2. Write the scenes in `stories.py` (copy the shape of the last story; helpers `ghar`, `close`, `call`, `room`,
+   `rasoi`, `parked`, `khaana`, `gali_paani`...). Backgrounds and props: `skills/safety-kahaani/references/scene_reference.md`.
+3. `python -u longform.py <slug> --stills` and look at every still (captions are drawn on them too).
+4. `python storyboard.py <slug> --queue <next free date>` (stops if the concept repeats), then add a row to
+   `DAILY_RUN.md`, run `tracker.py`, copy changed files into the skill, commit and push.
+5. If the story uses a sound kind with no file, run `python fetch_sfx.py --kind <kind>`.
+
+## Where things stand (31 Dec 2026)
+
+- RK-01..04 scheduled (2–5 Jan). RK-05..07 rendered and being re-rendered with the fixed choice screen and new sounds;
+  they still need the owner's check before scheduling for 6–8 Jan.
+- RK-08..35 written (storyboards + scenes, stills checked), queued 9 Jan – 5 Feb, waiting for voices (2 a day).
+- The skill's work is on branch `feat/safety-kahaani-skill`, open PR #3 (PR #2 is merged).
