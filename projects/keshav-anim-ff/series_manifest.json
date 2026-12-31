@@ -1,0 +1,97 @@
+{
+  "series": "POV Safety",
+  "channel": {
+    "title": "KESHAV ANIM FF",
+    "handle": "@keshav-anim-ff",
+    "id": "UC9k7WYGuPndYSpmdTUWr7eA"
+  },
+  "slot_ist": "12:30",
+  "note": "Comedy series on this channel uses 19:00 IST; keep POV Safety at 12:30 IST so they never collide.",
+  "episodes": [
+    {
+      "slug": "ep01_cooker",
+      "youtube_video_id": "_tV86HUYSck",
+      "scheduled_ist": "2027-01-01T12:30:00+05:30"
+    },
+    {
+      "slug": "ep02_phone_battery",
+      "youtube_video_id": "XwNm5imY978",
+      "scheduled_ist": "2027-01-02T12:30:00+05:30"
+    },
+    {
+      "slug": "ep03_burn",
+      "youtube_video_id": "xweGcmpbEhI",
+      "scheduled_ist": "2027-01-03T12:30:00+05:30"
+    },
+    {
+      "slug": "ep04_nosebleed",
+      "youtube_video_id": "ZLF_wncd8UY",
+      "scheduled_ist": "2027-01-04T12:30:00+05:30"
+    },
+    {
+      "slug": "ep05_otp_scam",
+      "youtube_video_id": "yluwtVvpKcY",
+      "scheduled_ist": "2027-01-05T12:30:00+05:30"
+    },
+    {
+      "slug": "ep06_snake_bite",
+      "youtube_video_id": "ma1kGB4lpzk",
+      "scheduled_ist": "2027-01-06T12:30:00+05:30"
+    },
+    {
+      "slug": "ep07_accident_helmet",
+      "youtube_video_id": "vcb7xWfEzB0",
+      "scheduled_ist": "2027-01-07T12:30:00+05:30"
+    },
+    {
+      "slug": "ep08_button_battery",
+      "youtube_video_id": "URsnRi5y950",
+      "scheduled_ist": "2027-01-08T12:30:00+05:30"
+    },
+    {
+      "slug": "ep09_heart_attack",
+      "youtube_video_id": "a_KZtVXu6jg",
+      "scheduled_ist": "2027-01-09T12:30:00+05:30"
+    },
+    {
+      "slug": "ep10_seizure",
+      "youtube_video_id": "mfQqn4QZDsg",
+      "scheduled_ist": "2027-01-10T12:30:00+05:30"
+    },
+    {
+      "slug": "ep11_ghar_mein_koi",
+      "youtube_video_id": null,
+      "scheduled_ist": "2027-01-11T12:30:00+05:30"
+    },
+    {
+      "slug": "ep12_peeke_mat_chalao",
+      "youtube_video_id": "CnPEiGEz7Z8",
+      "scheduled_ist": "2027-01-12T12:30:00+05:30"
+    },
+    {
+      "slug": "ep13_gale_mein_atka",
+      "youtube_video_id": "OhKezFPRj1Y",
+      "scheduled_ist": "2027-01-13T12:30:00+05:30"
+    },
+    {
+      "slug": "ep14_digital_arrest",
+      "youtube_video_id": "KvdJuyILh34",
+      "scheduled_ist": "2027-01-14T12:30:00+05:30"
+    },
+    {
+      "slug": "ep15_gas_ki_smell",
+      "youtube_video_id": "1etnmBrNKkY",
+      "scheduled_ist": "2027-01-15T12:30:00+05:30"
+    },
+    {
+      "slug": "ep16_code_word",
+      "youtube_video_id": "Jt3tzm4-MH4",
+      "scheduled_ist": "2027-01-16T12:30:00+05:30"
+    },
+    {
+      "slug": "ep17_lakwa_ke_lakshan",
+      "youtube_video_id": "pqqaqbwh72g",
+      "scheduled_ist": "2027-01-17T12:30:00+05:30"
+    }
+  ]
+}

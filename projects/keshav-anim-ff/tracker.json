@@ -1,0 +1,257 @@
+{
+ "updated": "2026-12-31 12:24 IST",
+ "raat_ki_kahaani": [
+  {
+   "n": "RK-01",
+   "slug": "rk01_gps_shortcut_underpass",
+   "title": "Raat 11:40, GPS Ne Paani Bhare Underpass Ka Shortcut Dikhaya: Gaadi Nikaloge Ya Waapas Mudoge? 😱",
+   "lines": 47,
+   "planned": "2027-01-02T21:00:00+05:30",
+   "voice_model": "gemini-3.8-flash-tts",
+   "status": "rendered",
+   "video_id": null,
+   "next": "frames check + schedule (last try: Unhandled exception. AnimStudio.Infrastructure.Publishing.YouTubePublishException: This server has used its YouTube API )"
+  },
+  {
+   "n": "RK-02",
+   "slug": "rk02_aag_9th_floor",
+   "title": "Raat 2:15, 9th Floor Pe Aag: Lift Loge Ya Seedhi? 😱🔥",
+   "lines": 32,
+   "planned": "2027-01-03T21:00:00+05:30",
+   "voice_model": "gemini-3.8-flash-lite-tts",
+   "status": "rendered",
+   "video_id": null,
+   "next": "frames check + schedule"
+  },
+  {
+   "n": "RK-03",
+   "slug": "rk03_highway_pe_madad",
+   "title": "Raat 1:10, Highway Pe Aurat Madad Maang Rahi Hai: Rukoge Ya Nahi? 😨🚗",
+   "lines": 28,
+   "planned": "2027-01-04T21:00:00+05:30",
+   "voice_model": "gemini-3.8-flash-lite-tts",
+   "status": "rendered",
+   "video_id": null,
+   "next": "frames check + schedule"
+  },
+  {
+   "n": "RK-04",
+   "slug": "rk04_darwaze_pe_dastak",
+   "title": "Raat 12:20, Darwaze Pe 'Bijli Wala': Khologe Ya Nahi? 😱🚪",
+   "lines": 25,
+   "planned": "2027-01-05T21:00:00+05:30",
+   "voice_model": "gemini-3.8-flash-lite-tts",
+   "status": "rendered",
+   "video_id": null,
+   "next": "frames check + schedule"
+  },
+  {
+   "n": "RK-05",
+   "slug": "rk05_nadi_mein_dost",
+   "title": "Shaam 6 Baje, Dost Nadi Mein Doob Raha Hai: Kood Ke Bachaoge? 😢🌊",
+   "lines": 27,
+   "planned": "2027-01-06T21:00:00+05:30",
+   "voice_model": "gemini-3.8-flash-lite-tts",
+   "status": "needs voices",
+   "video_id": null,
+   "next": "11 voice lines failed (quota); re-run render after 13:30 IST"
+  },
+  {
+   "n": "RK-06",
+   "slug": "rk06_lift_mein_band",
+   "title": "Raat 10:40, Lift Beech Mein Atak Gayi: Darwaza Kholke Koodoge? 😰🛗",
+   "lines": 21,
+   "planned": "2027-01-07T21:00:00+05:30",
+   "voice_model": "gemini-3.8-flash-lite-tts",
+   "status": "storyboard + scenes",
+   "video_id": null,
+   "next": "voices + render"
+  },
+  {
+   "n": "RK-07",
+   "slug": "rk07_mele_mein_gudiya",
+   "title": "Mele Mein Gudiya Kho Gayi: Anjaan Uncle Ke Saath Jaayegi? 😢🎡",
+   "lines": 23,
+   "planned": "2027-01-08T21:00:00+05:30",
+   "voice_model": "gemini-3.8-flash-lite-tts",
+   "status": "storyboard + scenes",
+   "video_id": null,
+   "next": "voices + render"
+  },
+  {
+   "n": "RK-08",
+   "slug": "rk08_angithi_wali_raat",
+   "title": "Band Kamre Mein Angithi: Subah Uthoge? 😨🔥",
+   "lines": 24,
+   "planned": "2027-01-09T21:00:00+05:30",
+   "voice_model": "gemini-3.8-flash-lite-tts",
+   "status": "storyboard + scenes",
+   "video_id": null,
+   "next": "voices + render"
+  },
+  {
+   "n": "RK-09",
+   "slug": "rk09_kohre_mein_expressway",
+   "title": "Subah 5:50, Kohre Mein Expressway: Overtake Karoge? 😱🌫️",
+   "lines": 20,
+   "planned": "2027-01-10T21:00:00+05:30",
+   "voice_model": "gemini-3.8-flash-lite-tts",
+   "status": "storyboard + scenes",
+   "video_id": null,
+   "next": "voices + render"
+  },
+  {
+   "n": "RK-10",
+   "slug": "rk10_loan_app_ka_jaal",
+   "title": "5,000 Ka Loan, 12,000 Ki Dhamki: Rahul Chhupayega Ya Batayega? 😰📱",
+   "lines": 23,
+   "planned": "2027-01-11T21:00:00+05:30",
+   "voice_model": "gemini-3.8-flash-lite-tts",
+   "status": "storyboard + scenes",
+   "video_id": null,
+   "next": "voices + render"
+  },
+  {
+   "n": "RK-11",
+   "slug": "rk11_bucket_mein_rod",
+   "title": "Subah 6:30, Bucket Mein Rod: Gudiya Ko Current! Pakdoge Ya Switch? 😱⚡",
+   "lines": 18,
+   "planned": "2027-01-12T21:00:00+05:30",
+   "voice_model": "gemini-3.8-flash-lite-tts",
+   "status": "storyboard + scenes",
+   "video_id": null,
+   "next": "voices + render"
+  }
+ ],
+ "pov_shorts": [
+  {
+   "slug": "ep01_cooker",
+   "video_id": "_tV86HUYSck",
+   "planned": "2027-01-01T12:30:00+05:30",
+   "status": "scheduled"
+  },
+  {
+   "slug": "ep02_phone_battery",
+   "video_id": "XwNm5imY978",
+   "planned": "2027-01-02T12:30:00+05:30",
+   "status": "scheduled"
+  },
+  {
+   "slug": "ep03_burn",
+   "video_id": "xweGcmpbEhI",
+   "planned": "2027-01-03T12:30:00+05:30",
+   "status": "scheduled"
+  },
+  {
+   "slug": "ep04_nosebleed",
+   "video_id": "ZLF_wncd8UY",
+   "planned": "2027-01-04T12:30:00+05:30",
+   "status": "scheduled"
+  },
+  {
+   "slug": "ep05_otp_scam",
+   "video_id": "yluwtVvpKcY",
+   "planned": "2027-01-05T12:30:00+05:30",
+   "status": "scheduled"
+  },
+  {
+   "slug": "ep06_snake_bite",
+   "video_id": "ma1kGB4lpzk",
+   "planned": "2027-01-06T12:30:00+05:30",
+   "status": "scheduled"
+  },
+  {
+   "slug": "ep07_accident_helmet",
+   "video_id": "vcb7xWfEzB0",
+   "planned": "2027-01-07T12:30:00+05:30",
+   "status": "scheduled"
+  },
+  {
+   "slug": "ep08_button_battery",
+   "video_id": "URsnRi5y950",
+   "planned": "2027-01-08T12:30:00+05:30",
+   "status": "scheduled"
+  },
+  {
+   "slug": "ep09_heart_attack",
+   "video_id": "a_KZtVXu6jg",
+   "planned": "2027-01-09T12:30:00+05:30",
+   "status": "scheduled"
+  },
+  {
+   "slug": "ep10_seizure",
+   "video_id": "mfQqn4QZDsg",
+   "planned": "2027-01-10T12:30:00+05:30",
+   "status": "scheduled"
+  },
+  {
+   "slug": "ep11_ghar_mein_koi",
+   "video_id": null,
+   "planned": "2027-01-11T12:30:00+05:30",
+   "status": "rendered"
+  },
+  {
+   "slug": "ep12_peeke_mat_chalao",
+   "video_id": "CnPEiGEz7Z8",
+   "planned": "2027-01-12T12:30:00+05:30",
+   "status": "scheduled"
+  },
+  {
+   "slug": "ep13_gale_mein_atka",
+   "video_id": "OhKezFPRj1Y",
+   "planned": "2027-01-13T12:30:00+05:30",
+   "status": "scheduled"
+  },
+  {
+   "slug": "ep14_digital_arrest",
+   "video_id": "KvdJuyILh34",
+   "planned": "2027-01-14T12:30:00+05:30",
+   "status": "scheduled"
+  },
+  {
+   "slug": "ep15_gas_ki_smell",
+   "video_id": "1etnmBrNKkY",
+   "planned": "2027-01-15T12:30:00+05:30",
+   "status": "scheduled"
+  },
+  {
+   "slug": "ep16_code_word",
+   "video_id": "Jt3tzm4-MH4",
+   "planned": "2027-01-16T12:30:00+05:30",
+   "status": "scheduled"
+  },
+  {
+   "slug": "ep17_lakwa_ke_lakshan",
+   "video_id": "pqqaqbwh72g",
+   "planned": "2027-01-17T12:30:00+05:30",
+   "status": "scheduled"
+  }
+ ],
+ "sound_kinds": {
+  "alarm_bell": 0,
+  "brakes": 0,
+  "cough": 0,
+  "crash": 0,
+  "crowd": 0,
+  "door_open": 0,
+  "fire": 0,
+  "glass": 0,
+  "horn": 0,
+  "hospital": 0,
+  "knock": 1,
+  "lift_ding": 0,
+  "lift_hum": 0,
+  "night": 0,
+  "office": 0,
+  "phone_ring": 0,
+  "river": 0,
+  "siren": 0,
+  "splash": 0,
+  "traffic": 0,
+  "wind": 0,
+  "rain": 2,
+  "storm": 1,
+  "thunder": 1,
+  "thud": 1
+ }
+}

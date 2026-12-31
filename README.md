@@ -6,6 +6,7 @@ including the checks and stops a careful person would add. The showcase site let
 | skill | what it makes | folder |
 |---|---|---|
 | **Rangmanch** (रंगमंच) | Short devotional katha films on a hand-made paper stage: script, Granth check, voice, word-timed captions, a storyboard gate, render, real sound, −14 LUFS master and a QA score. Hindi or English, 9:16 and/or 16:9. | [`skills/rangmanch`](skills/rangmanch) |
+| **Safety Kahaani** | Flat 2D Hindi safety story videos for YouTube, drawn in code: long "Raat Ki Kahaani" family stories (16:9) and "POV Safety" shorts (9:16), with spoken dialogue (Gemini TTS via AnimStudio), choice cards, lesson cards, real sound effects, thumbnails and a production tracker. | [`skills/safety-kahaani`](skills/safety-kahaani) |
 
 ## Install a skill
 1. Download `<skill>.zip` from the showcase site (or build it yourself, see below).
@@ -41,6 +42,10 @@ python -I -X utf8 tools/make_previews.py
 Put it in `skills/<name>/` with a `SKILL.md` whose front matter has `name:` and `description:`. The build zips it
 automatically. Add a card to `site/index.html` and, if you like, a page like `site/rangmanch.html`. A skill with
 `scripts/catalog.py --json` gets its name list published for the page's explorer.
+
+## Project trackers
+`projects/<channel>/TRACKER.md` records what each channel has made, what is left and what is scheduled, so work can
+continue from any computer or account. Regenerate it with `skills/safety-kahaani/scripts/tracker.py`.
 
 ## Licences of bundled assets
 Rangmanch ships fonts under the SIL Open Font Licence 1.1 (texts beside each font) and sound recordings under CC0 1.0
