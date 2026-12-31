@@ -1,13 +1,23 @@
 # Hand-off: OMKAR SHIV Bhakti (Bhakti Katha films)
 
 Live state: [`TRACKER.md`](TRACKER.md) / [`tracker.json`](tracker.json), or the site's `tracker.html` page
-(pick **OMKAR SHIV Bhakti**). Made with the [`rangmanch`](../../skills/rangmanch/SKILL.md) skill.
+(pick **OMKAR SHIV Bhakti**). Made with the [`rangmanch`](../../skills/rangmanch/SKILL.md) skill; tracked with the
+[`project-tracker`](../../skills/project-tracker/SKILL.md) skill.
 
 | | |
 |---|---|
 | Channel | **OMKAR SHIV Bhakti** · `@omkarshivbhakti` · `UChEkPFnexqQTL0aPqcmwlMw` |
-| Series | Bhakti Katha, one film a day at **07:00 IST** (from 2027-01-01) |
-| Working folder | the owner's films folder (on the owner's PC: `D:\Films\`), with its own `HANDOVER.md` and `_tools/` |
+| Series | Bhakti Katha, one film a day at **07:00 IST** (from 2027-01-01; order and dates in [`films/series.json`](films/series.json)) |
+| Voice | Gemini TTS `gemini-3.8-flash-lite-tts`, voice **Orus**, Hindi (owner approved) |
+| Everything to continue | [`films/`](films/) — tools, every film's script, granth check and plan, and the full [`films/HANDOVER.md`](films/HANDOVER.md) |
+
+## Start here in a new session or account
+
+1. Read [`films/HANDOVER.md`](films/HANDOVER.md): steps, commands, engine lessons, how to add the next batch.
+2. The films folder on the owner's computer holds the media (voice, drafts, finals). On a new computer, copy
+   `projects/omkar-shiv-bhakti/films/` anywhere, create `paths.local.json` there (see HANDOVER; never commit it),
+   set `GEMINI_API_KEY` in the environment, and re-voice/re-render: every film can be rebuilt from its files here.
+3. Restart the two background jobs (`_tools/voice_queue.py`, `_tools/auto.py`) as HANDOVER says. They skip finished work.
 
 ## The owner's rules (keep them)
 
@@ -18,17 +28,20 @@ Live state: [`TRACKER.md`](TRACKER.md) / [`tracker.json`](tracker.json), or the 
 3. Voice Hindi (Gemini, voice Orus, one model per series), captions Hindi Devanagari.
 4. Length = the complete katha. **16:9 when the final film is over 2 minutes**, otherwise 9:16.
 5. Nothing is uploaded without the owner's OK; if channel access expires, ask the owner to reconnect it.
+6. When the voice quota is out, keep creating: picture-only drafts, marked "audio pending"; the autopilot adds voice,
+   music and sfx, renders and schedules once the quota returns.
 
-## How it is tracked
+## Keeping this copy current
 
-- The films folder's `_tools/track.py --channel` writes its `TRACKER.md`.
-- Copy it here and rebuild the JSON so the dashboard and other tools see it:
+From the films folder, after every batch or status change:
 
 ```bash
-cp <films folder>/TRACKER.md projects/omkar-shiv-bhakti/TRACKER.md
-python -I -X utf8 skills/project-tracker/scripts/import_films_tracker.py projects/omkar-shiv-bhakti/TRACKER.md \
-  --out projects/omkar-shiv-bhakti
+python -I -X utf8 _tools/export_repo.py <Keshav-AI-Skills checkout>
 ```
 
-- When the voice quota is out, films are drafted picture-only and marked "needs voices"; the films folder's
-  `voice_queue.py` / `auto.py` add voice, render and schedule them once the quota returns.
+It copies tools, scripts, plans, the handover and the tracker into `films/`, refuses anything holding a computer path,
+the AnimStudio id or a key, and rebuilds `TRACKER.md` / `tracker.json` here. Then check and commit:
+
+```bash
+python -I -X utf8 skills/project-tracker/scripts/tracker_status.py --check
+```

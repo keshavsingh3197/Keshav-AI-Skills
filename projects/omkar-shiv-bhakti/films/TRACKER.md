@@ -1,0 +1,46 @@
+# Bhakti Katha tracker — OMKAR SHIV Bhakti (@omkarshivbhakti)
+
+Updated 2026-12-31 14:34 IST by _tools/track.py. Voice 'estimate' = planned on estimated
+timing; the film is re-boarded on the real voice before rendering.
+
+| # | Film | Publish (07:00 IST) | Video | Audio | Voice timing | Board | File | Length | QA | Meta | YouTube | Next |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 01 | govardhan | 2027-01-01 | final | voice + music + sfx | real | yes | govardhan_16x9.mp4 | 137.6 s | - | yes | scheduled | done |
+| 02 | narasimha_prahlad | 2027-01-02 | final | voice + music + sfx | real | yes | narasimha_prahlad_16x9.mp4 | 124.1 s | 97 | yes | scheduled | done |
+| 03 | gajendra_moksha | 2027-01-03 | final | voice + music + sfx | real | yes | gajendra_moksha_16x9.mp4 | 121.7 s | 94 | yes | scheduled RP9mnK-TN-U | done |
+| 04 | sanjeevani | 2027-01-04 | final | voice + music + sfx | real | yes | sanjeevani_9x16.mp4 | 113.4 s | 97 | yes | scheduled | done |
+| 05 | durga_mahishasur | 2027-01-05 | final | voice + music + sfx | real | yes | durga_mahishasur_16x9.mp4 | 121.5 s | 97 | yes | scheduled | done |
+| 06 | sudama | 2027-01-06 | final | voice + music + sfx | real | yes | sudama_16x9.mp4 | 121.6 s | 94 | yes | scheduled | done |
+| 07 | dhruv | 2027-01-07 | final | voice + music + sfx | real | yes | dhruv_16x9.mp4 | 124.4 s | 94 | yes | scheduled | done |
+| 08 | shabari | 2027-01-08 | final | voice + music + sfx | real | yes | shabari_16x9.mp4 | 121.6 s | 97 | yes | scheduled | done |
+| 09 | samudra_manthan | 2027-01-09 | final | voice + music + sfx | real | yes | samudra_manthan_16x9.mp4 | 132.3 s | 97 | yes | scheduled n5tqyxHl2K0 | done |
+| 10 | kevat | 2027-01-10 | draft (picture only) | PENDING: voice, music, sfx | estimate | yes (estimated) | - | - | - | - | - | voice (then final render + schedule, automatic) |
+| 11 | gita_kurukshetra | 2027-01-11 | draft (picture only) | PENDING: voice, music, sfx | estimate | yes (estimated) | - | - | - | - | - | voice (then final render + schedule, automatic) |
+| 12 | vaman_bali | 2027-01-12 | draft (picture only) | PENDING: voice, music, sfx | estimate | yes (estimated) | - | - | - | - | - | voice (then final render + schedule, automatic) |
+| 13 | kaliya_daman | 2027-01-13 | draft (picture only) | PENDING: voice, music, sfx | estimate | yes (estimated) | - | - | - | - | - | voice (then final render + schedule, automatic) |
+| 14 | ajamil | 2027-01-14 | draft (picture only) | PENDING: voice, music, sfx | estimate | yes (estimated) | - | - | - | - | - | voice (then final render + schedule, automatic) |
+| 15 | ganga_avataran | 2027-01-15 | draft (picture only) | PENDING: voice, music, sfx | estimate | yes (estimated) | - | - | - | - | - | voice (then final render + schedule, automatic) |
+| 16 | ram_setu | 2027-01-16 | draft (picture only) | PENDING: voice, music, sfx | estimate | yes (estimated) | - | - | - | - | - | voice (then final render + schedule, automatic) |
+| 17 | hanuman_ram_milan | 2027-01-17 | draft (picture only) | PENDING: voice, music, sfx | estimate | yes (estimated) | - | - | - | - | - | voice (then final render + schedule, automatic) |
+| 18 | bharat_paduka | 2027-01-18 | draft (picture only) | PENDING: voice, music, sfx | estimate | yes (estimated) | - | - | - | - | - | voice (then final render + schedule, automatic) |
+| 19 | shiv_parvati | 2027-01-19 | draft (picture only) | PENDING: voice, music, sfx | estimate | yes (estimated) | - | - | - | - | - | voice (then final render + schedule, automatic) |
+| 20 | ganesh_parikrama | 2027-01-20 | draft (picture only) | PENDING: voice, music, sfx | estimate | yes (estimated) | - | - | - | - | - | voice (then final render + schedule, automatic) |
+| 21 | damodar_leela | 2027-01-21 | draft (picture only) | PENDING: voice, music, sfx | estimate | yes (estimated) | - | - | - | - | - | voice (then final render + schedule, automatic) |
+| 22 | krishna_janm | 2027-01-22 | draft (picture only) | PENDING: voice, music, sfx | estimate | yes (estimated) | - | - | - | - | - | voice (then final render + schedule, automatic) |
+| 23 | bal_hanuman | 2027-01-23 | draft (picture only) | PENDING: voice, music, sfx | estimate | yes (estimated) | - | - | - | - | - | voice (then final render + schedule, automatic) |
+| 24 | ahalya_uddhar | 2027-01-24 | draft (picture only) | PENDING: voice, music, sfx | estimate | yes (estimated) | - | - | - | - | - | voice (then final render + schedule, automatic) |
+| 25 | dhanush_bhang | 2027-01-25 | draft (picture only) | PENDING: voice, music, sfx | estimate | yes (estimated) | - | - | - | - | - | voice (then final render + schedule, automatic) |
+| 26 | nachiketa | 2027-01-26 | draft (picture only) | PENDING: voice, music, sfx | estimate | yes (estimated) | - | - | - | - | - | voice (then final render + schedule, automatic) |
+| 27 | jatayu | 2027-01-27 | draft (picture only) | PENDING: voice, music, sfx | estimate | yes (estimated) | - | - | - | - | - | voice (then final render + schedule, automatic) |
+| 28 | ashok_vatika | 2027-01-28 | draft (picture only) | PENDING: voice, music, sfx | estimate | yes (estimated) | - | - | - | - | - | voice (then final render + schedule, automatic) |
+| 29 | draupadi_akshay_patra | 2027-01-29 | draft (picture only) | PENDING: voice, music, sfx | estimate | yes (estimated) | - | - | - | - | - | voice (then final render + schedule, automatic) |
+| 30 | vibhishan_sharan | 2027-01-30 | draft (picture only) | PENDING: voice, music, sfx | estimate | yes (estimated) | - | - | - | - | - | voice (then final render + schedule, automatic) |
+| 31 | savitri_satyavan | 2027-01-31 | draft (picture only) | PENDING: voice, music, sfx | estimate | yes (estimated) | - | - | - | - | - | voice (then final render + schedule, automatic) |
+
+9 of 31 scheduled.
+
+## How it runs
+- Voices: `_tools/voice_queue.py` (Gemini lite, Orus), log `_voice_queue.log`; retries every 10 min while Google limits.
+- Autopilot: `_tools/auto.py`, log `_auto.log`: cards, board on the real voice, render, QA (remaster once),
+  metadata, schedule on OMKAR SHIV Bhakti, this tracker. A film that fails is listed under 'Needs a person'.
+- If YouTube says access expired: reconnect (PENDING_UPLOADS.md step 1), then run `schedule_katha.ps1`.

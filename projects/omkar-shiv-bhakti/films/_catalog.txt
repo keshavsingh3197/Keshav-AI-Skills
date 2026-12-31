@@ -1,0 +1,48 @@
+
+SKIES (52)
+  amber, asur_hall, ayodhya, battle, before_dawn, bhor, black, cave, chandni, court, dark, dawn, day, dusk, ember, fire, first_light, himalaya_night, kailash, kshir, kshir_sagar, kurukshetra, lake, lotus, maidan, milk, moon, moonlight, moonlit, nag_lok, naga_lok, naglok, naya_din, night, patal, patal_lok, patala, predawn, sanjh, sea, shivir, snow, storm, subah, sunrise, sunset, teal, teal_sea, toofan, underworld, vaikuntha, void
+
+PEOPLE (117)
+  archer, arjun, arjuna, bholenath, boy, buffalo_demon, child, demon, durga, durga_ma, durga_maa, ganapati, ganesh, ganesha, ganpati, garud, garuda, girl, hanumaan, hanuman, hiranyakashipu, hiranyakashyap, hiranyakashyapu, hiranyakashyipu, indian_warrior, indrajeet, indrajit, kanha, karn, karna, ketu, king, krishn, krishna, kush, kusha, lakshman, lakshman_exile, lakshman_vanvas, lakshmana, lakshmi, lav, lava, laxman, laxman_exile, laxmi, laxmiji, luv, maa_durga, mahadev, mahisasur, mahishasur, mahishasura, man, meghnad, meghnath, messenger, mohini, monkey_soldier, narasimh, narasimha, narayan, narayana, narsimha, narsingh, nidra, nidra_devi, nrisimha, old_man, oldman, parvathi, parvati, prahalad, prahlad, prahlada, queen, raam, raavan, rakshas, rakshasa, ram, ram_exile, ram_vanvas, rama, rama_exile, ravan, ravana, sage, seeta, shani, shani_dev, shanidev, shankar, sherawali, shiva, sita, soldier, sushen, sushena, uma, urmila, vaidya, valmiki, valmiki_rishi, vanar, vanara, villager, vinayak, vishnu, vishnuji, warrior, woman, yama, yamaraj, yamaraja, yamraj, yoganidra
+
+ANIMALS (37)
+  buffalo, bull, camel, chariot, crocodile, crow, deer, durga_lion, eagle, elephant, gaja, gajendra, golden_deer, horse, jatayu, kaka, lion, mahisha, makara, maricha, mouse, mushak, mushika, nandi, rahu, rath, ratha, sesh, sher, shesha, sheshnag, sheshnag5, sheshnaga, simha, snake, vasuki, vulture
+
+RIDEABLE (14)
+  buffalo, bull, camel, chariot, durga_lion, elephant, gaja, gajendra, horse, mahisha, rath, ratha, sher, simha
+
+PIECES (174)
+  anguthi, arch, army, ashram, asur_hall, ayodhya, ayodhya_v, bank, banner, banyan, banyan_tree, big_moon, birds, boat, bolt, bonfire, brazier, bridge, camp, campfire, chain, chains, city_gate, citygate, cloud, cloud_row, clouds, court, crack, crack_light, darar, darbar, dawn_sun, demon_hall, desert, desert_dunes, dharmakshetra, door, drona, dronagiri, dronagiri_slope, dunes, dust, dwar, dwar_v, fall_ring, falling_ring, fg, fire, flag, floor, floor_crack, flower, flowers, foreground, front, full_moon, gate, ground, ground_mist, hall, heap_of_rings, herb, herb_field, herbs, hills, himalaya, himalaya_range, himalayas, hiranya_hall, hut, kaavad_v, kailasa, kailash, katha_box, khamba, ksheer_sagar, kshir_sagar, kurukshetra, kurukshetra_field, lake, lamp, lanka, lanka_city, lanka_hall, lanka_throne, leaf_hut, lightning, lotus_lake, milk_ocean, mist, moon, moon_disc, moons, mount_kailash, mountain, mountain_range, mountains, nag_lok, naga_lok, nameplate, ocean_of_milk, oil_lamp, palace, palace_door, palace_gate, palm, panchavati, parnakuti, patal, patal_lok, patal_shaft, patal_v, patala, pillar, pond, pushpak, pushpak_vimana, pushpaka, rain, ram_court, ram_door, ram_dwar, ram_ring, ram_sabha, ram_setu, ravan_throne, reeds, ring, ring_heap, ring_mountain, ring_pile, rings, rings_v, rising_sun, river, river_waves, sabha_v, sanjeevani, sanjeevani_herb, sarovar, sea, setu, shadow_ground, shakti, shakti_bolt, ship, simhasan, smoke, spears, splitting_pillar, stage, stambha, star, stars, storm, sun, sunrise, suns, tent, throne, throne_room, torch, torches, tree, trees, underworld, vasuki_court, vasuki_v, vat, vimana, waves, yug_v, yuga_wheel
+
+ACTIONS (38)
+  bless, boat, bow, charge, close_eyes, draw_bow, drop_ring, enter_drop, enter_fade, enter_rise, exit_fade, fall, flap, fly, idle, kneel, lower_arm, nod, offer, open_eyes, plant, point, pound, pranam, raise_arm, rear, release, roar, sit_up, speak, stagger, stand, startle, strike, throw, trunk_swing, turn, walk
+
+CAMERA (8)
+  none, pan_left, pan_right, pull, push, rise, sink, still
+
+TRANSITIONS (5)
+  curtain_open, cut, dissolve, glide, slit
+
+CAPTIONS (4)
+  en_smallcaps, hindi, hinglish, none
+
+FORMATS (3)
+  16x9, 9x16, both
+
+STAGES (10): premium full backgrounds, alone in their shot
+  asur_hall          sky asur_hall  formats 9x16, 16x9
+  ayodhya            sky bhor/ayodhya formats 9x16
+  katha_box          sky court      formats 9x16
+  kurukshetra        sky kurukshetra/maidan/sanjh formats 9x16, 16x9
+  palace_gate        sky ayodhya/bhor/chandni formats 9x16, 16x9
+  patal_shaft        sky naglok     formats 9x16
+  ram_court          sky court      formats 9x16, 16x9
+  ring_mountain      sky naglok     formats 9x16
+  vasuki_court       sky naglok     formats 9x16
+  yuga_wheel         sky naglok     formats 9x16
+
+RESPECT: never fall, stagger, trip on
+  arjun, arjuna, bholenath, chariot, crow, durga, durga_lion, durga_ma, durga_maa, gaja, gajendra, ganapati, ganesh, ganesha, ganpati, garud, garuda, hanumaan, hanuman, jatayu, kaka, kanha, karn, karna, ketu, krishn, krishna, kush, kusha, lakshman, lakshman_exile, lakshman_vanvas, lakshmana, lakshmi, lav, lava, laxman, laxman_exile, laxmi, laxmiji, luv, maa_durga, mahadev, mohini, mouse, mushak, mushika, nandi, narasimh, narasimha, narayan, narayana, narsimha, narsingh, nidra, nidra_devi, nrisimha, parvathi, parvati, prahalad, prahlad, prahlada, raam, rahu, ram, ram_exile, ram_vanvas, rama, rama_exile, rath, ratha, seeta, sesh, shani, shani_dev, shanidev, shankar, sher, sherawali, shesha, sheshnag, sheshnag5, sheshnaga, shiva, simha, sita, uma, urmila, valmiki, valmiki_rishi, vasuki, vinayak, vishnu, vishnuji, vulture, yama, yamaraj, yamaraja, yamraj, yoganidra
+
+SFX (35)
+  bansuri, battle_low, bell, clack, cloth_swish, conch, conch_dark, curtain, cut, dhol, dissolve, drone_harmonium, drone_tanpura, drums_low, elephant_trumpet, fire_crackle, ghungroo, horse_whinny, lesson, rain, rope_creak, sarangi, sitar, slit, slit_riser, storm_wind, strike, swish, sword, tabla, thud, thunder, title, war_horn, wood_clack

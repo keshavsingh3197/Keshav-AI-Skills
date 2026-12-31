@@ -1,6 +1,6 @@
 # Bhakti Katha tracker — OMKAR SHIV Bhakti (@omkarshivbhakti)
 
-Updated 2026-12-31 14:17 IST by D:\Films\_tools\track.py. Voice 'estimate' = planned on estimated
+Updated 2026-12-31 14:34 IST by _tools/track.py. Voice 'estimate' = planned on estimated
 timing; the film is re-boarded on the real voice before rendering.
 
 | # | Film | Publish (07:00 IST) | Video | Audio | Voice timing | Board | File | Length | QA | Meta | YouTube | Next |
