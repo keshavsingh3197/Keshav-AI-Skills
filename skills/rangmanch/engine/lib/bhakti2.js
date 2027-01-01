@@ -1,9 +1,9 @@
 // rangmanch DEVOTIONAL PACK 2 (cast): Vishnu, Lakshmi, Garuda, Yama, Urmila, Nidra Devi, Ketu, Mohini, Luv, Kush,
 // Valmiki, Shani, Shiva, Parvati, Ganesha, Krishna in profile, plus their held items, heads and garments.
-// Loads after lib/myth.js, myth_sets.js and myth_war.js and only ADDS: every wrapper captures the function it
+// Loads after lib/bhakti1.js, bhakti1_sets.js and bhakti1_war.js and only ADDS: every wrapper captures the function it
 // replaces at load time and falls through to it, so pack 1 behaves exactly as before.
-// Front (darshan) and seated-meditation poses, the serpents and the new animals live in lib/myth2_rigs.js.
-// All gods and revered figures carry respect:true (no fall / trip; see myth.manifest.json). Our own cut-paper designs.
+// Front (darshan) and seated-meditation poses, the serpents and the new animals live in lib/bhakti2_rigs.js.
+// All gods and revered figures carry respect:true (no fall / trip; see bhakti1.manifest.json). Our own cut-paper designs.
 'use strict';
 
 // ---------- palette ----------
@@ -18,7 +18,7 @@ Object.assign(CLOTH, {
 });
 
 // ---------- the cast (profile) ----------
-const MYTH2_TYPES = {
+const BHAKTI2_TYPES = {
   vishnu: { costume: 'dhoti', dhotiColor: 'pitambar', border: 'oxblood', sashColor: 'saffron', headwear: 'mukut', crownH: 1.05, beard: 'none', held: 'gada', heldBack: 'padma', fourArms: ['chakra', 'shankh'], skin: 'vishnu_blue', face: 'calm', tilak: 'u', longHair: true, jewel: true, garland: true, respect: true, scale: 1.04, label: 'Vishnu' },
   lakshmi: { costume: 'dress', sari: true, color: 'lakshmi_red', pattern: 'buti', headwear: 'mukut', crownH: .55, beard: 'none', held: 'padma', skin: 'light', face: 'calm', female: true, jewel: true, respect: true, scale: .93, label: 'Lakshmi' },
   garuda: { costume: 'dhoti', dhotiColor: 'oxblood', border: 'pitambar', short: true, sashColor: 'pitambar', headwear: 'mukut', crownH: .5, beard: 'none', held: 'none', namaskar: true, skin: 'garuda', face: 'garuda', wings: true, jewel: true, respect: true, scale: 1.0, label: 'Garuda' },
@@ -36,7 +36,7 @@ const MYTH2_TYPES = {
   ganesha: { costume: 'dhoti', dhotiColor: 'ganesha_red', border: 'pitambar', short: true, sashColor: 'pitambar', headwear: 'mukut', crownH: .55, beard: 'none', held: 'modak', skin: 'ganesha', face: 'ganesha', belly: true, broad: true, jewel: true, respect: true, scale: .96, label: 'Ganesha' },
   krishna: { costume: 'dhoti', dhotiColor: 'pitambar', border: 'teal', sashColor: 'teal', headwear: 'peacock', beard: 'none', held: 'none', flute: true, skin: 'krishna_blue', face: 'calm', tilak: 'u', longHair: true, jewel: true, garland: true, respect: true, scale: .98, label: 'Krishna' },
 };
-Object.assign(PERSON_TYPES, MYTH2_TYPES);
+Object.assign(PERSON_TYPES, BHAKTI2_TYPES);
 Object.assign(PERSON_ALIAS, { narayan: 'vishnu', narayana: 'vishnu', vishnuji: 'vishnu', laxmi: 'lakshmi', laxmiji: 'lakshmi', garud: 'garuda', yamraj: 'yama', yamaraj: 'yama', yamaraja: 'yama', nidra_devi: 'nidra', yoganidra: 'nidra', lav: 'luv', lava: 'luv', kusha: 'kush', valmiki_rishi: 'valmiki', shanidev: 'shani', shani_dev: 'shani', mahadev: 'shiva', shankar: 'shiva', bholenath: 'shiva', parvathi: 'parvati', uma: 'parvati', ganesh: 'ganesha', ganpati: 'ganesha', ganapati: 'ganesha', vinayak: 'ganesha', kanha: 'krishna', krishn: 'krishna' });
 
 // ---------- held items (forearm-local: the hand is at (0,100); items point up, -y, from the hand) ----------
@@ -70,12 +70,16 @@ M2.manuscript = () => piece('M-70,-16 L70,-16 L70,10 L-70,10 Z', '#d9c08a', { cw
   '<path d="M-30,-20 V16 M30,-20 V16" stroke="#9c2a22" stroke-width="3"/><circle cx="-30" cy="-2" r="3" fill="#f0c75e"/><circle cx="30" cy="-2" r="3" fill="#f0c75e"/>';
 M2.damru = () => piece('M-20,-24 L20,-24 L4,0 L20,24 L-20,24 L-4,0 Z', '#8a5a2a', { cw: 3, extra: '<path d="M-20,-24 L20,-24 M-20,24 L20,24" stroke="#efe4c8" stroke-width="4"/><path d="M-10,-24 L6,0 L-10,24 M10,-24 L-6,0 L10,24" stroke="#3a2410" stroke-width="1.4" fill="none"/>' }) +
   '<path d="M-4,0 C-20,8 -26,22 -22,36 M4,0 C16,10 20,24 16,38" stroke="#9c2a22" stroke-width="3" fill="none"/><circle cx="-22" cy="38" r="4" fill="#f0c75e"/><circle cx="16" cy="40" r="4" fill="#f0c75e"/>';
-M2.trishul = () => piece('M-5,-330 L5,-330 L5,160 L-5,160 Z', '#5a3a20', { cw: 4, extra: '<path d="M-5,-300 H5 M-5,-200 H5 M-5,140 H5" stroke="#d8a443" stroke-width="4"/>' }) +
-  piece('M0,-470 C10,-440 12,-400 8,-350 L-8,-350 C-12,-400 -10,-440 0,-470 Z', 'url(#steel)', { cw: 4, extra: '<path d="M0,-462 V-354" stroke="#8d8676" stroke-width="1.6"/>' }) +
-  piece('M-8,-352 C-30,-352 -52,-374 -56,-418 C-50,-404 -40,-392 -30,-388 C-40,-410 -42,-430 -38,-448 C-30,-414 -18,-388 -6,-376 Z', 'url(#steel)', { cw: 4 }) +
-  piece('M8,-352 C30,-352 52,-374 56,-418 C50,-404 40,-392 30,-388 C40,-410 42,-430 38,-448 C30,-414 18,-388 6,-376 Z', 'url(#steel)', { cw: 4 }) +
-  piece('M-26,-356 L26,-356 L20,-340 L-20,-340 Z', GOLD, { cw: 3, extra: '<circle cx="0" cy="-348" r="4" fill="#9c2a22"/>' }) + `<g transform="translate(0,-292)">${M2.damru()}</g>` +
-  '<path d="M-5,-316 C-14,-306 -10,-296 -2,-290" stroke="#9c2a22" stroke-width="3" fill="none"/>';
+M2.trishul = () => { // the traditional trishul: a straight spear-point centre prong, two side prongs that curve out from
+  // the base and then rise straight to their own points, a gold collar, and the damru tied by its cord just below the head
+  const sh = piece('M-5,-338 L5,-338 L5,160 L-5,160 Z', '#5a3a20', { cw: 4, extra: '<path d="M-5,-200 H5 M-5,140 H5" stroke="#d8a443" stroke-width="4"/>' });
+  const mid = piece('M-6,-356 L-6,-442 L-14,-450 L0,-500 L14,-450 L6,-442 L6,-356 Z', 'url(#steel)', { cw: 4, extra: '<path d="M0,-492 V-360" stroke="#8d8676" stroke-width="1.6"/>' });
+  const side = k => piece(`M${6 * k},-350 C${34 * k},-350 ${50 * k},-364 ${52 * k},-392 L${52 * k},-438 L${60 * k},-440 L${46 * k},-478 L${32 * k},-440 L${40 * k},-438 L${40 * k},-394 C${39 * k},-376 ${26 * k},-368 ${6 * k},-368 Z`, 'url(#steel)', { cw: 4, extra: `<path d="M${46 * k},-470 V-400" stroke="#8d8676" stroke-width="1.4"/>` });
+  const collar = piece('M-22,-356 L22,-356 L18,-340 L-18,-340 Z', GOLD, { cw: 3, extra: '<circle cx="0" cy="-348" r="4" fill="#9c2a22"/>' }) +
+    piece('M-9,-340 L9,-340 L7,-328 L-7,-328 Z', GOLD, { cw: 2 });
+  const cord = '<path d="M-5,-326 C-16,-316 -14,-302 -4,-296 M5,-326 C16,-316 14,-302 4,-296" stroke="#9c2a22" stroke-width="3" fill="none"/>';
+  return sh + side(-1) + side(1) + mid + collar + cord + `<g transform="translate(0,-282)">${M2.damru()}</g>`;
+};
 M2.flute = () => piece('M0,-5 L176,-5 L176,5 L0,5 Z', '#7a4a24', { cw: 4, extra: '<path d="M20,-5 V5 M150,-5 V5 M164,-5 V5" stroke="#d8a443" stroke-width="4"/>' + [60, 78, 96, 114, 132].map(x => `<circle cx="${x}" cy="0" r="2.4" fill="#2a1a0c"/>`).join('') }) +
   '<path d="M150,5 C152,20 146,34 150,46 M158,5 C162,22 160,36 164,46" stroke="#9c2a22" stroke-width="3" fill="none"/><circle cx="150" cy="48" r="4" fill="#f0c75e"/><circle cx="164" cy="48" r="4" fill="#f0c75e"/>';
 const _m2heldArt = heldArt;
@@ -107,9 +111,9 @@ const _m2faceExtra = faceExtra;
 faceExtra = function (o) {
   if (o.face === 'sleepy') return halfEye(30, -74, o.female ? 1.05 : 1) + (o.female ? LIPS_F : LIPS_M) + '<circle cx="36" cy="-94" r="3" fill="#c9c9ec" stroke="#3b2608" stroke-width="1"/>' +
     (o.female ? '<circle cx="47" cy="-60" r="4.5" fill="none" stroke="#d8d8e8" stroke-width="2.4"/>' : '');
-  // only the pack-2 calm faces come here; every other calm face (pack 1, the live-eye rig in myth_war.js) keeps its own art
+  // only the pack-2 calm faces come here; every other calm face (pack 1, the live-eye rig in bhakti1_war.js) keeps its own art
   if (o.face !== 'calm' || !(o.eyes === 'half' || o.tilak === 'u' || o.tripundra || o.thirdEye || o.moustache)) return _m2faceExtra(o);
-  const half = o.eyes === 'half', liveEyes = o.eyes && !half && !o.female; // live eyes sit on their own joints (myth_war.js)
+  const half = o.eyes === 'half', liveEyes = o.eyes && !half && !o.female; // live eyes sit on their own joints (bhakti1_war.js)
   let s = (liveEyes ? '' : half ? halfEye(30, -74, o.female ? 1.05 : 1) : calmEye(30, -74, o.female ? 1.05 : 1)) + (o.female ? LIPS_F : LIPS_M);
   if (o.tilak === 'u') s += TILAK_U; else if (o.tilak && !o.tripundra) s += TILAK;
   if (o.tripundra) s += '<path d="M22,-100 L40,-100 M21,-95 L41,-95 M22,-90 L40,-90" stroke="#efeae0" stroke-width="2.2" stroke-linecap="round"/>';
@@ -120,7 +124,7 @@ faceExtra = function (o) {
 };
 
 // ---------- headwear ----------
-function jataBunArt(o, p) { // headwear 'jata_bun' (pack 1's 'jata' top-knot in myth_war.js is left alone): matted locks piled into a tall bun, rudraksha band; Shiva adds the crescent and Ganga
+function jataBunArt(o, p) { // headwear 'jata_bun' (pack 1's 'jata' top-knot in bhakti1_war.js is left alone): matted locks piled into a tall bun, rudraksha band; Shiva adds the crescent and Ganga
   const hc = o.hair || '#33241a', hl = shade(hc, .25);
   let s = piece('M-30,-92 C-40,-118 -34,-150 -22,-176 C-14,-196 0,-212 14,-214 C30,-212 40,-196 40,-176 C40,-150 34,-118 26,-96 C10,-104 -14,-104 -30,-92 Z', hc, { cw: 4, extra:
     `<path d="M-24,-110 C-10,-118 10,-118 30,-110 M-22,-134 C-8,-142 10,-142 32,-134 M-16,-158 C-4,-166 12,-166 30,-158 M-8,-182 C2,-190 14,-190 26,-182 M-20,-100 C-26,-130 -18,-170 0,-204 M14,-100 C20,-130 22,-170 14,-208" fill="none" stroke="${hl}" stroke-width="2"/>` });
@@ -216,7 +220,7 @@ headTree = function (p, o) {
   if (o.face === 'garuda') return garudaHead(p, o);
   if (o.face === 'ganesha') return ganeshaHead(p, o);
   if (o.face === 'naga') return nagaHead(p, o);
-  if (o.face === 'sleepy') return humanMythHead(p, o);
+  if (o.face === 'sleepy') return humanBhaktiHead(p, o);
   return _m2headTree(p, o);
 };
 
@@ -295,7 +299,7 @@ personRest = function (p, o, mode = 'stand') {
   if (o.face === 'ganesha') { [-8, -4, -10, -30, -48].forEach((a, i) => set('gt' + (i + 1), a)); set('gear', 0); } // hangs in front, the tip curling forward to the modak
   return P;
 };
-// the darshan / meditation builders in myth2_rigs.js wrap buildPerson and personRest again for those poses
+// the darshan / meditation builders in bhakti2_rigs.js wrap buildPerson and personRest again for those poses
 
 // idle life: Vishnu's extra arms drift on their own pins, the chakra spins, wings breathe, Ganesha's ear fans and trunk sways
 (window.PS_HOOKS = window.PS_HOOKS || { idle: [] }).idle.push((a, P, tau, add) => {

@@ -104,6 +104,10 @@ def board(slug):
     # granth: every line sourced; canon: every character drawn and acting as the granth describes
     _, go = run(PY + [f"{SKILL}/scripts/check_granth.py", d], log=f"{d}/log.txt", check=False)
     _, co = run(PY + [f"{SKILL}/scripts/check_canon.py", f"{d}/plan.json"], log=f"{d}/log.txt", check=False)
+    _, sc = run(PY + [f"{SKILL}/scripts/check_scenes.py", d], log=f"{d}/log.txt", check=False)
+    for l in sc.splitlines():  # scene plan: unique places, nobody cut off (warnings only)
+        if l.startswith(("FAIL", "WARN", "SCENES")):
+            print(" ", l)
     for l in (go + co).splitlines():
         if l.startswith(("FAIL", "GRANTH", "CANON")):
             print(" ", l)

@@ -50,6 +50,7 @@ class Film:
         cards = json.load(open(cp, encoding="utf-8")) if os.path.exists(cp) else {"cards": []}
         self.cards = cards["cards"] if isinstance(cards, dict) else cards
         self.specs = []
+        self.places = {}
         self.thumb_spec = None
 
     # --- timing -----------------------------------------------------------------------------------
@@ -69,11 +70,27 @@ class Film:
         raise SystemExit(f"word {word!r} not found in line {n}: {L['text']}")
 
     # --- shots ------------------------------------------------------------------------------------
-    def shot(self, line, upto=None, sky="amber", set=None, cast=None, transition="cut", camera=None, title=None,
-             sfx=None, thumb=False):
+    # --- places: plan where the story happens BEFORE the shots (scene plan) -------------------------
+    def place(self, key, name, sky, set, granth=None):
+        """One place of the story (Kedarnath, Kubera's Alaka, the Yamuna bank at dusk): its own sky and backdrop.
+        name = the place as the text names it; granth = where the text sets it. Shots use place=key."""
+        self.places[key] = {"name": name, "sky": sky, "set": set, **({"granth": granth} if granth else {})}
+        return key
+
+    def shot(self, line, upto=None, sky=None, set=None, cast=None, transition="cut", camera=None, title=None,
+             sfx=None, thumb=False, place=None, add=None):
         a, b = (line, line) if isinstance(line, int) else line
-        self.specs.append(dict(a=a, b=b, upto=(b, upto) if upto else None, sky=sky, set=set or [], cast=cast or [],
-                               transition=transition, camera=camera or cam(), title=title, sfx=sfx or [], thumb=thumb))
+        if place is not None:
+            if place not in self.places:
+                raise SystemExit(f"shot {line}: place {place!r} not planned; add f.place({place!r}, ...) first")
+            P = self.places[place]
+            sky = sky or P["sky"]
+            set = (set if set is not None else json.loads(json.dumps(P["set"]))) + (add or [])
+        elif add:
+            set = (set or []) + add
+        self.specs.append(dict(a=a, b=b, upto=(b, upto) if upto else None, sky=sky or "amber", set=set or [],
+                               cast=cast or [], transition=transition, camera=camera or cam(), title=title,
+                               sfx=sfx or [], thumb=thumb, place=place))
 
     def save(self, title="katha", music_start=0):
         shots, t = [], 0.0
@@ -94,6 +111,13 @@ class Film:
             shot = {"id": sid, "start": round(t, 2), "end": round(end, 2), "sky": s["sky"],
                     "transition_in": "curtain_open" if i == 0 else s["transition"],
                     "set": s["set"], "cast": s["cast"], "camera": s["camera"]}
+            shot["lines"] = [s["a"], s["b"]]
+            if s["upto"]:
+                shot["upto"] = s["upto"][1]          # this shot speaks its last line only up to this word
+            elif i and self.specs[i - 1]["upto"] and self.specs[i - 1]["b"] == s["a"]:
+                shot["from"] = self.specs[i - 1]["upto"][1]   # and this one goes on from that word
+            if s.get("place"):
+                shot["place"] = s["place"]
             if s["title"]:
                 shot["title"] = s["title"]
             if s["sfx"]:
@@ -118,6 +142,8 @@ class Film:
                 "captions": {"mode": "hindi", "cards": self.cards}, "shots": shots,
                 "sfx": {"swap": {"title": "sitar"}, "drop": ["fire_crackle"]},  # no fire sound file yet
                 "end": {"type": "curtain_close", "cta": CTA}, "estimated_timing": self.estimated}
+        if self.places:
+            plan["places"] = self.places
         with open(os.path.join(self.dir, "plan.json"), "w", encoding="utf-8", newline="\n") as f:
             json.dump(plan, f, ensure_ascii=False, indent=1)
         if self.thumb_spec:

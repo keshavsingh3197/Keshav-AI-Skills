@@ -1,9 +1,9 @@
 // rangmanch DEVOTIONAL PACK (Ramayana): characters, the golden deer, sets and held items.
 // Loads after library/people.js, animals.js, props.js and only ADDS to them: new PERSON_TYPES / SKIN / CLOTH /
 // ANIMALS / PROPS entries, and wrappers around headTree, headwear, heldArt, torsoArt, lowerArt, legTree, armTree,
-// buildPerson and personRest that fall through to the originals for every non-myth character.
+// buildPerson and personRest that fall through to the originals for every non-bhakti character.
 // Respectful, traditional iconography in our own cut-paper designs. Deities carry respect:true: the engine
-// never plays RESPECT_BLOCKED actions (fall) on them, and lib/myth.manifest.json tells the planner the same.
+// never plays RESPECT_BLOCKED actions (fall) on them, and lib/bhakti1.manifest.json tells the planner the same.
 'use strict';
 
 // ---------- palette additions ----------
@@ -15,7 +15,7 @@ Object.assign(CLOTH, {
 window.RESPECT_BLOCKED = ['fall', 'trip'];
 
 // ---------- the cast ----------
-const MYTH_TYPES = {
+const BHAKTI_TYPES = {
   ram: { costume: 'dhoti', dhotiColor: 'pitambar', border: 'oxblood', sashColor: 'saffron', headwear: 'mukut', crownH: 1, beard: 'none', held: 'dhanush', quiver: true, skin: 'ram_blue', face: 'calm', longHair: true, jewel: true, tilak: true, respect: true, scale: 1.03, label: 'Ram' },
   lakshman: { costume: 'dhoti', dhotiColor: 'pitambar', border: 'teal', sashColor: 'teal', headwear: 'mukut', crownH: .7, beard: 'none', held: 'dhanush', quiver: true, skin: 'light', face: 'calm', longHair: true, jewel: true, tilak: true, respect: true, scale: .98, label: 'Lakshman' },
   sita: { costume: 'dress', sari: true, color: 'sari', pattern: 'buti', headwear: 'veil', veilColor: 'sari', tiara: false, beard: 'none', held: 'none', skin: 'light', face: 'calm', female: true, jewel: true, respect: true, scale: .93, label: 'Sita' },
@@ -24,7 +24,7 @@ const MYTH_TYPES = {
   rakshasa: { costume: 'dark_armor', color: 'oxblood', pattern: 'scale', headwear: 'wild', beard: 'short', beardColor: '#1a1410', held: 'axe', skin: 'rakshasa', face: 'rakshasa', hair: '#16110d', scale: 1.0, label: 'Rakshasa soldier' },
   vanara: { costume: 'dhoti', dhotiColor: 'brown', border: 'ochre', short: true, sashColor: 'ochre', headwear: 'none', beard: 'none', held: 'rock', skin: 'vanara', face: 'monkey', fur: '#b8895a', mask: '#d8a87e', tail: true, scale: .92, label: 'Vanara soldier' },
 };
-Object.assign(PERSON_TYPES, MYTH_TYPES);
+Object.assign(PERSON_TYPES, BHAKTI_TYPES);
 Object.assign(PERSON_ALIAS, { rama: 'ram', raam: 'ram', laxman: 'lakshman', lakshmana: 'lakshman', seeta: 'sita', hanumaan: 'hanuman', ravana: 'ravan', raavan: 'ravan', demon: 'rakshasa', rakshas: 'rakshasa', monkey_soldier: 'vanara', vanar: 'vanara' });
 
 // ---------- small shared parts ----------
@@ -90,7 +90,7 @@ function faceExtra(o) {
     '<path d="M18,-90 L42,-82" stroke="#120c08" stroke-width="5" stroke-linecap="round"/><path d="M36,-47 L40,-58 L43,-47 Z" fill="#f4ecd8" stroke="#1a120c" stroke-width="1.2"/><path d="M33,-50 C38,-47 44,-47 48,-50" fill="none" stroke="#3a0c0a" stroke-width="2.6"/>';
   return '';
 }
-function humanMythHead(p, o) {
+function humanBhaktiHead(p, o) {
   const skin = skinColor(o.skin), F = o.female, kids = [], hairC = o.hair || '#1c1410';
   const beardC = o.beardColor && o.beardColor[0] === '#' ? o.beardColor : '#2a2018';
   kids.push(A(piece('M-12,6 L-11,-36 L16,-36 L17,6 Z', skin, { cw: 5, extra: o.jewel ? '' : '' })));
@@ -194,7 +194,7 @@ heldArt = function (kind, o, p = '') {
 
 // ---------- garments ----------
 const _torsoArt = torsoArt, _lowerArt = lowerArt, _legTree = legTree, _armTree = armTree, _headwear = headwear, _headTree = headTree;
-headTree = function (p, o) { if (o.face === 'monkey') return monkeyHead(p, o); if (o.face === 'calm' || o.face === 'ravan' || o.face === 'rakshasa') return humanMythHead(p, o); return _headTree(p, o); };
+headTree = function (p, o) { if (o.face === 'monkey') return monkeyHead(p, o); if (o.face === 'calm' || o.face === 'ravan' || o.face === 'rakshasa') return humanBhaktiHead(p, o); return _headTree(p, o); };
 headwear = function (p, o, hairC) {
   if (o.headwear === 'mukut' || o.headwear === 'ravan_crown') return [A(mukutArt(o))];
   if (o.headwear === 'wild') return [A(wildHair(hairC))];

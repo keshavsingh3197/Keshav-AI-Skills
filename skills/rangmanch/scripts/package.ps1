@@ -27,7 +27,7 @@ keep_top = {"assets", "engine", "library", "references", "scripts"}
 n = 0
 with zipfile.ZipFile(out, "w", zipfile.ZIP_DEFLATED) as z:
     for dp, dns, fns in os.walk(skill):
-        # top level: only the skill's own folders (a sibling work copy such as engine-myth\ is not part of this skill)
+        # top level: only the skill's own folders (a sibling work copy such as engine-copy\ is not part of this skill)
         dns[:] = sorted(d for d in dns if d not in skip_dirs and (dp != skill or d in keep_top))
         rel_dir = os.path.relpath(dp, skill).replace("\\", "/")
         for fn in sorted(fns):

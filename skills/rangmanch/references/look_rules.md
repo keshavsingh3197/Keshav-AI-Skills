@@ -90,3 +90,14 @@ Skies: `amber` (day, the default warm stage), `dusk` (arrival, endings), `night`
 | music under the voice while it speaks | 20-26 dB (we aim at 23); never closer than 20 dB on any speech frame (within 10 dB of the voice's own level) |
 | music between lines | rises by about 6 dB (ducking), still well under the voice |
 | SFX | real recordings only, below the voice; the loudest are the slit, the title hit and the battle |
+
+## People of the katha only
+Every figure on a Rangmanch stage belongs to the granth's world: Sanatan dharma's devotees, rishis, kings, villagers,
+devas, asuras. The engine's `lib/bhakti6_people.js` dresses the plain types that way, and a plan must not undo it:
+- villager / man: dhoti and angavastra, a pagdi (saffron or red), tilak; a messenger the same with a scroll
+- sage / old man: a rishi with his jata worn high, white beard, saffron cloth, rudraksha, staff
+- king: mukut, pitambar dhoti, jewels; queen: sari and mukut; village woman: a sari with its pallu over the head
+- soldier: dhoti and pagdi with a spear
+Never: a skull cap or cap, a green kurta or robe with a beard, a checked kurta, a crescent-and-star, European crowns
+or plumed helmets, or names, dress or words from other faiths' traditions. The engine turns a `cap` into a pagdi and a
+green robe on a rishi into saffron; `check_canon.py` names the figure each role must use.

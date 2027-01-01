@@ -3,7 +3,7 @@
     python -I -X utf8 check_canon.py plan.json [plan.json ...]
 
 FAIL = a character drawn with the wrong figure while the true one exists in this engine, or a deity or sage given an
-action the canon forbids.
+action or a face (never_mood: the gods never show fear) the canon forbids.
 WARN = a stand-in figure because the engine has no true one yet (name it in shots.md), or a role missing its
 defining item (Yama without noose or buffalo...). Exit code 1 when anything FAILs.
 A role is found from the cast id (whole id, or the part before the first "_") or, for deities, the true figure type.
@@ -50,10 +50,14 @@ def check(path, roles, known):
                     fails.append(f"{sid}/{cid}: {name} drawn as '{ctype}'; use '{true[0]}' ({r['look']}; {r['basis']})")
                 else:
                     warns.append(f"{sid}/{cid}: {name} drawn as stand-in '{ctype}': engine has no {r['types'][0]} yet ({r['look']})")
+            if opts.get("mood") in r.get("never_mood", []):
+                fails.append(f"{sid}/{cid}: {name} never shows mood '{opts.get('mood')}'")
             for a in c.get("actions", []):
                 d = a.get("do")
                 if d in r.get("never", []):
                     fails.append(f"{sid}/{cid}: {name} must never '{d}'")
+                if d == "mood" and a.get("to") in r.get("never_mood", []):
+                    fails.append(f"{sid}/{cid}: {name} never shows mood '{a.get('to')}' (t={a.get('t')})")
                 if d == "bless" and r.get("bless_only_in") and opts.get("pose") not in r["bless_only_in"]:
                     fails.append(f"{sid}/{cid}: {name} blesses only in pose {r['bless_only_in']} (t={a.get('t')})")
             need = r.get("needs_any")

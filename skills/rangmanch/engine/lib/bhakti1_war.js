@@ -1,5 +1,5 @@
 // rangmanch DEVOTIONAL PACK, part 3: the Lanka war and the Sanjeevani episode.
-// Loads after lib/myth.js and lib/myth_sets.js. Like the other pack files it only ADDS entries (PERSON_TYPES,
+// Loads after lib/bhakti1.js and lib/bhakti1_sets.js. Like the other pack files it only ADDS entries (PERSON_TYPES,
 // CLOTH, SKIES, PROPS, PROP_ALIAS) and wraps headwear / headTree / heldArt / torsoArt / personRest / personOpts
 // / faceExtra, falling through to the previous version for everything else.
 //   cast:   ram_exile, lakshman_exile (jata top-knot, bark-cloth dhoti, bow + quiver, no crown), sushena (old vaidya
@@ -27,13 +27,13 @@ Object.assign(SKY_ALIAS, { sunrise: 'dawn', first_light: 'dawn', before_dawn: 'p
 
 // ---------- the cast ----------
 const WAR_TYPES = {
-  ram_exile: { ...MYTH_TYPES.ram, headwear: 'jata', dhotiColor: 'valkala', border: 'saffron', sashColor: 'saffron', jewel: false, mala: true, label: 'Ram (exile)' },
-  lakshman_exile: { ...MYTH_TYPES.lakshman, headwear: 'jata', dhotiColor: 'valkala2', border: 'teal', sashColor: 'teal', jewel: false, mala: true, label: 'Lakshman (exile)' },
+  ram_exile: { ...BHAKTI_TYPES.ram, headwear: 'jata', dhotiColor: 'valkala', border: 'saffron', sashColor: 'saffron', jewel: false, mala: true, label: 'Ram (exile)' },
+  lakshman_exile: { ...BHAKTI_TYPES.lakshman, headwear: 'jata', dhotiColor: 'valkala2', border: 'teal', sashColor: 'teal', jewel: false, mala: true, label: 'Lakshman (exile)' },
   sushena: { costume: 'robe', headwear: 'none', beard: 'full', beardColor: 'white', held: 'herb_pouch', pattern: 'plain', color: 'vaidya', skin: 'medium', shawl: true, stoop: 8, old: true, tilakV: true, scale: .95, label: 'Sushena (vaidya)' },
   meghnad: { costume: 'dark_armor', color: 'oxblood', pattern: 'scale', headwear: 'ravan_crown', crownH: .62, beard: 'none', held: 'shakti', skin: 'ravan', face: 'ravan', hair: '#120c0a', jewel: true, scale: 1.0, label: 'Meghnad' },
 };
 Object.assign(PERSON_TYPES, WAR_TYPES);
-Object.assign(MYTH_TYPES, WAR_TYPES);
+Object.assign(BHAKTI_TYPES, WAR_TYPES);
 Object.assign(PERSON_ALIAS, { ram_vanvas: 'ram_exile', rama_exile: 'ram_exile', lakshman_vanvas: 'lakshman_exile', laxman_exile: 'lakshman_exile', sushen: 'sushena', vaidya: 'sushena', meghnath: 'meghnad', indrajit: 'meghnad', indrajeet: 'meghnad' });
 
 // ---------- jata: matted hair gathered in a tall top-knot, tied with a cord of rudraksha beads ----------

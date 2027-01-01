@@ -1,0 +1,47 @@
+{
+ "pack": "pack 6, cast half: faces that change (opts.mood and the mood action), sing and weep, embrace / carry / give / pour, the bee, the arrow piece and held arrow, the camera pan and the petal join",
+ "scripts": ["lib/bhakti6_cast.js"],
+ "respect": {
+  "types": [],
+  "blocked_actions": [],
+  "no_fear": ["shiva", "kirata_shiva", "vishnu", "mohini", "krishna", "ram", "hanuman", "brahma", "ganesha", "parvati", "durga", "lakshmi", "balaram", "garuda", "narasimha", "yama"],
+  "note": "The gods themselves never show fear: the engine drops mood 'fear' on these types with a warning and check_canon.py fails it (granth_canon.json 'never_mood'). Sages, mothers and devas such as Indra may be afraid where the granth says so."
+ },
+ "person_opts": {
+  "mood": "calm (default, the old face) | smile | laugh | angry | sad | fear. A brow card and a mouth card swap; laugh crinkles the eyes and shakes the shoulders, sad bows the head a little, fear leans back. Works on every face with a face rig: the calm faces of the gods, kings and queens (pack faces), the library people (king, sage, child, villager ...), Ravan and Hiranyakashipu, rakshasas, Hanuman and the vanaras. Bearded faces show only the open mouths (laugh, fear, sing) under the moustache. No rig: Ganesha, Garuda, Narasimha, nagas, Nidra (warning, skipped). Like every opt it is inherited from the figure's FIRST shot: set it in each shot that needs another mood."
+ },
+ "actions_added": {
+  "mood": "{t, do: 'mood', to: <mood>, dur (crossfade, default .35)}: the face changes inside the shot. Small (not a visual beat for pacing).",
+  "sing": "{t, do: 'sing', dur (default 2.4)}: the mouth opens and closes, the head sways. Small.",
+  "weep": "{t, do: 'weep', dur (hold, default 2.4), side}: head bowed, hand to the face (the free hand when the front one holds a weapon), shoulders shake, the face turns sad, then all comes back. Big.",
+  "pour": "{t, do: 'pour', dur (default 2.6), amount (fall, 1 = chest to ground)}: the kalash is raised and tipped, water runs and splashes. The actor gets a kalash if it holds none. Big.",
+  "embrace": "{t, do: 'embrace', with: <id>, dur (hold, default 2.4)}: the actor walks to the other (if not close), both arms go round; the other turns to it, leans in and is drawn in front. Big.",
+  "carry": "{t, do: 'carry', with: <id>, dur (lift, default 1.0)}: the actor walks to the other, stoops and lifts: a child sits on the arm facing the same way, a lying figure (opts.pose 'lie') stays lying across both arms. Later walks of the carrier take it along. Big.",
+  "give": "{t, do: 'give', with: <id>, item}: the giver walks within reach, holds the item out, the receiver reaches, the item passes hand to hand and the receiver brings it in to its carrying pose. The giver holds the item from the shot start; the receiver waits empty-handed. Big."
+ },
+ "animal_types": {
+  "bee": "the bhramara: a small striped bee with glassy wings that flutter, hovering in place (y default .4). opts.path [[x, y], ...] (frame fractions) makes it loop through the points every opts.loop s (default 1.6 s a point); 'fly' also works. Aliases bhramara, bhramar, bhanwara, bhaunra, bumblebee."
+ },
+ "held_added": {
+  "arrow": "one arrow upright in the fist (aliases baan, bana, shara). The arrow on the string is still draw_bow / release."
+ },
+ "set_pieces": {
+  "arrow": "a loose arrow. {x, y} where it ends (its point), {x0, y0} where it starts: it flies at t (shot seconds) for dur (default .55 s) on a low arc (arc, default .05 of the frame height), with a light streak, then sticks and quivers (stick: false fades it out). Without x0 it stands stuck at (x, y) pointing angle degrees (0 = right, 90 = down). scale, layer (default 2). Aliases baan, bana, shara, teer."
+ },
+ "camera_added": {
+  "pan": "{move: 'pan', from, to}: a slow sideways look across a wide backdrop: the frame centre travels from x = from to x = to (fractions of the stage, kept within 0.2-0.8; default 0.38 -> 0.62), with just enough zoom that no edge shows. Use it on wide sets (himalaya, palaces, armies, kurukshetra-like rows) in 16:9 and 9:16 alike. The old 'rise' (tilt up from the ground to the sky, for an arrival from above) and pan_left / pan_right stay."
+ },
+ "transitions_added": {
+  "petal": "the new shot opens through a lotus of eight petals from the middle, gold-edged on a dark card line, with petals drifting down (1.25 s). For a holy moment: a darshan, a boon, a reveal. Use it rarely (one or two a film), like the slit."
+ },
+ "names": {
+  "_about": "names check_plan.py accepts from this pack; big_actions count as a visual beat for pacing",
+  "actions": ["mood", "sing", "weep", "pour", "embrace", "carry", "give"],
+  "big_actions": ["weep", "pour", "embrace", "carry", "give"],
+  "moods": ["calm", "smile", "laugh", "angry", "sad", "fear"],
+  "pair_actions": ["embrace", "carry", "give"],
+  "animals": ["bee", "bhramara", "bhramar", "bhanwara", "bhaunra", "bumblebee"],
+  "pieces": ["arrow"],
+  "piece_aliases": ["baan", "bana", "shara", "teer"]
+ }
+}

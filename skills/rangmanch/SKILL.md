@@ -151,6 +151,11 @@ in the hand-over. Show the table and the changes.
   gives the times. 2-5 words a card, new card after punctuation.
 
 ## Step 6: plan
+**Scene plan first** (`references/scene_plan.md`): from the granth passage, list every place the story moves
+through, give each its own backdrop, sky and time of day, and block who stands where, before writing any shot.
+In a kplan `make_plan.py` this is `f.place(...)`, and every shot says `place=`. `check_scenes.py <film>` warns on a
+shot that is "nowhere" (only hills, trees, flowers), a line naming a place its shot does not show, fewer than three
+places, a figure cut off at the edge; `check_scenes.py --all <films>` finds films that look alike.
 Write `plan.json` with `references/plan_rules.md` (the fixed schema, library names, pacing). `catalog.py` prints
 every name this engine accepts (skies, cast, animals, set pieces, the 10 painted stages and their formats, actions,
 sound kinds), so pick names from it instead of guessing. Anchor every shot cut and action to a spoken word from

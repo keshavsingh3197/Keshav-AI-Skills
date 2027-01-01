@@ -1,13 +1,13 @@
 {
   "pack": "devotional: the Ramayana (pack 1, incl. the Lanka war and Sanjeevani) + character pack 2 (Vishnu, Shiva, Krishna and the wider cast)",
   "scripts": [
-    "lib/myth.js",
-    "lib/myth_sets.js",
-    "lib/myth_war.js",
-    "lib/myth2.js",
-    "lib/myth2_rigs.js",
-    "lib/myth2_sets.js",
-    "lib/myth3.js"
+    "lib/bhakti1.js",
+    "lib/bhakti1_sets.js",
+    "lib/bhakti1_war.js",
+    "lib/bhakti2.js",
+    "lib/bhakti2_rigs.js",
+    "lib/bhakti2_sets.js",
+    "lib/bhakti3.js"
   ],
   "fonts": {
     "Deva": "fonts/PoppinsDeva-Bold.ttf (OFL, fonts/OFL-Poppins.txt); title.font 'sans' / captions.font 'sans'",
@@ -115,8 +115,8 @@
     "other": "heldBack (an item in the far hand), fourArms [4 items] (vishnu), wings + flap (garuda), tilak (true | u), tripundra, thirdEye, crescent, ganga, neckSnake, rudraksha, tigerSkin, garland (vanamala), flute, namaskar, belly, jataLow, swordDown (shani), heads (ravan 10), tailPose low, hipPivot, initDy, initRot, sitUpDy, heldWorld, heldWorldAngle, noFlip (set by darshan)"
   },
   "headwear": {
-    "jata": "pack 1 (myth_war.js): the exile top-knot with rudraksha beads, worn by ram_exile and lakshman_exile",
-    "jata_bun": "pack 2 (myth2.js): a tall matted bun with a rudraksha band; crescent and ganga opts for Shiva; opts.jataLow flattens it for a sage",
+    "jata": "pack 1 (bhakti1_war.js): the exile top-knot with rudraksha beads, worn by ram_exile and lakshman_exile",
+    "jata_bun": "pack 2 (bhakti2.js): a tall matted bun with a rudraksha band; crescent and ganga opts for Shiva; opts.jataLow flattens it for a sage",
     "peacock": "Krishna: gold band with one peacock feather",
     "bun": "a woman's bun with flowers (Urmila, Mohini)",
     "crescent": "Nidra: a hair bun with a crescent and star",

@@ -1,5 +1,5 @@
 {
- "_about": "How each devotional character must look and behave, as the granths describe them. scripts/check_canon.py reads this and checks a plan.json. A role is found by its cast id (the part before any _ suffix, or the whole id) or its type. 'types': the engine figures allowed for the role (the first is the true one). If none of them exists in this copy of the engine, the check WARNs (stand-in allowed, name it in shots.md) instead of failing. 'never': actions this role must never do. 'needs_any': at least one of these opts/keys must be set (e.g. a held item). Add a role here before using a new character; cite the granth in 'basis'. A 'child' type is allowed for Ram, Lakshman and Sita in birth and childhood scenes.",
+ "_about": "How each devotional character must look and behave, as the granths describe them. scripts/check_canon.py reads this and checks a plan.json. A role is found by its cast id (the part before any _ suffix, or the whole id) or its type. 'types': the engine figures allowed for the role (the first is the true one). If none of them exists in this copy of the engine, the check WARNs (stand-in allowed, name it in shots.md) instead of failing. 'never': actions this role must never do. 'never_mood': faces (opts.mood or a mood action) this role never shows: the gods never show fear. 'needs_any': at least one of these opts/keys must be set (e.g. a held item). Add a role here before using a new character; cite the granth in 'basis'. A 'child' type is allowed for Ram, Lakshman and Sita in birth and childhood scenes.",
  "roles": {
   "shiva": {
    "ids": [
@@ -16,6 +16,9 @@
     "fall",
     "trip",
     "stagger"
+   ],
+   "never_mood": [
+    "fear"
    ],
    "look": "ash-blue skin, jata with Ganga and crescent moon, third eye, serpent at the neck, tiger skin, trishul and damaru; rides Nandi; blesses with the open hand (abhaya) while the trishul stays still",
    "basis": "Shiva Purana; Ramcharitmanas Bala 92-95 (the wedding procession)"
@@ -34,6 +37,9 @@
     "trip",
     "stagger"
    ],
+   "never_mood": [
+    "fear"
+   ],
    "look": "Shiva disguised as a Kirata hunter with a bow; Parvati beside him as a hunter-woman",
    "basis": "Mahabharata, Vana Parva 39"
   },
@@ -51,6 +57,9 @@
     "fall",
     "trip",
     "stagger"
+   ],
+   "never_mood": [
+    "fear"
    ],
    "look": "blue, four arms with shankha, chakra, gada and padma, yellow pitambar, vanamala, Kaustubha; Garuda or Shesha",
    "basis": "Bhagavata 10.3.9-10, 3.28"
@@ -72,6 +81,9 @@
     "trip",
     "stagger"
    ],
+   "never_mood": [
+    "fear"
+   ],
    "look": "dark blue, peacock feather, flute, yellow pitambar, vanamala",
    "basis": "Bhagavata 10.21.5, 10.23.22"
   },
@@ -92,6 +104,9 @@
     "fall",
     "trip",
     "stagger"
+   ],
+   "never_mood": [
+    "fear"
    ],
    "look": "dark (shyam) skin, bow and quiver; royal dress in Ayodhya, bark cloth (valkal) and jata in exile",
    "basis": "Valmiki Ayodhya 37, Ramcharitmanas"
@@ -147,6 +162,9 @@
     "trip",
     "stagger"
    ],
+   "never_mood": [
+    "fear"
+   ],
    "look": "vanara, gada, saffron/red",
    "basis": "Valmiki Sundara"
   },
@@ -163,6 +181,9 @@
     "fall",
     "trip",
     "stagger"
+   ],
+   "never_mood": [
+    "fear"
    ],
    "look": "four faces, golden-red, white beard, Veda and kamandalu, on a lotus or the hamsa",
    "basis": "Bhagavata 3.8.15-16, 10.13.62 (descends from his swan)"
@@ -213,6 +234,9 @@
     "trip",
     "stagger"
    ],
+   "never_mood": [
+    "fear"
+   ],
    "look": "elephant head with one tusk (Ekadanta), modak, mouse vahana",
    "basis": "Shiva Purana Kumara Khanda 17-18"
   },
@@ -230,6 +254,9 @@
     "trip",
     "stagger"
    ],
+   "never_mood": [
+    "fear"
+   ],
    "look": "green/red sari, crown, gentle",
    "basis": "Shiva Purana"
   },
@@ -246,6 +273,9 @@
     "fall",
     "trip",
     "stagger"
+   ],
+   "never_mood": [
+    "fear"
    ],
    "look": "dark skin, red garments, crown, danda/gada and pasha (noose), rides a buffalo",
    "basis": "Mahabharata Vana 297 (Savitri)"
@@ -278,6 +308,9 @@
     "trip",
     "stagger"
    ],
+   "never_mood": [
+    "fear"
+   ],
    "look": "fair skin, blue garments, plough (hala) and mace",
    "basis": "Bhagavata 10.54"
   },
@@ -293,6 +326,9 @@
     "fall",
     "trip",
     "stagger"
+   ],
+   "never_mood": [
+    "fear"
    ],
    "look": "eagle-man, Vishnu's vahana",
    "basis": "Bhagavata"
@@ -310,6 +346,9 @@
     "trip",
     "stagger"
    ],
+   "never_mood": [
+    "fear"
+   ],
    "look": "eight arms with weapons, lion",
    "basis": "Devi Mahatmya (Markandeya Purana 81-93)"
   },
@@ -325,6 +364,9 @@
     "fall",
     "trip",
     "stagger"
+   ],
+   "never_mood": [
+    "fear"
    ],
    "look": "on a lotus, red sari, gold",
    "basis": "Bhagavata 8.8"

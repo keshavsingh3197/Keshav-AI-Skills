@@ -2,7 +2,7 @@
 // Adds: held item `ring` (held up by the fingers, always level), set pieces `patal`, `ring`, `ring_heap`,
 // `floor_crack`, the sky `patal`, and safer resting poses for a mace in flight. The `drop_ring` action itself lives in
 // js/stage.js (the ring leaves the hand, falls and slips into the shot's floor_crack).
-// Loads after myth2_sets.js and before js/stage.js.
+// Loads after bhakti2_sets.js and before js/stage.js.
 'use strict';
 Object.assign(SKIES, {
   patal: { top: '#061012', mid: '#0f2a2a', hor: '#2c6a5e', bot: '#081110', glow: '#7fd8b4', ga: .62, gr: .5, gy: .46, warm: .26, stars: 0, haze: '#16302c' },

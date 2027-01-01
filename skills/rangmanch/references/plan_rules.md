@@ -92,6 +92,25 @@ richer than separate pieces, so build a katha film from them and use the older p
 | `yuga_wheel` | the great wheel of the four yugas | naglok | .50, one person | 9:16 |
 | `kurukshetra` | the two armies of the Mahabharata face to face; `calm`: true (nobody moves: the Gita), `arrows`: true | kurukshetra | .27 and .74, a chariot at .50 | both |
 | `asur_hall` | Hiranyakashipu's dark hall with fire bowls | asur_hall | .22 and .80 | both |
+| `vraj_gokul` | Vraj village: painted mud homes, goshala, kadamba, matki pots, path, Govardhan; `time` | bhor / subah by day, sanjh at dusk, chandni at night | .27 and .74 (the path runs between them) | both |
+| `yamuna_bank` | the dark-blue Yamuna, a kadamba leaning over it, sand, reeds, lotus; `time` | subah / bhor, chandni at night | .27 and .74 on the sand | both |
+| `ganga_ghat` | stone ghat steps down to the Ganga, shrines and umbrellas on the steps, diyas; `time` | naya_din / subah, sanjh for the evening aarti | .27 and .74 on the top landing | both |
+| `swarga` | Amaravati: gold pavilion on clouds, kalpavriksha, petals | swarga | .27 and .74 on the clouds; Indra / a deva at .74 before the pavilion door | both |
+| `yajna_shala` | sacrificial hall, square vedi with fire and smoke at .50; `fire`: false = unlit | court (shivir for a war camp yajna) | .27 and .74, either side of the vedi (keep .50 clear) | both |
+| `kedarnath` | stone Himalayan shrine on a snow slope, peaks behind; `shrine`: false = slope and peaks only (tapas); `time` | kailash at night, subah / naya_din by day | .27 and .74 (the shrine door is at .50) | both |
+| `forest_deep` | deep forest: tall trunks, creepers, light shafts, ferns; `night`: true = fireflies | naya_din / subah / lotus; moonlit at night | .27 and .74 in the clearings of light | both |
+| `cave` | rock cave interior with an opening to the light; `time`: night = moon outside | cave | .27 and .74 (16:9: the mouth is behind .62) | both |
+| `kara_griha` | prison cell: barred moonlit window, iron door at .84, chains, one lamp | moonlit / night | .27 and .74 (the moonbeam lands near .55) | both |
+| `rajmahal_inner` | palace inner chamber: jharokhas, curtains, low gold seat at .50, lamp niches; `simple`: true = plain wooden house (Vidura), also `vidura_house`; `time` for the window view | court | .27 and .74, the seat between them | both |
+
+**Pack 6 places** (the ten rows after `asur_hall`): one drawing for both shapes, and the same three rules. `time`
+("day" / "dusk" / "night", default night under a cool sky such as chandni / moonlit / kailash, else day) re-tints the
+whole painted card, swaps sun for moon and lights doorways and diyas, so one place can carry a morning scene and a
+night scene in the same film and still look different. Use the place the line names (गोकुल -> `vraj_gokul`, यमुना ->
+`yamuna_bank`, गंगा -> `ganga_ghat`, स्वर्ग -> `swarga`, यज्ञ / हवन -> `yajna_shala`, केदार / हिमालय tapas -> `kedarnath`
+with `shrine: false`, जंगल / वन में -> `forest_deep`, गुफा -> `cave`, कारागार -> `kara_griha`, महल inner room ->
+`rajmahal_inner`, Vidura's house -> `vidura_house`); scripts/check_scenes.py checks this. Each is a whole background:
+add only small pieces (`nameplate`, `dust`, a `cow` in the cast), never hills, sun, trees or ground.
 
 "9:16" stages FAIL in a 16:9 film (check_plan.py says which to use instead). In a Hindi film `palace_gate` shows the board राम का द्वार and `katha_box` कथा: set `"name"` to your own words, or `"name": false` on
 the gate for no board. Small pieces that may be added to a stage:
@@ -116,7 +135,7 @@ A person walks in from off stage with `"x": -0.1` and `walk` `to` the table's x.
 ```
 
 ## Devotional cast
-Loaded from `engine/lib/` (catalogue: `engine/lib/myth.manifest.json`). Use the ids; the aliases in brackets also work.
+Loaded from `engine/lib/` (catalogue: `engine/lib/bhakti1.manifest.json`). Use the ids; the aliases in brackets also work.
 Every person here takes the people `opts` above plus the devotional opts below.
 
 **Ramayana (pack 1)**
@@ -245,6 +264,38 @@ her lion, Narasimha, Prahlad) never `fall`, `trip` or `stagger`: check_plan.py F
 and the engine skips the action with a warning. No comic beats, no mocking faces, nothing gory: Rahu's beheading is
 told as the chakra flashing and a cut to Rahu and Ketu, never a wound. A god is never shown losing in a mocking way, and
 a story is told from one named telling (see the GRANTH CHECK in SKILL.md).
+
+**Pack 6 cast: faces, touch, gifts** (`engine/lib/bhakti6_cast.js`, names in `lib/bhakti6_cast.manifest.json`; test sheet
+`examples/pack6_cast.plan.json`, render it in both sizes). Every name works in 9:16 and 16:9 and under every sky.
+- **Mood** (`opts.mood`): `calm` (default, the old face exactly), `smile`, `laugh` (open mouth, the head shakes),
+  `angry` (brows down, the head juts), `sad` (eyes lowered, the head bows), `fear` (wide eyes, small open mouth, leans
+  back). Change it mid-shot with `{"t": 1.2, "do": "mood", "to": "angry"}` (eases over ~0.4 s). A mood set in a person's
+  first shot stays until changed. Deities never show `fear` (`references/granth_canon.json` `never_mood`; check_canon.py
+  fails it, the engine warns and keeps the face calm): for Krishna in the Damodara lila use `sad`. Works on the human
+  and rakshasa faces, Hanuman / vanara and the library cast; figures drawn with live eyes or a beard change only the
+  mouth (bearded faces show only the open-mouth moods). Not on front-facing darshan figures, Ganesha, Garuda,
+  Narasimha or naga faces (the engine warns and ignores it).
+- **Actions**: `sing` (mouth pulses, gentle sway; with a veena held it reads as kirtan), `weep` (`dur` default 2.0:
+  head bows, a hand to the eyes, sobbing shoulders, mood sad, then back), `pour` (`dur` 2.4, `amount` 0-1: the held
+  kalash tips and a water stream falls; abhishek: put the `shivling` piece where the stream lands, about +.27 x right of
+  a right-facing pourer in 9:16 and about +.12 in 16:9). Three pair actions take `"with": "<cast id>"` (a person in the
+  same shot): `embrace` (walks to 150 px gap and both hold; the partner is drawn in front), `carry` (walks in, bends,
+  lifts: a child / small person sits on the hip and is carried when the carrier walks; give the partner
+  `opts.pose: "lie"` to carry a lying body, e.g. Hanuman with Lakshman), `give` (`item`, e.g. `ring`, `padma`, `kalash`,
+  `fruit`: the giver walks to a reach, the item passes hand to hand and the receiver keeps holding it). Start pairs at
+  about .36 and .64 in 9:16 (.42 / .58 in 16:9: people are smaller there, so the same walk crosses less screen).
+  embrace, carry, give, weep and pour count as big actions.
+- **bee** (`type`, aliases bhramara, bhanwara, bumblebee): a small striped bee with fluttering wings, hovering at `y`
+  (default .40). `opts.path`: `[[x,y], ...]` (fractions) flies a smooth loop through the points; `opts.loop` (s) sets
+  the lap time. Put it near `flowers`, a `lotus` pond or a garden; any day sky.
+- **arrow** piece (aliases baan, bana, shara, teer): `{"piece": "arrow", "x": .8, "y": .6}` is an arrow stuck at that
+  point (quivers); add `x0`, `y0` and `t` to fly it from x0 to x at time t (`dur` .55, `arc` .05) and stick; `angle`
+  tilts a stuck arrow; `stick: false` makes it fade instead. Time it right after a `release`. `held: "arrow"` puts one
+  arrow ready in the hand (Arjun, Ram, kirata Shiva).
+- **Camera `pan`**: `{"move": "pan", "from": .3, "to": .7}` slides across the stage (fractions .2-.8, default .38 to
+  .62); use it on wide backdrops (himalaya, forest, kurukshetra). `rise` already existed.
+- **Transition `petal`**: the new shot opens through a gold-edged lotus with drifting petals (1.25 s). Use it at most
+  once or twice a film, on a darshan or a divine arrival.
 
 **Hindi films:** `captions.mode "hindi"` (Tiro Devanagari cards, automatic band placement, `caption_modes.md`) and title
 plates with `"title": {"hindi": "संजीवनी", "en": "...", "x": 0.5, "y": 0.08, "scale": 0.8}` (Yatra One on a toran

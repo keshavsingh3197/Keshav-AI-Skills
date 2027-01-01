@@ -12,7 +12,7 @@ Object.assign(CLOTH, {
 });
 
 // ---------- the cast ----------
-const MYTH4_TYPES = {
+const BHAKTI4_TYPES = {
   arjun: { costume: 'dhoti', dhotiColor: 'ivory', border: 'arjun_blue', sashColor: 'arjun_blue', headwear: 'mukut', crownH: .68, beard: 'none', moustache: true, held: 'dhanush', quiverBack: true, skin: 'wheat', face: 'calm', longHair: true, jewel: true, tilak: true, kavach: 'steel', respect: true, scale: 1.02, label: 'Arjun' },
   karna: { costume: 'dhoti', dhotiColor: 'surya_red', border: 'pitambar', sashColor: 'pitambar', headwear: 'mukut', crownH: .8, beard: 'none', moustache: true, held: 'dhanush', quiverBack: true, skin: 'light', face: 'calm', longHair: true, jewel: true, tilak: true, kavach: 'sun', respect: true, scale: 1.05, label: 'Karna' },
   durga: { costume: 'dress', sari: true, color: 'durga_red', pattern: 'buti', headwear: 'mukut', crownH: .95, beard: 'none', held: 'none', manyArms: ['chakra', 'trishul', 'padma', 'sword', 'shankh', 'dhanush'], skin: 'light', face: 'calm', thirdEye: true, longHair: true, female: true, jewel: true, respect: true, scale: 1.0, label: 'Durga Maa' },
@@ -21,7 +21,7 @@ const MYTH4_TYPES = {
   hiranyakashipu: { costume: 'dark_armor', color: 'asura_plum', pattern: 'scale', headwear: 'mukut', crownH: .85, beard: 'short', beardColor: '#120c0a', held: 'gada', skin: 'asura', face: 'ravan', hair: '#120c0a', jewel: true, broad: true, scale: 1.12, label: 'Hiranyakashipu' },
   mahishasur: { costume: 'dark_armor', color: 'mahisha_green', pattern: 'scale', headwear: 'horns', beard: 'short', beardColor: '#16110d', held: 'gada', skin: 'mahisha', face: 'rakshasa', hair: '#16110d', jewel: true, broad: true, scale: 1.14, label: 'Mahishasur' },
 };
-Object.assign(PERSON_TYPES, MYTH4_TYPES);
+Object.assign(PERSON_TYPES, BHAKTI4_TYPES);
 Object.assign(PERSON_ALIAS, { arjuna: 'arjun', karn: 'karna', durga_maa: 'durga', durga_ma: 'durga', maa_durga: 'durga', sherawali: 'durga', narsimha: 'narasimha', narasimh: 'narasimha', narsingh: 'narasimha', nrisimha: 'narasimha', prahlada: 'prahlad', prahalad: 'prahlad',
   hiranyakashyap: 'hiranyakashipu', hiranyakashyapu: 'hiranyakashipu', hiranyakashyipu: 'hiranyakashipu', mahishasura: 'mahishasur', mahisasur: 'mahishasur', buffalo_demon: 'mahishasur' });
 // festival dress (halo, garland, scarf) for more of the gods; "rich": false in a plan's opts keeps the plain dress

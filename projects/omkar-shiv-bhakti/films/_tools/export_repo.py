@@ -23,7 +23,7 @@ REPO = os.path.abspath(sys.argv[1])
 PROJ = os.path.join(REPO, "projects", "omkar-shiv-bhakti")
 OUT = os.path.join(PROJ, "films")
 
-TOP = ["series.json", "schedule_katha.ps1", "_BRIEF.md", "_catalog.txt", "HANDOVER.md", "TRACKER.md"]
+TOP = ["series.json", "schedule_katha.ps1", "_BRIEF.md", "_catalog.txt", "HANDOVER.md", "TRACKER.md", "_next_batch7.txt"]
 PER_FILM = ["script.txt", "granth_check.md", "shots.md", "make_plan.py"]
 files = [(os.path.join(FILMS, n), n) for n in TOP]
 files += [(p, "_tools/" + os.path.basename(p)) for p in sorted(glob.glob(os.path.join(FILMS, "_tools", "*.py")))]

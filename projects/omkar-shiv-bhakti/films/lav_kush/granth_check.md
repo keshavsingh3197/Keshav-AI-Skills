@@ -18,7 +18,7 @@ Sources cited from the granth (Gita Press numbering) as known when writing, 2026
 | 10 | श्री राम ने, उनका गान सुना, और वे, उत्सुक हो उठे। | Shri Rama heard their singing and grew curious | Valmiki Uttara 94.2-3 Rewritten 2026-12-31 (second check) |
 | 11 | श्री राम ने, बालकों को, राज सभा में बुलाया। | Shri Ram called the boys into the assembly | Valmiki (sa.wikisource) Uttara 94.4-10 |
 | 12 | पहले दिन, बालकों ने, आरंभ से, बीस सर्ग गाए। | On the first day the boys sang twenty sargas from the beginning | Valmiki Uttara 94.16-18 Rewritten 2026-12-31 (second check) |
-| 13 | श्री राम ने, उन्हें, अठारह हज़ार स्वर्ण मुद्राएँ देनी चाहीं। | Shri Ram wished to give them eighteen thousand gold coins | Valmiki (sa.wikisource) Uttara 94.17-18 (Rama tells Lakshmana to give it) |
+| 13 | श्री राम ने, उन्हें, अठारह सहस्र स्वर्ण मुद्राएँ देनी चाहीं। | Shri Ram wished to give them eighteen thousand gold coins | Valmiki (sa.wikisource) Uttara 94.17-18 (Rama tells Lakshmana to give it) |
 | 14 | बालक बोले, हम वनवासी हैं, फल फूल खाते हैं, स्वर्ण का क्या करेंगे? | The boys: we live in the forest on fruit; what would we do with gold? | Valmiki (sa.wikisource) Uttara 94.19-20 |
 | 15 | श्री राम ने पूछा, यह कथा, किसने रची? | Shri Ram asked: who composed this katha? | Valmiki (sa.wikisource) Uttara 94.22-23 |
 | 16 | बालक बोले, महर्षि वाल्मीकि ने, जिसमें, आपका ही चरित्र है। | The boys: Maharshi Valmiki; it is your own story | Valmiki (sa.wikisource) Uttara 94.25-27 ("कृतानि गुरुणास्माकमृषिणा चरितं तव") |

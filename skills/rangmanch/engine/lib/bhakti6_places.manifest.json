@@ -1,0 +1,278 @@
+{
+ "pack": "devotional pack 6, places: ten full-stage backdrops for both shapes (vraj_gokul, yamuna_bank, ganga_ghat, swarga, yajna_shala, kedarnath, forest_deep, cave, kara_griha, rajmahal_inner) and the swarga sky",
+ "scripts": [
+  "lib/bhakti6_places.js"
+ ],
+ "stages": {
+  "vraj_gokul": {
+   "piece": "vraj_gokul",
+   "sky": [
+    "bhor",
+    "subah",
+    "naya_din",
+    "sanjh",
+    "chandni",
+    "moonlit"
+   ],
+   "formats": [
+    "9x16",
+    "16x9"
+   ],
+   "shows": "a Vraj cowherd village: painted mud-and-thatch homes, a goshala with hay, a kadamba with ball flowers, matki pots on slings, a path, Govardhan's low hill (time: day | dusk | night)",
+   "x": [
+    0.27,
+    0.74
+   ]
+  },
+  "yamuna_bank": {
+   "piece": "yamuna_bank",
+   "sky": [
+    "subah",
+    "bhor",
+    "naya_din",
+    "sanjh",
+    "chandni",
+    "moonlit"
+   ],
+   "formats": [
+    "9x16",
+    "16x9"
+   ],
+   "shows": "the dark-blue Yamuna with moving ripples, a kadamba leaning over it, a sand bank, reeds, lotus (time)",
+   "x": [
+    0.27,
+    0.74
+   ]
+  },
+  "ganga_ghat": {
+   "piece": "ganga_ghat",
+   "sky": [
+    "naya_din",
+    "bhor",
+    "subah",
+    "sanjh",
+    "chandni"
+   ],
+   "formats": [
+    "9x16",
+    "16x9"
+   ],
+   "shows": "the Ganga with stone ghat steps going down, small shrines and straw umbrellas on the steps, lit diyas, shimmering water (time)",
+   "x": [
+    0.27,
+    0.74
+   ]
+  },
+  "swarga": {
+   "piece": "swarga",
+   "sky": [
+    "swarga",
+    "bhor",
+    "chandni"
+   ],
+   "formats": [
+    "9x16",
+    "16x9"
+   ],
+   "shows": "Amaravati, Indra's heaven: a golden pillared pavilion on clouds, the jewel-fruited kalpavriksha, soft rays, falling petals",
+   "x": [
+    0.27,
+    0.74
+   ]
+  },
+  "yajna_shala": {
+   "piece": "yajna_shala",
+   "sky": [
+    "court",
+    "shivir",
+    "dawn"
+   ],
+   "formats": [
+    "9x16",
+    "16x9"
+   ],
+   "shows": "a sacrificial hall: a square three-step vedi with fire and rising smoke, darbha mats, ladles, kalash, banana-stem posts with a mango-leaf toran (fire: false = an unlit altar)",
+   "x": [
+    0.27,
+    0.74
+   ]
+  },
+  "kedarnath": {
+   "piece": "kedarnath",
+   "sky": [
+    "kailash",
+    "subah",
+    "naya_din",
+    "chandni",
+    "moonlit"
+   ],
+   "formats": [
+    "9x16",
+    "16x9"
+   ],
+   "shows": "a grey stone Himalayan shrine on a snow slope with peaks and deodars behind (shrine: false = only the snow slope and peaks, for tapas; time)",
+   "x": [
+    0.27,
+    0.74
+   ]
+  },
+  "forest_deep": {
+   "piece": "forest_deep",
+   "sky": [
+    "naya_din",
+    "subah",
+    "lotus",
+    "moonlit"
+   ],
+   "formats": [
+    "9x16",
+    "16x9"
+   ],
+   "shows": "a deep forest: tall trunks in three depths, hanging creepers, light shafts, ferns, mushrooms (night: true = dark blue with fireflies)",
+   "x": [
+    0.27,
+    0.74
+   ]
+  },
+  "cave": {
+   "piece": "cave",
+   "sky": [
+    "cave",
+    "patal",
+    "dusk"
+   ],
+   "formats": [
+    "9x16",
+    "16x9"
+   ],
+   "shows": "inside a rock cave: strata walls, stalactites, an opening to the light with hills beyond, a beam on the sand (time: night shows the moon outside)",
+   "x": [
+    0.27,
+    0.74
+   ]
+  },
+  "kara_griha": {
+   "piece": "kara_griha",
+   "sky": [
+    "moonlit",
+    "night",
+    "chandni"
+   ],
+   "formats": [
+    "9x16",
+    "16x9"
+   ],
+   "shows": "a prison cell: stone-block walls, a barred window with the moon and a moonbeam, a riveted iron door, chains with shackles, straw, one lamp in a niche",
+   "x": [
+    0.27,
+    0.74
+   ]
+  },
+  "rajmahal_inner": {
+   "piece": "rajmahal_inner",
+   "sky": [
+    "court",
+    "ayodhya",
+    "chandni"
+   ],
+   "formats": [
+    "9x16",
+    "16x9"
+   ],
+   "shows": "a palace inner chamber: carved jharokha windows, curtains, a low gold seat with bolsters, lamp niches, a rug (simple: true = plain carved wooden house, no gold: Vidura's house; time sets the window view)",
+   "x": [
+    0.27,
+    0.74
+   ]
+  },
+  "vidura_house": {
+   "piece": "vidura_house",
+   "sky": [
+    "court",
+    "dusk"
+   ],
+   "formats": [
+    "9x16",
+    "16x9"
+   ],
+   "shows": "rajmahal_inner drawn simple: a plain carved wooden house with one lamp (Vidura's house)",
+   "x": [
+    0.27,
+    0.74
+   ]
+  }
+ },
+ "options": {
+  "time": "day | dusk | night (also raat/moon, sanjh/evening, din/sun). Default: night under a cool sky (chandni, moonlit, kailash, night), else day. Re-tints the painted card, swaps sun and moon, lights doorways and lamps. On vraj_gokul, yamuna_bank, ganga_ghat, kedarnath, cave, rajmahal_inner (window view).",
+  "fire": "yajna_shala: false = the vedi unlit (ash, no flames, no smoke)",
+  "shrine": "kedarnath: false = no temple, only the snow slope, rocks and peaks (tapas)",
+  "night": "forest_deep: true = night forest with fireflies (a cool sky also turns it on)",
+  "simple": "rajmahal_inner: true = plain carved wooden house, no gold (Vidura); vidura_house is the same with simple on"
+ },
+ "names": {
+  "_about": "names check_plan.py accepts from this pack",
+  "skies": [
+   "swarga"
+  ],
+  "sky_aliases": [
+   "amaravati",
+   "indralok",
+   "svarga"
+  ],
+  "pieces": [
+   "vraj_gokul",
+   "yamuna_bank",
+   "ganga_ghat",
+   "swarga",
+   "yajna_shala",
+   "kedarnath",
+   "forest_deep",
+   "cave",
+   "kara_griha",
+   "rajmahal_inner",
+   "vidura_house"
+  ],
+  "piece_aliases": [
+   "amaravati",
+   "antahpur",
+   "bandigriha",
+   "braj",
+   "deep_forest",
+   "ganga",
+   "ganga_tat",
+   "ghat",
+   "gokul",
+   "gokul_village",
+   "gufa",
+   "havan",
+   "heaven",
+   "himalaya_shrine",
+   "indralok",
+   "inner_chamber",
+   "jail",
+   "jungle",
+   "kalindi",
+   "kandara",
+   "karagar",
+   "karagriha",
+   "kashi_ghat",
+   "kedar",
+   "mahal_inner",
+   "mountain_temple",
+   "prison",
+   "rajmahal",
+   "svarga",
+   "van",
+   "vana",
+   "vraj",
+   "vraj_village",
+   "vrindavan",
+   "yagya",
+   "yagyashala",
+   "yajna",
+   "yajnashala",
+   "yamuna",
+   "yamuna_tat"
+  ]
+ }
+}

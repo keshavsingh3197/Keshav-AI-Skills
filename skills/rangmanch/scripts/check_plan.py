@@ -46,6 +46,7 @@ PIECES |= {"star", "clouds", "hills", "mountains", "waves", "sea", "bank", "grou
 ACTIONS |= {"enter_fade", "roar", "flap", "idle"}
 CAMERA |= {"pull", "none", "still"}
 RESPECT, BLOCKED, SFX_KINDS = set(), set(), set()
+MOODS, PAIR_ACTS, BIG_EXTRA = set(), set(), set()  # pack 6: faces (opts.mood / mood action), two-person actions, packs' big actions
 STAGES, RIDEABLE = {}, {"horse", "elephant", "camel"}  # premium stages: name -> {sky, formats}; animals that carry a rider
 SKILL_DIR = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
 
@@ -81,6 +82,9 @@ def load_engine_names():
         SKIES.update(nm.get("skies", []), nm.get("sky_aliases", []))
         PIECES.update(nm.get("pieces", []), nm.get("piece_aliases", []))
         ACTIONS.update(nm.get("actions", []))
+        BIG_EXTRA.update(nm.get("big_actions", []))
+        MOODS.update(nm.get("moods", []))
+        PAIR_ACTS.update(nm.get("pair_actions", []))
         MODES.update(nm.get("caption_modes", []))
         alias = nm.get("person_aliases", {})
         rs = mj.get("respect", {})
@@ -223,6 +227,9 @@ def main():
             seen.add(cid); ids_all.add(cid)
             if c.get("type") not in PEOPLE | ANIMALS:
                 r.fail(f"{sid}/{cid}: type {c.get('type')!r} unknown")
+            mood = (c.get("opts") or {}).get("mood")
+            if mood is not None and MOODS and mood not in MOODS:
+                r.fail(f"{sid}/{cid}: opts.mood {mood!r} unknown; use one of {sorted(MOODS)}")
             if c.get("rides") and c["rides"] not in ANIMALS:
                 r.fail(f"{sid}/{cid}: rides {c['rides']!r} is not an animal")
             elif c.get("rides") and c["rides"] not in RIDEABLE:
@@ -252,6 +259,10 @@ def main():
                 if t < last_t:
                     r.warn(f"{sid}/{cid}: actions are not in time order")
                 last_t = t
+                if d == "mood" and MOODS and act.get("to") not in MOODS:
+                    r.fail(f"{sid}/{cid}: mood to {act.get('to')!r} unknown; use one of {sorted(MOODS)}")
+                if d in PAIR_ACTS and act.get("with") not in [q.get("id") for q in s.get("cast", [])]:
+                    r.fail(f"{sid}/{cid}: {d} with {act.get('with')!r}: no such cast member in this shot")
                 if d == "walk" and "to" not in act:
                     r.warn(f"{sid}/{cid}: walk without 'to'")
                 if d in ("trunk_swing",) and c.get("type") != "elephant" and c.get("rides") != "elephant":
@@ -264,7 +275,7 @@ def main():
                         r.fail(f"{sid}/{cid}: forbidden action {d}")
                 if d in BLOCKED and (c.get("type") in RESPECT):
                     r.fail(f"{sid}/{cid}: {d} on {c.get('type')} (marked respect: deities, sages and their vahanas never {d}; the engine skips it)")
-                if d in BIG:
+                if d in BIG or d in BIG_EXTRA:
                     events.append((ft, f"{sid}/{cid} {d}"))
         title = s.get("title")
         extra = sorted(set(title or {}) - {"hindi", "en", "x", "y", "scale", "font", "shape"})

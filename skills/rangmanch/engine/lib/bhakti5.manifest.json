@@ -1,6 +1,6 @@
 {
   "pack": "devotional pack 5: Brahma, Narad, Indra and Airavata, Kamdev and Rati, Balaram, Yashoda, the Kirata and Shiva as the Kirata, cow and calf, hamsa, boar, and the shivling",
-  "scripts": ["lib/myth5.js"],
+  "scripts": ["lib/bhakti5.js"],
   "respect": {
     "types": ["brahma", "narad", "indra", "balaram", "yashoda", "kirata_shiva"],
     "animal_types": ["cow", "calf", "hamsa", "airavata", "airavat", "white_elephant", "gau", "gai", "gomata", "kamadhenu", "bachhda", "vatsa", "swan", "hans"],

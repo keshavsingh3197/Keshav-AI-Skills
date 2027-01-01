@@ -6,7 +6,7 @@
 // Fixes for every pack: opts.garland draws a real flower mala on any person; held "none" (or opts quiver:false) puts
 // the bow's quiver away (Arjun empty-handed in tapas); "bless" by a trishul-holding Shiva (and Shiva as the Kirata)
 // outside darshan raises the OTHER hand in abhaya mudra while the weapon hand stays still.
-// Loads after myth4.js and only ADDS: every wrapper falls through to the function it replaces.
+// Loads after bhakti4.js and only ADDS: every wrapper falls through to the function it replaces.
 // Deities, sages and revered figures carry respect:true (never fall, trip or stagger). Our own cut-paper designs.
 'use strict';
 
@@ -19,7 +19,7 @@ Object.assign(CLOTH, {
 });
 
 // ---------- the cast ----------
-const MYTH5_TYPES = {
+const BHAKTI5_TYPES = {
   brahma: { costume: 'dhoti', dhotiColor: 'brahma_red', border: 'pitambar', sashColor: 'saffron', headwear: 'mukut', crownH: .9, beard: 'full', beardColor: '#ece6da', hair: '#e4ddce', held: 'akshamala', heldBack: 'kamandalu', fourArms: ['veda', 'padma'], fourFaces: true, skin: 'brahma', face: 'calm', longHair: true, jewel: true, tilak: true, respect: true, scale: 1.04, label: 'Brahma' },
   narad: { costume: 'dhoti', dhotiColor: 'narad_saffron', border: 'oxblood', sashColor: 'white', headwear: 'topknot', beard: 'none', held: 'veena', skin: 'light', face: 'calm', tilak: 'u', tulsi: true, respect: true, scale: .98, label: 'Narad Muni' },
   indra: { costume: 'dhoti', dhotiColor: 'pitambar', border: 'royal_red', sashColor: 'royal_red', headwear: 'mukut', crownH: .95, beard: 'none', held: 'vajra', skin: 'indra', face: 'calm', longHair: true, jewel: true, tilak: true, respect: true, scale: 1.04, label: 'Indra' },
@@ -30,7 +30,7 @@ const MYTH5_TYPES = {
   kirata: { costume: 'dhoti', dhotiColor: 'kirata_brown', border: 'kirata_leaf', short: true, sashColor: 'kirata_leaf', headwear: 'leafband', beard: 'short', beardColor: '#1a1210', hair: '#1a1210', held: 'bow', quiver: true, skin: 'kirata', face: 'calm', longHair: true, scale: 1.0, label: 'Kirata' },
   kirata_shiva: { costume: 'dhoti', dhotiColor: 'kirata_brown', border: 'kirata_leaf', short: true, sashColor: 'kirata_leaf', headwear: 'kirata_jata', beard: 'none', hair: '#2a1c14', held: 'bow', quiver: true, skin: 'kirata', face: 'calm', thirdEye: true, longHair: true, rudraksha: true, faintHalo: true, respect: true, scale: 1.03, label: 'Shiva as the Kirata' },
 };
-Object.assign(PERSON_TYPES, MYTH5_TYPES);
+Object.assign(PERSON_TYPES, BHAKTI5_TYPES);
 Object.assign(PERSON_ALIAS, { brahmaji: 'brahma', brahmadev: 'brahma', pitamah: 'brahma', narada: 'narad', narad_muni: 'narad', naradmuni: 'narad', devarshi_narad: 'narad',
   indradev: 'indra', devraj: 'indra', devendra: 'indra', kama: 'kamdev', kamadeva: 'kamdev', madan: 'kamdev', manmatha: 'kamdev', rati_devi: 'rati',
   balarama: 'balaram', baldev: 'balaram', balbhadra: 'balaram', balabhadra: 'balaram', haladhar: 'balaram', yashoda_maa: 'yashoda', yashoda_ma: 'yashoda', yashoda_maiya: 'yashoda', yasoda: 'yashoda',
@@ -101,7 +101,7 @@ headwear = function (p, o, hairC) {
 // ---------- Brahma's faces: the near face, and two more behind it, slightly smaller (the fourth looks away from us) ----------
 function sideFaces(p, o) {
   const k = .84, o2 = { ...o, skin: shade(skinColor(o.skin), -.1), fourFaces: false, rich: null, crownH: (o.crownH || 1) * .8 };
-  return [T(-34, 6, humanMythHead(p + 'fb.', o2), -k, k), T(30, 2, humanMythHead(p + 'ff.', o2), k, k)];
+  return [T(-34, 6, humanBhaktiHead(p + 'fb.', o2), -k, k), T(30, 2, humanBhaktiHead(p + 'ff.', o2), k, k)];
 }
 
 // ---------- a flower mala for anyone (opts.garland: true | 'marigold' | 'jasmine' | 'red' | 'head') ----------
@@ -164,11 +164,55 @@ PS_HOOKS.idle.push((a, P, tau, add, sn) => {
     P[rp + 'bua'] = lerp(P[rp + 'bua'] || 0, -58 + 1.4 * Math.sin(tau * 1.5), k); P[rp + 'bfa'] = lerp(P[rp + 'bfa'] || 0, -104 + 1.2 * Math.sin(tau * 1.5 + .6), k); P[rp + 'head'] = (h0 || 0) + 5 * k;
   }
   // the sugarcane bow, the plough and the veena stay upright whatever the arm or the torso does (as the library does for a staff)
-  if (['ikshu', 'hal', 'veena'].includes(HELD5[o.held]) && typeof P[rp + 'held'] === 'number') { const R0 = a.rest; P[rp + 'held'] -= (P[rp + 'torso'] || 0) - (R0[rp + 'torso'] || 0) + (P[rp + 'fua'] || 0) - (R0[rp + 'fua'] || 0) + (P[rp + 'ffa'] || 0) - (R0[rp + 'ffa'] || 0); }
+  if ((['ikshu', 'hal', 'veena'].includes(HELD5[o.held]) || o.held === 'trishul') && typeof P[rp + 'held'] === 'number') {
+    const R0 = a.rest; P[rp + 'held'] -= (P[rp + 'torso'] || 0) - (R0[rp + 'torso'] || 0) + (P[rp + 'fua'] || 0) - (R0[rp + 'fua'] || 0) + (P[rp + 'ffa'] || 0) - (R0[rp + 'ffa'] || 0);
+    // Shiva's trishul stays upright in his fist when he walks or raises his arm; on a strike or throw it tips its
+    // prongs forward toward the one he faces, then comes back upright
+    if (o.held === 'trishul' && c && (c.do === 'strike' || c.do === 'throw')) {
+      const u = (tau - (c.at || 0)) / (c.dur || 1), k = u < .5 ? smoother(u * 2) : smoother((1 - u) * 2);
+      P[rp + 'held'] += TRISHUL_AIM * k;
+    }
+  }
   // a hanging pot or mala stays plumb while the arm sways
   if ((HELD5[o.held] === 'akshamala' || HELD5[o.held] === 'kamandalu') && typeof P[rp + 'held'] === 'number' && !(c && c.do === 'bless')) P[rp + 'held'] = -((P[rp + 'fua'] || 0) + (P[rp + 'ffa'] || 0) + (P[rp + 'torso'] || 0));
   if (HELD5[o.heldBack] === 'kamandalu' && typeof P[rp + 'heldB'] === 'number') P[rp + 'heldB'] = -((P[rp + 'bua'] || 0) + (P[rp + 'bfa'] || 0) + (P[rp + 'torso'] || 0));
 });
+
+// ---------- a closed fist round a long shaft (trishul, plough): fingers wrap the shaft, the thumb over them ----------
+const TRISHUL_AIM = 70; // degrees the trishul tips forward at the peak of a strike
+const FIST_HELD = ['trishul', 'hal', 'hala', 'plough', 'plow'];
+function fistArt(skin) { // in the forearm's frame, centred where the shaft passes (0, 100)
+  const ed = typeof EDGE !== 'undefined' ? EDGE : '#1a120c';
+  return piece('M-14,88 C-18,96 -17,110 -10,116 C-2,121 10,120 15,112 C19,104 17,92 11,87 C4,82 -8,83 -14,88 Z', skin, { cw: 5, shs: .6 }) +
+    `<path d="M-15,97 C-8,95 2,96 13,99 M-15,104 C-8,102 2,103 14,106 M-13,111 C-6,109 3,110 12,113" fill="none" stroke="${ed}" stroke-width="2"/>` +
+    piece('M-4,86 C4,83 12,86 14,92 C12,96 4,95 -2,93 Z', shade(skin, .08), { cw: 3, sh: false });
+}
+const _m5arm = armTree;
+armTree = function (p, side, o, skin) {
+  const t = _m5arm(p, side, o, skin);
+  if (side !== 'f' || !FIST_HELD.includes(o.held)) return t;
+  const fa = findJ(t, p + 'ffa'), inner = fa && fa.kids && fa.kids.find(n => n.k === 'T');
+  if (!inner || !inner.kids) return t;
+  const hi = inner.kids.findIndex(n => n && n.k === 'J' && n.name === p + 'held');
+  if (hi < 0) return t;
+  const handI = inner.kids.findIndex((n, i) => i > hi && n && n.k === 'A');
+  if (handI >= 0) inner.kids[handI] = A(fistArt(shade(skin, 0)));
+  return t;
+};
+
+if (typeof F2 !== 'undefined' && F2.arm) { // the front-facing (darshan) arms close on the shaft the same way
+  const _m5F2arm = F2.arm;
+  F2.arm = (p, id, o, skin, item, open) => {
+    const t = _m5F2arm(p, id, o, skin, item, open);
+    if (!FIST_HELD.includes(item)) return t;
+    const fa = findJ(t, p + id + 'fa'), inner = fa && fa.kids && fa.kids.find(n => n.k === 'T');
+    if (!inner || !inner.kids) return t;
+    const hi = inner.kids.findIndex(n => n && n.k === 'J' && n.name === p + id + 'held');
+    const handI = hi < 0 ? -1 : inner.kids.findIndex((n, i) => i > hi && n && n.k === 'A');
+    if (handI >= 0) inner.kids[handI] = A(fistArt(skin));
+    return t;
+  };
+}
 
 // ---------- the elephant: a white tone (Airavata) and a tusk count ----------
 const _m5ele = ANIMALS.elephant.build, ELE_GREY = '#7b746b';

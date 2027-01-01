@@ -1,27 +1,27 @@
 
-SKIES (52)
-  amber, asur_hall, ayodhya, battle, before_dawn, bhor, black, cave, chandni, court, dark, dawn, day, dusk, ember, fire, first_light, himalaya_night, kailash, kshir, kshir_sagar, kurukshetra, lake, lotus, maidan, milk, moon, moonlight, moonlit, nag_lok, naga_lok, naglok, naya_din, night, patal, patal_lok, patala, predawn, sanjh, sea, shivir, snow, storm, subah, sunrise, sunset, teal, teal_sea, toofan, underworld, vaikuntha, void
+SKIES (56)
+  amaravati, amber, asur_hall, ayodhya, battle, before_dawn, bhor, black, cave, chandni, court, dark, dawn, day, dusk, ember, fire, first_light, himalaya_night, indralok, kailash, kshir, kshir_sagar, kurukshetra, lake, lotus, maidan, milk, moon, moonlight, moonlit, nag_lok, naga_lok, naglok, naya_din, night, patal, patal_lok, patala, predawn, sanjh, sea, shivir, snow, storm, subah, sunrise, sunset, svarga, swarga, teal, teal_sea, toofan, underworld, vaikuntha, void
 
 PEOPLE (154)
   archer, arjun, arjuna, balabhadra, balaram, balarama, balbhadra, baldev, bholenath, boy, brahma, brahmadev, brahmaji, buffalo_demon, child, demon, devarshi_narad, devendra, devraj, durga, durga_ma, durga_maa, ganapati, ganesh, ganesha, ganpati, garud, garuda, girl, haladhar, hanumaan, hanuman, hiranyakashipu, hiranyakashyap, hiranyakashyapu, hiranyakashyipu, hunter, indian_warrior, indra, indradev, indrajeet, indrajit, kama, kamadeva, kamdev, kanha, karn, karna, ketu, king, kirat, kirat_shiva, kirata, kirata_shiva, kiratarjuniya_shiva, krishn, krishna, kush, kusha, lakshman, lakshman_exile, lakshman_vanvas, lakshmana, lakshmi, lav, lava, laxman, laxman_exile, laxmi, laxmiji, luv, maa_durga, madan, mahadev, mahisasur, mahishasur, mahishasura, man, manmatha, meghnad, meghnath, messenger, mohini, monkey_soldier, narad, narad_muni, narada, naradmuni, narasimh, narasimha, narayan, narayana, narsimha, narsingh, nidra, nidra_devi, nrisimha, old_man, oldman, parvathi, parvati, pitamah, prahalad, prahlad, prahlada, queen, raam, raavan, rakshas, rakshasa, ram, ram_exile, ram_vanvas, rama, rama_exile, rati, rati_devi, ravan, ravana, sage, seeta, shani, shani_dev, shanidev, shankar, sherawali, shiva, sita, soldier, sushen, sushena, uma, urmila, vaidya, valmiki, valmiki_rishi, vanar, vanara, villager, vinayak, vishnu, vishnuji, warrior, woman, yama, yamaraj, yamaraja, yamraj, yashoda, yashoda_ma, yashoda_maa, yashoda_maiya, yasoda, yoganidra
 
-ANIMALS (55)
-  airavat, airavata, bachhda, boar, buffalo, bull, calf, camel, chariot, cow, crocodile, crow, deer, durga_lion, eagle, elephant, gai, gaja, gajendra, gau, golden_deer, gomata, hamsa, hans, horse, jatayu, kaka, kamadhenu, lion, mahisha, makara, maricha, mouse, mushak, mushika, nandi, rahu, rath, ratha, sesh, sher, shesha, sheshnag, sheshnag5, sheshnaga, simha, snake, sukar, swan, varaha_boar, vasuki, vatsa, vulture, white_elephant, wild_boar
+ANIMALS (61)
+  airavat, airavata, bachhda, bee, bhanwara, bhaunra, bhramar, bhramara, boar, buffalo, bull, bumblebee, calf, camel, chariot, cow, crocodile, crow, deer, durga_lion, eagle, elephant, gai, gaja, gajendra, gau, golden_deer, gomata, hamsa, hans, horse, jatayu, kaka, kamadhenu, lion, mahisha, makara, maricha, mouse, mushak, mushika, nandi, rahu, rath, ratha, sesh, sher, shesha, sheshnag, sheshnag5, sheshnaga, simha, snake, sukar, swan, varaha_boar, vasuki, vatsa, vulture, white_elephant, wild_boar
 
 RIDEABLE (20)
   airavat, airavata, buffalo, bull, camel, chariot, durga_lion, elephant, gaja, gajendra, hamsa, hans, horse, mahisha, rath, ratha, sher, simha, swan, white_elephant
 
-PIECES (181)
-  anguthi, arch, army, ashram, asur_hall, ayodhya, ayodhya_v, bank, banner, banyan, banyan_tree, big_moon, birds, boat, bolt, bonfire, brazier, bridge, camp, campfire, chain, chains, city_gate, citygate, cloud, cloud_row, clouds, court, crack, crack_light, darar, darbar, dawn_sun, demon_hall, desert, desert_dunes, dharmakshetra, door, drona, dronagiri, dronagiri_slope, dunes, dust, dwar, dwar_v, fall_ring, falling_ring, fg, fire, flag, floor, floor_crack, flower, flowers, foreground, front, full_moon, gate, ground, ground_mist, hall, heap_of_rings, herb, herb_field, herbs, hills, himalaya, himalaya_range, himalayas, hiranya_hall, hut, kaavad_v, kailasa, kailash, katha_box, khamba, ksheer_sagar, kshir_sagar, kurukshetra, kurukshetra_field, lake, lamp, lanka, lanka_city, lanka_hall, lanka_throne, leaf_hut, lightning, linga, lingam, lotus_lake, milk_ocean, mist, moon, moon_disc, moons, mount_kailash, mountain, mountain_range, mountains, nag_lok, naga_lok, nameplate, ocean_of_milk, oil_lamp, palace, palace_door, palace_gate, palm, panchavati, parnakuti, patal, patal_lok, patal_shaft, patal_v, patala, pillar, pond, pushpak, pushpak_vimana, pushpaka, rain, ram_court, ram_door, ram_dwar, ram_ring, ram_sabha, ram_setu, ravan_throne, reeds, ring, ring_heap, ring_mountain, ring_pile, rings, rings_v, rising_sun, river, river_waves, sabha_v, sanjeevani, sanjeevani_herb, sarovar, sea, setu, shadow_ground, shakti, shakti_bolt, ship, shiv_ling, shiva_linga, shivalinga, shivling, shivlinga, simhasan, smoke, spears, splitting_pillar, stage, stambha, star, stars, storm, sun, sunrise, suns, tent, throne, throne_room, torch, torches, tree, trees, underworld, vasuki_court, vasuki_v, vat, vimana, waves, yug_v, yuga_wheel
+PIECES (237)
+  amaravati, anguthi, antahpur, arch, army, arrow, ashram, asur_hall, ayodhya, ayodhya_v, baan, bana, bandigriha, bank, banner, banyan, banyan_tree, big_moon, birds, boat, bolt, bonfire, braj, brazier, bridge, camp, campfire, cave, chain, chains, city_gate, citygate, cloud, cloud_row, clouds, court, crack, crack_light, darar, darbar, dawn_sun, deep_forest, demon_hall, desert, desert_dunes, dharmakshetra, door, drona, dronagiri, dronagiri_slope, dunes, dust, dwar, dwar_v, fall_ring, falling_ring, fg, fire, flag, floor, floor_crack, flower, flowers, foreground, forest_deep, front, full_moon, ganga, ganga_ghat, ganga_tat, gate, ghat, gokul, gokul_village, ground, ground_mist, gufa, hall, havan, heap_of_rings, heaven, herb, herb_field, herbs, hills, himalaya, himalaya_range, himalaya_shrine, himalayas, hiranya_hall, hut, indralok, inner_chamber, jail, jungle, kaavad_v, kailasa, kailash, kalindi, kandara, kara_griha, karagar, karagriha, kashi_ghat, katha_box, kedar, kedarnath, khamba, ksheer_sagar, kshir_sagar, kurukshetra, kurukshetra_field, lake, lamp, lanka, lanka_city, lanka_hall, lanka_throne, leaf_hut, lightning, linga, lingam, lotus_lake, mahal_inner, milk_ocean, mist, moon, moon_disc, moons, mount_kailash, mountain, mountain_range, mountain_temple, mountains, nag_lok, naga_lok, nameplate, ocean_of_milk, oil_lamp, palace, palace_door, palace_gate, palm, panchavati, parnakuti, patal, patal_lok, patal_shaft, patal_v, patala, pillar, pond, prison, pushpak, pushpak_vimana, pushpaka, rain, rajmahal, rajmahal_inner, ram_court, ram_door, ram_dwar, ram_ring, ram_sabha, ram_setu, ravan_throne, reeds, ring, ring_heap, ring_mountain, ring_pile, rings, rings_v, rising_sun, river, river_waves, sabha_v, sanjeevani, sanjeevani_herb, sarovar, sea, setu, shadow_ground, shakti, shakti_bolt, shara, ship, shiv_ling, shiva_linga, shivalinga, shivling, shivlinga, simhasan, smoke, spears, splitting_pillar, stage, stambha, star, stars, storm, sun, sunrise, suns, svarga, swarga, teer, tent, throne, throne_room, torch, torches, tree, trees, underworld, van, vana, vasuki_court, vasuki_v, vat, vidura_house, vimana, vraj, vraj_gokul, vraj_village, vrindavan, waves, yagya, yagyashala, yajna, yajna_shala, yajnashala, yamuna, yamuna_bank, yamuna_tat, yug_v, yuga_wheel
 
-ACTIONS (38)
-  bless, boat, bow, charge, close_eyes, draw_bow, drop_ring, enter_drop, enter_fade, enter_rise, exit_fade, fall, flap, fly, idle, kneel, lower_arm, nod, offer, open_eyes, plant, point, pound, pranam, raise_arm, rear, release, roar, sit_up, speak, stagger, stand, startle, strike, throw, trunk_swing, turn, walk
+ACTIONS (45)
+  bless, boat, bow, carry, charge, close_eyes, draw_bow, drop_ring, embrace, enter_drop, enter_fade, enter_rise, exit_fade, fall, flap, fly, give, idle, kneel, lower_arm, mood, nod, offer, open_eyes, plant, point, pound, pour, pranam, raise_arm, rear, release, roar, sing, sit_up, speak, stagger, stand, startle, strike, throw, trunk_swing, turn, walk, weep
 
-CAMERA (8)
-  none, pan_left, pan_right, pull, push, rise, sink, still
+CAMERA (9)
+  none, pan, pan_left, pan_right, pull, push, rise, sink, still
 
-TRANSITIONS (5)
-  curtain_open, cut, dissolve, glide, slit
+TRANSITIONS (6)
+  curtain_open, cut, dissolve, glide, petal, slit
 
 CAPTIONS (4)
   en_smallcaps, hindi, hinglish, none
@@ -29,16 +29,27 @@ CAPTIONS (4)
 FORMATS (3)
   16x9, 9x16, both
 
-STAGES (10): premium full backgrounds, alone in their shot
+STAGES (21): premium full backgrounds, alone in their shot
   asur_hall          sky asur_hall  formats 9x16, 16x9
   ayodhya            sky bhor/ayodhya formats 9x16
+  cave               sky cave/patal/dusk formats 9x16, 16x9
+  forest_deep        sky naya_din/subah/lotus/moonlit formats 9x16, 16x9
+  ganga_ghat         sky naya_din/bhor/subah/sanjh/chandni formats 9x16, 16x9
+  kara_griha         sky moonlit/night/chandni formats 9x16, 16x9
   katha_box          sky court      formats 9x16
+  kedarnath          sky kailash/subah/naya_din/chandni/moonlit formats 9x16, 16x9
   kurukshetra        sky kurukshetra/maidan/sanjh formats 9x16, 16x9
   palace_gate        sky ayodhya/bhor/chandni formats 9x16, 16x9
   patal_shaft        sky naglok     formats 9x16
+  rajmahal_inner     sky court/ayodhya/chandni formats 9x16, 16x9
   ram_court          sky court      formats 9x16, 16x9
   ring_mountain      sky naglok     formats 9x16
+  swarga             sky swarga/bhor/chandni formats 9x16, 16x9
   vasuki_court       sky naglok     formats 9x16
+  vidura_house       sky court/dusk formats 9x16, 16x9
+  vraj_gokul         sky bhor/subah/naya_din/sanjh/chandni/moonlit formats 9x16, 16x9
+  yajna_shala        sky court/shivir/dawn formats 9x16, 16x9
+  yamuna_bank        sky subah/bhor/naya_din/sanjh/chandni/moonlit formats 9x16, 16x9
   yuga_wheel         sky naglok     formats 9x16
 
 RESPECT: never fall, stagger, trip on

@@ -8,7 +8,7 @@ Sources cited from the granth (Gita Press numbering) as known when writing, 2026
 |---|---|---|---|
 | 1 | जब एक पक्षी, माँ को दासता से छुड़ाने, अमृत लेने उड़ चला। | A bird flew for amrita to free his mother | Adi Parva (Astika Parva), Ganguli Sec. XXVII-XXXIV |
 | 2 | ऋषि कश्यप की पत्नियाँ थीं, विनता और कद्रू। | Kashyapa's wives were Vinata and Kadru | Ganguli Adi Sec. XVI: Kadru and Vinata, wives of Kasyapa |
-| 3 | कद्रू के पुत्र, हज़ार नाग थे, और विनता के पुत्र, गरुड़। | Kadru's sons were a thousand nagas; Vinata's son was Garuda | Ganguli Adi Sec. XVI: Kadru's thousand snake sons; Vinata's two sons (Aruna and Garuda; the line names only Garuda) |
+| 3 | कद्रू के पुत्र, सहस्र नाग थे, और विनता के पुत्र, गरुड़। | Kadru's sons were a thousand nagas; Vinata's son was Garuda | Ganguli Adi Sec. XVI: Kadru's thousand snake sons; Vinata's two sons (Aruna and Garuda; the line names only Garuda) |
 | 4 | एक शर्त में छल हुआ, और विनता, कद्रू की दासी बन गईं। | By a trick in a wager Vinata became Kadru's servant | Ganguli Adi Sec. XX-XXIII: wager on the colour of the horse Uchchaihsravas; Kadru's deceit; Vinata became her slave |
 | 5 | गरुड़ ने नागों से पूछा, मेरी माँ, कैसे मुक्त होंगी? | Garuda asked the nagas how his mother could be freed | Ganguli Adi Sec. XXVII: 'Tell me, ye snakes, by bringing what thing... we may be freed from this state of bondage' |
 | 6 | नाग बोले, स्वर्ग से, अमृत ले आओ। | The nagas: bring amrita from heaven | Ganguli Adi Sec. XXVII: 'Bring thou amrita by force. Then O bird, shall you be freed from bondage' |
