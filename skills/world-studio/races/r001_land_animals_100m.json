@@ -1,0 +1,34 @@
+{
+  "n": "R-001",
+  "title": "Fastest Land Animals",
+  "subtitle": "100 m race at top speed",
+  "hook": "WHO WINS?",
+  "hook_sub": "Pick one in the comments",
+  "distance_m": 100,
+  "theme": "savanna",
+  "seed": 11,
+  "concept": "land animals race 100 m at top speed",
+  "racers": [
+    {"name": "Cheetah", "rig": "cheetah", "speed_kmh": 104, "source": "https://en.wikipedia.org/wiki/Fastest_animals (highest reliably measured; 114 km/h claim discredited)"},
+    {"name": "Pronghorn", "rig": "pronghorn", "speed_kmh": 88.5, "source": "https://en.wikipedia.org/wiki/Fastest_animals"},
+    {"name": "Springbok", "rig": "springbok", "speed_kmh": 88, "source": "https://en.wikipedia.org/wiki/Fastest_animals"},
+    {"name": "Greyhound", "rig": "greyhound", "speed_kmh": 70, "source": "https://en.wikipedia.org/wiki/Fastest_animals (stated range 60-70 km/h; upper value)"},
+    {"name": "Ostrich", "rig": "ostrich", "speed_kmh": 61, "source": "https://en.wikipedia.org/wiki/Fastest_animals (only reliably measured figure)"},
+    {"name": "Lion", "rig": "lion", "speed_kmh": 59, "source": "https://en.wikipedia.org/wiki/Fastest_animals (stated range 48-59 km/h; upper value)"},
+    {"name": "Human", "rig": "human", "speed_kmh": 44.35, "source": "https://en.wikipedia.org/wiki/Fastest_animals (peak speed in the 100 m world record)"},
+    {"name": "Elephant", "rig": "elephant", "speed_kmh": 21, "source": "https://en.wikipedia.org/wiki/Fastest_animals (single observation, African elephant)"}
+  ],
+  "next_ideas": ["Fastest Birds", "Fastest Cars Ever", "Slowest Animals"],
+  "yt_title": "Fastest Land Animals Race 100 m 🏁 Who Wins? #shorts",
+  "description": "8 animals race 100 m at their real top speed. The cheetah is fast... but who is 2nd? Watch the photo finish.\nWhich race should we do next? Tell us in the comments.",
+  "tags": ["fastest animals", "animal race", "cheetah", "who would win", "speed comparison", "animals", "shorts"],
+  "localizations": {
+    "es": {"title": "Carrera de los animales terrestres más rápidos: 100 m 🏁 ¿Quién gana?", "description": "8 animales corren 100 m a su velocidad máxima real. ¿Quién llega segundo? Mira la foto finish."},
+    "pt": {"title": "Corrida dos animais terrestres mais rápidos: 100 m 🏁 Quem vence?", "description": "8 animais correm 100 m na sua velocidade máxima real. Quem fica em segundo? Veja o photo finish."},
+    "fr": {"title": "Course des animaux terrestres les plus rapides : 100 m 🏁 Qui gagne ?", "description": "8 animaux courent 100 m à leur vraie vitesse maximale. Qui finit deuxième ? Regardez la photo-finish."},
+    "de": {"title": "Rennen der schnellsten Landtiere: 100 m 🏁 Wer gewinnt?", "description": "8 Tiere laufen 100 m mit ihrer echten Höchstgeschwindigkeit. Wer wird Zweiter? Schau dir das Fotofinish an."},
+    "hi": {"title": "सबसे तेज़ ज़मीनी जानवरों की 100 मीटर रेस 🏁 कौन जीतेगा?", "description": "8 जानवर अपनी असली टॉप स्पीड से 100 मीटर दौड़ते हैं। दूसरे नंबर पर कौन आएगा? फोटो फिनिश देखें।"},
+    "ar": {"title": "سباق أسرع الحيوانات البرية: 100 متر 🏁 من يفوز؟", "description": "8 حيوانات تجري 100 متر بسرعتها القصوى الحقيقية. من سيأتي ثانيًا؟ شاهد نهاية السباق بالصورة."},
+    "id": {"title": "Balapan Hewan Darat Tercepat: 100 m 🏁 Siapa Menang?", "description": "8 hewan berlari 100 m dengan kecepatan tertinggi aslinya. Siapa yang kedua? Lihat photo finish-nya."}
+  }
+}
