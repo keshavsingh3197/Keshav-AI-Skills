@@ -1,6 +1,6 @@
 # Tracker: Viral 2D comedy shorts (KESHAV ANIM FF, 19:00 IST)
 
-Generated 2027-01-01 10:57 IST by `skills/viral-2d-comedy/scripts/comedy_tracker.py`. Don't edit by hand.
+Generated 2027-01-01 20:44 IST by `skills/viral-2d-comedy/scripts/comedy_tracker.py`. Don't edit by hand.
 
 | | |
 |---|---|
@@ -11,7 +11,7 @@ Generated 2027-01-01 10:57 IST by `skills/viral-2d-comedy/scripts/comedy_tracker
 | With sound effects | 195 |
 | Last planned publish | 2027-09-22 19:00 IST |
 | Next batch starts | EP-268 on 2027-09-23 19:00 IST |
-| Source Shorts left unused | 145 of 746 (145 are 27 s or longer, 0 not measured) |
+| Source Shorts left unused | 149 of 750 (149 are 27 s or longer, 0 not measured) |
 
 ## Upload queue (run in this order, one script per day after the quota reset)
 

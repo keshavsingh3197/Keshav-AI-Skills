@@ -1,6 +1,6 @@
 {
  "schema": "keshav-tracker/1",
- "updated": "2027-01-01 10:57 IST",
+ "updated": "2027-01-01 20:44 IST",
  "project": {
   "name": "Viral 2D comedy shorts",
   "channel": {
@@ -34,10 +34,10 @@
    "first_publish": "2027-09-23 19:00 IST"
   },
   "source_pool": {
-   "source_shorts": 746,
+   "source_shorts": 750,
    "used_or_skipped": 601,
-   "left": 145,
-   "left_27s_or_more": 145,
+   "left": 149,
+   "left_27s_or_more": 149,
    "left_unknown_length": 0
   }
  },

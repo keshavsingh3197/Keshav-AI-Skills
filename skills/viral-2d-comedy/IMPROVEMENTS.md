@@ -3,6 +3,19 @@
 Owner's rule: every batch must improve something in how the videos are made. Read this before a batch; add a dated
 line after it (newest first). Say what changed, where, and why.
 
+## 2027-01-01 (Audio upgrade EP-73 to EP-220 + source pool refresh)
+
+Sound
+- **Upgraded all 148 earlier local episodes (EP-73 to EP-220) to the latest CC0 comedy audio mix.** Remixed cleanly
+  from untouched `verify/nosfx/` copies (`148/148 OK`, verified exact HD duration match against `nosfx`, 0 failures).
+  Every single queued upload (EP-73 to EP-267, 195 episodes) now has real CC0 comedy SFX (replacing the old devotional
+  gong/whoosh mix on EP-73–192), the clean-punchline rule, voice levelling toward −16 dB, place ambience beds
+  (`amb_outdoor` / `amb_indoor` / `amb_crowd`), and alternating audience laughs (`laugh_crowd` / `laugh_crowd2`).
+
+Generation
+- **Refreshed `source_pool/all_shorts.txt` (746 → 750) and `rem_dur.txt`** with 4 newly posted standalone Shorts from
+  `@MrNaveenComedian` (`0E3NfB5nAFs` 97 s, `1Dx0nk3qF1w` 81 s, `n4CRf-7LERM` 164 s, `knM3mEleplA` 72 s).
+
 ## 2027-01-01 (EP-263 to EP-267, Holi batch)
 
 Generation
@@ -172,9 +185,10 @@ Sound
 
 ## Ideas not done yet
 
-- Remix EP-73–199 with the clean-punchline rule (`add_sfx.py` mixes from `verify/nosfx/`, so it is safe to rerun).
-- Re-render EP-73–220 with the new motion, centred slots and the new beds (renders are local and not uploaded yet).
+- Optional video re-render of still-local EP-73–220 with the newer smooth character motion and centred 2/3-person
+  slots (their audio is already upgraded to the latest CC0 comedy mix + ambience + voice levelling).
 - A classroom background scene for teacher/student clips (now the courtyard or chowk stands in), and a shop/market scene.
 - A colour-covered look for a character after Holi (the cast look can't change mid-episode yet).
 - A phone-call look: an off-screen caller's voice could get a light telephone EQ (needs a per-act flag in the spec).
-- New sources: the pool of unused standalone Shorts is used up; new uploads must be listed into `all_shorts.txt`.
+- New sources: 4 new standalone Shorts are queued in `all_shorts.txt` (2027-01-01); 3 more new uploads are needed for
+  a full 7-episode batch starting at EP-268.

@@ -53,12 +53,16 @@ full 92.8 s), all have sound mixed (voice levelled, ambience beds, alternating l
 sheets for every batch (`_sheets/thumbs32–38.jpg`, `qa32–38.jpg`) were looked at: text complete, right characters,
 no empty frames.
 
-- EP-73–220 still have the old layout and sound; they could be re-rendered and remixed with the new motion, centred
-  slots, ambience and voice levelling before upload (they are local only).
+- All **195 queued episodes (EP-73–267)** now have the upgraded real CC0 comedy audio mix (remixed cleanly from
+  `verify/nosfx/` on 2027-01-01: voice levelling toward −16 dB, outdoor/indoor/crowd ambience beds, clean punchline,
+  and alternating audience laughs — no old devotional gongs left). EP-73–220 still use the earlier video layout
+  (pre-smooth-motion / pre-centred slots) and could optionally be re-rendered before upload.
 
-**Source pool: used up.** Every standalone Short in `source_pool/all_shorts.txt` has now been looked at (599 ids in
-`used_ids.txt`). The 145 still unused are all series parts ("part - N", "last part", "pati - N"), which the owner's
-rule skips. No reserves are left. The next batch needs new Shorts from the channel added to `all_shorts.txt` first.
+**Source pool:** refreshed on 2027-01-01 with **4 newly posted standalone Shorts** added to `source_pool/all_shorts.txt`
+(now 750 total) and measured in `rem_dur.txt`: `0E3NfB5nAFs` (97 s), `1Dx0nk3qF1w` (81 s), `n4CRf-7LERM` (164 s),
+and `knM3mEleplA` (72 s). All earlier standalone Shorts are used (599 ids in `used_ids.txt`), and the other 145
+unused ids are multi-part series clips ("part - N", "last part", "pati - N"), which the owner's rule skips. So
+4 standalone clips are currently available — 3 more new uploads from the channel are needed for a full batch of 7.
 
 ## Resume on a new computer
 
