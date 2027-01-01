@@ -125,8 +125,27 @@ python -I -X utf8 _tools/auto.py > _auto.out 2>&1                     # finishes
   Lines fixed in 23 films (vrikasur, jatayu, bal_hanuman, hanuman_ram_milan, rantidev, uddhav_gopi, putana_moksha,
   brahma_moh, dadhichi, nachiketa, prithu, kirat_arjun, vidur_bhoj, karn_kavach, nandi, shravan_kumar, valmiki_shloka,
   lav_kush, hanuman_samudra_langhan, lanka_dahan, ravan_kailash, ram_vanvas, krishna_janm); shots matched after.
-  Pre-pass files: `_backup_audit2/<slug>/`. Published narasimha_prahlad (film 07) lines 15-16 ("evening", "end in the
+  Pre-pass files: `_backup_audit2/<slug>/`. Published narasimha_prahlad (film 02) lines 15-16 ("evening", "end in the
   Lord's tejas") are not in SB 7.8.29 (doorway, thighs, nails): fixing it needs a re-voice and re-upload (owner's call).
+- **Scene plan and re-plan, 2026-12-31 / 2027-01-01** (owner: "everything should be planned ... unique"). Every
+  `make_plan.py` from film 10 starts with a places table (`f.place(key, name, sky, set, granth)`) and every shot says
+  `place=`; `katha.py board` runs `check_scenes.py` (rangmanch scripts) too. Method: the skill's
+  `references/scene_plan.md`. All 52 drafts were re-planned; sweep: 0 FAIL, no look-alike films; the warnings left
+  are text-true. Engine pack 6 added place stages (vraj_gokul, yamuna_bank, ganga_ghat, swarga, yajna_shala,
+  kedarnath, forest_deep, cave, kara_griha, rajmahal_inner), moods (calm/smile/laugh/angry/sad/fear; never fear on a
+  deity), and actions sing/weep/pour/embrace/carry/give. Shiva's trishul was redrawn and is held in a fist.
+- **Devotional naming and people (owner's rule).** Never "myth": engine files are `lib/bhakti1..6*.js`. Only people
+  of the katha appear (`lib/bhakti6_people.js` dresses plain types in dhoti, pagdi, sari, jata, tilak; no caps,
+  helmets, checks or green/teal robes). Scripts use Hindi words, not Urdu: 15 drafts fixed (backups
+  `_backup_urdu/<slug>/`). Published film 02 (आज़माए) and film 03 (हज़ार) still have them; changing them needs a
+  re-voice and re-upload (owner's call).
+- **Accent words per film.** A new film may carry `<slug>/accent.txt` (one line: the caption accent words); the
+  autopilot reads it when the slug is not in its ACCENT table, so new batches need no edit to auto.py.
+- **Batch 7 (films 62-111) in progress, 2027-01-01.** 50 new katha stories were started by helpers that stopped at
+  the spend limit. Status of every slug (21 with a draft, 19 planned, 4 needing a pacing fix, 2 with script only,
+  4 not started) is in `_next_batch7.txt`. None is in `series.json` or `_voice_queue.txt`: that needs the owner's OK.
+  Cards for a film with no voice yet: run the skill's `make_cards.py --words <slug>/voice/est_words.json ...`
+  (`katha.py cards` needs the real `voice/words.json`).
 
 ## Files
 `series.json` (order, dates) · `TRACKER.md` (status) · `PENDING_UPLOADS.md` (local only: reconnect notes) ·
@@ -139,7 +158,8 @@ export_repo.py, script writers) · `schedule_katha.ps1` · `_scheduled.json` (vi
    place). Check `_catalog.txt` and existing folders so a story is not repeated (`samudra_manthan` already exists).
 2. `python -I -X utf8 _tools/est_timing.py <slug>` -> estimated timing for planning.
 3. Write `<slug>/make_plan.py` (copy a recent one). Rules: see "Engine lessons".
-4. Add the caption accent words to `ACCENT` in `_tools/auto.py`, then make cards and run `katha.py board <slug>`;
+4. Put the caption accent words in `<slug>/accent.txt` (or `ACCENT` in `_tools/auto.py`), plan the places
+   first (`f.place`, `place=`), then make cards and run `katha.py board <slug>`;
    look at `out/storyboard.jpg` and fix overlaps.
 5. Add the film to `series.json` (next date, 07:00 +05:30), its metadata to `_tools/make_meta.py`, its slug to
    `_voice_queue.txt`.

@@ -13,7 +13,7 @@ Sources cited from the granth (Gita Press numbering) as known when writing, 2026
 | 5 | उसके सबसे छोटे पुत्र का नाम था, नारायण। | His youngest son was named Narayana | SB 6.1.24 (ten sons, the youngest a baby named Narayana) |
 | 6 | वह बालक, अजामिल को प्राणों से प्यारा था। | The child was dear to him as life | SB 6.1.24-26 |
 | 7 | बुढ़ापे में मृत्यु आई, तो तीन भयानक यमदूत उसे लेने आए। | At death, three fearsome Yamadutas came | SB 6.1.23 (88 years passed), 6.1.27-29 (three deformed, fierce persons with ropes) |
-| 8 | डरकर अजामिल ने ज़ोर से पुकारा, नारायण! | In fear he called out: Narayana! | SB 6.1.28-29 (called the child loudly by name, with tears) |
+| 8 | डरकर अजामिल ने ऊँचे स्वर में पुकारा, नारायण! | In fear he called out: Narayana! | SB 6.1.28-29 (called the child loudly by name, with tears) |
 | 9 | वह तो बेटे को बुला रहा था, पर नाम प्रभु का था। | He was calling his son, but the Name was the Lord's | SB 6.1.29-30; 6.2.8, 6.2.49 (called toward his son, still the Lord's Name) |
 | 10 | नाम सुनते ही, भगवान विष्णु के पार्षद वहाँ आ पहुँचे। | Hearing it, Vishnu's parshadas arrived | SB 6.1.30 |
 | 11 | उन्होंने यमदूतों को रोक दिया। | They stopped the Yamadutas | SB 6.1.31 |

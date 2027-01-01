@@ -69,7 +69,8 @@ description: >-
 - **Every character looks different** (face shape, hair, one or two details; see `LOOKS` in `longform.py`). A new
   character gets a combination nobody else has; check a side-by-side line-up before using it.
 - **Feet on the ground:** feet sit at `y + 905 * scale`. When they are inside the frame they must land on the floor
-  (or a stair); people in cars or on sofas get `"sit": True` (automatic in `cabin*` backgrounds).
+  (or a stair). Seated: `"sit": "chair"` on a sofa/bench/stool (knees + feet drawn), `"sit": "floor"` cross-legged,
+  `"sit": True` only where legs are hidden (car seats, bike riders; automatic in `cabin*` backgrounds).
 - **Quality bar for every drawing** (vehicles, buildings, roads, props, rooms, people). The owner wants it to look
   good from any angle, so:
   - **Smooth edges always.** Backgrounds and foregrounds are drawn at 2x and scaled down (`_antialiased`), people on a
@@ -86,7 +87,8 @@ description: >-
     sheets to `out/_gallery/` (every background, every prop with a demo, every car view day/night, the cast with a
     feet close-up). A prop that needs options gets a `PROP_DEMO` entry. Look at the sheet, fix what looks weak.
   - **Regression:** after drawing changes, render one frame of every scene (all stories) and expect 0 failures;
-    a frame should stay under ~300 ms.
+    a frame should stay under ~300-450 ms. Time it with nothing else running (a parallel render or site build makes
+    frames read 10-25 s).
 - After every render or upload, update the tracker so nothing is lost.
 
 ## Read when needed
@@ -94,3 +96,6 @@ description: >-
 - `references/story_formula.md` — the beat sheet the stories follow and how to write a new one.
 - `references/improvements.md` — what each run improved, and ideas waiting for a run.
 - `storyboards/` — one per story already made.
+- `scripts/stories_more/README.md` — the brief for writing stories in parallel: one file per story in
+  `stories_more/`, new assets in `assets_more/<batch>_assets.py`, checks to pass. Use it to split big batches
+  across several writers without touching `stories.py` or `longform.py`.

@@ -2,6 +2,41 @@
 
 Each batch of films leaves the engine better (SKILL.md, "Improve the engine every time"). Newest first.
 
+## 2027-01-01 (re-plan of films 10-61, people of the katha, bhakti naming)
+- **All 52 draft films re-planned scene by scene.** Every shot now names a place from a per-film places table, each
+  place with its own look and time of day. Sweep after: 0 FAIL, 0 look-alike pairs (from 4), and the "nowhere"
+  shots and missed place names gone from films 10-61; the 15 films still warning were read by hand and each
+  remaining warning is text-true (a goddess named before she reaches earth, a place spoken of from elsewhere).
+- **People of the katha only.** `lib/bhakti6_people.js` redresses the plain figure types (villager, messenger, sage,
+  king, warrior, queen) in dhoti, pagdi, sari, jata and tilak; caps, plumed helmets, checks and green/teal robes are
+  mapped to katha dress. Re-planners also recoloured every green/teal robe and replaced helmeted "devas" with Indra
+  or crowned kings. Rule in `references/look_rules.md`.
+- **No "myth" anywhere.** Sanatan katha is not myth: lib files, examples, stills and docs renamed myth -> bhakti
+  (bhakti1..bhakti6). Only the rules that ban the word still contain it.
+- **Hindi words, not Urdu.** 15 unpublished scripts had Urdu loanwords (हज़ार, ज़ोर, आवाज़, जहाज़...) changed to
+  Hindi (सहस्र, बल, ध्वनि, नौका); voices are read by the autopilot from per-film `accent.txt` as well as its table.
+- **check_scenes reads the real line.** Shot ids are only a count, so one `upto` split shifted every later shot onto
+  the wrong line. kplan now writes `lines`, `upto` and `from` on each shot, and the check reads only the words that
+  shot speaks. A sea shore counts as a shore, and figurative oceans (भवसागर, कृपासागर) are not places.
+- **Engine gaps the re-planners hit** (closest true look used for now): no Surya figure, ashoka or kadamba or arjuna
+  tree, goddess temple, forge, paduka, umbrella and kamandalu, Shiva's bow, Varuna's pasha; no flying pose for kings
+  or Garuda; women cannot sit; the 16:9 palace_gate and ram_court always draw a night sky; the lotus lake and milk
+  ocean fill the floor so people stand in water; Parvati's built-in sari is green; Ravan's ten heads crowd 9:16.
+
+## 2026-12-31 (pack 6: scene plan, places, Shiva's trishul)
+- **Trishul redrawn and held.** The owner saw that the trishul looked wrong and did not stay in Shiva's hand. The old
+  head (a leaf-shaped centre prong, side prongs sweeping back) is now the traditional trishul: a straight spear-point
+  centre prong, side prongs curving out and then rising to their own points, a gold collar, and the damru tied below
+  the head (`M2.trishul`, lib/bhakti2.js). The hand round a trishul or plough shaft is now a closed fist with finger
+  creases (`fistArt`, lib/bhakti5.js), in the side view and in darshan. The trishul joins the plough, veena and sugarcane
+  bow in staying upright whatever the arm does; on `strike`/`throw` it tips its prongs forward, then comes back.
+  Before, a raised arm swung the prongs backwards behind his head.
+- **Scene plan before shots.** `references/scene_plan.md`, `f.place(...)`/`place=` in kplan, and
+  `scripts/check_scenes.py`. The first check of all 61 films found 23 with more than a quarter of their shots
+  "nowhere" (only hills, trees and flowers), 61 lines naming a place their shot did not show, and 4 look-alike pairs.
+- **Ten new place stages** (lib/bhakti6_places.js): vraj_gokul, yamuna_bank, ganga_ghat, swarga, yajna_shala, kedarnath,
+  forest_deep, cave, kara_griha, rajmahal_inner (with `simple` for Vidura's house); `time` day/dusk/night on most.
+
 ## 2026-12-31 (Bhakti Katha full granth audit, films 12-61)
 - **Audit method proved.** Re-reading every row online (not only rows marked *(verify)*) found 106 unsupported details
   in 43 of 50 films, mostly small ones (folded hands, a smile, "ash", a leaf, a named river) and five folk scenes. Rule
@@ -27,6 +62,6 @@ Each batch of films leaves the engine better (SKILL.md, "Improve the engine ever
   water, wind, birds, cow and damru automatically; fire also under bonfire/yajna/forge pieces.
 - **Fixes.** `check_plan.py` counts `enter_fade` as a big action (as documented). The engine honours `rides` written
   inside `opts` (Indra in Bal Hanuman now rides Airavata, as in Valmiki).
-- **Devotional pack 5** (`engine/lib/myth5.js`): Brahma (four faces, hamsa), Narada (veena), Indra (vajra, Airavata),
+- **Devotional pack 5** (`engine/lib/bhakti5.js`): Brahma (four faces, hamsa), Narada (veena), Indra (vajra, Airavata),
   Kamdev (sugarcane bow), Rati, Balaram (plough), Yashoda, Kirata and Shiva-as-Kirata, cow, calf, hamsa, boar, shivling,
   one-tusk elephant; Arjun empty-handed; garland on any figure. (See the pack's manifest for options.)

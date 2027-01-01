@@ -1,6 +1,6 @@
 {
  "schema": "keshav-tracker/1",
- "updated": "2026-12-31 20:23 IST",
+ "updated": "2026-12-31 21:10 IST",
  "project": {
   "name": "Viral 2D comedy shorts",
   "channel": {
@@ -24,19 +24,19 @@
   ]
  },
  "summary": {
-  "episodes": 213,
+  "episodes": 220,
   "scheduled": 72,
-  "rendered": 141,
-  "with_sound_effects": 141,
-  "last_planned": "2027-07-30 19:00",
+  "rendered": 148,
+  "with_sound_effects": 148,
+  "last_planned": "2027-08-06 19:00",
   "next_batch": {
-   "first_episode": "EP-214",
-   "first_publish": "2027-07-31 19:00 IST"
+   "first_episode": "EP-221",
+   "first_publish": "2027-08-07 19:00 IST"
   },
   "source_pool": {
    "source_shorts": 746,
-   "used_or_skipped": 454,
-   "left": 292,
+   "used_or_skipped": 480,
+   "left": 266,
    "left_27s_or_more": 149,
    "left_unknown_length": 1
   }
@@ -2597,6 +2597,90 @@
    "status": "rendered",
    "video_id": null,
    "next": "upload: run tools/schedule_ep207_to_ep213.ps1 after the 13:30 IST quota reset, then add to channel_manifest.json"
+  },
+  {
+   "n": "EP-214",
+   "slug": "ep214_murga_matar_paneer_dCzboTsX_DQ",
+   "title": "Murga Nahi, Matar Paneer Bana Lo! 😂🐓 | Viral 2D Comedy EP-214 #shorts #funny",
+   "source": "https://www.youtube.com/shorts/dCzboTsX_DQ",
+   "length": "20 s",
+   "sfx": true,
+   "planned": "2027-07-31T19:00:00+05:30",
+   "status": "rendered",
+   "video_id": null,
+   "next": "upload: run tools/schedule_ep214_to_ep220.ps1 after the 13:30 IST quota reset, then add to channel_manifest.json"
+  },
+  {
+   "n": "EP-215",
+   "slug": "ep215_biscuit_zameen_K9ThS4PKgGc",
+   "title": "Ek Biscuit Pe Zameen Ka Batwara! 😂🍪 | Viral 2D Comedy EP-215 #shorts #funny",
+   "source": "https://www.youtube.com/shorts/K9ThS4PKgGc",
+   "length": "21 s",
+   "sfx": true,
+   "planned": "2027-08-01T19:00:00+05:30",
+   "status": "rendered",
+   "video_id": null,
+   "next": "upload: run tools/schedule_ep214_to_ep220.ps1 after the 13:30 IST quota reset, then add to channel_manifest.json"
+  },
+  {
+   "n": "EP-216",
+   "slug": "ep216_prasad_line_-kLDylYvm-4",
+   "title": "Ek Hi Line Mein Phone Pe Prasad! 😂📞 | Viral 2D Comedy EP-216 #shorts #funny",
+   "source": "https://www.youtube.com/shorts/-kLDylYvm-4",
+   "length": "21 s",
+   "sfx": true,
+   "planned": "2027-08-02T19:00:00+05:30",
+   "status": "rendered",
+   "video_id": null,
+   "next": "upload: run tools/schedule_ep214_to_ep220.ps1 after the 13:30 IST quota reset, then add to channel_manifest.json"
+  },
+  {
+   "n": "EP-217",
+   "slug": "ep217_mama_samosa_88dGGWHEpvw",
+   "title": "Samosa Mat Kha, Aur Mama Ki Jalebi? 😂🥟 | Viral 2D Comedy EP-217 #shorts #funny",
+   "source": "https://www.youtube.com/shorts/88dGGWHEpvw",
+   "length": "21 s",
+   "sfx": true,
+   "planned": "2027-08-03T19:00:00+05:30",
+   "status": "rendered",
+   "video_id": null,
+   "next": "upload: run tools/schedule_ep214_to_ep220.ps1 after the 13:30 IST quota reset, then add to channel_manifest.json"
+  },
+  {
+   "n": "EP-218",
+   "slug": "ep218_bike_handle_ulta_of0zuAAhEEQ",
+   "title": "Handle Toota? Ulta Baith Ja! 😂🏍️ | Viral 2D Comedy EP-218 #shorts #funny",
+   "source": "https://www.youtube.com/shorts/of0zuAAhEEQ",
+   "length": "20 s",
+   "sfx": true,
+   "planned": "2027-08-04T19:00:00+05:30",
+   "status": "rendered",
+   "video_id": null,
+   "next": "upload: run tools/schedule_ep214_to_ep220.ps1 after the 13:30 IST quota reset, then add to channel_manifest.json"
+  },
+  {
+   "n": "EP-219",
+   "slug": "ep219_aag_taap_aWCA3IQwUfM",
+   "title": "Jaan Jo Kare, Wahi Naveen Kare! 😂🔥 | Viral 2D Comedy EP-219 #shorts #funny",
+   "source": "https://www.youtube.com/shorts/aWCA3IQwUfM",
+   "length": "20 s",
+   "sfx": true,
+   "planned": "2027-08-05T19:00:00+05:30",
+   "status": "rendered",
+   "video_id": null,
+   "next": "upload: run tools/schedule_ep214_to_ep220.ps1 after the 13:30 IST quota reset, then add to channel_manifest.json"
+  },
+  {
+   "n": "EP-220",
+   "slug": "ep220_doctor_nurse_M6QULq7fQTE",
+   "title": "Doctor Ki Nahi, Pati Ki Tension! 😂🩺 | Viral 2D Comedy EP-220 #shorts #funny",
+   "source": "https://www.youtube.com/shorts/M6QULq7fQTE",
+   "length": "19 s",
+   "sfx": true,
+   "planned": "2027-08-06T19:00:00+05:30",
+   "status": "rendered",
+   "video_id": null,
+   "next": "upload: run tools/schedule_ep214_to_ep220.ps1 after the 13:30 IST quota reset, then add to channel_manifest.json"
   }
  ]
 }

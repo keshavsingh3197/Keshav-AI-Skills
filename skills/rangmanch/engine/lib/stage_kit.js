@@ -1,4 +1,4 @@
-// STAGE KIT: shared pieces for the 9:16 premium stages (show_han_v.js, myth4.js): the carved stage lip, skies,
+// STAGE KIT: shared pieces for the 9:16 premium stages (show_han_v.js, bhakti4.js): the carved stage lip, skies,
 // gradients, the dressed elephant, river/sun/cloud/hill builders, a hanging name plate, and the stagger / charge / boat acts.
 // Loads after show_court.js and before show_han_v.js.
 'use strict';

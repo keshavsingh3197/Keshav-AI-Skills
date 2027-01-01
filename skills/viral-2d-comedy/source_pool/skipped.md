@@ -53,5 +53,10 @@ All of these are also in `used_ids.txt`. Reason kept so nobody re-checks them.
 | lfpOH74N60w | nephew wants to colour his young chachi |
 | 75wCldiiQ4c | near-copy of EP-86 (ice cream barter) |
 | MBHePuS17Ac, u6d1NM-hHII, 9l0wl7mP6Xk, Q7QZl4liUds, Jokp_5ykU64, mI61fruZrE4, xapwihNwgy0 | too little speech / unclear joke |
+| -s6jW_UHH5o, bCfDxg9g32g, 102Lx9V_KlI, EeI8xMvzrQU, hzIQd_hRhPE, FhFYPUgqd04 | no Hindi captions available |
+| 3I7O7IzhuPc, kTVZZB7TJcA | built around alcohol |
+| rdGMfdEGZ6c, Bo677YRPb2k, fA6GLNYxpGw, uBjkKPZjEOE, 23pGxIv0T7E, fGzabtRR-5g, ER1Oa7UwK40, e86N5nSQR14, 6DIa6H4tvnU | songs / too little speech |
+| _wUFzB4U_Vw | twist too thin |
+| b9LqjNTspV0 | unclear ending, mocks someone's class |
 
-Still usable if the pool runs dry: 2QiMwqTuZlA (RCB vs CSK fan, abusive last word to soften, thin), lC2vBxXjUWs (Holi: bhabhi opens the door for 'just a tilak'; too close to EP-209, use much later). dSIDWeOTZjs was used as EP-213. (Reserves used in EP-200–206: OegALaGFhg4, cC4c0SrcjwU, FFIRVGWUjgo, yqshT2TvjAA.) (Reserves used in EP-193–199: 3MmtvDPFQGE, SNlcqq4lznU, YaccToHV7Qw, bi9-9SCQgkg, wxYF5dBN2k8, z0_0dez1JNo, glksB7ifNcI.) Next: unused clips of 22–24 s (about 40 measured) and 190 unmeasured.
+Still usable if the pool runs dry: 2QiMwqTuZlA (RCB vs CSK fan, abusive last word to soften, thin), lC2vBxXjUWs (Holi: bhabhi opens the door for 'just a tilak'; too close to EP-209, use much later), inJ5foJSHFI (saas-bahu comeback), ZBKVKnyL34I (Independence Day laddoo, keep for August), _E34cBNFT8U (beauty parlour), W3ycgZs20So (hiccup). dSIDWeOTZjs was used as EP-213. (Reserves used in EP-200–206: OegALaGFhg4, cC4c0SrcjwU, FFIRVGWUjgo, yqshT2TvjAA.) (Reserves used in EP-193–199: 3MmtvDPFQGE, SNlcqq4lznU, YaccToHV7Qw, bi9-9SCQgkg, wxYF5dBN2k8, z0_0dez1JNo, glksB7ifNcI.) Next: unused clips of 22–24 s (about 40 measured) and 190 unmeasured.

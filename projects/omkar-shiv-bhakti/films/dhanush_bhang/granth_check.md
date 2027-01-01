@@ -10,8 +10,8 @@ Sources cited from the granth (Gita Press numbering) as known when writing, 2026
 | 2 | मिथिला में राजा जनक ने, सीता जी का स्वयंवर रचा। | Janaka held Sita's svayamvara in Mithila | Manas Bal, chaupai before doha 240 ("सीय स्वयंबरु देखिअ जाई") and 241-249 |
 | 3 | प्रण था, जो शिव धनुष तोड़ेगा, वही सीता जी को ब्याहेगा। | The vow: whoever breaks the bow weds Sita | Manas Bal, chaupai before doha 250 (bards announce: "सोइ पुरारि कोदंडु कठोरा। राज समाज आजु जोइ तोरा। त्रिभुवन जय समेत बैदेही") |
 | 4 | देश देश के राजा आए, बड़े बड़े वीर। | Kings and heroes came from every land | Manas Bal, chaupai before doha 252 ("दीप दीप के भूपति नाना", "देव दनुज धरि मनुज सरीरा") |
-| 5 | एक एक कर सबने ज़ोर लगाया, पर धनुष हिला तक नहीं। | One by one they tried; it did not move | Manas Bal, chaupai before doha 250 ("उठइ न कोटि भाँति बलु करहीं"), doha 250; before doha 251 ("डगइ न संभु सरासन") |
-| 6 | दस हज़ार राजा एक साथ उठाने लगे, फिर भी नहीं टला। | Ten thousand kings together could not move it | Manas Bal, chaupai before doha 251 ("भूप सहस दस एकहि बारा") |
+| 5 | एक एक कर सबने बल लगाया, पर धनुष हिला तक नहीं। | One by one they tried; it did not move | Manas Bal, chaupai before doha 250 ("उठइ न कोटि भाँति बलु करहीं"), doha 250; before doha 251 ("डगइ न संभु सरासन") |
+| 6 | दस सहस्र राजा एक साथ उठाने लगे, फिर भी नहीं टला। | Ten thousand kings together could not move it | Manas Bal, chaupai before doha 251 ("भूप सहस दस एकहि बारा") |
 | 7 | राजा जनक दुखी होकर बोले, लगता है धरती वीरों से खाली है। | Janaka: the earth is empty of heroes | Manas Bal, chaupai before doha 252 ("नृपन्ह बिलोकि जनकु अकुलाने", "बीर बिहीन मही मैं जानी") |
 | 8 | यह सुनकर, लक्ष्मण जी के नेत्र लाल हो गए। | Lakshmana's eyes turned red | Manas Bal, chaupai before doha 252 ("माखे लखनु ... नयन रिसौंहें") |
 | 9 | तब मुनि विश्वामित्र बोले, उठो राम, शिव धनुष तोड़ो। | Vishvamitra: rise, Rama, break the bow | Manas Bal, chaupai before doha 254 ("उठहु राम भंजहु भवचापा") |

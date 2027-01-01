@@ -22,7 +22,7 @@ Sources cited from the granth (Gita Press numbering) as known when writing, 2026
 | 14 | आश्रम लौटे, तो स्वयं, ब्रह्मा जी, प्रकट हुए। | Back at the ashram, Brahma himself appeared | Valmiki (valmikiramayan.net) Bala 2.20-24 |
 | 15 | ब्रह्मा जी बोले, यह वाणी, मेरी ही इच्छा से निकली, अब श्री राम की, पूरी कथा रचो। | Brahma said: this speech came by my will; now compose the whole story of Rama | Valmiki Bala 2.30-32 (the metre is Valmiki's own choice, 2.41) Rewritten 2026-12-31 (second check) |
 | 16 | जब तक पर्वत और नदियाँ रहेंगी, तब तक, रामायण की कथा गाई जाएगी। | As long as mountains and rivers stand, the Ramayana will be sung | Valmiki (valmikiramayan.net) Bala 2.36 |
-| 17 | और वाल्मीकि जी ने, चौबीस हज़ार श्लोकों में, रामायण रची। | And Valmiki composed the Ramayana in 24,000 verses | Valmiki (valmikiramayan.net) Bala 4.2 ("चतुर्विंशत्सहस्राणि श्लोकानाम्"); also Uttara 94.26 (sa.wikisource) |
+| 17 | और वाल्मीकि जी ने, चौबीस सहस्र श्लोकों में, रामायण रची। | And Valmiki composed the Ramayana in 24,000 verses | Valmiki (valmikiramayan.net) Bala 4.2 ("चतुर्विंशत्सहस्राणि श्लोकानाम्"); also Uttara 94.26 (sa.wikisource) |
 | 18 | इसीलिए, उन्हें, आदिकवि कहा जाता है। | So he is called the first poet | Valmiki (valmikiramayan.net) Yuddha 128.107 (the poem called "आदिकाव्यम्", the first poem); the title Adikavi follows from this |
 | 19 | जहाँ करुणा जागती है, वहीं से, कविता जन्म लेती है। | Teaching | teaching |
 | 20 | जय श्री राम। | Jai Shri Ram | jaikara |

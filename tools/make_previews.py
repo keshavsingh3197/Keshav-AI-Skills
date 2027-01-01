@@ -48,9 +48,9 @@ FILM = [
     ("premium", "p09", "The Gita · Arjun at Kurukshetra"),
 ]
 CAST = [
-    ("myth_pack1_sheet.jpg", "Cast sheet · the Ramayana"),
-    ("myth_pack2_sheet.jpg", "Cast sheet · Kshir Sagar, Kailash and more"),
-    ("myth_pack3_sheet.jpg", "Cast sheet · Mahabharata, Durga Maa, Narasimha"),
+    ("bhakti_pack1_sheet.jpg", "Cast sheet · the Ramayana"),
+    ("bhakti_pack2_sheet.jpg", "Cast sheet · Kshir Sagar, Kailash and more"),
+    ("bhakti_pack3_sheet.jpg", "Cast sheet · Mahabharata, Durga Maa, Narasimha"),
     ("kshir_sagar_9x16.jpg", "Hindi captions with a gold accent word"),
 ]
 

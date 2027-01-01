@@ -52,6 +52,7 @@ FILES = {
     "gasp": os.path.join(COM, "gasp_crowd.ogg"),
     "cracker": os.path.join(COM, "cracker_bang.ogg"),
     "fireworks": os.path.join(COM, "fireworks_bed.ogg"),
+    "steps": os.path.join(COM, "footsteps.ogg"),
 }
 
 
@@ -86,6 +87,18 @@ def cues_for(plan, ep):
                 cues.append(("scratch", t, 0.9, -13))
         for st in a.get("stickers", []):
             cues.append(("pop", float(st["t0"]), 0.15, -8))
+    # footsteps where the renderer walks someone on, off or across at an act change (same rules as the renderer:
+    # only between acts on the same background, never into the outro)
+    for i in range(1, len(acts)):
+        p, c = acts[i - 1], acts[i]
+        if p.get("bg") != c.get("bg") or "outro" in (p.get("bg"), c.get("bg")):
+            continue
+        px = {a["id"]: a.get("x1", a.get("x", 540)) for a in p.get("actors", [])}
+        cx = {a["id"]: a.get("x0", a.get("x", 540)) for a in c.get("actors", [])}
+        enter_exit = set(px) ^ set(cx)
+        crossing = any(abs(px[k] - cx[k]) > 60 for k in set(px) & set(cx))
+        if (enter_exit or crossing) and abs(float(c["start"]) - outro_t) >= 0.35:  # punchline stays clean
+            cues.append(("steps", float(c["start"]) + 0.05, 0.8 if enter_exit else 0.5, -21))
     extra = os.path.join(ep, "storyboard", "sfx_extra.json")
     if os.path.exists(extra):
         for e in json.load(open(extra, encoding="utf-8")):

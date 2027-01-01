@@ -1,5 +1,5 @@
 // SHOW sets: richer 16:9 stages built from the same cut-paper pieces (all numbers are pixels of a 1920 x 1080 frame).
-// ram_dwar = Ayodhya, the palace front at night. Loads after myth3.js and before js/stage.js.
+// ram_dwar = Ayodhya, the palace front at night. Loads after bhakti3.js and before js/stage.js.
 'use strict';
 Object.assign(SKIES, {
   ayodhya: { top: '#0b1236', mid: '#222c66', hor: '#8a5a80', bot: '#140e16', glow: '#ffb878', ga: .5, gr: .55, gy: .5, stars: 190, haze: '#262a52' },

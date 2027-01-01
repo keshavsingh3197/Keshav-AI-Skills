@@ -25,5 +25,5 @@ Sources cited from the granth (Gita Press numbering) as known when writing, 2026
 | 17 | जटा बढ़ाई, वल्कल पहने, भूमि पर सोए। | Jata, valkal, slept on the ground | Manas Ayodhya, chaupai before doha 324 ("जटाजूट सिर मुनिपट धारी। महि खनि कुस साँथरी सँवारी"); Valmiki 2.115 |
 | 18 | चौदह वर्ष, प्रभु के नाम से राज्य चलाया। | Fourteen years he ruled in the Lord's name | Manas Ayodhya doha 325; Valmiki 2.115 (he ruled reporting every matter to the padukas) |
 | 19 | नित पूजत प्रभु पाँवरी, प्रीति न हृदयँ समाति। | नित पूजत प्रभु पाँवरी, प्रीति न हृदयँ समाति | Manas Ayodhya doha 325, first half (text matches word for word) |
-| 20 | रोज़ प्रभु की खड़ाऊँ पूजते, और उन्हीं से आज्ञा माँगकर राज करते। | meaning | Manas Ayodhya doha 325, second half ("मागि मागि आयसु करत राज काज बहु भाँति") |
+| 20 | प्रतिदिन प्रभु की खड़ाऊँ पूजते, और उन्हीं से आज्ञा माँगकर राज करते। | meaning | Manas Ayodhya doha 325, second half ("मागि मागि आयसु करत राज काज बहु भाँति") |
 | 21 | जय श्री राम। | Jai Shri Ram | jaikara |

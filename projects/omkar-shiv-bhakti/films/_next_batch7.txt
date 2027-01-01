@@ -1,0 +1,22 @@
+Batch 7 (films 62-111), status 2027-01-01. NOT in series.json or _voice_queue.txt: adding them needs the owner's OK.
+Helpers stopped at the spend limit; each film folder keeps its work. Status keys:
+  DRAFT  = script + granth_check (GRANTH OK) + places plan + board + picture-only draft; check_plan PASS, CANON OK
+  PLAN   = script + granth + places plan + cards, checks PASS; still needs `katha.py board` (look at it) and draft
+  PACE   = as PLAN, but check_plan FAILs "longest stretch without a visual change > 7 s": add a big action there
+  NOPLAN = script + granth_check only; needs est_timing, accent.txt, make_plan.py with places, meta.json
+  TODO   = not started (only an empty folder or none)
+
+DRAFT   aghasur vatsa_bakasur makhan_chori davanal_pan yajna_patni nand_varun nand_ajgar keshi_vadh kubja
+DRAFT   kansa_vadh guru_sandipani
+DRAFT   vishwamitra_yagya swarna_mrig sugriv_mitrata sampati kumbhakarna parashuram_milan ravan_vadh
+DRAFT   ram_ayodhya_vapsi lakshagriha upamanyu
+PLAN    chyavan_sukanya jarasandh_vadh shishupal bhim_bakasur   (board made, no draft yet)
+PLAN    kapil_devahuti jad_bharat parikshit_shaap sati_daksha vritrasur_bhakti narad_purvajanm markandeya_pralay
+PLAN    nrig_raja kartikeya_janm tripurari somnath_chandra mahakal_ujjain jyotirstambh shumbh_nishumbh madhu_kaitabh
+        (the last seven also need meta.json)
+PACE    yaksha_prashna bhishma_pratigya hanuman_bhim matsya_bhed
+NOPLAN  krishna_shanti_doot bhishma_sharshayya
+TODO    matsya_avatar varaha_avatar dhenukasur syamantak_mani
+
+When approved: merge each <slug>/meta.json into _tools/make_meta.py, add to series.json (next dates, 07:00 +05:30)
+and _voice_queue.txt. Accent words are in <slug>/accent.txt (the autopilot reads them).

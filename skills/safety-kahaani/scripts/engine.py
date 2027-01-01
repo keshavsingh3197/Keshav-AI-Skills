@@ -584,6 +584,8 @@ FOOT_Y = 905  # person units below the face centre where the soles touch the gro
 def legs(d, st, cx, cy, s, t, lw, skin, look, opts):
     """Legs and footwear under the outfit. Feet stay planted (no breathing bob); opts["walk"] swings them;
     opts["sit"] (car seat, sofa, bed) draws none."""
+    if opts.get("sit") in ("chair", "floor"):
+        return seated_legs(d, st, cx, cy, s, lw, skin, look, opts["sit"])
     if opts.get("sit"):
         return
     outfit = st["outfit"]
@@ -635,9 +637,77 @@ def legs(d, st, cx, cy, s, t, lw, skin, look, opts):
         d.line([(cx - 248 * s, cy + (hem - 14) * s), (cx + 248 * s, cy + (hem - 14) * s)], fill=st["c2"], width=max(3, lw + 2))  # border
 
 
+SIT_DROP = 250  # person units a floor-sitter is lowered, so the crossed legs rest on the floor line (y + FOOT_Y*s)
+
+
+def seated_legs(d, st, cx, cy, s, lw, skin, look, how):
+    """Legs of a seated person, seen from the front three-quarter view.
+    how="chair": lap and knees just under the hem, shins down to the feet on the floor at FOOT_Y (bench, sofa, stool, chair).
+    how="floor": cross-legged on the floor (person() has already lowered the body by SIT_DROP)."""
+    outfit = st["outfit"]
+    pants = st.get("pants") or {"kurta": "#e9e4d4", "tshirt": "#2b3550"}.get(outfit, skin)
+    cloth = st["c1"] if outfit in ("saree", "frock") else pants
+    face = 1 if look[0] >= 0 else -1
+    shoe = st.get("shoes") or {"frock": "#e8e8ec", "tshirt": "#2c3442"}.get(outfit, "#3b2a20")
+    bare = outfit in ("kurta", "saree")
+
+    def P(x, y):
+        return (cx + x * s, cy + y * s)
+
+    def foot(x, y, f, flat=False):  # small foot / shoe pointing the way f says (+1 right)
+        col = skin if bare else shoe
+        if flat:  # sole towards the camera, tucked under the other leg
+            d.ellipse((cx + (x - 34) * s, cy + (y - 26) * s, cx + (x + 34) * s, cy + (y + 26) * s), fill=col, outline=O, width=lw)
+            return
+        pts = [(-30, 0), (-30, -36), (-8, -46), (30, -42), (66, -26), (80, -6), (80, 0)]
+        d.polygon([P(x + f * px, y + py) for px, py in pts], fill=col, outline=O, width=lw)
+        if not bare:
+            d.line([P(x - f * 32, y), P(x + f * 82, y)], fill="#f2f2f2", width=max(3, lw))
+    if how == "chair":
+        knee_y, ank_y = 735, FOOT_Y - 30
+        # lap: thighs come towards the camera, so the knees spread wider than the hips and bulge past the hem
+        d.polygon([P(-170, 640), P(170, 640), P(265, knee_y + 20), P(225, knee_y + 70), P(-225, knee_y + 70), P(-265, knee_y + 20)],
+                  fill=cloth, outline=O, width=lw)
+        d.line([P(0, 700), P(face * 10, knee_y + 60)], fill=O, width=max(2, lw // 2))  # gap between the thighs
+        if outfit == "saree":  # the saree drapes over the knees and falls in pleats to the ankles; only the feet show
+            d.polygon([P(-250, knee_y + 40), P(250, knee_y + 40), P(205, ank_y + 4), P(-205, ank_y + 4)],
+                      fill=st["c1"], outline=O, width=lw)
+            for px in (-90, 0, 90):
+                d.line([P(px, knee_y + 60), P(px * 0.9, ank_y)], fill=st["c2"], width=max(2, lw))
+            d.line([P(-205, ank_y - 12), P(205, ank_y - 12)], fill=st["c2"], width=max(3, lw + 2))
+            d.arc((cx - 255 * s, cy + (knee_y - 20) * s, cx - 125 * s, cy + (knee_y + 70) * s), 150, 330, fill=st["c2"], width=max(2, lw))
+            d.arc((cx + 125 * s, cy + (knee_y - 20) * s, cx + 255 * s, cy + (knee_y + 70) * s), 210, 30, fill=st["c2"], width=max(2, lw))
+        else:
+            for side in (-1, 1):
+                kx = side * 170
+                ax = side * 105 + face * 30  # shins come in towards the feet, angled the way the person faces
+                col = cloth if outfit != "frock" else skin
+                d.polygon([P(kx - 50, knee_y + 40), P(kx + 50, knee_y + 40), P(ax + 32, ank_y), P(ax - 32, ank_y)],
+                          fill=col, outline=O, width=lw)
+                d.ellipse((cx + (kx - 64) * s, cy + (knee_y - 8) * s, cx + (kx + 64) * s, cy + (knee_y + 76) * s),
+                          fill=cloth, outline=O, width=lw)  # knee
+        for side in (-1, 1):
+            foot(side * 105 + face * 30, FOOT_Y, face)
+        return
+    # floor: crossed shins in front of the lap, one foot tucked (sole up), the other peeking out
+    top, bot = 650, 800
+    d.polygon([P(-270, bot), P(-250, top + 30), P(-120, top), P(120, top), P(250, top + 30), P(270, bot)],
+              fill=cloth, outline=O, width=lw)  # thighs spread to both knees
+    d.polygon([P(-250, bot - 10), P(-60, bot - 70), P(250, bot - 40), P(240, bot + 10), P(-40, bot - 10), P(-240, bot + 20)],
+              fill=_dark(cloth, 0.85) if cloth.startswith("#") else cloth, outline=O, width=lw)  # front shin across
+    if outfit == "saree":
+        for px in (-150, -40, 70, 170):
+            d.line([P(px, top + 20), P(px * 1.1, bot - 30)], fill=st["c2"], width=max(2, lw))
+        d.line([P(-262, bot - 6), P(262, bot - 6)], fill=st["c2"], width=max(3, lw + 2))
+    foot(-face * 205, bot - 20, -face, flat=True)
+    foot(face * 230, bot + 8, face)
+
+
 def person(d, style, cx, cy, s, t, talk=False, look=(1.0, 0.0), mood="worried", opts=None):
     opts = opts or {}
     st = STYLES[style]
+    if opts.get("sit") == "floor":
+        cy += SIT_DROP * s
     lw = max(3, int(6 * s))
     skin, hair = st["skin"], st.get("hair_col") or ("#3b302a" if st["hair"] == "thin" else "#2b1a14")
     phase = (sum(map(ord, style)) % 7) * 0.9
@@ -674,7 +744,7 @@ def person(d, style, cx, cy, s, t, talk=False, look=(1.0, 0.0), mood="worried", 
         for yy in (400, 415):
             d.line([P(-150, yy), P(-70, yy)], fill="#e8d9a8", width=max(2, lw // 2))
             d.line([P(70, yy), P(150, yy)], fill="#e8d9a8", width=max(2, lw // 2))
-    if st.get("stick") and not opts.get("sit"):  # walking stick by the right hand
+    if st.get("stick") and not opts.get("sit") and not opts.get("rot"):  # no stick seated or lying  # walking stick by the right hand
         d.line([P(235, 430), P(250, FOOT_Y - 5)], fill="#6b4423", width=max(4, int(16 * s)))
         d.arc(B(185, 395, 265, 470), 180, 360, fill="#6b4423", width=max(4, int(16 * s)))
     d.rectangle(B(-38, 110, 38, 185), fill=skin, outline=O, width=lw)

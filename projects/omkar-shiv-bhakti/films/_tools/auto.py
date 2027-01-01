@@ -82,6 +82,12 @@ ACCENT = {
     "prithu": "पृथु धरती पृथ्वी गाय अन्न बछड़ा प्रजा",
 }
 
+# a newer film may keep its accent words in <films>/<slug>/accent.txt (one line) instead of the table above
+for _slug in os.listdir(FILMS):
+    _ap = os.path.join(FILMS, _slug, "accent.txt")
+    if _slug not in ACCENT and os.path.isfile(_ap):
+        ACCENT[_slug] = open(_ap, encoding="utf-8").read().strip()
+
 
 SKILL_CHECK_GRANTH = f"{SKILL}/scripts/check_granth.py"
 

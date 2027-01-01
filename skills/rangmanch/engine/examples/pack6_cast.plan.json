@@ -1,0 +1,641 @@
+{
+ "title": "pack 6 cast",
+ "format": "9x16",
+ "fps": 30,
+ "duration": 50.2,
+ "captions": {
+  "mode": "none",
+  "cards": []
+ },
+ "end": {
+  "type": "none"
+ },
+ "shots": [
+  {
+   "id": "moods1",
+   "start": 0.0,
+   "end": 3.0,
+   "board": 1.8,
+   "label": "mood: smile, laugh, angry",
+   "sky": "amber",
+   "transition_in": "curtain_open",
+   "camera": {
+    "move": "none"
+   },
+   "set": [],
+   "cast": [
+    {
+     "id": "m1a",
+     "type": "ram",
+     "x": 0.22,
+     "y": 0.76,
+     "facing": "right",
+     "opts": {
+      "mood": "smile"
+     }
+    },
+    {
+     "id": "m1b",
+     "type": "sita",
+     "x": 0.5,
+     "y": 0.76,
+     "facing": "right",
+     "opts": {
+      "mood": "laugh"
+     }
+    },
+    {
+     "id": "m1c",
+     "type": "hanuman",
+     "x": 0.78,
+     "y": 0.76,
+     "facing": "left",
+     "opts": {
+      "mood": "angry"
+     }
+    }
+   ]
+  },
+  {
+   "id": "moods2",
+   "start": 3.0,
+   "end": 6.0,
+   "board": 1.8,
+   "label": "mood: laugh, angry, sad",
+   "sky": "night",
+   "transition_in": "cut",
+   "camera": {
+    "move": "none"
+   },
+   "set": [],
+   "cast": [
+    {
+     "id": "m2a",
+     "type": "ravan",
+     "x": 0.24,
+     "y": 0.76,
+     "facing": "right",
+     "opts": {
+      "mood": "laugh"
+     }
+    },
+    {
+     "id": "m2b",
+     "type": "rakshasa",
+     "x": 0.52,
+     "y": 0.76,
+     "facing": "right",
+     "opts": {
+      "mood": "angry"
+     }
+    },
+    {
+     "id": "m2c",
+     "type": "sage",
+     "x": 0.8,
+     "y": 0.76,
+     "facing": "left",
+     "opts": {
+      "mood": "sad"
+     }
+    }
+   ]
+  },
+  {
+   "id": "moods3",
+   "start": 6.0,
+   "end": 9.0,
+   "board": 1.8,
+   "label": "mood: fear, sad, laugh",
+   "sky": "amber",
+   "transition_in": "cut",
+   "camera": {
+    "move": "none"
+   },
+   "set": [],
+   "cast": [
+    {
+     "id": "m3a",
+     "type": "child",
+     "x": 0.22,
+     "y": 0.76,
+     "facing": "right",
+     "opts": {
+      "mood": "fear"
+     }
+    },
+    {
+     "id": "m3b",
+     "type": "krishna",
+     "x": 0.48,
+     "y": 0.76,
+     "facing": "right",
+     "opts": {
+      "mood": "sad"
+     }
+    },
+    {
+     "id": "m3c",
+     "type": "valmiki",
+     "x": 0.78,
+     "y": 0.76,
+     "facing": "left",
+     "opts": {
+      "mood": "laugh"
+     }
+    }
+   ]
+  },
+  {
+   "id": "change",
+   "start": 9.0,
+   "end": 12.0,
+   "board": 2.2,
+   "label": "mood action: calm to angry, smile",
+   "sky": "amber",
+   "transition_in": "cut",
+   "camera": {
+    "move": "none"
+   },
+   "set": [],
+   "cast": [
+    {
+     "id": "c1",
+     "type": "lakshman",
+     "x": 0.3,
+     "y": 0.76,
+     "facing": "right",
+     "actions": [
+      {
+       "t": 0.6,
+       "do": "mood",
+       "to": "angry"
+      }
+     ]
+    },
+    {
+     "id": "c2",
+     "type": "yashoda",
+     "x": 0.7,
+     "y": 0.76,
+     "facing": "left",
+     "actions": [
+      {
+       "t": 0.6,
+       "do": "mood",
+       "to": "smile"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "singweep",
+   "start": 12.0,
+   "end": 15.0,
+   "board": 1.6,
+   "label": "sing, weep",
+   "sky": "amber",
+   "transition_in": "cut",
+   "camera": {
+    "move": "none"
+   },
+   "set": [],
+   "cast": [
+    {
+     "id": "s1",
+     "type": "narad",
+     "x": 0.3,
+     "y": 0.76,
+     "facing": "right",
+     "actions": [
+      {
+       "t": 0.2,
+       "do": "sing",
+       "dur": 2.6
+      }
+     ]
+    },
+    {
+     "id": "s2",
+     "type": "sita",
+     "x": 0.72,
+     "y": 0.76,
+     "facing": "left",
+     "actions": [
+      {
+       "t": 0.3,
+       "do": "weep",
+       "dur": 2.2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "embrace",
+   "start": 15.0,
+   "end": 18.6,
+   "board": 2.6,
+   "label": "embrace",
+   "sky": "amber",
+   "transition_in": "cut",
+   "camera": {
+    "move": "none"
+   },
+   "set": [],
+   "cast": [
+    {
+     "id": "e1",
+     "type": "ram",
+     "x": 0.4,
+     "y": 0.76,
+     "facing": "right",
+     "actions": [
+      {
+       "t": 0.2,
+       "do": "embrace",
+       "with": "e2",
+       "dur": 2.0
+      }
+     ]
+    },
+    {
+     "id": "e2",
+     "type": "lakshman",
+     "x": 0.6,
+     "y": 0.76,
+     "facing": "left"
+    }
+   ]
+  },
+  {
+   "id": "carry",
+   "start": 18.6,
+   "end": 24.2,
+   "board": 4.6,
+   "label": "carry a child",
+   "sky": "amber",
+   "transition_in": "cut",
+   "camera": {
+    "move": "none"
+   },
+   "set": [],
+   "cast": [
+    {
+     "id": "k1",
+     "type": "yashoda",
+     "x": 0.34,
+     "y": 0.76,
+     "facing": "right",
+     "actions": [
+      {
+       "t": 0.2,
+       "do": "carry",
+       "with": "k2"
+      },
+      {
+       "t": 4.0,
+       "do": "walk",
+       "to": 0.7
+      }
+     ]
+    },
+    {
+     "id": "k2",
+     "type": "child",
+     "x": 0.54,
+     "y": 0.76,
+     "facing": "left"
+    }
+   ]
+  },
+  {
+   "id": "carry2",
+   "start": 24.2,
+   "end": 28.4,
+   "board": 3.8,
+   "label": "carry a lying figure",
+   "sky": "amber",
+   "transition_in": "cut",
+   "camera": {
+    "move": "none"
+   },
+   "set": [],
+   "cast": [
+    {
+     "id": "h1",
+     "type": "hanuman",
+     "x": 0.34,
+     "y": 0.76,
+     "facing": "right",
+     "actions": [
+      {
+       "t": 0.2,
+       "do": "carry",
+       "with": "h2"
+      }
+     ]
+    },
+    {
+     "id": "h2",
+     "type": "lakshman",
+     "x": 0.54,
+     "y": 0.76,
+     "facing": "right",
+     "opts": {
+      "pose": "lie"
+     }
+    }
+   ]
+  },
+  {
+   "id": "give",
+   "start": 28.4,
+   "end": 32.2,
+   "board": 3.0,
+   "label": "give: ring",
+   "sky": "amber",
+   "transition_in": "cut",
+   "camera": {
+    "move": "none"
+   },
+   "set": [
+    {
+     "piece": "banyan",
+     "x": 0.18
+    }
+   ],
+   "cast": [
+    {
+     "id": "g1",
+     "type": "hanuman",
+     "x": 0.36,
+     "y": 0.76,
+     "facing": "right",
+     "opts": {
+      "held": "ring"
+     },
+     "actions": [
+      {
+       "t": 0.2,
+       "do": "give",
+       "with": "g2",
+       "item": "ring"
+      }
+     ]
+    },
+    {
+     "id": "g2",
+     "type": "sita",
+     "x": 0.64,
+     "y": 0.76,
+     "facing": "left"
+    }
+   ]
+  },
+  {
+   "id": "give2",
+   "start": 32.2,
+   "end": 35.2,
+   "board": 2.6,
+   "label": "give: lotus, after",
+   "sky": "amber",
+   "transition_in": "cut",
+   "camera": {
+    "move": "none"
+   },
+   "set": [],
+   "cast": [
+    {
+     "id": "g3",
+     "type": "lakshmi",
+     "x": 0.3,
+     "y": 0.76,
+     "facing": "right",
+     "actions": [
+      {
+       "t": 0.1,
+       "do": "give",
+       "with": "g4",
+       "item": "padma"
+      }
+     ]
+    },
+    {
+     "id": "g4",
+     "type": "vishnu",
+     "x": 0.7,
+     "y": 0.76,
+     "facing": "left"
+    }
+   ]
+  },
+  {
+   "id": "pour",
+   "start": 35.2,
+   "end": 38.2,
+   "board": 1.8,
+   "label": "pour (abhishek)",
+   "sky": "dawn",
+   "transition_in": "cut",
+   "camera": {
+    "move": "none"
+   },
+   "set": [
+    {
+     "piece": "shivling",
+     "x": 0.64
+    }
+   ],
+   "cast": [
+    {
+     "id": "p1",
+     "type": "sage",
+     "x": 0.38,
+     "y": 0.76,
+     "facing": "right",
+     "opts": {
+      "held": "kalash"
+     },
+     "actions": [
+      {
+       "t": 0.2,
+       "do": "pour",
+       "dur": 2.4,
+       "amount": 0.8
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bee",
+   "start": 38.2,
+   "end": 41.2,
+   "board": 1.2,
+   "label": "bee on a path, held arrow",
+   "sky": "amber",
+   "transition_in": "cut",
+   "camera": {
+    "move": "none"
+   },
+   "set": [
+    {
+     "piece": "flowers",
+     "x": 0.6
+    }
+   ],
+   "cast": [
+    {
+     "id": "b1",
+     "type": "bee",
+     "x": 0.5,
+     "y": 0.42,
+     "opts": {
+      "path": [
+       [
+        0.3,
+        0.36
+       ],
+       [
+        0.6,
+        0.3
+       ],
+       [
+        0.75,
+        0.46
+       ],
+       [
+        0.45,
+        0.5
+       ]
+      ]
+     }
+    },
+    {
+     "id": "b2",
+     "type": "arjun",
+     "x": 0.2,
+     "y": 0.76,
+     "facing": "right",
+     "opts": {
+      "held": "arrow"
+     }
+    }
+   ]
+  },
+  {
+   "id": "arrow",
+   "start": 41.2,
+   "end": 44.2,
+   "board": 2.2,
+   "label": "arrow flies and sticks",
+   "sky": "amber",
+   "transition_in": "cut",
+   "camera": {
+    "move": "none"
+   },
+   "set": [
+    {
+     "piece": "tree",
+     "x": 0.86
+    },
+    {
+     "piece": "arrow",
+     "x0": 0.3,
+     "y0": 0.5,
+     "x": 0.8,
+     "y": 0.5,
+     "t": 1.15,
+     "dur": 0.45
+    },
+    {
+     "piece": "arrow",
+     "x": 0.84,
+     "y": 0.6,
+     "angle": 8
+    }
+   ],
+   "cast": [
+    {
+     "id": "a1",
+     "type": "arjun",
+     "x": 0.18,
+     "y": 0.76,
+     "facing": "right",
+     "actions": [
+      {
+       "t": 0.1,
+       "do": "draw_bow"
+      },
+      {
+       "t": 1.1,
+       "do": "release"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pan",
+   "start": 44.2,
+   "end": 47.2,
+   "board": 2.5,
+   "label": "camera pan",
+   "sky": "kailash",
+   "transition_in": "cut",
+   "camera": {
+    "move": "pan",
+    "from": 0.3,
+    "to": 0.7
+   },
+   "set": [
+    {
+     "piece": "himalaya"
+    }
+   ],
+   "cast": [
+    {
+     "id": "pn1",
+     "type": "ram",
+     "x": 0.3,
+     "y": 0.76,
+     "facing": "right"
+    },
+    {
+     "id": "pn2",
+     "type": "hanuman",
+     "x": 0.7,
+     "y": 0.76,
+     "facing": "left"
+    }
+   ]
+  },
+  {
+   "id": "petal",
+   "start": 47.2,
+   "end": 50.2,
+   "board": 2.4,
+   "label": "petal join",
+   "sky": "kshir",
+   "transition_in": "petal",
+   "camera": {
+    "move": "none"
+   },
+   "set": [],
+   "cast": [
+    {
+     "id": "d1",
+     "type": "vishnu",
+     "x": 0.5,
+     "y": 0.76,
+     "facing": "right",
+     "opts": {
+      "mood": "smile"
+     }
+    }
+   ]
+  }
+ ]
+}

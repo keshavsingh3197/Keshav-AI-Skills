@@ -1,0 +1,573 @@
+{
+ "title": "pack 6 places: ten full backdrops (both shapes), with their time / fire / shrine / night / simple options",
+ "format": "both",
+ "fps": 30,
+ "duration": 57,
+ "captions": {
+  "mode": "none",
+  "cards": []
+ },
+ "shots": [
+  {
+   "id": "q01",
+   "start": 0,
+   "end": 3,
+   "board": 2.4,
+   "label": "vraj_gokul",
+   "sky": "bhor",
+   "transition_in": "curtain_open",
+   "set": [
+    {
+     "piece": "vraj_gokul"
+    }
+   ],
+   "camera": {
+    "move": "none"
+   },
+   "cast": [
+    {
+     "id": "c0",
+     "type": "yashoda",
+     "x": 0.27,
+     "facing": "right"
+    },
+    {
+     "id": "c1",
+     "type": "krishna",
+     "x": 0.74,
+     "facing": "left"
+    }
+   ]
+  },
+  {
+   "id": "q02",
+   "start": 3,
+   "end": 6,
+   "board": 2.4,
+   "label": "vraj_gokul time=dusk",
+   "sky": "sanjh",
+   "transition_in": "cut",
+   "set": [
+    {
+     "piece": "vraj_gokul",
+     "time": "dusk"
+    }
+   ],
+   "camera": {
+    "move": "none"
+   },
+   "cast": [
+    {
+     "id": "c0",
+     "type": "balaram",
+     "x": 0.27,
+     "facing": "right"
+    },
+    {
+     "id": "c1",
+     "type": "krishna",
+     "x": 0.74,
+     "facing": "left"
+    }
+   ]
+  },
+  {
+   "id": "q03",
+   "start": 6,
+   "end": 9,
+   "board": 2.4,
+   "label": "vraj_gokul time=night",
+   "sky": "chandni",
+   "transition_in": "cut",
+   "set": [
+    {
+     "piece": "vraj_gokul",
+     "time": "night"
+    }
+   ],
+   "camera": {
+    "move": "none"
+   },
+   "cast": [
+    {
+     "id": "c0",
+     "type": "yashoda",
+     "x": 0.27,
+     "facing": "right"
+    },
+    {
+     "id": "c1",
+     "type": "krishna",
+     "x": 0.74,
+     "facing": "left"
+    }
+   ]
+  },
+  {
+   "id": "q04",
+   "start": 9,
+   "end": 12,
+   "board": 2.4,
+   "label": "yamuna_bank",
+   "sky": "subah",
+   "transition_in": "cut",
+   "set": [
+    {
+     "piece": "yamuna_bank"
+    }
+   ],
+   "camera": {
+    "move": "none"
+   },
+   "cast": [
+    {
+     "id": "c0",
+     "type": "krishna",
+     "x": 0.27,
+     "facing": "right"
+    },
+    {
+     "id": "c1",
+     "type": "balaram",
+     "x": 0.74,
+     "facing": "left"
+    }
+   ]
+  },
+  {
+   "id": "q05",
+   "start": 12,
+   "end": 15,
+   "board": 2.4,
+   "label": "yamuna_bank time=night",
+   "sky": "chandni",
+   "transition_in": "cut",
+   "set": [
+    {
+     "piece": "yamuna_bank",
+     "time": "night"
+    }
+   ],
+   "camera": {
+    "move": "none"
+   },
+   "cast": [
+    {
+     "id": "c0",
+     "type": "krishna",
+     "x": 0.27,
+     "facing": "right"
+    },
+    {
+     "id": "c1",
+     "type": "woman",
+     "x": 0.74,
+     "facing": "left"
+    }
+   ]
+  },
+  {
+   "id": "q06",
+   "start": 15,
+   "end": 18,
+   "board": 2.4,
+   "label": "ganga_ghat",
+   "sky": "naya_din",
+   "transition_in": "cut",
+   "set": [
+    {
+     "piece": "ganga_ghat"
+    }
+   ],
+   "camera": {
+    "move": "none"
+   },
+   "cast": [
+    {
+     "id": "c0",
+     "type": "valmiki",
+     "x": 0.27,
+     "facing": "right"
+    },
+    {
+     "id": "c1",
+     "type": "man",
+     "x": 0.74,
+     "facing": "left"
+    }
+   ]
+  },
+  {
+   "id": "q07",
+   "start": 18,
+   "end": 21,
+   "board": 2.4,
+   "label": "ganga_ghat time=dusk",
+   "sky": "sanjh",
+   "transition_in": "cut",
+   "set": [
+    {
+     "piece": "ganga_ghat",
+     "time": "dusk"
+    }
+   ],
+   "camera": {
+    "move": "none"
+   },
+   "cast": [
+    {
+     "id": "c0",
+     "type": "narad",
+     "x": 0.27,
+     "facing": "right"
+    },
+    {
+     "id": "c1",
+     "type": "woman",
+     "x": 0.74,
+     "facing": "left"
+    }
+   ]
+  },
+  {
+   "id": "q08",
+   "start": 21,
+   "end": 24,
+   "board": 2.4,
+   "label": "swarga",
+   "sky": "swarga",
+   "transition_in": "cut",
+   "set": [
+    {
+     "piece": "swarga"
+    }
+   ],
+   "camera": {
+    "move": "none"
+   },
+   "cast": [
+    {
+     "id": "c0",
+     "type": "indra",
+     "x": 0.27,
+     "facing": "right"
+    },
+    {
+     "id": "c1",
+     "type": "narad",
+     "x": 0.74,
+     "facing": "left"
+    }
+   ]
+  },
+  {
+   "id": "q09",
+   "start": 24,
+   "end": 27,
+   "board": 2.4,
+   "label": "yajna_shala",
+   "sky": "court",
+   "transition_in": "cut",
+   "set": [
+    {
+     "piece": "yajna_shala"
+    }
+   ],
+   "camera": {
+    "move": "none"
+   },
+   "cast": [
+    {
+     "id": "c0",
+     "type": "valmiki",
+     "x": 0.27,
+     "facing": "right"
+    },
+    {
+     "id": "c1",
+     "type": "ram",
+     "x": 0.74,
+     "facing": "left"
+    }
+   ]
+  },
+  {
+   "id": "q10",
+   "start": 27,
+   "end": 30,
+   "board": 2.4,
+   "label": "yajna_shala fire=False",
+   "sky": "court",
+   "transition_in": "cut",
+   "set": [
+    {
+     "piece": "yajna_shala",
+     "fire": false
+    }
+   ],
+   "camera": {
+    "move": "none"
+   },
+   "cast": [
+    {
+     "id": "c0",
+     "type": "valmiki",
+     "x": 0.27,
+     "facing": "right"
+    },
+    {
+     "id": "c1",
+     "type": "ram",
+     "x": 0.74,
+     "facing": "left"
+    }
+   ]
+  },
+  {
+   "id": "q11",
+   "start": 30,
+   "end": 33,
+   "board": 2.4,
+   "label": "kedarnath time=night",
+   "sky": "kailash",
+   "transition_in": "cut",
+   "set": [
+    {
+     "piece": "kedarnath",
+     "time": "night"
+    }
+   ],
+   "camera": {
+    "move": "none"
+   },
+   "cast": [
+    {
+     "id": "c0",
+     "type": "arjun",
+     "x": 0.27,
+     "facing": "right"
+    },
+    {
+     "id": "c1",
+     "type": "shiva",
+     "x": 0.74,
+     "facing": "left"
+    }
+   ]
+  },
+  {
+   "id": "q12",
+   "start": 33,
+   "end": 36,
+   "board": 2.4,
+   "label": "kedarnath shrine=False",
+   "sky": "subah",
+   "transition_in": "cut",
+   "set": [
+    {
+     "piece": "kedarnath",
+     "shrine": false
+    }
+   ],
+   "camera": {
+    "move": "none"
+   },
+   "cast": [
+    {
+     "id": "c0",
+     "type": "arjun",
+     "x": 0.27,
+     "facing": "right"
+    }
+   ]
+  },
+  {
+   "id": "q13",
+   "start": 36,
+   "end": 39,
+   "board": 2.4,
+   "label": "forest_deep",
+   "sky": "naya_din",
+   "transition_in": "cut",
+   "set": [
+    {
+     "piece": "forest_deep"
+    }
+   ],
+   "camera": {
+    "move": "none"
+   },
+   "cast": [
+    {
+     "id": "c0",
+     "type": "ram",
+     "x": 0.27,
+     "facing": "right"
+    },
+    {
+     "id": "c1",
+     "type": "lakshman",
+     "x": 0.74,
+     "facing": "left"
+    }
+   ]
+  },
+  {
+   "id": "q14",
+   "start": 39,
+   "end": 42,
+   "board": 2.4,
+   "label": "forest_deep night=True",
+   "sky": "moonlit",
+   "transition_in": "cut",
+   "set": [
+    {
+     "piece": "forest_deep",
+     "night": true
+    }
+   ],
+   "camera": {
+    "move": "none"
+   },
+   "cast": [
+    {
+     "id": "c0",
+     "type": "ram",
+     "x": 0.27,
+     "facing": "right"
+    },
+    {
+     "id": "c1",
+     "type": "lakshman",
+     "x": 0.74,
+     "facing": "left"
+    }
+   ]
+  },
+  {
+   "id": "q15",
+   "start": 42,
+   "end": 45,
+   "board": 2.4,
+   "label": "cave",
+   "sky": "cave",
+   "transition_in": "cut",
+   "set": [
+    {
+     "piece": "cave"
+    }
+   ],
+   "camera": {
+    "move": "none"
+   },
+   "cast": [
+    {
+     "id": "c0",
+     "type": "hanuman",
+     "x": 0.27,
+     "facing": "right"
+    },
+    {
+     "id": "c1",
+     "type": "valmiki",
+     "x": 0.74,
+     "facing": "left"
+    }
+   ]
+  },
+  {
+   "id": "q16",
+   "start": 45,
+   "end": 48,
+   "board": 2.4,
+   "label": "kara_griha",
+   "sky": "moonlit",
+   "transition_in": "cut",
+   "set": [
+    {
+     "piece": "kara_griha"
+    }
+   ],
+   "camera": {
+    "move": "none"
+   },
+   "cast": [
+    {
+     "id": "c0",
+     "type": "man",
+     "x": 0.27,
+     "facing": "right"
+    },
+    {
+     "id": "c1",
+     "type": "woman",
+     "x": 0.74,
+     "facing": "left"
+    }
+   ]
+  },
+  {
+   "id": "q17",
+   "start": 48,
+   "end": 51,
+   "board": 2.4,
+   "label": "rajmahal_inner",
+   "sky": "court",
+   "transition_in": "cut",
+   "set": [
+    {
+     "piece": "rajmahal_inner"
+    }
+   ],
+   "camera": {
+    "move": "none"
+   },
+   "cast": [
+    {
+     "id": "c0",
+     "type": "krishna",
+     "x": 0.27,
+     "facing": "right"
+    },
+    {
+     "id": "c1",
+     "type": "arjun",
+     "x": 0.74,
+     "facing": "left"
+    }
+   ]
+  },
+  {
+   "id": "q18",
+   "start": 51,
+   "end": 57,
+   "board": 2.4,
+   "label": "rajmahal_inner simple=True",
+   "sky": "court",
+   "transition_in": "cut",
+   "set": [
+    {
+     "piece": "rajmahal_inner",
+     "simple": true
+    }
+   ],
+   "camera": {
+    "move": "none"
+   },
+   "cast": [
+    {
+     "id": "c0",
+     "type": "krishna",
+     "x": 0.27,
+     "facing": "right"
+    },
+    {
+     "id": "c1",
+     "type": "oldman",
+     "x": 0.74,
+     "facing": "left"
+    }
+   ]
+  }
+ ]
+}

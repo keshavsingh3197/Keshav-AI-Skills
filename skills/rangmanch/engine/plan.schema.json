@@ -184,7 +184,8 @@
        "cut",
        "dissolve",
        "slit",
-       "glide"
+       "glide",
+       "petal"
       ],
       "description": "first shot defaults to curtain_open, others to cut"
      },
@@ -197,6 +198,7 @@
          "pull",
          "pan_left",
          "pan_right",
+         "pan",
          "rise",
          "sink",
          "none",
@@ -216,6 +218,14 @@
         "minItems": 2,
         "maxItems": 2,
         "description": "[x, y] zoom anchor, default [0.5, 0.55]"
+       },
+       "from": {
+        "type": "number",
+        "description": "pan: where the frame centre starts, fraction of the stage width (0.2-0.8, default 0.38)"
+       },
+       "to": {
+        "type": "number",
+        "description": "pan: where the frame centre ends (0.2-0.8, default 0.62)"
        }
       }
      },
@@ -641,7 +651,14 @@
              "startle",
              "charge",
              "pound",
-             "boat"
+             "boat",
+             "mood",
+             "sing",
+             "weep",
+             "pour",
+             "embrace",
+             "carry",
+             "give"
             ]
            },
            "side": {
@@ -651,8 +668,23 @@
             ]
            },
            "to": {
+            "type": [
+             "number",
+             "string"
+            ],
+            "description": "walk target x (fraction); for mood: calm | smile | laugh | angry | sad | fear"
+           },
+           "with": {
+            "type": "string",
+            "description": "embrace / carry / give: the id of the other cast member in this shot"
+           },
+           "item": {
+            "type": "string",
+            "description": "give: the held item that passes (default: what the giver holds)"
+           },
+           "amount": {
             "type": "number",
-            "description": "walk target x (fraction)"
+            "description": "pour: how far the water falls (1 = to the ground from chest height)"
            },
            "dur": {
             "type": "number"

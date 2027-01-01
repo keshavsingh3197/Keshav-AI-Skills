@@ -14,10 +14,13 @@ const KNOWN = {
   plan: ['title', 'format', 'fps', 'duration', 'captions', 'shots', 'end', 'seed', 'look', 'notes', 'voice', 'audio', 'music', 'sfx', '$schema', 'version'],
   shot: ['id', 'start', 'end', 'sky', 'set', 'cast', 'camera', 'transition_in', 'title', 'notes', 'line', 'text', 'caption_pos', 'grade', 'label', 'silhouette', 'board', 'sfx', 'bake'],
   cast: ['id', 'type', 'opts', 'rides', 'mount_opts', 'x', 'y', 'scale', 'facing', 'actions', 'layer', 'rods', 'z', 'name'],
-  action: ['t', 'do', 'side', 'to', 'y', 'dur', 'amount', 'times', 'notes', 'cut', 'back'],
+  action: ['t', 'do', 'side', 'to', 'y', 'dur', 'amount', 'times', 'notes', 'cut', 'back', 'with', 'item', 'from'],
 };
-// extension hooks (a library pack such as lib/myth.js fills these): idle(a, P, tau, add, sn) per person each frame
+// extension hooks (a library pack such as lib/bhakti1.js fills these): idle(a, P, tau, add, sn) per person each frame
 const HOOKS = window.PS_HOOKS = window.PS_HOOKS || { idle: [] };
+// more hooks for later packs: PS_ACTIONS[name](ctx) adds an action to buildTimeline; PS_HOOKS.cast(a, c, shot) runs once per
+// cast member before its timeline is built (it may set a.opts/a.po, a._actions, a.z, a.layer, a.needs = extra facings to bake)
+const EXT_ACTIONS = window.PS_ACTIONS = window.PS_ACTIONS || {};
 // actions that are never played on a character whose type is marked respect:true (deities)
 const RESPECT_BLOCKED = window.RESPECT_BLOCKED || ['fall'];
 function checkKeys(obj, list, where) { if (obj && typeof obj === 'object') for (const k of Object.keys(obj)) if (!list.includes(k) && k[0] !== '_') warn(`unknown key "${k}" in ${where} (ignored)`); }
@@ -206,7 +209,8 @@ function buildTimeline(a, actions, shotDur) {
         seg(pj + 'skirt', t, d, .32); seg(pj + 'torso', t, d, 4); seg(pj + 'head', t, d, -4); seg(pj + 'fua', t, d, -14); seg(pj + 'ffa', t, d, -40); seg(pj + 'bua', t, d, 24); seg(pj + 'bfa', t, d, -30); } break;
       case 'open_eyes': if (!pj) break; seg(pj + 'eyes', t, dur || .45, 1); break;
       case 'close_eyes': if (!pj) break; seg(pj + 'eyes', t, dur || .45, 0); break;
-      default: warn(`action "${ac.do}" unknown (${a.id}); skipped`);
+      default: if (EXT_ACTIONS[ac.do]) EXT_ACTIONS[ac.do]({ a, ac, t, dur, side, pj, seg, adds, rv, init, segs, armed });
+        else warn(`action "${ac.do}" unknown (${a.id}); skipped`);
     }
   }
   // precompute each segment's start value (pure function of time afterwards)
@@ -334,10 +338,11 @@ async function buildShot(s) {
     if (c.y == null && a.layer === 1 && !st0) a.yFeet = (FLOOR - .05) * H;
     const flies = a.type === 'eagle'; if (flies && c.y == null) a.yFeet = .3 * H;
     const hs = hashStr(a.id); a.phase = (hs % 1000) / 1000 * 6.28; a.T1 = 2.4 + (hs % 7) / 6 * 1.3; a.T2 = 2.6 + (hs % 5) / 4 * 1.1;
+    for (const h of HOOKS.cast || []) h(a, c, s);
     a.rest = restPose(a);
-    a.tl = buildTimeline(a, c.actions, s.end - s.start);
+    a.tl = buildTimeline(a, a._actions || c.actions, s.end - s.start);
     // which facings will be needed
-    const needs = new Set([a.facing]); for (const key of ['ch.flip']) if (a.tl.chains[key]) for (const sg of a.tl.chains[key].list) needs.add(Math.sign(sg.to) || 1);
+    const needs = new Set([a.facing, ...(a.needs || [])]); for (const key of ['ch.flip']) if (a.tl.chains[key]) for (const sg of a.tl.chains[key].list) needs.add(Math.sign(sg.to) || 1);
     const D = Math.min(2.2, Math.ceil(a.scale * 1.16 * 10) / 10);
     a.trees = {};
     for (const f of needs) {
@@ -385,7 +390,7 @@ function titlePlate(title, rnd) {
 function camAt(s, tau) {
   const d = s.end - s.start, u = tau / d, cam = s.camera && typeof s.camera === 'object' ? s.camera : {};
   const move = cam.move || 'push';
-  if (!['push', 'pull', 'pan_left', 'pan_right', 'rise', 'sink', 'none', 'still', 'keys'].includes(move)) warn(`camera.move "${move}" unknown; using push`);
+  if (!['push', 'pull', 'pan_left', 'pan_right', 'pan', 'rise', 'sink', 'none', 'still', 'keys'].includes(move)) warn(`camera.move "${move}" unknown; using push`);
   if (move === 'keys') { const K = cam.keys; let i = 0; while (i < K.length - 1 && tau >= K[i + 1][0]) i++; const a = K[i], b = K[Math.min(i + 1, K.length - 1)], q = a === b ? 0 : clamp((tau - a[0]) / (b[0] - a[0]), 0, 1), e = q * q * q * (q * (q * 6 - 15) + 10), z = Math.exp(lerp(Math.log(a[1]), Math.log(b[1]), e)), dr = 1 + (cam.drift || 0) * tau; return { px: 0, py: 0, z: z * dr, ax: lerp(a[2], b[2], e) * W, ay: lerp(a[3], b[3], e) * H }; }
   const pr = u * .7 + sineIO(u) * .3, c = { px: 0, py: 0, z: 1 };
   const amt = cam.amount != null ? +cam.amount : null, ph = (hashStr(s.id) % 100) / 100 * 6.28;
@@ -393,6 +398,9 @@ function camAt(s, tau) {
   switch (move) {
     case 'pan_left': c.px = panT * (.5 - pr); c.z = 1 + .008 * d * pr; break;
     case 'pan_right': c.px = panT * (pr - .5); c.z = 1 + .008 * d * pr; break;
+    case 'pan': { // a slow sideways look across a wide backdrop: the frame centre travels from x = from to x = to (fractions of the stage)
+      const f0 = clamp(cam.from ?? .38, .2, .8), f1 = clamp(cam.to ?? .62, .2, .8), q = u * .5 + sineIO(u) * .5; c.px = (lerp(f0, f1, q) - .5) * W;
+      c.z = 1 + Math.max(.012, Math.abs(f1 - f0) * .06) + .004 * d * q; break; }
     case 'rise': { const tr = amt != null ? amt * H : 46 * U * d; c.py = tr * (.5 - pr); c.z = 1 + .01 * d * pr; break; }
     case 'sink': { const tr = amt != null ? amt * H : 46 * U * d; c.py = tr * (pr - .5); c.z = 1 + .01 * d * pr; break; }
     case 'pull': c.z = 1 + zoomT * (1 - pr); c.px = 14 * U * d * (pr - .5); break;
@@ -789,7 +797,7 @@ function roundRect(ctx, x, y, w, h, r) { ctx.beginPath(); ctx.moveTo(x + r, y); 
 function shotAt(t) { let s = SHOTS[0]; for (const x of SHOTS) if (t >= x.start) s = x; return s; }
 function shotIndexAt(t) { let i = 0; SHOTS.forEach((x, k) => { if (t >= x.start) i = k; }); return i; }
 function endTimes() { const e = PLAN.end; if (!e || e.type === 'none') return null; const at = e.at != null ? +e.at : PLAN.duration - LOOK.curtainClose - LOOK.ctaHold; return { at, shut: at + LOOK.curtainClose }; }
-const GLIDE = 1.1, LEG = 132; let DRAPE = null;
+const GLIDE = 1.1, LEG = 132, PETAL_S = 1.25; let DRAPE = null;
 function hexMix(a, b, p) { const h = c => { c = c.replace('#', ''); if (c.length === 3) c = [...c].map(x => x + x).join(''); return [0, 2, 4].map(i => parseInt(c.slice(i, i + 2), 16)); }, A = h(a), B = h(b); return '#' + A.map((v, i) => Math.round(lerp(v, B[i], p)).toString(16).padStart(2, '0')).join(''); }
 function mixSky(a, b, p) { return { haze: hexMix(a.haze || '#3a2a18', b.haze || '#3a2a18', p), gradeC: hexMix(a.cool ? '#55688a' : '#ffb160', b.cool ? '#55688a' : '#ffb160', p), gradeA: lerp(a.cool ? .12 : .11, b.cool ? .12 : .11, p) }; }
 function drape() { // the hanging cloth between two scenes: deep red folds, gold cord on both edges, soft shadow on the scenery beside it
@@ -812,7 +820,7 @@ function renderFrame(f) {
   const i = shotIndexAt(t), s = SHOTS[i], tau = t - s.start, prev = SHOTS[i - 1];
   const tr = s.transition_in || (i === 0 ? 'curtain_open' : 'cut');
   const nx = SHOTS[i + 1], G2 = GLIDE / 2, gIn = tr === 'glide' && prev && tau < G2, gOut = nx && nx.transition_in === 'glide' && t > nx.start - G2; let sky = s._built.sky;
-  if (!['cut', 'dissolve', 'slit', 'curtain_open', 'glide'].includes(tr)) warn(`transition_in "${tr}" unknown; using cut`);
+  if (!['cut', 'dissolve', 'slit', 'curtain_open', 'glide', 'petal'].includes(tr)) warn(`transition_in "${tr}" unknown; using cut`);
   const ctx = CTX;
   if (gIn) { drawGlide(ctx, prev, t - prev.start, s, tau, tau + G2); sky = mixSky(prev._built.sky, sky, smo((tau + G2) / GLIDE)); }
   else if (gOut) { const x = t - nx.start + G2; drawGlide(ctx, s, tau, nx, t - nx.start, x); sky = mixSky(sky, nx._built.sky, smo(x / GLIDE)); }
@@ -828,6 +836,9 @@ function renderFrame(f) {
     ctx.save(); ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.globalCompositeOperation = 'screen'; const a = Math.sin(Math.PI * Math.min(1, p * 1.2));
     for (const ex of [cx - half, cx + half]) { const g = ctx.createLinearGradient(ex - 60 * U, 0, ex + 60 * U, 0); g.addColorStop(0, 'rgba(255,214,140,0)'); g.addColorStop(.5, `rgba(255,226,170,${.85 * a})`); g.addColorStop(1, 'rgba(255,214,140,0)'); ctx.fillStyle = g; ctx.fillRect(ex - 60 * U, 0, 120 * U, H); }
     ctx.restore();
+  } else if (tr === 'petal' && prev && tau < PETAL_S && window.PS_PETAL) {
+    renderWorld(ctx, prev, t - prev.start, null); const B = BUF.B, bx = B.getContext('2d'); renderWorld(bx, s, tau, null);
+    window.PS_PETAL(ctx, B, tau / PETAL_S, shotSeed(s));
   } else renderWorld(ctx, s, tau, null);
   drawValance(ctx);
   post(ctx, t, f, sky);

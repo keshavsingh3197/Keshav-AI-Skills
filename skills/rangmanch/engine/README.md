@@ -12,14 +12,14 @@ engine/
   plan.schema.json    the plan contract (JSON Schema, with an example)
   package.json        npm install here = playwright-core 1.49.1
   lib/                the devotional packs, loaded after the library (adds names, replaces none):
-                      myth.js, myth_sets.js, myth_war.js (pack 1: the Ramayana, the Lanka war, Sanjeevani),
-                      myth2.js, myth2_rigs.js, myth2_sets.js (pack 2: Vishnu, Shiva, Krishna and the wider cast),
-                      myth.manifest.json (the catalogue + the machine-readable names check_plan.py reads)
+                      bhakti1.js, bhakti1_sets.js, bhakti1_war.js (pack 1: the Ramayana, the Lanka war, Sanjeevani),
+                      bhakti2.js, bhakti2_rigs.js, bhakti2_sets.js (pack 2: Vishnu, Shiva, Krishna and the wider cast),
+                      bhakti1.manifest.json (the catalogue + the machine-readable names check_plan.py reads)
   fonts/              Cormorant Garamond, Cinzel Black, Tiro Devanagari Hindi, Yatra One,
                       Poppins Devanagari Bold (all SIL OFL, licences beside them)
   examples/           narasimha.plan.json, hanuman_ring.plan.json, library_sheet.plan.json; devotional test plans (lineup, lineup2, darshan,
                       scenes, scenes2, motion, motion2, respect_test, respect2, deva_test) and their builders
-                      make_myth_plans.py / make_myth2_plans.py; out/ holds small example stills
+                      make_bhakti_plans.py / make_bhakti2_plans.py; out/ holds small example stills
 library/
   people.js           jointed people (10 joints + held/jaw/crest/veil/cloak/skirt)
   animals.js          horse, elephant, camel, lion, eagle, snake
@@ -281,7 +281,7 @@ add them, with the respect rules below:
 
 ### Devotional packs (`lib/`)
 
-The catalogue with every type, option, action, sky and piece is `lib/myth.manifest.json` (and, written for plan
+The catalogue with every type, option, action, sky and piece is `lib/bhakti1.manifest.json` (and, written for plan
 writers, `references/plan_rules.md`). In short:
 - people: ram, lakshman, sita, hanuman, ravan, rakshasa, vanara, ram_exile, lakshman_exile, sushena, meghnad (pack 1);
   vishnu, lakshmi, garuda, yama, urmila, nidra, mohini, luv, kush, valmiki, shani, shiva, parvati, ganesha, krishna,
@@ -296,7 +296,7 @@ writers, `references/plan_rules.md`). In short:
 - respect: every deity, sage, divine serpent and vahana is `respect: true`; the engine skips `fall` and `trip` on
   them with a warning (check_plan.py fails the plan first).
 
-### Premium stages and pack 3 (`lib/show*.js`, `lib/premium.js`, `lib/myth4.js`)
+### Premium stages and pack 3 (`lib/show*.js`, `lib/premium.js`, `lib/bhakti4.js`)
 10 full backgrounds (`palace_gate`, `katha_box`, `ayodhya`, `ram_court`, `patal_shaft`, `vasuki_court`, `ring_mountain`, `yuga_wheel`,
 `kurukshetra`, `asur_hall`), 7 people (Arjun, Karna, Durga Maa, Narasimha, Prahlad, Hiranyakashipu, Mahishasur), two mounts (`sher`, `rath`), the `pillar` that opens, nine small acts, the `glide` join
 and festival dress for the gods. The names, skies and shapes are in `lib/premium.manifest.json`; how to use them is in
@@ -305,15 +305,50 @@ only `x`. In a 16:9 film the engine swaps in the wide drawing of a stage; stages
 Examples: `examples/hanuman_ring.plan.json`, `examples/narasimha.plan.json` (films), `examples/premium.plan.json`, `examples/lineup3.plan.json` (sheets).
 `render.mjs --at <seconds>` draws one still at that film second.
 
-### Pack 5 (`lib/myth5.js`, loaded after myth4.js)
+### Pack 5 (`lib/bhakti5.js`, loaded after bhakti4.js)
 Brahma (three faces shown, four arms, rides `hamsa`), Narad (veena), Indra (vajra, rides `airavata`: white, four tusks),
 Kamdev (sugarcane bow, flower arrows) and Rati, Balaram (hal, nilambara), Yashoda, the `kirata` hunter and `kirata_shiva`
 (Mahabharata, Kairata Parva); animals `cow`, `calf`, `hamsa`, `airavata`, `boar` (a demon boar only, never Lord Varaha); the
 `shivling` piece. Options any person can use: `garland` (a flower mala, or `"head"`), `quiver: false`; `held: "none"` on a bow type
 hides bow and quiver. `bless` outside the darshan pose on Shiva, Kirata-Shiva or anyone with a long weapon raises the empty
 hand in abhaya while the weapon stays still. Elephant options `tusks` (0/1/2/4) and `tone: "white"`. Names, aliases and the
-granth basis of each figure: `lib/myth5.manifest.json`. Test sheets: `examples/lineup5.plan.json`, `examples/motion5.plan.json`
-(made by `examples/make_myth5_plans.py`).
+granth basis of each figure: `lib/bhakti5.manifest.json`. Test sheets: `examples/lineup5.plan.json`, `examples/motion5.plan.json`
+(made by `examples/make_bhakti5_plans.py`).
+
+### Pack 6 places (`lib/bhakti6_places.js`, loaded after bhakti5.js)
+Ten more full-stage backdrops in the premium-stage style, each drawn for **both** 9:16 and 16:9 from one drawing:
+`vraj_gokul` (painted mud-and-thatch homes, goshala with hay, kadamba with ball flowers, matki on slings, path,
+Govardhan), `yamuna_bank` (dark-blue Yamuna with moving ripples, a leaning kadamba, sand, reeds, lotus), `ganga_ghat`
+(stone steps down to the Ganga, shrines and straw umbrellas on the steps, lit diyas, shimmer), `swarga` (Amaravati:
+gold pavilion on clouds, kalpavriksha, rays, petals), `yajna_shala` (square vedi with fire and smoke, mats, ladles,
+kalash, banana-stem posts, mango-leaf toran), `kedarnath` (stone shrine on a snow slope, peaks, deodars), `forest_deep`
+(trunks in three depths, creepers, light shafts, ferns), `cave` (rock slabs, drips, an opening to the light),
+`kara_griha` (prison cell: barred moonlit window, iron door, chains, one lamp), `rajmahal_inner` (jharokhas, curtains,
+low gold seat, lamp niches, rug). Options: `time` "day" | "dusk" | "night" (default night under a cool sky, else day:
+re-tints the card, swaps sun and moon, lights lamps; on vraj_gokul, yamuna_bank, ganga_ghat, kedarnath, cave and the
+rajmahal_inner window), `fire: false` (yajna_shala unlit), `shrine: false` (kedarnath = snow slope and peaks only, for
+tapas), `night: true` (forest_deep with fireflies), `simple: true` (rajmahal_inner as a plain carved wooden house:
+Vidura's; `vidura_house` is the same with simple on). New sky `swarga` (aliases amaravati, indralok, svarga). The stage
+places the feet itself (`STAND` .724 for 9:16, `STAND_W` .868 for 16:9): give the cast only `x`, normally .27 and
+.74. Names, aliases (gokul, yamuna, ghat, yajna, havan, gufa, prison, rajmahal, jungle ...) and recommended skies:
+`lib/bhakti6_places.manifest.json`; how to use them: `references/plan_rules.md` ("Premium stages"). Test sheet:
+`examples/pack6_places.plan.json` (render it with `--size 16x9` and `--size 9x16`).
+
+### Pack 6 cast (`lib/bhakti6_cast.js`, loaded right before js/stage.js)
+Faces, touch and gifts for the whole cast, in the same paper-cut style, for both 9:16 and 16:9. **Moods**:
+`opts.mood` = `calm` (default, byte-identical to the old face) / `smile` / `laugh` / `angry` / `sad` / `fear`, and the
+action `mood` with `to` to change it mid-shot (cross-fades eye and mouth cards, plus a small head motion per mood).
+Deities never show fear: `never_mood` in `references/granth_canon.json`, checked by check_canon.py, and the engine
+warns. **Actions** `sing`, `weep`, `pour` (held kalash tips, a water stream with a splash) and the pair actions
+`embrace`, `carry`, `give` (`with`: a cast id in the shot; `give` takes `item`). The partner gets the matching passive
+pose by itself (held, carried on the hip or lying across the arms with `opts.pose: "lie"`, receiving). **bee** animal
+(aliases bhramara, bhanwara, bumblebee; `opts.path`, `opts.loop`), **`arrow`** set piece (stuck and quivering, or flying
+from `x0,y0` to `x,y` at `t`; aliases baan, bana, shara, teer) and `held: "arrow"`. **Camera** `pan` (`from`, `to`,
+fractions .2-.8) and **transition** `petal` (a lotus-shaped reveal with drifting petals). Small hooks this adds in
+`js/stage.js`: `window.PS_ACTIONS[name](ctx)` for new actions, `PS_HOOKS.cast(actor, castEntry, shot)` before the
+timeline is built (an actor may set `_actions` and `needs`), `window.PS_PETAL` for the transition. Names and notes:
+`lib/bhakti6_cast.manifest.json`; how to use them: `references/plan_rules.md` ("Pack 6 cast"). Test sheet:
+`examples/pack6_cast.plan.json` (render with `--size 9x16` and `--size 16x9`).
 
 ## Look constants
 

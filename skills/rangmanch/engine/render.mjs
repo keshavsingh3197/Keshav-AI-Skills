@@ -96,7 +96,7 @@ async function openPage(browser) {
   const page = await ctx.newPage();
   page.on('console', m => { if (m.type() === 'error') console.log('  page error:', m.text()); });
   page.on('pageerror', e => console.log('  page exception:', e.message));
-  await page.goto(BASE + '/' + path.basename(HERE) + '/stage.html'); // engine/ or a copy such as engine-myth/
+  await page.goto(BASE + '/' + path.basename(HERE) + '/stage.html'); // engine/ or a copy such as engine-copy/
   await page.waitForFunction('window.PS && window.PS.load', null, { timeout: 60000 });
   const info = await page.evaluate(async ([p, s]) => await PS.load(p, s), [plan, size]);
   return { page, info };
