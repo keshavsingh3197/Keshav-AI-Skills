@@ -1,0 +1,543 @@
+[
+ {
+  "dir": "ep268_rapper_damad_knM3mEleplA",
+  "n": 268,
+  "slug": "ep268_rapper_damad",
+  "banner": "रैपर बॉयफ्रेंड मिला देसी पापा से! 🎤😂",
+  "base": "Ep268_ViralSquad_Rapper_Damad_Toon2D",
+  "scene": "scenes/expansion/place - Desi Charpai Room.png",
+  "cast": {
+   "naveen": [
+    "Naveen",
+    "raccoon",
+    "रैपर बॉयफ्रेंड नवीन",
+    "#ea580c",
+    "flashy hip-hop hoodie, sunglasses"
+   ],
+   "pinki": [
+    "Pinki",
+    "woman",
+    "बेटी पिंकी",
+    "#db2777",
+    "pink salwar suit"
+   ],
+   "papa": [
+    "Papa",
+    "elder",
+    "सख़्त देसी पापा",
+    "#854d0e",
+    "white kurta, turban"
+   ]
+  },
+  "captions": [
+   [
+    0.22,
+    2.9,
+    "pinki",
+    "अंदर मेरे पापा बैठे हैं, बिल्कुल शांत बैठना है! 🤫"
+   ],
+   [
+    3.02,
+    8.2,
+    "naveen",
+    "अरे टेंशन नको! मैं सब संभाल लूंगा… चल! 😎🎤"
+   ],
+   [
+    9.38,
+    10.75,
+    "naveen",
+    "नमस्ते अंकल! 🙏"
+   ],
+   [
+    10.86,
+    12.95,
+    "papa",
+    "नमस्ते… कौन है यो?! 🤨"
+   ],
+   [
+    13.06,
+    15.4,
+    "pinki",
+    "पापा, यही हैं जिनसे मैं आपको मिलवाना चाहती थी! 😊"
+   ],
+   [
+    15.62,
+    19.15,
+    "naveen",
+    "या… आई एम द मोस्ट पॉपुलर सिंगर, हिप-हॉप! 🎤🔥"
+   ],
+   [
+    19.3,
+    22.25,
+    "papa",
+    "इंगे को बैठ जा! यो कैसा कर रहा है?! 😵"
+   ],
+   [
+    22.38,
+    24.1,
+    "pinki",
+    "पापा, ये ना… रैपर हैं! 🎵"
+   ],
+   [
+    24.66,
+    28.25,
+    "naveen",
+    "आई एम द रैपर, मोस्ट पॉपुलर… स्क्र्र्र! 🎤😎"
+   ],
+   [
+    28.42,
+    33.4,
+    "papa",
+    "परे को बैठ! ऐसा रैप लगाऊंगा, मुंह घूम जाएगा! 😡"
+   ],
+   [
+    33.66,
+    38.9,
+    "naveen",
+    "तेरा पापा मेरी इंसल्ट करता है! मोस्ट पॉपुलर सिंगर हूं! 😤"
+   ],
+   [
+    39.1,
+    41.95,
+    "naveen",
+    "मेरी कमाई में तेरा पूरा घर जाएगा! 💸🔥"
+   ],
+   [
+    42.1,
+    45.5,
+    "papa",
+    "मेरी समझ में कुछ ना आ रहा… ये विदेश का है क्या?! 🤯"
+   ],
+   [
+    45.78,
+    50.5,
+    "naveen",
+    "ओह! आई एम द इंडियन मोस्ट पॉपुलर सिंगर! 🎤✨"
+   ],
+   [
+    50.78,
+    55.8,
+    "papa",
+    "यो ही मिला तुझे?! ढंग से पैंट तक ना संभल रही इस नौटंकी से! 😤"
+   ],
+   [
+    56.2,
+    59.4,
+    "naveen",
+    "अरे अंकल, मेरी कमाई देखो! 😮"
+   ],
+   [
+    60.54,
+    63.4,
+    "papa",
+    "भाग यहां से! निकल जा नौटंकी, भाग! 😡🏃"
+   ],
+   [
+    63.56,
+    67.2,
+    "naveen",
+    "अरे अरे अंकल, रुको तो सही!! 😱"
+   ],
+   [
+    67.4,
+    72.4,
+    "outro",
+    "हाहाहा!! रैपर साहब का पूरा स्वैग… एक मिनट में बाहर!! 😂🎤"
+   ]
+  ],
+  "stickers": [
+   [
+    "stk_shant",
+    "शांत बैठना! 🤫",
+    "#db2777",
+    "#ffffff"
+   ],
+   [
+    "stk_rapper",
+    "हिप-हॉप रैपर! 🎤",
+    "#9333ea",
+    "#ffffff"
+   ],
+   [
+    "stk_pare",
+    "परे को बैठ! 😡",
+    "#dc2626",
+    "#ffffff"
+   ],
+   [
+    "stk_ghar",
+    "तेरा घर जाएगा! 💸",
+    "#f59e0b",
+    "#111827"
+   ],
+   [
+    "stk_videsh",
+    "विदेश का है क्या?! 🤯",
+    "#2563eb",
+    "#ffffff"
+   ],
+   [
+    "stk_nautanki",
+    "पूरा नौटंकी! 😂",
+    "#ea580c",
+    "#ffffff"
+   ],
+   [
+    "stk_bhag",
+    "भाग यहां से! 🏃💨",
+    "#dc2626",
+    "#ffffff"
+   ]
+  ],
+  "sfx": [
+   [
+    "slide_up",
+    15.7,
+    0.9,
+    -15
+   ],
+   [
+    "gasp",
+    39.2,
+    1.4,
+    -14
+   ],
+   [
+    "slide_down",
+    51.0,
+    1.0,
+    -15
+   ]
+  ],
+  "acts": [
+   {
+    "t": [
+     0.0,
+     9.0
+    ],
+    "bg": "scenes/ep01_jijaji/place - House Aangan Courtyard.png",
+    "who": [
+     [
+      "pinki",
+      "neutral",
+      "awkward",
+      "explain",
+      "point"
+     ],
+     [
+      "naveen",
+      "happy",
+      "happy",
+      "shrug",
+      "wave"
+     ]
+    ],
+    "z": [
+     1.0,
+     1.06
+    ],
+    "stk": [
+     [
+      "stk_shant",
+      1.8,
+      8.4
+     ]
+    ]
+   },
+   {
+    "t": [
+     9.0,
+     15.5
+    ],
+    "who": [
+     [
+      "papa",
+      "neutral",
+      "surprised",
+      "think",
+      "point"
+     ],
+     [
+      "pinki",
+      "happy",
+      "happy",
+      "nod",
+      "explain"
+     ],
+     [
+      "naveen",
+      "happy",
+      "happy",
+      "wave",
+      "plead"
+     ]
+    ],
+    "z": [
+     1.02,
+     1.06
+    ]
+   },
+   {
+    "t": [
+     15.5,
+     24.2
+    ],
+    "who": [
+     [
+      "papa",
+      "surprised",
+      "shock",
+      "think",
+      "facepalm"
+     ],
+     [
+      "naveen",
+      "laugh",
+      "happy",
+      "clap",
+      "wave"
+     ],
+     [
+      "pinki",
+      "awkward",
+      "awkward",
+      "shrug",
+      "explain"
+     ]
+    ],
+    "z": [
+     1.04,
+     1.12
+    ],
+    "stk": [
+     [
+      "stk_rapper",
+      16.0,
+      23.8
+     ]
+    ]
+   },
+   {
+    "t": [
+     24.2,
+     33.5
+    ],
+    "who": [
+     [
+      "papa",
+      "angry",
+      "angry",
+      "hands-on-hips",
+      "slap-swing"
+     ],
+     [
+      "naveen",
+      "happy",
+      "shock",
+      "wave",
+      "cower"
+     ]
+    ],
+    "z": [
+     1.06,
+     1.14
+    ],
+    "shake": [
+     28.6,
+     29.2
+    ],
+    "stk": [
+     [
+      "stk_pare",
+      28.6,
+      33.2
+     ]
+    ]
+   },
+   {
+    "t": [
+     33.5,
+     45.6
+    ],
+    "who": [
+     [
+      "naveen",
+      "angry",
+      "angry",
+      "point",
+      "explain"
+     ],
+     [
+      "papa",
+      "surprised",
+      "awkward",
+      "think",
+      "facepalm"
+     ],
+     [
+      "pinki",
+      "awkward",
+      "sad",
+      "facepalm",
+      "shrug"
+     ]
+    ],
+    "z": [
+     1.03,
+     1.1
+    ],
+    "stk": [
+     [
+      "stk_ghar",
+      39.2,
+      42.0
+     ],
+     [
+      "stk_videsh",
+      42.2,
+      45.4
+     ]
+    ]
+   },
+   {
+    "t": [
+     45.6,
+     59.5
+    ],
+    "who": [
+     [
+      "naveen",
+      "happy",
+      "surprised",
+      "clap",
+      "plead"
+     ],
+     [
+      "papa",
+      "angry",
+      "angry",
+      "point",
+      "hands-on-hips"
+     ],
+     [
+      "pinki",
+      "awkward",
+      "awkward",
+      "cower",
+      "facepalm"
+     ]
+    ],
+    "z": [
+     1.05,
+     1.12
+    ],
+    "shake": [
+     50.9,
+     51.4
+    ],
+    "stk": [
+     [
+      "stk_nautanki",
+      51.0,
+      59.0
+     ]
+    ]
+   },
+   {
+    "t": [
+     59.5,
+     67.4
+    ],
+    "who": [
+     [
+      "papa",
+      "angry",
+      "angry",
+      "point",
+      "slap-swing"
+     ],
+     [
+      "naveen",
+      "shock",
+      "shock",
+      "cower",
+      "plead"
+     ]
+    ],
+    "z": [
+     1.08,
+     1.16
+    ],
+    "speedlines": true,
+    "stk": [
+     [
+      "stk_bhag",
+      60.6,
+      67.0
+     ]
+    ]
+   },
+   {
+    "t": [
+     67.4,
+     72.469
+    ],
+    "who": [
+     [
+      "papa",
+      "laugh",
+      "laugh",
+      "hands-on-hips",
+      "laugh"
+     ],
+     [
+      "pinki",
+      "awkward",
+      "awkward",
+      "facepalm",
+      "facepalm"
+     ],
+     [
+      "naveen",
+      "shock",
+      "sad",
+      "cower",
+      "cower"
+     ]
+    ],
+    "speedlines": true
+   }
+  ],
+  "thumb": {
+   "lines": [
+    "रैपर बॉयफ्रेंड",
+    "मिला देसी",
+    "पापा से! 🎤"
+   ],
+   "badge": "सुपर कॉमेडी 😂",
+   "actors": [
+    [
+     "papa",
+     "angry",
+     "point"
+    ],
+    [
+     "naveen",
+     "shock",
+     "wave"
+    ]
+   ]
+  },
+  "title": "Rapper Boyfriend Mila Desi Papa Se! 😂🎤 | Viral 2D Comedy EP-268 #shorts #funny",
+  "desc": "बेटी अपने हिप-हॉप रैपर बॉयफ्रेंड को देसी पापा से मिलवाने लाई! 🎤\nरैपर: मेरी कमाई में तेरा घर जाएगा! पापा: ये विदेश का है क्या?! भाग यहां से!! 😂🏃\n\n⏱️ Comedy Beats:\n0:00 शांत बैठना 🤫\n0:15 हिप-हॉप रैपर 🎤\n0:28 परे को बैठ 😡\n0:39 तेरा घर जाएगा 💸\n1:00 भाग यहां से 🏃\n\n🎨 Viral Squad 2D Comedy Series ({TAG}) — Subscribe for Daily Viral Comedy Shorts!\n\n#shorts #funny #comedy #2danimation #desicomedy #naveencomedy #rapper #desipapa #indiananimation #hindicomedy #viral",
+  "tags": [
+   "rapper boyfriend comedy",
+   "desi papa comedy hindi",
+   "hip hop funny hindi",
+   "desi 2d comedy shorts",
+   "hindi cartoon comedy",
+   "funny hindi animation",
+   "viral comedy animation 2027"
+  ]
+ }
+]

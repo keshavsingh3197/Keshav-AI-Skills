@@ -88,5 +88,7 @@ All of these are also in `used_ids.txt`. Reason kept so nobody re-checks them.
 | spFRqQSHrfU, VlsTzzszi6w, OVrtsVTSyg8, MNcq1l5Dk6Q, vWsqF4qa1js, TX9A29m0Thk, PVyB7TVLcvs, Fh6Mpq0myTo, zu7z5nx9WWY, 9KELUt31I9w, wQkhf-tkfew, 9YUUq4bzoYc, 7AP1GdubB6U, -uiXcKVTnaI, oKE3Wx14yJI | no Hindi captions available |
 | YDz2pQBXGqY, cn_yuudnn_Q, dWv8BuVst1A, lC2vBxXjUWs, ZBKVKnyL34I, RxHqBg0HPzk, W0kJuk5T_4Q, -n0o0fiElzE | (not skipped: held reserves, used as EP-260–267) |
 | _CMQaYo-JCY, omL1ugI1qcQ, jioJpxjNJFU | tagged daru / nasha (alcohol, intoxication), not opened |
+| 0E3NfB5nAFs, 1Dx0nk3qF1w | gun threat ("katta marunga") + slurs in raw audio itself |
+| n4CRf-7LERM | 164 s (over Shorts format) + gun threat, hanging, terrorist dialogue in raw audio |
 
-Pool status (2027-01-01): every unused standalone Short in `all_shorts.txt` has now been looked at; EP-221–267 used the last usable ones (held Holi clips became the Holi batch EP-263–267). No reserves are left. inJ5foJSHFI and 2QiMwqTuZlA were dropped (abuse is the joke / abuse in the audio itself). The 145 ids still unused are all series parts ("part - N", "last part", "pati - N"). Next batch needs new Shorts listed into `all_shorts.txt` first.
+Pool status (2027-01-01): all 750 Shorts in `all_shorts.txt` have been checked (603 ids in `used_ids.txt`). `knM3mEleplA` became EP-268; the other 3 newly uploaded Shorts (`0E3NfB5nAFs`, `1Dx0nk3qF1w`, `n4CRf-7LERM`) were skipped (gun threats/slurs/hanging in raw audio). The remaining 145 unused ids are all multi-part series clips ("part - N", "last part", "pati - N"). Next batch needs new Shorts listed into `all_shorts.txt` first.

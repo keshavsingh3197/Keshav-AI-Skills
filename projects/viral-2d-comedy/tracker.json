@@ -1,6 +1,6 @@
 {
  "schema": "keshav-tracker/1",
- "updated": "2027-01-01 20:44 IST",
+ "updated": "2027-01-01 21:07 IST",
  "project": {
   "name": "Viral 2D comedy shorts",
   "channel": {
@@ -24,20 +24,20 @@
   ]
  },
  "summary": {
-  "episodes": 267,
-  "scheduled": 72,
-  "rendered": 195,
-  "with_sound_effects": 195,
-  "last_planned": "2027-09-22 19:00",
+  "episodes": 268,
+  "scheduled": 82,
+  "rendered": 186,
+  "with_sound_effects": 196,
+  "last_planned": "2027-09-23 19:00",
   "next_batch": {
-   "first_episode": "EP-268",
-   "first_publish": "2027-09-23 19:00 IST"
+   "first_episode": "EP-269",
+   "first_publish": "2027-09-24 19:00 IST"
   },
   "source_pool": {
    "source_shorts": 750,
-   "used_or_skipped": 601,
-   "left": 149,
-   "left_27s_or_more": 149,
+   "used_or_skipped": 605,
+   "left": 145,
+   "left_27s_or_more": 145,
    "left_unknown_length": 0
   }
  },
@@ -914,9 +914,9 @@
    "length": "105 s",
    "sfx": true,
    "planned": "2027-03-12T19:00:00+05:30",
-   "status": "rendered",
-   "video_id": null,
-   "next": "upload: run tools/schedule_ep69_to_ep75.ps1 after the 13:30 IST quota reset, then add to channel_manifest.json"
+   "status": "scheduled",
+   "video_id": "xmVtlPuQaPI",
+   "next": "nothing"
   },
   {
    "n": "EP-74",
@@ -926,9 +926,9 @@
    "length": "92 s",
    "sfx": true,
    "planned": "2027-03-13T19:00:00+05:30",
-   "status": "rendered",
-   "video_id": null,
-   "next": "upload: run tools/schedule_ep69_to_ep75.ps1 after the 13:30 IST quota reset, then add to channel_manifest.json"
+   "status": "scheduled",
+   "video_id": "-wk1YCOV5YA",
+   "next": "nothing"
   },
   {
    "n": "EP-75",
@@ -938,9 +938,9 @@
    "length": "95 s",
    "sfx": true,
    "planned": "2027-03-14T19:00:00+05:30",
-   "status": "rendered",
-   "video_id": null,
-   "next": "upload: run tools/schedule_ep69_to_ep75.ps1 after the 13:30 IST quota reset, then add to channel_manifest.json"
+   "status": "scheduled",
+   "video_id": "ed7bFz8VXlQ",
+   "next": "nothing"
   },
   {
    "n": "EP-76",
@@ -950,9 +950,9 @@
    "length": "135 s",
    "sfx": true,
    "planned": "2027-03-15T19:00:00+05:30",
-   "status": "rendered",
-   "video_id": null,
-   "next": "upload: run tools/schedule_ep76_to_ep82.ps1 after the 13:30 IST quota reset, then add to channel_manifest.json"
+   "status": "scheduled",
+   "video_id": "38GP0k-iri4",
+   "next": "nothing"
   },
   {
    "n": "EP-77",
@@ -962,9 +962,9 @@
    "length": "143 s",
    "sfx": true,
    "planned": "2027-03-16T19:00:00+05:30",
-   "status": "rendered",
-   "video_id": null,
-   "next": "upload: run tools/schedule_ep76_to_ep82.ps1 after the 13:30 IST quota reset, then add to channel_manifest.json"
+   "status": "scheduled",
+   "video_id": "UtGKJaq_S2Y",
+   "next": "nothing"
   },
   {
    "n": "EP-78",
@@ -974,9 +974,9 @@
    "length": "116 s",
    "sfx": true,
    "planned": "2027-03-17T19:00:00+05:30",
-   "status": "rendered",
-   "video_id": null,
-   "next": "upload: run tools/schedule_ep76_to_ep82.ps1 after the 13:30 IST quota reset, then add to channel_manifest.json"
+   "status": "scheduled",
+   "video_id": "gBvVaPm5QJ4",
+   "next": "nothing"
   },
   {
    "n": "EP-79",
@@ -986,9 +986,9 @@
    "length": "77 s",
    "sfx": true,
    "planned": "2027-03-18T19:00:00+05:30",
-   "status": "rendered",
-   "video_id": null,
-   "next": "upload: run tools/schedule_ep76_to_ep82.ps1 after the 13:30 IST quota reset, then add to channel_manifest.json"
+   "status": "scheduled",
+   "video_id": "kPjbuw2_BSw",
+   "next": "nothing"
   },
   {
    "n": "EP-80",
@@ -998,9 +998,9 @@
    "length": "69 s",
    "sfx": true,
    "planned": "2027-03-19T19:00:00+05:30",
-   "status": "rendered",
-   "video_id": null,
-   "next": "upload: run tools/schedule_ep76_to_ep82.ps1 after the 13:30 IST quota reset, then add to channel_manifest.json"
+   "status": "scheduled",
+   "video_id": "hNOWND3YFyY",
+   "next": "nothing"
   },
   {
    "n": "EP-81",
@@ -1010,9 +1010,9 @@
    "length": "71 s",
    "sfx": true,
    "planned": "2027-03-20T19:00:00+05:30",
-   "status": "rendered",
-   "video_id": null,
-   "next": "upload: run tools/schedule_ep76_to_ep82.ps1 after the 13:30 IST quota reset, then add to channel_manifest.json"
+   "status": "scheduled",
+   "video_id": "JGQqXxLJ-zU",
+   "next": "nothing"
   },
   {
    "n": "EP-82",
@@ -1022,9 +1022,9 @@
    "length": "109 s",
    "sfx": true,
    "planned": "2027-03-21T19:00:00+05:30",
-   "status": "rendered",
-   "video_id": null,
-   "next": "upload: run tools/schedule_ep76_to_ep82.ps1 after the 13:30 IST quota reset, then add to channel_manifest.json"
+   "status": "scheduled",
+   "video_id": "gwYdM-BbZss",
+   "next": "nothing"
   },
   {
    "n": "EP-83",
@@ -3245,6 +3245,18 @@
    "status": "rendered",
    "video_id": null,
    "next": "upload: run tools/schedule_ep263_to_ep267.ps1 after the 13:30 IST quota reset, then add to channel_manifest.json"
+  },
+  {
+   "n": "EP-268",
+   "slug": "ep268_rapper_damad_knM3mEleplA",
+   "title": "Rapper Boyfriend Mila Desi Papa Se! 😂🎤 | Viral 2D Comedy EP-268 #shorts #funny",
+   "source": "https://www.youtube.com/shorts/knM3mEleplA",
+   "length": "72 s",
+   "sfx": true,
+   "planned": "2027-09-23T19:00:00+05:30",
+   "status": "rendered",
+   "video_id": null,
+   "next": "upload: run tools/schedule_ep268_to_ep268.ps1 after the 13:30 IST quota reset, then add to channel_manifest.json"
   }
  ]
 }

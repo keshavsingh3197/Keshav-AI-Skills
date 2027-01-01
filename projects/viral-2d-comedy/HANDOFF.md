@@ -43,26 +43,24 @@ dashboard (pick "Viral 2D comedy shorts"). How to make episodes: [`skills/viral-
 
 ## Where it stands
 
-See `TRACKER.md` for live numbers. Last update 2027-01-01: EP-01–72 are on YouTube (to 2027-03-11); EP-73–267 are
-made and wait for upload (2027-03-12 → 2027-09-22); every batch has a schedule script in `tools/`, and nothing is
-uploaded. The overnight run (the owner asked for 50) made **EP-221–267 = 47 episodes**: the pool of standalone Shorts
-ran out (see below).
+See `TRACKER.md` for live numbers. Last update 2027-01-01: **EP-01–82 are on YouTube** (scheduled daily at 19:00 IST
+through 2027-03-21, including EP-73–82 uploaded on 2027-01-01 with upgraded CC0 comedy audio); **EP-83–268 (186
+episodes) are rendered and waiting for upload** (2027-03-22 → 2027-09-23); every batch has a ready schedule script in
+`tools/`.
 
-All 47 rendered `OK` on the first try after the renderer fix (see IMPROVEMENTS 2027-01-01: EP-221 now comes out at its
-full 92.8 s), all have sound mixed (voice levelled, ambience beds, alternating laugh), and the thumbnail and QA
-sheets for every batch (`_sheets/thumbs32–38.jpg`, `qa32–38.jpg`) were looked at: text complete, right characters,
-no empty frames.
+All 186 queued episodes (EP-83–268) have the upgraded real CC0 comedy audio mix (EP-73–220 were remixed cleanly from
+`verify/nosfx/` on 2027-01-01: voice levelling toward −16 dB, outdoor/indoor/crowd ambience beds, clean punchline, and
+alternating audience laughs — no old devotional gongs left). EP-83–220 still use the earlier video layout
+(pre-smooth-motion / pre-centred slots) and could optionally be re-rendered before upload. EP-221–268 have the full
+new smooth-motion + centred-slot video layout and upgraded audio, all QA-checked (`_sheets/thumbs32–39.jpg`,
+`qa32–39.jpg`).
 
-- All **195 queued episodes (EP-73–267)** now have the upgraded real CC0 comedy audio mix (remixed cleanly from
-  `verify/nosfx/` on 2027-01-01: voice levelling toward −16 dB, outdoor/indoor/crowd ambience beds, clean punchline,
-  and alternating audience laughs — no old devotional gongs left). EP-73–220 still use the earlier video layout
-  (pre-smooth-motion / pre-centred slots) and could optionally be re-rendered before upload.
-
-**Source pool:** refreshed on 2027-01-01 with **4 newly posted standalone Shorts** added to `source_pool/all_shorts.txt`
-(now 750 total) and measured in `rem_dur.txt`: `0E3NfB5nAFs` (97 s), `1Dx0nk3qF1w` (81 s), `n4CRf-7LERM` (164 s),
-and `knM3mEleplA` (72 s). All earlier standalone Shorts are used (599 ids in `used_ids.txt`), and the other 145
-unused ids are multi-part series clips ("part - N", "last part", "pati - N"), which the owner's rule skips. So
-4 standalone clips are currently available — 3 more new uploads from the channel are needed for a full batch of 7.
+**Source pool: used up again.** All 750 Shorts in `source_pool/all_shorts.txt` have been checked (603 ids in
+`used_ids.txt`). Of the 4 newly uploaded Shorts added on 2027-01-01, `knM3mEleplA` became **EP-268** (*Rapper Boyfriend
+Mila Desi Papa Se!*, 72.5 s), while `0E3NfB5nAFs`, `1Dx0nk3qF1w`, and `n4CRf-7LERM` were skipped (gun threats / slurs /
+hanging in the raw audio itself; logged in `source_pool/skipped.md`). The 145 remaining unused ids are multi-part
+series clips ("part - N", "last part", "pati - N"), which the owner's rule skips. The next batch (EP-269+) needs newly
+uploaded Shorts from `@MrNaveenComedian` added to `all_shorts.txt` first.
 
 ## Resume on a new computer
 

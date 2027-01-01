@@ -1,24 +1,22 @@
 # Tracker: Viral 2D comedy shorts (KESHAV ANIM FF, 19:00 IST)
 
-Generated 2027-01-01 20:44 IST by `skills/viral-2d-comedy/scripts/comedy_tracker.py`. Don't edit by hand.
+Generated 2027-01-01 21:07 IST by `skills/viral-2d-comedy/scripts/comedy_tracker.py`. Don't edit by hand.
 
 | | |
 |---|---|
-| Episodes made | 267 |
-| On YouTube (scheduled/published) | 72 |
-| Rendered, waiting for upload | 195 |
+| Episodes made | 268 |
+| On YouTube (scheduled/published) | 82 |
+| Rendered, waiting for upload | 186 |
 | Not rendered yet | 0 |
-| With sound effects | 195 |
-| Last planned publish | 2027-09-22 19:00 IST |
-| Next batch starts | EP-268 on 2027-09-23 19:00 IST |
-| Source Shorts left unused | 149 of 750 (149 are 27 s or longer, 0 not measured) |
+| With sound effects | 196 |
+| Last planned publish | 2027-09-23 19:00 IST |
+| Next batch starts | EP-269 on 2027-09-24 19:00 IST |
+| Source Shorts left unused | 145 of 750 (145 are 27 s or longer, 0 not measured) |
 
 ## Upload queue (run in this order, one script per day after the quota reset)
 
 | Script | Episodes | Publish dates |
 |---|---|---|
-| `schedule_ep69_to_ep75.ps1` | EP-73 – EP-75 | 2027-03-12 → 2027-03-14 |
-| `schedule_ep76_to_ep82.ps1` | EP-76 – EP-82 | 2027-03-15 → 2027-03-21 |
 | `schedule_ep83_to_ep89.ps1` | EP-83 – EP-89 | 2027-03-22 → 2027-03-28 |
 | `schedule_ep90_to_ep96.ps1` | EP-90 – EP-96 | 2027-03-29 → 2027-04-04 |
 | `schedule_ep97_to_ep103.ps1` | EP-97 – EP-103 | 2027-04-05 → 2027-04-11 |
@@ -46,21 +44,12 @@ Generated 2027-01-01 20:44 IST by `skills/viral-2d-comedy/scripts/comedy_tracker
 | `schedule_ep249_to_ep255.ps1` | EP-249 – EP-255 | 2027-09-04 → 2027-09-10 |
 | `schedule_ep256_to_ep262.ps1` | EP-256 – EP-262 | 2027-09-11 → 2027-09-17 |
 | `schedule_ep263_to_ep267.ps1` | EP-263 – EP-267 | 2027-09-18 → 2027-09-22 |
+| `schedule_ep268_to_ep268.ps1` | EP-268 – EP-268 | 2027-09-23 → 2027-09-23 |
 
 ## Still to finish
 
 | Ep | Publish (IST) | Status | Title | Next |
 |---|---|---|---|---|
-| EP-73 | 2027-03-12 19:00 | rendered | Dahej Mein 14 Number Ki Chabi 😂🔧 / Viral 2D Comedy EP-73 #shorts #funny | upload: run tools/schedule_ep69_to_ep75.ps1 after the 13:30 IST quota reset, then add to channel_manifest.json |
-| EP-74 | 2027-03-13 19:00 | rendered | Private Parchi: Amma Ne Video Bana Li 😂📹 / Viral 2D Comedy EP-74 #shorts #funny | upload: run tools/schedule_ep69_to_ep75.ps1 after the 13:30 IST quota reset, then add to channel_manifest.json |
-| EP-75 | 2027-03-14 19:00 | rendered | Teen Shartein 😂💘 / Viral 2D Comedy EP-75 #shorts #funny | upload: run tools/schedule_ep69_to_ep75.ps1 after the 13:30 IST quota reset, then add to channel_manifest.json |
-| EP-76 | 2027-03-15 19:00 | rendered | Bas Chaar Eent Li Thi 😂🧱 / Viral 2D Comedy EP-76 #shorts #funny | upload: run tools/schedule_ep76_to_ep82.ps1 after the 13:30 IST quota reset, then add to channel_manifest.json |
-| EP-77 | 2027-03-16 19:00 | rendered | Chidiyon Ka Dana: 20 Kilo Gehun 😂🌾 / Viral 2D Comedy EP-77 #shorts #funny | upload: run tools/schedule_ep76_to_ep82.ps1 after the 13:30 IST quota reset, then add to channel_manifest.json |
-| EP-78 | 2027-03-17 19:00 | rendered | Seva Dharm Wala Chor 😂🐃 / Viral 2D Comedy EP-78 #shorts #funny | upload: run tools/schedule_ep76_to_ep82.ps1 after the 13:30 IST quota reset, then add to channel_manifest.json |
-| EP-79 | 2027-03-18 19:00 | rendered | Phone Pe Dabang, Andhere Se Dar 😂🌙 / Viral 2D Comedy EP-79 #shorts #funny | upload: run tools/schedule_ep76_to_ep82.ps1 after the 13:30 IST quota reset, then add to channel_manifest.json |
-| EP-80 | 2027-03-19 19:00 | rendered | Zubaan Ki Keemat 😂🚲 / Viral 2D Comedy EP-80 #shorts #funny | upload: run tools/schedule_ep76_to_ep82.ps1 after the 13:30 IST quota reset, then add to channel_manifest.json |
-| EP-81 | 2027-03-20 19:00 | rendered | Sad Song Ki Shooting 😂🎬 / Viral 2D Comedy EP-81 #shorts #funny | upload: run tools/schedule_ep76_to_ep82.ps1 after the 13:30 IST quota reset, then add to channel_manifest.json |
-| EP-82 | 2027-03-21 19:00 | rendered | Bidi Wala Bhoot 😂👻 / Viral 2D Comedy EP-82 #shorts #funny | upload: run tools/schedule_ep76_to_ep82.ps1 after the 13:30 IST quota reset, then add to channel_manifest.json |
 | EP-83 | 2027-03-22 19:00 | rendered | Maan Lo… Kisse Byah Karte? 😂💍 / Viral 2D Comedy EP-83 #shorts #funny | upload: run tools/schedule_ep83_to_ep89.ps1 after the 13:30 IST quota reset, then add to channel_manifest.json |
 | EP-84 | 2027-03-23 19:00 | rendered | Area Ka Sabse Bada Badmash 😂😎 / Viral 2D Comedy EP-84 #shorts #funny | upload: run tools/schedule_ep83_to_ep89.ps1 after the 13:30 IST quota reset, then add to channel_manifest.json |
 | EP-85 | 2027-03-24 19:00 | rendered | Baap Bete Ki Laila 😂📱 / Viral 2D Comedy EP-85 #shorts #funny | upload: run tools/schedule_ep83_to_ep89.ps1 after the 13:30 IST quota reset, then add to channel_manifest.json |
@@ -246,6 +235,7 @@ Generated 2027-01-01 20:44 IST by `skills/viral-2d-comedy/scripts/comedy_tracker
 | EP-265 | 2027-09-20 19:00 | rendered | Ek Minute, Phone Nikaal Loon… Phir Gher Lo! 😂🎨 / Viral 2D Comedy EP-265 #shorts #funny | upload: run tools/schedule_ep263_to_ep267.ps1 after the 13:30 IST quota reset, then add to channel_manifest.json |
 | EP-266 | 2027-09-21 19:00 | rendered | Tau Ko Balti, Bhabhi Ko Gulal! 😂🎨 / Viral 2D Comedy EP-266 #shorts #funny | upload: run tools/schedule_ep263_to_ep267.ps1 after the 13:30 IST quota reset, then add to channel_manifest.json |
 | EP-267 | 2027-09-22 19:00 | rendered | Gaana Gaaya, Laddoo Master Ji Kha Gaye! 😂🍬 / Viral 2D Comedy EP-267 #shorts #funny | upload: run tools/schedule_ep263_to_ep267.ps1 after the 13:30 IST quota reset, then add to channel_manifest.json |
+| EP-268 | 2027-09-23 19:00 | rendered | Rapper Boyfriend Mila Desi Papa Se! 😂🎤 / Viral 2D Comedy EP-268 #shorts #funny | upload: run tools/schedule_ep268_to_ep268.ps1 after the 13:30 IST quota reset, then add to channel_manifest.json |
 
 ## On YouTube
 
@@ -323,3 +313,13 @@ Generated 2027-01-01 20:44 IST by `skills/viral-2d-comedy/scripts/comedy_tracker
 | EP-70 | 2027-03-09 19:00 | Papa Ka System Ghoom Gaya 😂🚗 / Viral 2D Comedy EP-70 #shorts #funny | https://youtu.be/KCpdHqVO4ss |
 | EP-71 | 2027-03-10 19:00 | 500 Wala Mistri 😂⚙️ / Viral 2D Comedy EP-71 #shorts #funny | https://youtu.be/8sjYcXts_C4 |
 | EP-72 | 2027-03-11 19:00 | Bhikhari Nikla Hotel Ka Malik 😂🏨 / Viral 2D Comedy EP-72 #shorts #funny | https://youtu.be/4iNBU7e3Vgs |
+| EP-73 | 2027-03-12 19:00 | Dahej Mein 14 Number Ki Chabi 😂🔧 / Viral 2D Comedy EP-73 #shorts #funny | https://youtu.be/xmVtlPuQaPI |
+| EP-74 | 2027-03-13 19:00 | Private Parchi: Amma Ne Video Bana Li 😂📹 / Viral 2D Comedy EP-74 #shorts #funny | https://youtu.be/-wk1YCOV5YA |
+| EP-75 | 2027-03-14 19:00 | Teen Shartein 😂💘 / Viral 2D Comedy EP-75 #shorts #funny | https://youtu.be/ed7bFz8VXlQ |
+| EP-76 | 2027-03-15 19:00 | Bas Chaar Eent Li Thi 😂🧱 / Viral 2D Comedy EP-76 #shorts #funny | https://youtu.be/38GP0k-iri4 |
+| EP-77 | 2027-03-16 19:00 | Chidiyon Ka Dana: 20 Kilo Gehun 😂🌾 / Viral 2D Comedy EP-77 #shorts #funny | https://youtu.be/UtGKJaq_S2Y |
+| EP-78 | 2027-03-17 19:00 | Seva Dharm Wala Chor 😂🐃 / Viral 2D Comedy EP-78 #shorts #funny | https://youtu.be/gBvVaPm5QJ4 |
+| EP-79 | 2027-03-18 19:00 | Phone Pe Dabang, Andhere Se Dar 😂🌙 / Viral 2D Comedy EP-79 #shorts #funny | https://youtu.be/kPjbuw2_BSw |
+| EP-80 | 2027-03-19 19:00 | Zubaan Ki Keemat 😂🚲 / Viral 2D Comedy EP-80 #shorts #funny | https://youtu.be/hNOWND3YFyY |
+| EP-81 | 2027-03-20 19:00 | Sad Song Ki Shooting 😂🎬 / Viral 2D Comedy EP-81 #shorts #funny | https://youtu.be/JGQqXxLJ-zU |
+| EP-82 | 2027-03-21 19:00 | Bidi Wala Bhoot 😂👻 / Viral 2D Comedy EP-82 #shorts #funny | https://youtu.be/gwYdM-BbZss |

@@ -3,6 +3,19 @@
 Owner's rule: every batch must improve something in how the videos are made. Read this before a batch; add a dated
 line after it (newest first). Say what changed, where, and why.
 
+## 2027-01-01 (EP-268 + EP-73 to EP-82 YouTube schedule)
+
+Generation
+- **`scripts/dedupe.py` now resolves bare episode folder names.** Passing `ep268_rapper_damad_knM3mEleplA` (as
+  `SKILL.md` suggests) used to fail with `FileNotFoundError` unless you passed the full path. It now falls back to
+  `paths.EPISODES/<dir>` just like `validate.py` resolves bare spec names.
+
+Video / Sound
+- **EP-268 (*Rapper Boyfriend Mila Desi Papa Se!*, 72.5 s)** uses a Courtyard → Desi Room mid-story scene cut with
+  automatic outdoor → indoor ambience transition, 4 walk footsteps, and story cues (`slide_up`, `gasp`, `slide_down`).
+- **EP-73 to EP-82 (10 episodes)** uploaded and natively scheduled on `KESHAV ANIM FF` (`2027-03-12` → `2027-03-21
+  19:00 IST`) with the upgraded CC0 comedy audio mix.
+
 ## 2027-01-01 (Audio upgrade EP-73 to EP-220 + source pool refresh)
 
 Sound
@@ -185,10 +198,10 @@ Sound
 
 ## Ideas not done yet
 
-- Optional video re-render of still-local EP-73–220 with the newer smooth character motion and centred 2/3-person
+- Optional video re-render of still-local EP-83–220 with the newer smooth character motion and centred 2/3-person
   slots (their audio is already upgraded to the latest CC0 comedy mix + ambience + voice levelling).
 - A classroom background scene for teacher/student clips (now the courtyard or chowk stands in), and a shop/market scene.
 - A colour-covered look for a character after Holi (the cast look can't change mid-episode yet).
 - A phone-call look: an off-screen caller's voice could get a light telephone EQ (needs a per-act flag in the spec).
-- New sources: 4 new standalone Shorts are queued in `all_shorts.txt` (2027-01-01); 3 more new uploads are needed for
-  a full 7-episode batch starting at EP-268.
+- New sources: all 750 Shorts in `all_shorts.txt` have been checked (603 used/skipped, 145 series parts); new uploads
+  from `@MrNaveenComedian` are needed before EP-269+.
