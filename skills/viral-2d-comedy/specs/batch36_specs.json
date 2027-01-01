@@ -1,0 +1,1534 @@
+[
+ {
+  "dir": "ep249_dimag_hoga_tab_gTGklbuEiVI",
+  "n": 249,
+  "slug": "ep249_dimag_hoga_tab",
+  "banner": "दिमाग होगा तभी तो जवाब देंगे! 🧠😂",
+  "scene": "scenes/expansion/place - Desi Charpai Room.png",
+  "cast": {
+   "chintu": [
+    "Chintu",
+    "tree-kid",
+    "होमवर्क वाला चिंटू",
+    "#16a34a",
+    "school uniform, notebook"
+   ],
+   "naveen": [
+    "Naveen",
+    "raccoon",
+    "पापा नवीन",
+    "#2563eb",
+    "blue vest, newspaper"
+   ]
+  },
+  "captions": [
+   [
+    0.24,
+    3.6,
+    "chintu",
+    "पापा, इस वाले सवाल का जवाब क्या है? 📓"
+   ],
+   [
+    3.76,
+    5.9,
+    "naveen",
+    "दिमाग होगा तभी तो जवाब देंगे ना! 🧠😤"
+   ],
+   [
+    6.08,
+    9.0,
+    "chintu",
+    "तभी तो आपसे नहीं पूछा ना! 😇"
+   ],
+   [
+    9.17,
+    15.88,
+    "outro",
+    "हाहाहा!! पापा का दिमाग — बेटे ने ही चेक कर लिया!! 😂🧠"
+   ]
+  ],
+  "stickers": [
+   [
+    "stk_sawal",
+    "होमवर्क 📓",
+    "#16a34a",
+    "#ffffff"
+   ],
+   [
+    "stk_dimag",
+    "दिमाग? 🧠",
+    "#2563eb",
+    "#ffffff"
+   ],
+   [
+    "stk_burn",
+    "बेटे का जवाब 🔥",
+    "#dc2626",
+    "#ffffff"
+   ]
+  ],
+  "acts": [
+   {
+    "t": [
+     0.0,
+     3.76
+    ],
+    "who": [
+     [
+      "chintu",
+      "neutral",
+      "surprised",
+      "think",
+      "plead"
+     ],
+     [
+      "naveen",
+      "neutral",
+      "neutral",
+      "nod",
+      "nod"
+     ]
+    ],
+    "stk": [
+     [
+      "stk_sawal",
+      0.4,
+      3.5
+     ]
+    ]
+   },
+   {
+    "t": [
+     3.76,
+     6.08
+    ],
+    "who": [
+     [
+      "chintu",
+      "surprised",
+      "surprised",
+      "think",
+      "think"
+     ],
+     [
+      "naveen",
+      "angry",
+      "angry",
+      "point",
+      "point"
+     ]
+    ],
+    "z": [
+     1.03,
+     1.1
+    ],
+    "stk": [
+     [
+      "stk_dimag",
+      3.9,
+      5.8
+     ]
+    ]
+   },
+   {
+    "t": [
+     6.08,
+     9.17
+    ],
+    "who": [
+     [
+      "chintu",
+      "happy",
+      "happy",
+      "shrug",
+      "explain"
+     ],
+     [
+      "naveen",
+      "shock",
+      "shock",
+      "facepalm",
+      "facepalm"
+     ]
+    ],
+    "z": [
+     1.05,
+     1.14
+    ],
+    "shake": [
+     6.2,
+     6.8
+    ],
+    "stk": [
+     [
+      "stk_burn",
+      6.3,
+      8.9
+     ]
+    ]
+   },
+   {
+    "t": [
+     9.17,
+     15.929
+    ],
+    "who": [
+     [
+      "chintu",
+      "laugh",
+      "laugh",
+      "laugh",
+      "laugh"
+     ],
+     [
+      "naveen",
+      "angry",
+      "angry",
+      "slap-swing",
+      "slap-swing"
+     ]
+    ],
+    "speedlines": true
+   }
+  ],
+  "sfx": [
+   [
+    "slap",
+    9.6,
+    0.6,
+    -14
+   ]
+  ],
+  "thumb": {
+   "lines": [
+    "दिमाग होगा",
+    "तभी तो",
+    "जवाब देंगे! 🧠"
+   ],
+   "badge": "बेटे का जवाब 😂",
+   "actors": [
+    [
+     "chintu",
+     "happy",
+     "shrug"
+    ],
+    [
+     "naveen",
+     "shock",
+     "facepalm"
+    ]
+   ]
+  },
+  "title": "Dimag Hoga Tabhi To Jawab Denge! 😂🧠 | Viral 2D Comedy EP-249 #shorts #funny",
+  "desc": "पापा: दिमाग होगा तभी तो जवाब देंगे ना! 🧠\nचिंटू: तभी तो आपसे नहीं पूछा! 😇😂\n\n⏱️ Comedy Beats:\n0:00 सवाल 📓\n0:03 दिमाग 🧠\n0:06 तभी तो 🔥\n0:09 हाहाहा 😂\n\n🎨 Viral Squad 2D Comedy Series ({TAG}) — Subscribe for Daily Viral Comedy Shorts!\n\n#shorts #funny #comedy #2danimation #desicomedy #naveencomedy #papa #homework #indiananimation #hindicomedy #viral",
+  "tags": [
+   "papa beta comedy hindi",
+   "homework comedy",
+   "school comedy",
+   "desi 2d comedy shorts",
+   "hindi cartoon comedy",
+   "funny hindi animation",
+   "viral comedy animation 2027"
+  ],
+  "base": "Ep249_ViralSquad_Dimag_Hoga_Tab_Toon2D"
+ },
+ {
+  "dir": "ep250_maa_baap_banna_lCQAqoKhoD8",
+  "n": 250,
+  "slug": "ep250_maa_baap_banna",
+  "banner": "मां-बाप से बढ़कर कुछ नहीं… इसलिए ब्याह करा दो! 💍😂",
+  "scene": "scenes/ep01_jijaji/place - House Aangan Courtyard.png",
+  "cast": {
+   "tau": [
+    "Tau",
+    "elder",
+    "पापा ताऊ",
+    "#854d0e",
+    "white kurta, turban"
+   ],
+   "naveen": [
+    "Naveen",
+    "raccoon",
+    "कुंवारा बेटा नवीन",
+    "#ea580c",
+    "orange shirt"
+   ]
+  },
+  "captions": [
+   [
+    0.16,
+    1.0,
+    "tau",
+    "बेटा! 👋"
+   ],
+   [
+    1.04,
+    3.9,
+    "tau",
+    "मां-बाप के बारे में तेरा क्या विचार है? 🤔"
+   ],
+   [
+    4.08,
+    5.9,
+    "naveen",
+    "पापा, मां-बाप से बढ़कर इस दुनिया में कोई ना होता! 🙏"
+   ],
+   [
+    5.92,
+    10.6,
+    "naveen",
+    "इसलिए तुम जल्दी से मेरा ब्याह करवाओ… जो हम भी मां-बाप बन सकें! 💍😇"
+   ],
+   [
+    10.7,
+    12.88,
+    "outro",
+    "हाहाहा!! संस्कार भी, शादी की अर्ज़ी भी!! 😂💍"
+   ]
+  ],
+  "stickers": [
+   [
+    "stk_vichar",
+    "विचार? 🤔",
+    "#854d0e",
+    "#ffffff"
+   ],
+   [
+    "stk_maabaap",
+    "मां-बाप = सबसे ऊपर 🙏",
+    "#16a34a",
+    "#ffffff"
+   ],
+   [
+    "stk_byah",
+    "ब्याह करवाओ! 💍",
+    "#db2777",
+    "#ffffff"
+   ]
+  ],
+  "acts": [
+   {
+    "t": [
+     0.0,
+     4.08
+    ],
+    "who": [
+     [
+      "tau",
+      "neutral",
+      "neutral",
+      "nod",
+      "explain"
+     ],
+     [
+      "naveen",
+      "neutral",
+      "neutral",
+      "nod",
+      "nod"
+     ]
+    ],
+    "stk": [
+     [
+      "stk_vichar",
+      1.2,
+      3.8
+     ]
+    ]
+   },
+   {
+    "t": [
+     4.08,
+     5.92
+    ],
+    "who": [
+     [
+      "tau",
+      "happy",
+      "happy",
+      "nod",
+      "nod"
+     ],
+     [
+      "naveen",
+      "happy",
+      "happy",
+      "plead",
+      "plead"
+     ]
+    ],
+    "z": [
+     1.03,
+     1.1
+    ],
+    "stk": [
+     [
+      "stk_maabaap",
+      4.2,
+      5.8
+     ]
+    ]
+   },
+   {
+    "t": [
+     5.92,
+     10.7
+    ],
+    "who": [
+     [
+      "tau",
+      "shock",
+      "shock",
+      "facepalm",
+      "facepalm"
+     ],
+     [
+      "naveen",
+      "happy",
+      "happy",
+      "explain",
+      "explain"
+     ]
+    ],
+    "z": [
+     1.05,
+     1.14
+    ],
+    "hearts": true,
+    "stk": [
+     [
+      "stk_byah",
+      6.4,
+      10.4
+     ]
+    ]
+   },
+   {
+    "t": [
+     10.7,
+     12.934
+    ],
+    "who": [
+     [
+      "tau",
+      "angry",
+      "angry",
+      "slap-swing",
+      "slap-swing"
+     ],
+     [
+      "naveen",
+      "awkward",
+      "awkward",
+      "cower",
+      "cower"
+     ]
+    ],
+    "speedlines": true
+   }
+  ],
+  "sfx": [
+   [
+    "trombone",
+    7.8,
+    1.8,
+    -17
+   ]
+  ],
+  "thumb": {
+   "lines": [
+    "मां-बाप से",
+    "बढ़कर कुछ ना…",
+    "ब्याह करा दो! 💍"
+   ],
+   "badge": "बेटे की अर्ज़ी 😂",
+   "actors": [
+    [
+     "naveen",
+     "happy",
+     "explain"
+    ],
+    [
+     "tau",
+     "shock",
+     "facepalm"
+    ]
+   ]
+  },
+  "title": "Maa Baap Se Badhkar Kuch Nahi… Byah Kara Do! 😂💍 | Viral 2D Comedy EP-250 #shorts #funny",
+  "desc": "पापा: मां-बाप के बारे में क्या विचार है? 🤔\nबेटा: इनसे बढ़कर कुछ ना… इसलिए ब्याह करवाओ, हम भी मां-बाप बनें! 💍😂\n\n⏱️ Comedy Beats:\n0:00 विचार 🤔\n0:04 मां-बाप 🙏\n0:05 ब्याह करवाओ 💍\n0:10 हाहाहा 😂\n\n🎨 Viral Squad 2D Comedy Series ({TAG}) — Subscribe for Daily Viral Comedy Shorts!\n\n#shorts #funny #comedy #2danimation #desicomedy #naveencomedy #shaadi #papa #indiananimation #hindicomedy #viral",
+  "tags": [
+   "shaadi comedy hindi",
+   "papa beta comedy",
+   "kunwara comedy",
+   "desi 2d comedy shorts",
+   "hindi cartoon comedy",
+   "funny hindi animation",
+   "viral comedy animation 2027"
+  ],
+  "base": "Ep250_ViralSquad_Maa_Baap_Banna_Toon2D"
+ },
+ {
+  "dir": "ep251_makeup_bahem_lkD4QqwCwes",
+  "n": 251,
+  "slug": "ep251_makeup_bahem",
+  "banner": "मेकअप उतरा… और मेरा वहम भी! 💄😂",
+  "scene": "scenes/expansion/place - Desi Charpai Room.png",
+  "cast": {
+   "naveen": [
+    "Naveen",
+    "raccoon",
+    "आशिक़ बेटा नवीन",
+    "#dc2626",
+    "red shirt, gel hair"
+   ],
+   "tau": [
+    "Tau",
+    "elder",
+    "पापा ताऊ",
+    "#854d0e",
+    "white kurta, specs"
+   ]
+  },
+  "captions": [
+   [
+    1.28,
+    3.2,
+    "naveen",
+    "पापा! 👋"
+   ],
+   [
+    3.36,
+    5.0,
+    "naveen",
+    "मुझे एक लड़की बहुत सुंदर लगी! 😍"
+   ],
+   [
+    5.04,
+    5.8,
+    "tau",
+    "अच्छा, फिर क्या हुआ? 🤔"
+   ],
+   [
+    5.84,
+    9.2,
+    "naveen",
+    "फिर क्या? फिर उसका मेकअप उतर गया… और मेरा वहम! 💄😩"
+   ],
+   [
+    9.4,
+    14.07,
+    "outro",
+    "हाहाहा!! मेकअप के साथ प्यार भी धुल गया!! 😂💄"
+   ]
+  ],
+  "stickers": [
+   [
+    "stk_sundar",
+    "सुंदर लगी 😍",
+    "#db2777",
+    "#ffffff"
+   ],
+   [
+    "stk_makeup",
+    "मेकअप उतरा 💄",
+    "#9333ea",
+    "#ffffff"
+   ],
+   [
+    "stk_veham",
+    "वहम टूटा 💔",
+    "#dc2626",
+    "#ffffff"
+   ]
+  ],
+  "acts": [
+   {
+    "t": [
+     0.0,
+     5.04
+    ],
+    "who": [
+     [
+      "naveen",
+      "happy",
+      "happy",
+      "wave",
+      "explain"
+     ],
+     [
+      "tau",
+      "neutral",
+      "neutral",
+      "nod",
+      "nod"
+     ]
+    ],
+    "hearts": true,
+    "stk": [
+     [
+      "stk_sundar",
+      3.5,
+      4.9
+     ]
+    ]
+   },
+   {
+    "t": [
+     5.04,
+     7.4
+    ],
+    "who": [
+     [
+      "naveen",
+      "sad",
+      "sad",
+      "shrug",
+      "explain"
+     ],
+     [
+      "tau",
+      "surprised",
+      "surprised",
+      "think",
+      "explain"
+     ]
+    ],
+    "z": [
+     1.03,
+     1.1
+    ],
+    "stk": [
+     [
+      "stk_makeup",
+      5.9,
+      7.3
+     ]
+    ]
+   },
+   {
+    "t": [
+     7.4,
+     9.4
+    ],
+    "who": [
+     [
+      "naveen",
+      "sad",
+      "sad",
+      "facepalm",
+      "facepalm"
+     ],
+     [
+      "tau",
+      "laugh",
+      "laugh",
+      "laugh",
+      "laugh"
+     ]
+    ],
+    "z": [
+     1.05,
+     1.14
+    ],
+    "stk": [
+     [
+      "stk_veham",
+      7.5,
+      9.2
+     ]
+    ]
+   },
+   {
+    "t": [
+     9.4,
+     14.118
+    ],
+    "who": [
+     [
+      "naveen",
+      "sad",
+      "sad",
+      "facepalm",
+      "facepalm"
+     ],
+     [
+      "tau",
+      "laugh",
+      "laugh",
+      "clap",
+      "clap"
+     ]
+    ],
+    "speedlines": true
+   }
+  ],
+  "sfx": [
+   [
+    "trombone",
+    7.5,
+    1.8,
+    -17
+   ]
+  ],
+  "thumb": {
+   "lines": [
+    "मेकअप उतरा…",
+    "और मेरा",
+    "वहम भी! 💄"
+   ],
+   "badge": "टूटा दिल 😂",
+   "actors": [
+    [
+     "naveen",
+     "sad",
+     "facepalm"
+    ],
+    [
+     "tau",
+     "laugh",
+     "laugh"
+    ]
+   ]
+  },
+  "title": "Makeup Utra… Aur Mera Veham Bhi! 😂💄 | Viral 2D Comedy EP-251 #shorts #funny",
+  "desc": "बेटा: पापा, एक लड़की बहुत सुंदर लगी! 😍\nफिर? फिर उसका मेकअप उतर गया… और मेरा वहम भी! 💄😂\n\n⏱️ Comedy Beats:\n0:01 पापा 👋\n0:03 सुंदर लगी 😍\n0:05 मेकअप उतरा 💄\n0:07 वहम टूटा 💔\n\n🎨 Viral Squad 2D Comedy Series ({TAG}) — Subscribe for Daily Viral Comedy Shorts!\n\n#shorts #funny #comedy #2danimation #desicomedy #naveencomedy #makeup #love #indiananimation #hindicomedy #viral",
+  "tags": [
+   "makeup comedy hindi",
+   "papa beta comedy",
+   "love comedy",
+   "desi 2d comedy shorts",
+   "hindi cartoon comedy",
+   "funny hindi animation",
+   "viral comedy animation 2027"
+  ],
+  "base": "Ep251_ViralSquad_Makeup_Bahem_Toon2D"
+ },
+ {
+  "dir": "ep252_panauti_dost_ooseoV8fbkI",
+  "n": 252,
+  "slug": "ep252_panauti_dost",
+  "banner": "हर दुख में साथ खड़ा… कहीं तू ही पनौती तो नहीं? 😂",
+  "scene": "scenes/expansion/place - Village Chowk Tea Stall.png",
+  "cast": {
+   "naveen": [
+    "Naveen",
+    "raccoon",
+    "दुखी नवीन",
+    "#2563eb",
+    "blue shirt"
+   ],
+   "manish": [
+    "Manish",
+    "scholar",
+    "हर दुख का साथी मनीष",
+    "#ca8a04",
+    "yellow t-shirt, big smile"
+   ]
+  },
+  "captions": [
+   [
+    0.16,
+    1.1,
+    "naveen",
+    "मनीष! 👋"
+   ],
+   [
+    1.2,
+    1.9,
+    "manish",
+    "हां! 😊"
+   ],
+   [
+    2.0,
+    4.6,
+    "naveen",
+    "तू मेरे हर दुख में साथ खड़ा रहवे… 🥹"
+   ],
+   [
+    4.72,
+    6.0,
+    "manish",
+    "वाह, क्या बात है! 😁"
+   ],
+   [
+    6.16,
+    10.2,
+    "naveen",
+    "…कहीं तू ही तो पनौती ना है? 🤨"
+   ],
+   [
+    10.4,
+    13.4,
+    "naveen",
+    "जितना भी नाश हुआ, सब तेरी वजह से हुआ! 😤"
+   ],
+   [
+    13.5,
+    15.58,
+    "outro",
+    "हाहाहा!! दोस्त नहीं, चलती-फिरती पनौती!! 😂"
+   ]
+  ],
+  "stickers": [
+   [
+    "stk_saath",
+    "हर दुख में साथ 🤝",
+    "#16a34a",
+    "#ffffff"
+   ],
+   [
+    "stk_panauti",
+    "पनौती? 🤨",
+    "#dc2626",
+    "#ffffff"
+   ],
+   [
+    "stk_naash",
+    "सब तेरी वजह से! 💥",
+    "#111827",
+    "#ffffff"
+   ]
+  ],
+  "acts": [
+   {
+    "t": [
+     0.0,
+     6.16
+    ],
+    "who": [
+     [
+      "naveen",
+      "sad",
+      "sad",
+      "plead",
+      "explain"
+     ],
+     [
+      "manish",
+      "happy",
+      "happy",
+      "nod",
+      "clap"
+     ]
+    ],
+    "stk": [
+     [
+      "stk_saath",
+      2.2,
+      5.9
+     ]
+    ]
+   },
+   {
+    "t": [
+     6.16,
+     10.4
+    ],
+    "who": [
+     [
+      "naveen",
+      "surprised",
+      "surprised",
+      "think",
+      "point"
+     ],
+     [
+      "manish",
+      "awkward",
+      "awkward",
+      "shrug",
+      "shrug"
+     ]
+    ],
+    "z": [
+     1.03,
+     1.1
+    ],
+    "stk": [
+     [
+      "stk_panauti",
+      6.5,
+      10.1
+     ]
+    ]
+   },
+   {
+    "t": [
+     10.4,
+     13.5
+    ],
+    "who": [
+     [
+      "naveen",
+      "angry",
+      "angry",
+      "point",
+      "slap-swing"
+     ],
+     [
+      "manish",
+      "shock",
+      "shock",
+      "cower",
+      "cower"
+     ]
+    ],
+    "z": [
+     1.05,
+     1.14
+    ],
+    "shake": [
+     10.5,
+     11.1
+    ],
+    "stk": [
+     [
+      "stk_naash",
+      10.6,
+      13.3
+     ]
+    ]
+   },
+   {
+    "t": [
+     13.5,
+     15.627
+    ],
+    "who": [
+     [
+      "naveen",
+      "angry",
+      "angry",
+      "hands-on-hips",
+      "hands-on-hips"
+     ],
+     [
+      "manish",
+      "awkward",
+      "awkward",
+      "facepalm",
+      "facepalm"
+     ]
+    ],
+    "speedlines": true
+   }
+  ],
+  "sfx": [
+   [
+    "scratch",
+    6.2,
+    0.8,
+    -16
+   ]
+  ],
+  "thumb": {
+   "lines": [
+    "हर दुख में",
+    "साथ खड़ा…",
+    "तू ही पनौती? 🤨"
+   ],
+   "badge": "दोस्त की पोल 😂",
+   "actors": [
+    [
+     "naveen",
+     "angry",
+     "point"
+    ],
+    [
+     "manish",
+     "shock",
+     "cower"
+    ]
+   ]
+  },
+  "title": "Har Dukh Mein Saath… Kahin Tu Hi Panauti To Nahi? 😂 | Viral 2D Comedy EP-252 #shorts #funny",
+  "desc": "नवीन: मनीष, तू मेरे हर दुख में साथ खड़ा रहवे… 🥹\nकहीं तू ही तो पनौती ना है? सब नाश तेरी वजह से! 😤😂\n\n⏱️ Comedy Beats:\n0:00 मनीष 👋\n0:02 हर दुख में साथ 🤝\n0:06 पनौती? 🤨\n0:10 सब तेरी वजह से 💥\n\n🎨 Viral Squad 2D Comedy Series ({TAG}) — Subscribe for Daily Viral Comedy Shorts!\n\n#shorts #funny #comedy #2danimation #desicomedy #naveencomedy #dost #panauti #indiananimation #hindicomedy #viral",
+  "tags": [
+   "dost comedy hindi",
+   "panauti comedy",
+   "friendship comedy",
+   "desi 2d comedy shorts",
+   "hindi cartoon comedy",
+   "funny hindi animation",
+   "viral comedy animation 2027"
+  ],
+  "base": "Ep252_ViralSquad_Panauti_Dost_Toon2D"
+ },
+ {
+  "dir": "ep253_tum_hi_doosre_uOG39X9cHAs",
+  "n": 253,
+  "slug": "ep253_tum_hi_doosre",
+  "banner": "कोई दूसरा लड़का नहीं… तुम ही दूसरे हो! 💔😂",
+  "scene": "scenes/expansion/place - Village Bus Stand.png",
+  "cast": {
+   "naveen": [
+    "Naveen",
+    "raccoon",
+    "शक्की आशिक़ नवीन",
+    "#dc2626",
+    "red shirt, rose"
+   ],
+   "priya": [
+    "Priya",
+    "woman",
+    "प्रिया",
+    "#db2777",
+    "pink suit"
+   ]
+  },
+  "captions": [
+   [
+    0.16,
+    4.2,
+    "naveen",
+    "खाओ मेरे सर की कसम… तुम्हारी ज़िंदगी में कोई दूसरा लड़का नहीं है! 🙏"
+   ],
+   [
+    4.32,
+    7.0,
+    "priya",
+    "मेरे सर की कसम… तुम ही दूसरे हो! 😇"
+   ],
+   [
+    7.2,
+    16.02,
+    "outro",
+    "हाहाहा!! पहला कोई और, दूसरे नवीन जी!! 😂💔"
+   ]
+  ],
+  "stickers": [
+   [
+    "stk_kasam",
+    "सर की कसम 🙏",
+    "#dc2626",
+    "#ffffff"
+   ],
+   [
+    "stk_doosra",
+    "तुम ही दूसरे! 2️⃣",
+    "#db2777",
+    "#ffffff"
+   ]
+  ],
+  "acts": [
+   {
+    "t": [
+     0.0,
+     4.32
+    ],
+    "who": [
+     [
+      "naveen",
+      "sad",
+      "sad",
+      "plead",
+      "plead"
+     ],
+     [
+      "priya",
+      "neutral",
+      "neutral",
+      "nod",
+      "nod"
+     ]
+    ],
+    "hearts": true,
+    "stk": [
+     [
+      "stk_kasam",
+      0.5,
+      4.1
+     ]
+    ]
+   },
+   {
+    "t": [
+     4.32,
+     7.2
+    ],
+    "who": [
+     [
+      "naveen",
+      "shock",
+      "shock",
+      "cower",
+      "cower"
+     ],
+     [
+      "priya",
+      "happy",
+      "happy",
+      "point",
+      "explain"
+     ]
+    ],
+    "z": [
+     1.05,
+     1.14
+    ],
+    "shake": [
+     4.9,
+     5.5
+    ],
+    "stk": [
+     [
+      "stk_doosra",
+      4.6,
+      7.0
+     ]
+    ]
+   },
+   {
+    "t": [
+     7.2,
+     16.068
+    ],
+    "who": [
+     [
+      "naveen",
+      "sad",
+      "sad",
+      "facepalm",
+      "facepalm"
+     ],
+     [
+      "priya",
+      "laugh",
+      "laugh",
+      "wave",
+      "wave"
+     ]
+    ],
+    "speedlines": true
+   }
+  ],
+  "sfx": [
+   [
+    "gasp",
+    5.0,
+    1.0,
+    -14
+   ]
+  ],
+  "thumb": {
+   "lines": [
+    "कोई दूसरा",
+    "नहीं है ना?",
+    "तुम ही दूसरे! 💔"
+   ],
+   "badge": "आशिक़ का दिल 😂",
+   "actors": [
+    [
+     "naveen",
+     "shock",
+     "cower"
+    ],
+    [
+     "priya",
+     "happy",
+     "point"
+    ]
+   ]
+  },
+  "title": "Koi Doosra Nahi… Tum Hi Doosre Ho! 😂💔 | Viral 2D Comedy EP-253 #shorts #funny",
+  "desc": "नवीन: सर की कसम खाओ, ज़िंदगी में कोई दूसरा लड़का नहीं! 🙏\nप्रिया: कसम से… तुम ही दूसरे हो! 😇💔😂\n\n⏱️ Comedy Beats:\n0:00 सर की कसम 🙏\n0:04 तुम ही दूसरे 2️⃣\n0:07 हाहाहा 😂\n\n🎨 Viral Squad 2D Comedy Series ({TAG}) — Subscribe for Daily Viral Comedy Shorts!\n\n#shorts #funny #comedy #2danimation #desicomedy #naveencomedy #love #girlfriend #indiananimation #hindicomedy #viral",
+  "tags": [
+   "girlfriend comedy hindi",
+   "love comedy",
+   "boyfriend girlfriend jokes",
+   "desi 2d comedy shorts",
+   "hindi cartoon comedy",
+   "funny hindi animation",
+   "viral comedy animation 2027"
+  ],
+  "base": "Ep253_ViralSquad_Tum_Hi_Doosre_Toon2D"
+ },
+ {
+  "dir": "ep254_bhabhi_horn_bqhcCGKs9TA",
+  "n": 254,
+  "slug": "ep254_bhabhi_horn",
+  "banner": "साइड तो दे दी, हॉर्न क्यों मारा भाभी? 🛵😂",
+  "scene": "scenes/ep01_jijaji/place - Village Car Lane.png",
+  "cast": {
+   "naveen": [
+    "Naveen",
+    "raccoon",
+    "साइड देने वाला नवीन",
+    "#16a34a",
+    "green shirt"
+   ],
+   "bhola": [
+    "Bhola",
+    "scholar",
+    "भोला",
+    "#2563eb",
+    "blue shirt"
+   ],
+   "bhabhi": [
+    "Bhabhi",
+    "woman",
+    "स्कूटी वाली भाभी",
+    "#db2777",
+    "pink saree, helmet"
+   ]
+  },
+  "captions": [
+   [
+    1.44,
+    5.3,
+    "naveen",
+    "ओए, साइड को हो जा! भाभी आ रही है! 🛵"
+   ],
+   [
+    5.52,
+    9.0,
+    "bhola",
+    "अरे भाभी, साइड तो दे दी… हॉर्न मारने की क्या ज़रूरत थी? 😩"
+   ],
+   [
+    9.2,
+    13.44,
+    "outro",
+    "हाहाहा!! भाभी की स्कूटी — हॉर्न पहले, ब्रेक बाद में!! 😂🛵"
+   ]
+  ],
+  "stickers": [
+   [
+    "stk_side",
+    "साइड दो! 🛵",
+    "#16a34a",
+    "#ffffff"
+   ],
+   [
+    "stk_horn",
+    "पीं पीं! 📯",
+    "#f59e0b",
+    "#111827"
+   ]
+  ],
+  "acts": [
+   {
+    "t": [
+     0.0,
+     5.52
+    ],
+    "who": [
+     [
+      "naveen",
+      "surprised",
+      "surprised",
+      "point",
+      "point"
+     ],
+     [
+      "bhola",
+      "neutral",
+      "neutral",
+      "nod",
+      "nod"
+     ]
+    ],
+    "stk": [
+     [
+      "stk_side",
+      1.6,
+      5.2
+     ]
+    ]
+   },
+   {
+    "t": [
+     5.52,
+     9.2
+    ],
+    "who": [
+     [
+      "naveen",
+      "shock",
+      "shock",
+      "cower",
+      "cower"
+     ],
+     [
+      "bhola",
+      "angry",
+      "angry",
+      "facepalm",
+      "plead"
+     ],
+     [
+      "bhabhi",
+      "happy",
+      "happy",
+      "wave",
+      "wave"
+     ]
+    ],
+    "z": [
+     1.04,
+     1.12
+    ],
+    "shake": [
+     5.6,
+     6.2
+    ],
+    "speedlines": true,
+    "stk": [
+     [
+      "stk_horn",
+      5.7,
+      8.8
+     ]
+    ]
+   },
+   {
+    "t": [
+     9.2,
+     13.491
+    ],
+    "who": [
+     [
+      "naveen",
+      "laugh",
+      "laugh",
+      "laugh",
+      "laugh"
+     ],
+     [
+      "bhola",
+      "angry",
+      "angry",
+      "hands-on-hips",
+      "hands-on-hips"
+     ]
+    ],
+    "speedlines": true
+   }
+  ],
+  "sfx": [
+   [
+    "boing",
+    5.6,
+    0.8,
+    -18
+   ]
+  ],
+  "thumb": {
+   "lines": [
+    "साइड तो",
+    "दे दी भाभी…",
+    "हॉर्न क्यों? 📯"
+   ],
+   "badge": "भाभी की स्कूटी 😂",
+   "actors": [
+    [
+     "bhola",
+     "angry",
+     "facepalm"
+    ],
+    [
+     "bhabhi",
+     "happy",
+     "wave"
+    ]
+   ]
+  },
+  "title": "Side To De Di, Horn Kyun Maara Bhabhi? 😂🛵 | Viral 2D Comedy EP-254 #shorts #funny",
+  "desc": "ओए साइड हो जा, भाभी आ रही है! 🛵\nभोला: भाभी, साइड तो दे दी… हॉर्न की क्या ज़रूरत थी? 😩😂\n\n⏱️ Comedy Beats:\n0:01 साइड दो 🛵\n0:05 हॉर्न 📯\n0:09 हाहाहा 😂\n\n🎨 Viral Squad 2D Comedy Series ({TAG}) — Subscribe for Daily Viral Comedy Shorts!\n\n#shorts #funny #comedy #2danimation #desicomedy #naveencomedy #bhabhi #scooty #indiananimation #hindicomedy #viral",
+  "tags": [
+   "bhabhi comedy hindi",
+   "scooty comedy",
+   "road comedy",
+   "desi 2d comedy shorts",
+   "hindi cartoon comedy",
+   "funny hindi animation",
+   "viral comedy animation 2027"
+  ],
+  "base": "Ep254_ViralSquad_Bhabhi_Horn_Toon2D"
+ },
+ {
+  "dir": "ep255_kandhe_zimmedari_M5QrZuBIVt0",
+  "n": 255,
+  "slug": "ep255_kandhe_zimmedari",
+  "banner": "कंधे पे घर की ज़िम्मेदारी आ गई! 💪😂",
+  "scene": "scenes/expansion/place - Village Chowk Tea Stall.png",
+  "cast": {
+   "bhola": [
+    "Bhola",
+    "scholar",
+    "भोला",
+    "#2563eb",
+    "blue shirt"
+   ],
+   "naveen": [
+    "Naveen",
+    "raccoon",
+    "ज़िम्मेदार नवीन",
+    "#ea580c",
+    "orange shirt, arm sling"
+   ]
+  },
+  "captions": [
+   [
+    0.48,
+    3.6,
+    "bhola",
+    "हां भाई, क्या हो गया तेरे कंधे को? 🤕"
+   ],
+   [
+    3.76,
+    7.1,
+    "naveen",
+    "अरे, इस कंधे पे घर की ज़िम्मेदारी आ गई! 💪😩"
+   ],
+   [
+    7.2,
+    14.81,
+    "outro",
+    "हाहाहा!! ज़िम्मेदारी इतनी भारी, कंधा ही टूट गया!! 😂💪"
+   ]
+  ],
+  "stickers": [
+   [
+    "stk_kandha",
+    "कंधे को क्या हुआ? 🤕",
+    "#2563eb",
+    "#ffffff"
+   ],
+   [
+    "stk_zimmedari",
+    "घर की ज़िम्मेदारी 🏠",
+    "#ea580c",
+    "#ffffff"
+   ]
+  ],
+  "acts": [
+   {
+    "t": [
+     0.0,
+     3.76
+    ],
+    "who": [
+     [
+      "bhola",
+      "surprised",
+      "surprised",
+      "point",
+      "point"
+     ],
+     [
+      "naveen",
+      "sad",
+      "sad",
+      "plead",
+      "plead"
+     ]
+    ],
+    "stk": [
+     [
+      "stk_kandha",
+      0.6,
+      3.5
+     ]
+    ]
+   },
+   {
+    "t": [
+     3.76,
+     7.2
+    ],
+    "who": [
+     [
+      "bhola",
+      "shock",
+      "shock",
+      "facepalm",
+      "facepalm"
+     ],
+     [
+      "naveen",
+      "sad",
+      "sad",
+      "explain",
+      "explain"
+     ]
+    ],
+    "z": [
+     1.05,
+     1.14
+    ],
+    "stk": [
+     [
+      "stk_zimmedari",
+      4.0,
+      7.0
+     ]
+    ]
+   },
+   {
+    "t": [
+     7.2,
+     14.861
+    ],
+    "who": [
+     [
+      "bhola",
+      "laugh",
+      "laugh",
+      "laugh",
+      "laugh"
+     ],
+     [
+      "naveen",
+      "sad",
+      "sad",
+      "shrug",
+      "shrug"
+     ]
+    ],
+    "speedlines": true
+   }
+  ],
+  "sfx": [
+   [
+    "trombone",
+    4.2,
+    1.8,
+    -17
+   ]
+  ],
+  "thumb": {
+   "lines": [
+    "कंधे पे",
+    "घर की",
+    "ज़िम्मेदारी! 💪"
+   ],
+   "badge": "बेचारा नवीन 😂",
+   "actors": [
+    [
+     "naveen",
+     "sad",
+     "explain"
+    ],
+    [
+     "bhola",
+     "shock",
+     "facepalm"
+    ]
+   ]
+  },
+  "title": "Kandhe Pe Ghar Ki Zimmedari Aa Gayi! 😂💪 | Viral 2D Comedy EP-255 #shorts #funny",
+  "desc": "भोला: क्या हो गया तेरे कंधे को? 🤕\nनवीन: इस कंधे पे घर की ज़िम्मेदारी आ गई! 💪😂\n\n⏱️ Comedy Beats:\n0:00 कंधे को क्या 🤕\n0:03 ज़िम्मेदारी 🏠\n0:07 हाहाहा 😂\n\n🎨 Viral Squad 2D Comedy Series ({TAG}) — Subscribe for Daily Viral Comedy Shorts!\n\n#shorts #funny #comedy #2danimation #desicomedy #naveencomedy #dost #zimmedari #indiananimation #hindicomedy #viral",
+  "tags": [
+   "dost comedy hindi",
+   "zimmedari comedy",
+   "one liner comedy",
+   "desi 2d comedy shorts",
+   "hindi cartoon comedy",
+   "funny hindi animation",
+   "viral comedy animation 2027"
+  ],
+  "base": "Ep255_ViralSquad_Kandhe_Zimmedari_Toon2D"
+ }
+]

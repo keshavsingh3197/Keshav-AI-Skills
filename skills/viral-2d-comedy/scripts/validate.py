@@ -22,6 +22,8 @@ for s in json.load(open(sys.argv[1] if os.path.exists(sys.argv[1]) else os.path.
         if a['t'][1]!=b['t'][0]: e.append('gap')
     if abs(A[-1]['t'][1]-d)>0.01: e.append(f'end {A[-1]["t"][1]} vs {d}')
     sk={k[0] for k in s['stickers']}
+    # the outro caption must start exactly where the last act starts: add_sfx fires the punchline sting at the act start
+    if c[-1][2]=='outro' and abs(c[-1][0]-A[-1]['t'][0])>0.01: e.append(f"outro cap {c[-1][0]} != last act {A[-1]['t'][0]}")
     for a in A:
         if len(a['who'])>3: e.append('>3')
         if a.get('bg') and not os.path.isfile(os.path.join(paths.PACK,a['bg'])): e.append('bg missing '+a['bg'])
@@ -31,6 +33,8 @@ for s in json.load(open(sys.argv[1] if os.path.exists(sys.argv[1]) else os.path.
             if w[3] not in G or w[4] not in G: e.append('gest '+str(w))
         for k in a.get('stk',[]):
             if k[0] not in sk: e.append('stk '+k[0])
+            # a sticker shown outside its act would pop over the wrong scene
+            elif not (a['t'][0]-0.01<=k[1]<k[2]<=(a['t'][1] or d)+0.01): e.append(f"stk time {k[0]} {k[1]}-{k[2]}")
     if not os.path.isfile(os.path.join(paths.PACK,s['scene'])): e.append('scene missing')
     for t in s['thumb']['actors']:
         if t[0] not in s['cast'] or t[1] not in M or t[2] not in G: e.append('thumb '+str(t))

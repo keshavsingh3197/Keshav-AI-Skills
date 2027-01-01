@@ -1,0 +1,1299 @@
+[
+ {
+  "dir": "ep256_shivratri_mandir_9rzeBVsVUwU",
+  "n": 256,
+  "slug": "ep256_shivratri_mandir",
+  "banner": "शिवरात्रि पे मंदिर चलूंगा! … वो तो कल रात गई! 🛕😂",
+  "scene": "scenes/ep01_jijaji/place - House Aangan Courtyard.png",
+  "cast": {
+   "chintu": [
+    "Chintu",
+    "tree-kid",
+    "सोता रहा चिंटू",
+    "#16a34a",
+    "white kurta, sleepy hair"
+   ],
+   "mummy": [
+    "Mummy",
+    "woman",
+    "मम्मी",
+    "#ea580c",
+    "orange saree, pooja thali"
+   ]
+  },
+  "captions": [
+   [
+    0.08,
+    2.2,
+    "chintu",
+    "मम्मी, मैं भी चलूंगा अब शिवरात्रि पे मंदिर! 🛕"
+   ],
+   [
+    2.24,
+    4.0,
+    "mummy",
+    "शिवरात्रि? वो तो कब की छोड़ के गई! 😅"
+   ],
+   [
+    4.08,
+    6.4,
+    "mummy",
+    "कल रात को! 🌙"
+   ],
+   [
+    6.6,
+    10.14,
+    "outro",
+    "हाहाहा!! भक्ति जागी… पर त्योहार निकल गया!! 😂🛕"
+   ]
+  ],
+  "stickers": [
+   [
+    "stk_mandir",
+    "मंदिर चलूंगा! 🛕",
+    "#16a34a",
+    "#ffffff"
+   ],
+   [
+    "stk_gayi",
+    "कल रात गई! 🌙",
+    "#ea580c",
+    "#ffffff"
+   ]
+  ],
+  "acts": [
+   {
+    "t": [
+     0.0,
+     2.24
+    ],
+    "who": [
+     [
+      "chintu",
+      "happy",
+      "happy",
+      "wave",
+      "explain"
+     ],
+     [
+      "mummy",
+      "neutral",
+      "neutral",
+      "nod",
+      "nod"
+     ]
+    ],
+    "stk": [
+     [
+      "stk_mandir",
+      0.3,
+      2.1
+     ]
+    ]
+   },
+   {
+    "t": [
+     2.24,
+     6.6
+    ],
+    "who": [
+     [
+      "chintu",
+      "shock",
+      "shock",
+      "facepalm",
+      "facepalm"
+     ],
+     [
+      "mummy",
+      "laugh",
+      "happy",
+      "shrug",
+      "explain"
+     ]
+    ],
+    "z": [
+     1.04,
+     1.12
+    ],
+    "stk": [
+     [
+      "stk_gayi",
+      4.2,
+      6.3
+     ]
+    ]
+   },
+   {
+    "t": [
+     6.6,
+     10.194
+    ],
+    "who": [
+     [
+      "chintu",
+      "sad",
+      "sad",
+      "facepalm",
+      "facepalm"
+     ],
+     [
+      "mummy",
+      "laugh",
+      "laugh",
+      "laugh",
+      "laugh"
+     ]
+    ],
+    "speedlines": true
+   }
+  ],
+  "sfx": [
+   [
+    "trombone",
+    4.2,
+    1.8,
+    -17
+   ]
+  ],
+  "thumb": {
+   "lines": [
+    "शिवरात्रि पे",
+    "मंदिर चलूंगा!",
+    "कल रात गई 🌙"
+   ],
+   "badge": "लेट भक्त 😂",
+   "actors": [
+    [
+     "chintu",
+     "shock",
+     "facepalm"
+    ],
+    [
+     "mummy",
+     "laugh",
+     "explain"
+    ]
+   ]
+  },
+  "title": "Shivratri Pe Mandir Chalunga… Woh To Kal Gayi! 😂🛕 | Viral 2D Comedy EP-256 #shorts #funny",
+  "desc": "चिंटू: मम्मी, मैं भी शिवरात्रि पे मंदिर चलूंगा! 🛕\nमम्मी: वो तो कल रात ही निकल गई! 🌙😂\n\n⏱️ Comedy Beats:\n0:00 मंदिर चलूंगा 🛕\n0:02 कब की गई 😅\n0:04 कल रात 🌙\n0:06 हाहाहा 😂\n\n🎨 Viral Squad 2D Comedy Series ({TAG}) — Subscribe for Daily Viral Comedy Shorts!\n\n#shorts #funny #comedy #2danimation #desicomedy #naveencomedy #shivratri #mummy #indiananimation #hindicomedy #viral",
+  "tags": [
+   "shivratri comedy hindi",
+   "maa beta comedy",
+   "festival comedy",
+   "desi 2d comedy shorts",
+   "hindi cartoon comedy",
+   "funny hindi animation",
+   "viral comedy animation 2027"
+  ],
+  "base": "Ep256_ViralSquad_Shivratri_Mandir_Toon2D"
+ },
+ {
+  "dir": "ep257_das_rupaye_office_q9a3EEkl0Ig",
+  "n": 257,
+  "slug": "ep257_das_rupaye_office",
+  "banner": "₹10 के ऊपर ऑफ़िस खोल लूं? 💼😂",
+  "scene": "scenes/expansion/place - Village Bus Stand.png",
+  "cast": {
+   "naveen": [
+    "Naveen",
+    "raccoon",
+    "उपदेशक नवीन",
+    "#2563eb",
+    "blue shirt, tie"
+   ],
+   "baba": [
+    "Baba",
+    "elder",
+    "हाज़िरजवाब भिखारी",
+    "#78716c",
+    "grey kurta, bowl"
+   ]
+  },
+  "captions": [
+   [
+    0.08,
+    2.4,
+    "naveen",
+    "शर्म नहीं आती, रोड पे बैठ के पैसे मांगते हो? 😤"
+   ],
+   [
+    2.48,
+    6.8,
+    "baba",
+    "तो अब तुम्हारे ₹10 के ऊपर मैं ऑफ़िस खोल के बैठ जाऊं? 💼"
+   ],
+   [
+    7.0,
+    9.91,
+    "outro",
+    "हाहाहा!! ₹10 में ऑफ़िस — किराया कौन देगा!! 😂💼"
+   ]
+  ],
+  "stickers": [
+   [
+    "stk_sharm",
+    "शर्म नहीं आती? 😤",
+    "#2563eb",
+    "#ffffff"
+   ],
+   [
+    "stk_office",
+    "₹10 का ऑफ़िस 💼",
+    "#16a34a",
+    "#ffffff"
+   ]
+  ],
+  "acts": [
+   {
+    "t": [
+     0.0,
+     2.48
+    ],
+    "who": [
+     [
+      "naveen",
+      "angry",
+      "angry",
+      "point",
+      "point"
+     ],
+     [
+      "baba",
+      "neutral",
+      "neutral",
+      "plead",
+      "plead"
+     ]
+    ],
+    "stk": [
+     [
+      "stk_sharm",
+      0.3,
+      2.3
+     ]
+    ]
+   },
+   {
+    "t": [
+     2.48,
+     7.0
+    ],
+    "who": [
+     [
+      "naveen",
+      "shock",
+      "shock",
+      "facepalm",
+      "facepalm"
+     ],
+     [
+      "baba",
+      "angry",
+      "angry",
+      "hands-on-hips",
+      "explain"
+     ]
+    ],
+    "z": [
+     1.05,
+     1.14
+    ],
+    "stk": [
+     [
+      "stk_office",
+      2.8,
+      6.6
+     ]
+    ]
+   },
+   {
+    "t": [
+     7.0,
+     9.961
+    ],
+    "who": [
+     [
+      "naveen",
+      "awkward",
+      "awkward",
+      "shrug",
+      "shrug"
+     ],
+     [
+      "baba",
+      "laugh",
+      "laugh",
+      "laugh",
+      "laugh"
+     ]
+    ],
+    "speedlines": true
+   }
+  ],
+  "sfx": [
+   [
+    "scratch",
+    2.5,
+    0.8,
+    -16
+   ]
+  ],
+  "thumb": {
+   "lines": [
+    "₹10 के ऊपर",
+    "ऑफ़िस खोल",
+    "लूं? 💼"
+   ],
+   "badge": "बाबा का जवाब 😂",
+   "actors": [
+    [
+     "baba",
+     "angry",
+     "explain"
+    ],
+    [
+     "naveen",
+     "shock",
+     "facepalm"
+    ]
+   ]
+  },
+  "title": "10 Rupaye Ke Upar Office Khol Loon? 😂💼 | Viral 2D Comedy EP-257 #shorts #funny",
+  "desc": "नवीन: शर्म नहीं आती, सड़क पे बैठ के पैसे मांगते हो? 😤\nबाबा: तो तुम्हारे ₹10 पे ऑफ़िस खोल के बैठ जाऊं? 💼😂\n\n⏱️ Comedy Beats:\n0:00 शर्म नहीं आती 😤\n0:02 ₹10 का ऑफ़िस 💼\n0:07 हाहाहा 😂\n\n🎨 Viral Squad 2D Comedy Series ({TAG}) — Subscribe for Daily Viral Comedy Shorts!\n\n#shorts #funny #comedy #2danimation #desicomedy #naveencomedy #bhikhari #jawab #indiananimation #hindicomedy #viral",
+  "tags": [
+   "bhikhari comedy hindi",
+   "savage reply comedy",
+   "desi comedy",
+   "desi 2d comedy shorts",
+   "hindi cartoon comedy",
+   "funny hindi animation",
+   "viral comedy animation 2027"
+  ],
+  "base": "Ep257_ViralSquad_Das_Rupaye_Office_Toon2D"
+ },
+ {
+  "dir": "ep258_insta_cute_boy_PqaBC6aBwjs",
+  "n": 258,
+  "slug": "ep258_insta_cute_boy",
+  "banner": "नाम ताराचंद… Instagram पे 'Cute Boy'! 📱😂",
+  "scene": "scenes/expansion/place - Village Chowk Tea Stall.png",
+  "cast": {
+   "priya": [
+    "Priya",
+    "woman",
+    "पूछने वाली प्रिया",
+    "#db2777",
+    "pink suit, phone"
+   ],
+   "naveen": [
+    "Naveen",
+    "raccoon",
+    "ताराचंद उर्फ़ क्यूट बॉय",
+    "#ea580c",
+    "orange shirt, sunglasses, gel hair"
+   ]
+  },
+  "captions": [
+   [
+    0.08,
+    1.2,
+    "priya",
+    "तुम्हारा नाम क्या है? 🤔"
+   ],
+   [
+    1.25,
+    2.3,
+    "naveen",
+    "ताराचंद! 😎"
+   ],
+   [
+    2.4,
+    4.4,
+    "naveen",
+    "और Instagram पे नाम — क्यूट बॉय! 📱✨"
+   ],
+   [
+    4.6,
+    10.51,
+    "outro",
+    "हाहाहा!! असली नाम ताराचंद, फ़िल्टर वाला क्यूट बॉय!! 😂📱"
+   ]
+  ],
+  "stickers": [
+   [
+    "stk_naam",
+    "नाम: ताराचंद 🪪",
+    "#ea580c",
+    "#ffffff"
+   ],
+   [
+    "stk_insta",
+    "Insta: Cute Boy 📱",
+    "#db2777",
+    "#ffffff"
+   ]
+  ],
+  "acts": [
+   {
+    "t": [
+     0.0,
+     2.4
+    ],
+    "who": [
+     [
+      "priya",
+      "neutral",
+      "surprised",
+      "think",
+      "explain"
+     ],
+     [
+      "naveen",
+      "happy",
+      "happy",
+      "nod",
+      "explain"
+     ]
+    ],
+    "stk": [
+     [
+      "stk_naam",
+      1.3,
+      2.3
+     ]
+    ]
+   },
+   {
+    "t": [
+     2.4,
+     4.6
+    ],
+    "who": [
+     [
+      "priya",
+      "shock",
+      "shock",
+      "facepalm",
+      "facepalm"
+     ],
+     [
+      "naveen",
+      "happy",
+      "happy",
+      "hands-on-hips",
+      "point"
+     ]
+    ],
+    "z": [
+     1.05,
+     1.14
+    ],
+    "hearts": true,
+    "stk": [
+     [
+      "stk_insta",
+      2.6,
+      4.4
+     ]
+    ]
+   },
+   {
+    "t": [
+     4.6,
+     10.565
+    ],
+    "who": [
+     [
+      "priya",
+      "laugh",
+      "laugh",
+      "laugh",
+      "laugh"
+     ],
+     [
+      "naveen",
+      "happy",
+      "happy",
+      "wave",
+      "wave"
+     ]
+    ],
+    "speedlines": true
+   }
+  ],
+  "sfx": [
+   [
+    "boing",
+    2.5,
+    0.8,
+    -18
+   ]
+  ],
+  "thumb": {
+   "lines": [
+    "नाम ताराचंद…",
+    "Instagram पे",
+    "क्यूट बॉय! 📱"
+   ],
+   "badge": "फ़िल्टर वाला 😂",
+   "actors": [
+    [
+     "naveen",
+     "happy",
+     "hands-on-hips"
+    ],
+    [
+     "priya",
+     "shock",
+     "facepalm"
+    ]
+   ]
+  },
+  "title": "Naam Tarachand, Instagram Pe Cute Boy! 😂📱 | Viral 2D Comedy EP-258 #shorts #funny",
+  "desc": "प्रिया: नाम क्या है? नवीन: ताराचंद! 😎\nऔर Instagram पे — क्यूट बॉय! 📱😂\n\n⏱️ Comedy Beats:\n0:00 नाम क्या 🤔\n0:01 ताराचंद 😎\n0:02 क्यूट बॉय 📱\n0:04 हाहाहा 😂\n\n🎨 Viral Squad 2D Comedy Series ({TAG}) — Subscribe for Daily Viral Comedy Shorts!\n\n#shorts #funny #comedy #2danimation #desicomedy #naveencomedy #instagram #name #indiananimation #hindicomedy #viral",
+  "tags": [
+   "instagram comedy hindi",
+   "social media comedy",
+   "name comedy",
+   "desi 2d comedy shorts",
+   "hindi cartoon comedy",
+   "funny hindi animation",
+   "viral comedy animation 2027"
+  ],
+  "base": "Ep258_ViralSquad_Insta_Cute_Boy_Toon2D"
+ },
+ {
+  "dir": "ep259_bharosa_kaise_i-dVWCxGzA0",
+  "n": 259,
+  "slug": "ep259_bharosa_kaise",
+  "banner": "भरोसा कैसे करूं? अब तक सब धोखेबाज़ मिले! 💔😂",
+  "scene": "scenes/expansion/place - Village Bus Stand.png",
+  "cast": {
+   "naveen": [
+    "Naveen",
+    "raccoon",
+    "प्रपोज़ करता नवीन",
+    "#dc2626",
+    "red shirt, rose"
+   ],
+   "priya": [
+    "Priya",
+    "woman",
+    "दुखी दिल प्रिया",
+    "#9333ea",
+    "purple suit"
+   ]
+  },
+  "captions": [
+   [
+    0.08,
+    2.9,
+    "priya",
+    "मैं कैसे भरोसा कर लूं? आज तक जितने भी मिले, सब धोखेबाज़ ही मिले! 💔"
+   ],
+   [
+    3.0,
+    7.64,
+    "outro",
+    "हाहाहा!! नवीन का गुलाब वहीं मुरझा गया!! 😂🥀"
+   ]
+  ],
+  "stickers": [
+   [
+    "stk_bharosa",
+    "भरोसा? 💔",
+    "#9333ea",
+    "#ffffff"
+   ],
+   [
+    "stk_gulab",
+    "गुलाब मुरझाया 🥀",
+    "#dc2626",
+    "#ffffff"
+   ]
+  ],
+  "acts": [
+   {
+    "t": [
+     0.0,
+     3.0
+    ],
+    "who": [
+     [
+      "naveen",
+      "happy",
+      "happy",
+      "plead",
+      "plead"
+     ],
+     [
+      "priya",
+      "sad",
+      "sad",
+      "hands-on-hips",
+      "explain"
+     ]
+    ],
+    "hearts": true,
+    "stk": [
+     [
+      "stk_bharosa",
+      0.3,
+      2.8
+     ]
+    ]
+   },
+   {
+    "t": [
+     3.0,
+     7.686
+    ],
+    "who": [
+     [
+      "naveen",
+      "sad",
+      "sad",
+      "facepalm",
+      "facepalm"
+     ],
+     [
+      "priya",
+      "angry",
+      "angry",
+      "hands-on-hips",
+      "hands-on-hips"
+     ]
+    ],
+    "speedlines": true,
+    "stk": [
+     [
+      "stk_gulab",
+      3.1,
+      4.5
+     ]
+    ]
+   }
+  ],
+  "sfx": [
+   [
+    "slide_down",
+    2.7,
+    1.2,
+    -16
+   ]
+  ],
+  "thumb": {
+   "lines": [
+    "भरोसा कैसे",
+    "कर लूं?",
+    "सब धोखेबाज़! 💔"
+   ],
+   "badge": "नवीन का प्रपोज़ 😂",
+   "actors": [
+    [
+     "priya",
+     "sad",
+     "explain"
+    ],
+    [
+     "naveen",
+     "sad",
+     "facepalm"
+    ]
+   ]
+  },
+  "title": "Bharosa Kaise Karoon? Sab Dhokebaaz Mile! 😂💔 | Viral 2D Comedy EP-259 #shorts #funny",
+  "desc": "नवीन गुलाब ले के आया… 🌹\nप्रिया: भरोसा कैसे करूं? आज तक सब धोखेबाज़ ही मिले! 💔😂\n\n⏱️ Comedy Beats:\n0:00 भरोसा? 💔\n0:03 हाहाहा 😂\n\n🎨 Viral Squad 2D Comedy Series ({TAG}) — Subscribe for Daily Viral Comedy Shorts!\n\n#shorts #funny #comedy #2danimation #desicomedy #naveencomedy #love #propose #indiananimation #hindicomedy #viral",
+  "tags": [
+   "propose comedy hindi",
+   "love comedy",
+   "breakup comedy",
+   "desi 2d comedy shorts",
+   "hindi cartoon comedy",
+   "funny hindi animation",
+   "viral comedy animation 2027"
+  ],
+  "base": "Ep259_ViralSquad_Bharosa_Kaise_Toon2D"
+ },
+ {
+  "dir": "ep260_gas_chulha_RxHqBg0HPzk",
+  "n": 260,
+  "slug": "ep260_gas_chulha",
+  "banner": "सिलेंडर महंगा? चूल्हा जलाना भी आता है! 🔥😂",
+  "scene": "scenes/ep01_jijaji/place - House Aangan Courtyard.png",
+  "cast": {
+   "biwi": [
+    "Biwi",
+    "woman",
+    "परेशान बीवी",
+    "#db2777",
+    "pink saree"
+   ],
+   "naveen": [
+    "Naveen",
+    "raccoon",
+    "जुगाड़ू पति नवीन",
+    "#16a34a",
+    "green kurta, firewood"
+   ]
+  },
+  "captions": [
+   [
+    0.16,
+    2.1,
+    "biwi",
+    "महंगा हो गया है गैस सिलेंडर! मिलना हो गया मुश्किल! 😟"
+   ],
+   [
+    2.16,
+    5.0,
+    "biwi",
+    "अब क्या खाएंगे हम? 🍲"
+   ],
+   [
+    6.64,
+    8.9,
+    "naveen",
+    "एलपीजी नहीं मिल पा रही तो क्या हुआ? 😎"
+   ],
+   [
+    8.96,
+    10.3,
+    "naveen",
+    "हमें चूल्हा जलाना भी तो आता है! 🔥🪵"
+   ],
+   [
+    10.4,
+    10.86,
+    "outro",
+    "हाहाहा!! गैस गई, जुगाड़ आया!! 😂🔥"
+   ]
+  ],
+  "stickers": [
+   [
+    "stk_gas",
+    "सिलेंडर महंगा 💸",
+    "#dc2626",
+    "#ffffff"
+   ],
+   [
+    "stk_chulha",
+    "चूल्हा ज़िंदाबाद 🔥",
+    "#ea580c",
+    "#ffffff"
+   ]
+  ],
+  "acts": [
+   {
+    "t": [
+     0.0,
+     6.64
+    ],
+    "who": [
+     [
+      "biwi",
+      "sad",
+      "sad",
+      "plead",
+      "explain"
+     ],
+     [
+      "naveen",
+      "neutral",
+      "neutral",
+      "think",
+      "think"
+     ]
+    ],
+    "stk": [
+     [
+      "stk_gas",
+      0.4,
+      4.8
+     ]
+    ]
+   },
+   {
+    "t": [
+     6.64,
+     10.4
+    ],
+    "who": [
+     [
+      "biwi",
+      "surprised",
+      "surprised",
+      "think",
+      "think"
+     ],
+     [
+      "naveen",
+      "happy",
+      "happy",
+      "explain",
+      "point"
+     ]
+    ],
+    "z": [
+     1.04,
+     1.12
+    ],
+    "stk": [
+     [
+      "stk_chulha",
+      9.0,
+      10.3
+     ]
+    ]
+   },
+   {
+    "t": [
+     10.4,
+     10.913
+    ],
+    "who": [
+     [
+      "biwi",
+      "laugh",
+      "laugh",
+      "clap",
+      "clap"
+     ],
+     [
+      "naveen",
+      "happy",
+      "happy",
+      "hands-on-hips",
+      "hands-on-hips"
+     ]
+    ],
+    "speedlines": true
+   }
+  ],
+  "thumb": {
+   "lines": [
+    "सिलेंडर",
+    "महंगा?",
+    "चूल्हा है ना! 🔥"
+   ],
+   "badge": "जुगाड़ू पति 😂",
+   "actors": [
+    [
+     "naveen",
+     "happy",
+     "point"
+    ],
+    [
+     "biwi",
+     "surprised",
+     "think"
+    ]
+   ]
+  },
+  "title": "Cylinder Mehnga? Chulha Jalana Bhi Aata Hai! 😂🔥 | Viral 2D Comedy EP-260 #shorts #funny",
+  "desc": "बीवी: सिलेंडर महंगा, मिलना मुश्किल — अब क्या खाएंगे? 😟\nपति: क्या हुआ? हमें चूल्हा जलाना भी आता है! 🔥😂\n\n⏱️ Comedy Beats:\n0:00 सिलेंडर महंगा 💸\n0:02 क्या खाएंगे 🍲\n0:06 चूल्हा 🔥\n0:11 हाहाहा 😂\n\n🎨 Viral Squad 2D Comedy Series ({TAG}) — Subscribe for Daily Viral Comedy Shorts!\n\n#shorts #funny #comedy #2danimation #desicomedy #naveencomedy #jugaad #village #indiananimation #hindicomedy #viral",
+  "tags": [
+   "jugaad comedy hindi",
+   "husband wife comedy",
+   "village comedy",
+   "desi 2d comedy shorts",
+   "hindi cartoon comedy",
+   "funny hindi animation",
+   "viral comedy animation 2027"
+  ],
+  "base": "Ep260_ViralSquad_Gas_Chulha_Toon2D"
+ },
+ {
+  "dir": "ep261_valentine_shivratri_W0kJuk5T_4Q",
+  "n": 261,
+  "slug": "ep261_valentine_shivratri",
+  "banner": "हैप्पी वैलेंटाइन… हैप्पी महाशिवरात्रि! 🌹🛕😂",
+  "scene": "scenes/ep01_jijaji/place - Village Gali.png",
+  "cast": {
+   "naveen": [
+    "Naveen",
+    "raccoon",
+    "रोमियो नवीन",
+    "#dc2626",
+    "red shirt, rose"
+   ],
+   "gayatri": [
+    "Gayatri",
+    "woman",
+    "भक्त गायत्री",
+    "#f59e0b",
+    "yellow suit, pooja thali"
+   ]
+  },
+  "captions": [
+   [
+    2.16,
+    5.4,
+    "naveen",
+    "हैप्पी वैलेंटाइन डे, गायत्री! 🌹"
+   ],
+   [
+    5.68,
+    7.6,
+    "gayatri",
+    "हैप्पी महाशिवरात्रि! 🛕🙏"
+   ],
+   [
+    7.8,
+    12.47,
+    "outro",
+    "हाहाहा!! गुलाब दिया, प्रसाद मिला!! 😂🛕"
+   ]
+  ],
+  "stickers": [
+   [
+    "stk_val",
+    "वैलेंटाइन 🌹",
+    "#dc2626",
+    "#ffffff"
+   ],
+   [
+    "stk_shiv",
+    "महाशिवरात्रि 🛕",
+    "#f59e0b",
+    "#111827"
+   ]
+  ],
+  "acts": [
+   {
+    "t": [
+     0.0,
+     5.68
+    ],
+    "who": [
+     [
+      "naveen",
+      "happy",
+      "happy",
+      "wave",
+      "plead"
+     ],
+     [
+      "gayatri",
+      "neutral",
+      "neutral",
+      "nod",
+      "nod"
+     ]
+    ],
+    "hearts": true,
+    "stk": [
+     [
+      "stk_val",
+      2.4,
+      5.3
+     ]
+    ]
+   },
+   {
+    "t": [
+     5.68,
+     7.8
+    ],
+    "who": [
+     [
+      "naveen",
+      "shock",
+      "shock",
+      "facepalm",
+      "facepalm"
+     ],
+     [
+      "gayatri",
+      "happy",
+      "happy",
+      "plead",
+      "plead"
+     ]
+    ],
+    "z": [
+     1.05,
+     1.14
+    ],
+    "stk": [
+     [
+      "stk_shiv",
+      5.8,
+      7.6
+     ]
+    ]
+   },
+   {
+    "t": [
+     7.8,
+     12.516
+    ],
+    "who": [
+     [
+      "naveen",
+      "sad",
+      "sad",
+      "shrug",
+      "shrug"
+     ],
+     [
+      "gayatri",
+      "happy",
+      "happy",
+      "wave",
+      "wave"
+     ]
+    ],
+    "speedlines": true
+   }
+  ],
+  "sfx": [
+   [
+    "trombone",
+    5.8,
+    1.8,
+    -17
+   ]
+  ],
+  "thumb": {
+   "lines": [
+    "हैप्पी",
+    "वैलेंटाइन…",
+    "महाशिवरात्रि! 🛕"
+   ],
+   "badge": "रोमियो फ़ेल 😂",
+   "actors": [
+    [
+     "naveen",
+     "shock",
+     "facepalm"
+    ],
+    [
+     "gayatri",
+     "happy",
+     "plead"
+    ]
+   ]
+  },
+  "title": "Happy Valentine… Happy Mahashivratri! 😂🌹 | Viral 2D Comedy EP-261 #shorts #funny",
+  "desc": "नवीन: हैप्पी वैलेंटाइन डे, गायत्री! 🌹\nगायत्री: हैप्पी महाशिवरात्रि! 🛕🙏😂\n\n⏱️ Comedy Beats:\n0:02 वैलेंटाइन 🌹\n0:05 महाशिवरात्रि 🛕\n0:07 हाहाहा 😂\n\n🎨 Viral Squad 2D Comedy Series ({TAG}) — Subscribe for Daily Viral Comedy Shorts!\n\n#shorts #funny #comedy #2danimation #desicomedy #naveencomedy #valentine #shivratri #indiananimation #hindicomedy #viral",
+  "tags": [
+   "valentine comedy hindi",
+   "shivratri comedy",
+   "love comedy",
+   "desi 2d comedy shorts",
+   "hindi cartoon comedy",
+   "funny hindi animation",
+   "viral comedy animation 2027"
+  ],
+  "base": "Ep261_ViralSquad_Valentine_Shivratri_Toon2D"
+ },
+ {
+  "dir": "ep262_mama_ke_ghar_-n0o0fiElzE",
+  "n": 262,
+  "slug": "ep262_mama_ke_ghar",
+  "banner": "2 महीने मामा के घर… खाना-रहना सब वहीं! 🚓😂",
+  "scene": "scenes/expansion/place - Village Police Thana.png",
+  "cast": {
+   "naveen": [
+    "Naveen",
+    "raccoon",
+    "मामा के घर जाता नवीन",
+    "#ea580c",
+    "orange shirt, phone"
+   ],
+   "daroga": [
+    "Daroga",
+    "elder",
+    "दरोगा जी",
+    "#854d0e",
+    "khaki uniform, cap, lathi"
+   ]
+  },
+  "captions": [
+   [
+    0.16,
+    2.2,
+    "naveen",
+    "हां बेबी, मैं जा रहा हूं मामा के घर! 📞"
+   ],
+   [
+    2.24,
+    4.2,
+    "naveen",
+    "आज के बाद 2 महीने तक हमारी बात ना होने की! 😔"
+   ],
+   [
+    4.24,
+    6.3,
+    "naveen",
+    "आज से मेरा खाना-पीना, रहना सब वहीं होएगा! 🍛"
+   ],
+   [
+    6.4,
+    9.0,
+    "naveen",
+    "चल ठीक है, मैं रख रहा हूं! 👋"
+   ],
+   [
+    9.2,
+    13.44,
+    "outro",
+    "हाहाहा!! 'मामा का घर' = थाना!! 😂🚓"
+   ]
+  ],
+  "stickers": [
+   [
+    "stk_mama",
+    "मामा का घर 🏠",
+    "#ea580c",
+    "#ffffff"
+   ],
+   [
+    "stk_2",
+    "2 महीने 📅",
+    "#2563eb",
+    "#ffffff"
+   ],
+   [
+    "stk_thana",
+    "असली मामा 👮",
+    "#854d0e",
+    "#ffffff"
+   ]
+  ],
+  "acts": [
+   {
+    "t": [
+     0.0,
+     4.24
+    ],
+    "who": [
+     [
+      "naveen",
+      "sad",
+      "sad",
+      "nod",
+      "explain"
+     ]
+    ],
+    "stk": [
+     [
+      "stk_mama",
+      0.4,
+      2.1
+     ],
+     [
+      "stk_2",
+      2.4,
+      4.1
+     ]
+    ]
+   },
+   {
+    "t": [
+     4.24,
+     9.2
+    ],
+    "who": [
+     [
+      "naveen",
+      "sad",
+      "sad",
+      "shrug",
+      "explain"
+     ],
+     [
+      "daroga",
+      "angry",
+      "angry",
+      "hands-on-hips",
+      "hands-on-hips"
+     ]
+    ],
+    "z": [
+     1.04,
+     1.12
+    ],
+    "stk": [
+     [
+      "stk_thana",
+      6.5,
+      8.9
+     ]
+    ]
+   },
+   {
+    "t": [
+     9.2,
+     13.491
+    ],
+    "who": [
+     [
+      "naveen",
+      "sad",
+      "sad",
+      "plead",
+      "plead"
+     ],
+     [
+      "daroga",
+      "laugh",
+      "laugh",
+      "point",
+      "point"
+     ]
+    ],
+    "speedlines": true
+   }
+  ],
+  "sfx": [
+   [
+    "phone",
+    0.0,
+    1.0,
+    -20
+   ],
+   [
+    "trombone",
+    6.5,
+    1.8,
+    -17
+   ]
+  ],
+  "thumb": {
+   "lines": [
+    "2 महीने",
+    "मामा के घर!",
+    "असली मामा 👮"
+   ],
+   "badge": "बेबी को झूठ 😂",
+   "actors": [
+    [
+     "naveen",
+     "sad",
+     "explain"
+    ],
+    [
+     "daroga",
+     "angry",
+     "hands-on-hips"
+    ]
+   ]
+  },
+  "title": "2 Mahine Mama Ke Ghar, Khana Rehna Sab Wahin! 😂🚓 | Viral 2D Comedy EP-262 #shorts #funny",
+  "desc": "नवीन: बेबी, मैं 2 महीने मामा के घर जा रहा हूं, खाना-रहना सब वहीं! 📞\nऔर पीछे खड़े दरोगा जी — यही है मामा का घर! 🚓😂\n\n⏱️ Comedy Beats:\n0:00 मामा के घर 🏠\n0:02 2 महीने 📅\n0:04 खाना-रहना वहीं 🍛\n0:09 थाना 🚓\n\n🎨 Viral Squad 2D Comedy Series ({TAG}) — Subscribe for Daily Viral Comedy Shorts!\n\n#shorts #funny #comedy #2danimation #desicomedy #naveencomedy #police #girlfriend #indiananimation #hindicomedy #viral",
+  "tags": [
+   "police comedy hindi",
+   "girlfriend comedy",
+   "thana comedy",
+   "desi 2d comedy shorts",
+   "hindi cartoon comedy",
+   "funny hindi animation",
+   "viral comedy animation 2027"
+  ],
+  "base": "Ep262_ViralSquad_Mama_Ke_Ghar_Toon2D"
+ }
+]

@@ -6,12 +6,12 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import paths
 ROOT = paths.EPISODES
 OUTRO = "scenes/ep01_jijaji/place - Meme Laugh Outro.png"
-SLOTS3 = [(300, 1465), (620, 1460), (920, 1455)]
-SLOTS2 = [(380, 1470), (740, 1458)]
+SLOTS3 = [(215, 1465), (540, 1460), (865, 1455)]  # centred (was 300/620/920, which left the right edge empty)
+SLOTS2 = [(350, 1470), (730, 1458)]  # centred on 540 (was 380/740, midpoint 560 = 20 px right) and 380 px apart
 THUMB3 = [(800, 620), (1000, 560), (1190, 530)]
 THUMB2 = [(820, 650), (1110, 610)]
 SIZES = [94, 92, 88]
-ACTOR_SCALE = {1: 1.18, 2: 1.12}  # 3 actors stay as they were (slots would overlap)
+ACTOR_SCALE = {1: 1.18, 2: 1.12, 3: 1.06}  # 3 actors: centred slots, 325 px apart, room for a little growth
 
 
 def build(spec):
@@ -49,6 +49,8 @@ def build(spec):
         act["stickers"] = [{"id": sid, "t0": t0, "t1": t1, "tilt": -3 if i % 2 == 0 else 3} for i, (sid, t0, t1) in enumerate(a.get("stk", []))]
         acts.append(act)
     last = caps[-1]
+    # Punchline marker: add_sfx.py times badum/laugh and its "clean punchline" rule from this act's start. It is never
+    # drawn (the last story act covers it), which is right: the meme picture is realistic art and clashes with the toons.
     acts.append({"start": last["start"], "end": round(last["end"] + 4, 2), "bg": "outro", "zoom0": 1.0, "zoom1": 1.09, "pan0": 0, "pan1": 0, "actors": []})
     th = spec["thumb"]; tids = th["actors"]; tslots = THUMB3 if len(tids) == 3 else THUMB2
     tactors = []

@@ -58,5 +58,35 @@ All of these are also in `used_ids.txt`. Reason kept so nobody re-checks them.
 | rdGMfdEGZ6c, Bo677YRPb2k, fA6GLNYxpGw, uBjkKPZjEOE, 23pGxIv0T7E, fGzabtRR-5g, ER1Oa7UwK40, e86N5nSQR14, 6DIa6H4tvnU | songs / too little speech |
 | _wUFzB4U_Vw | twist too thin |
 | b9LqjNTspV0 | unclear ending, mocks someone's class |
+| 0w9xo2fsYp0 | built around alcohol (daru party) |
+| 401Khhj96O0 | Holi intoxicants warning, thin |
+| cGiszi3vDUM | ganja is the joke |
+| Zs7bge7uSNE | alcohol (new year peg), too short |
+| SBu3pY-x-8A, 0yu-xu6a5Ho | long rambling family fights, no clear joke |
+| JGiHBDAaVsw | film parody (Baahubali lines) |
+| T_YzDyV6oEw, sKo8tryUu7A, lwAnnoqA4og | too little speech / unclear joke |
+| inJ5foJSHFI | (reserve) abusive line is the joke, thin |
+| GM1SMxy3z_I, QsBNpn2ibDc, fdmD1VxyRtQ | too little speech / unclear joke (fdmD1VxyRtQ is a news clip) |
+| RMQmgJW6mU0, XELQY3NF-Ts | songs, almost no dialogue |
+| b6YoJFf9Teg | drunk husband at the door |
+| 9NNVvjv1Esc, U8Zxz1qNvuA | too little speech / unclear joke |
+| Gr5DJnyJWU0 | urinating is the joke |
+| bW7_xQfIIzw | song, then a joke about being blind |
+| cCVml3pSkfs | alcohol ('quarter') is the joke |
+| wEHZdQNTBR8, c_7uy_rbcxU | no Hindi captions available |
+| P9CAzkFf0UY, L2lV3rfnDLY, uVOHci58Kys | alcohol is the joke |
+| 5MzgqGiYyCk, gvy79XaLiJQ | toilet/urine humour |
+| Sfih4_BJdPM | harassment + slur is the joke |
+| VXlMY3kPPoY | near-copy of EP-222 (police bike for a date) |
+| ARazAbSORsQ, Bq_a7bcy4fQ, DfiLthHf6XI, GhJqs5Kfguk, RNs08iKxO-4, SoGjh0Slh5c, UJBQLhmTLwM, aF6N0WH6FKw, aNNqWTWEQs8, acOmsiLB07w, ah3umIwK2L4, hEqQn_OuFA0, lC5SLfePwm4, y-UsEUn6h2U, pvs9CgdfMGM | too little speech / unclear joke / song |
+| -MkulfKFPzc, VmgozMg1mvk, uDJ8S9ki6lI, KtKRatQRDh8, cldQrAuYkhs | too little speech / unclear joke / song |
+| 39519o2vM98 | insults an old man as the whole joke, thin |
+| RCuhn_iTaec | only an abusive word |
+| x_c91jrCpTM | song, too little speech |
+| nqXAK4PAN8Y | near-copy of dWv8BuVst1A (EP-264, same "age" Holi joke) |
+| 2QiMwqTuZlA | abuse in the audio itself (not only captions), IPL team fans |
+| spFRqQSHrfU, VlsTzzszi6w, OVrtsVTSyg8, MNcq1l5Dk6Q, vWsqF4qa1js, TX9A29m0Thk, PVyB7TVLcvs, Fh6Mpq0myTo, zu7z5nx9WWY, 9KELUt31I9w, wQkhf-tkfew, 9YUUq4bzoYc, 7AP1GdubB6U, -uiXcKVTnaI, oKE3Wx14yJI | no Hindi captions available |
+| YDz2pQBXGqY, cn_yuudnn_Q, dWv8BuVst1A, lC2vBxXjUWs, ZBKVKnyL34I, RxHqBg0HPzk, W0kJuk5T_4Q, -n0o0fiElzE | (not skipped: held reserves, used as EP-260–267) |
+| _CMQaYo-JCY, omL1ugI1qcQ, jioJpxjNJFU | tagged daru / nasha (alcohol, intoxication), not opened |
 
-Still usable if the pool runs dry: 2QiMwqTuZlA (RCB vs CSK fan, abusive last word to soften, thin), lC2vBxXjUWs (Holi: bhabhi opens the door for 'just a tilak'; too close to EP-209, use much later), inJ5foJSHFI (saas-bahu comeback), ZBKVKnyL34I (Independence Day laddoo, keep for August), _E34cBNFT8U (beauty parlour), W3ycgZs20So (hiccup). dSIDWeOTZjs was used as EP-213. (Reserves used in EP-200–206: OegALaGFhg4, cC4c0SrcjwU, FFIRVGWUjgo, yqshT2TvjAA.) (Reserves used in EP-193–199: 3MmtvDPFQGE, SNlcqq4lznU, YaccToHV7Qw, bi9-9SCQgkg, wxYF5dBN2k8, z0_0dez1JNo, glksB7ifNcI.) Next: unused clips of 22–24 s (about 40 measured) and 190 unmeasured.
+Pool status (2027-01-01): every unused standalone Short in `all_shorts.txt` has now been looked at; EP-221–267 used the last usable ones (held Holi clips became the Holi batch EP-263–267). No reserves are left. inJ5foJSHFI and 2QiMwqTuZlA were dropped (abuse is the joke / abuse in the audio itself). The 145 ids still unused are all series parts ("part - N", "last part", "pati - N"). Next batch needs new Shorts listed into `all_shorts.txt` first.

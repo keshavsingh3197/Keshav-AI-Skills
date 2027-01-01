@@ -3,6 +3,68 @@
 Owner's rule: every batch must improve something in how the videos are made. Read this before a batch; add a dated
 line after it (newest first). Say what changed, where, and why.
 
+## 2027-01-01 (EP-263 to EP-267, Holi batch)
+
+Generation
+- **Two more spec checks in `scripts/validate.py`.** (1) The outro caption must start exactly where the last act
+  starts, because `add_sfx.py` fires the ba-dum + laugh at that act's start. (2) Every sticker must sit inside its own
+  act's time. The first check caught a real bug in already-rendered EP-222: the last act began 1.8 s before the
+  punchline caption, so the sting landed on "सुनो तो सही!". EP-222 was split into a plea act + outro act and re-rendered.
+- The source pool is now used up: this batch has 5 episodes, not 8 (see HANDOFF). The run made 47 of the 50 asked.
+
+## 2027-01-01 (EP-256 to EP-262)
+
+Sound
+- **A second real audience laugh.** New CC0 `laugh_crowd2.ogg` (craigsmith, "Radio Show Audience Laughter", 6.3 s cut
+  from 0:04.8, matched to the first laugh's loudness). `add_sfx.py` uses it on even episode numbers and the old laugh
+  on odd ones, so back-to-back Shorts no longer end on the identical laugh.
+
+## 2027-01-01 (EP-249 to EP-255)
+
+Generation
+- **Renders no longer come out short on a busy machine.** `render_viral_episode.py` had fixed time caps: 45 s for the
+  page that draws caption cards and the thumbnail, and 360 s for each of the 4 frame workers. With other sessions
+  using the CPU, EP-221/225/226 failed every try ("thumbnail not found"), and long EP-221 came out 69.6 of 92.8 s on
+  every try because unfinished chunks were joined anyway. Both waits are now progress-based: keep waiting while
+  overlays or frames are still arriving, stop only after 180 s with no progress, and then fail with a clear message
+  (closing the encoders) instead of writing a short video.
+
+## 2027-01-01 (EP-242 to EP-248)
+
+Sound
+- **Crowd murmur for busy places.** New CC0 `amb_crowd.ogg` (Martin.Sadoux, "India outdoor crowd", recorded near a
+  temple in Kolhapur). `add_sfx.py` puts it under bus stand, tea stall/chowk, shaadi pandal, thana, market and station
+  scenes (`CROWD` list) instead of the quiet village-pond bed; it loops like the other beds and sits 1.5 dB lower
+  because it is speech-like.
+
+## 2027-01-01 (EP-235 to EP-241)
+
+Video
+- **Two-person acts are centred.** `SLOTS2` in `build_plan.py` was 380/740 (midpoint 560, 20 px right of the 1080 px
+  centre). Now 350/730: centred, and 380 px apart, so two characters don't crowd each other.
+
+## 2026-12-31 (EP-228 to EP-234)
+
+Video
+- **Bigger, centred 3-person acts.** `SLOTS3` was 300/620/920, which left the right edge empty; now 215/540/865
+  (centred, 325 px apart), and 3-person figures scale ×1.06 (was 1.0) via `ACTOR_SCALE`.
+
+## 2026-12-31 (EP-221 to EP-227)
+
+Sound
+- **Voice levelling.** `add_sfx.py` measures each episode's voice (ffmpeg volumedetect) and applies gain toward a
+  -16 dB mean, clamped to −8…+6 dB and limited so peaks stay under −1 dB. Loud sources no longer get squashed by the
+  limiter, and quiet ones no longer sink under the effects. It prints "voice ±x dB" per episode.
+- **Place ambience.** New CC0 beds `amb_outdoor.ogg` (Garuda1982, village pond with birds) and `amb_indoor.ogg`
+  (richwise, empty room tone). One bed runs under each stretch of acts on the same background (indoor by scene name),
+  about 26 dB under the voice, with a 0.4 s fade in; not used when the story already has fireworks.
+- **Looping beds.** The 30 s beds (and `fireworks_bed.ogg`) loop with `aloop`, so they cover episodes of any length.
+
+Generation
+- `get_sources.py` strips its arguments: an id list with Windows line endings had failed every fetch with "bad id".
+- `build_plan.py` now explains that the outro act is a timing marker that is never drawn (the meme picture is
+  realistic art that clashes with the toons, so it stays hidden on purpose).
+
 ## 2026-12-31 (EP-214 to EP-220)
 
 Owner's request: characters must not vanish and pop back between acts; they should move smoothly and act out what
@@ -111,10 +173,8 @@ Sound
 ## Ideas not done yet
 
 - Remix EP-73–199 with the clean-punchline rule (`add_sfx.py` mixes from `verify/nosfx/`, so it is safe to rerun).
-- Loud sources (EP-204 mean −4.8 dB) lose ~1.7 dB to the limiter: normalise the voice track before mixing.
-- Bigger figures in 3-person acts would need wider slots or a two-row layout.
-- A classroom background scene for teacher/student clips (now the courtyard stands in), and a shop/market scene.
+- Re-render EP-73–220 with the new motion, centred slots and the new beds (renders are local and not uploaded yet).
+- A classroom background scene for teacher/student clips (now the courtyard or chowk stands in), and a shop/market scene.
 - A colour-covered look for a character after Holi (the cast look can't change mid-episode yet).
-- `fireworks_bed.ogg` is 30 s; a looping option in `add_sfx.py` would let it run under a whole long episode.
-- Re-render EP-73–213 with the new motion (renders are local and not uploaded yet, so this is possible).
-- The outro meme act is never drawn: the last story act overlaps its start and `find()` picks the story act.
+- A phone-call look: an off-screen caller's voice could get a light telephone EQ (needs a per-act flag in the spec).
+- New sources: the pool of unused standalone Shorts is used up; new uploads must be listed into `all_shorts.txt`.

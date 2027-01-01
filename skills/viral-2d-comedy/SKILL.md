@@ -56,12 +56,20 @@ Run everything with `PYTHONIOENCODING=utf-8` (Hindi text). `S=skills/viral-2d-co
    don't sit on one background. `validate.py` checks the scene files exist. Festival sounds: `fireworks` (bed, keep it
    around −27 dB), `cracker` (single bang). No flag emojis (🇮🇳) in on-screen text: the renderer draws them as letters ("IN"); they are fine in title/desc. Moods/gestures allowed: see `scripts/validate.py`.
 5. `python $S/validate.py batch<K>_specs.json` must print OK for all 7, then `python $S/build_plan.py specs/batch<K>_specs.json`.
+   Besides cast/moods/gaps it checks that the outro caption starts exactly where the last act starts (the sting fires
+   there) and that each sticker stays inside its act.
 6. **Render** (background, ~1 min each): `powershell -File $S/render_checked.ps1 -Dirs <dir1>,<dir2>,...`. It re-renders
    up to 3× if a video comes out shorter than the audio. Every line must say `OK`.
+   On a busy machine it waits as long as frames keep coming and stops only after 180 s with no progress, with
+   "stopped sending frames" / "overlay page stopped": re-run just those episodes (ideally when fewer renders run).
 7. **Sound effects:** `python $S/add_sfx.py $EP/<dir> ...` (real CC0 comedy recordings in `assets/sfx/` plus whooshes from `skills/rangmanch/assets`; never synthesised; clean copies kept in
    `verify/nosfx/`, so reruns never stack). A missing sound file is downloaded again automatically (`scripts/fetch_sfx.py`: opens the source page in
    the `CREDITS.txt` beside it, refuses it unless the page still shows CC0, converts to OGG). `python $S/fetch_sfx.py --check`
    lists missing files without downloading. New sounds: add a CC0 file plus its `CREDITS.txt` row and a key in `add_sfx.py` `FILES`.
+   Automatic on top of the cues: the voice is levelled toward a −16 dB mean (prints `voice ±x dB`); a quiet place bed
+   runs under each stretch of acts on one background — `amb_indoor` (room, office, clinic…), `amb_crowd` (bus stand,
+   chowk/tea stall, shaadi, thana, market) or `amb_outdoor` (everything else), looped, ~26 dB under the voice; the
+   outro laugh alternates `laugh_crowd2` (even episode numbers) and `laugh_crowd` (odd).
 8. **Look at it:** `python $S/sheets.py 28 --n 193-199` (or explicit folders) → open `_sheets/thumbs28.jpg` and `_sheets/qa28.jpg`. Fix
    anything wrong (cut-off text, wrong character, empty frame) before going on.
 9. **Schedule script:** `python $S/sched.py batch<K>_specs.json <first date>` (date = tracker's "Next batch starts").

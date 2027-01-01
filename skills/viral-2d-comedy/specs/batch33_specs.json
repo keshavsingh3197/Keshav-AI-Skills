@@ -1,0 +1,1665 @@
+[
+ {
+  "dir": "ep228_chaar_ek_bike_usm6nj2uJDA",
+  "n": 228,
+  "slug": "ep228_chaar_ek_bike",
+  "banner": "चार जने एक बाइक पे — पेट्रोल बचाओ! 🏍️😂",
+  "scene": "scenes/ep01_jijaji/place - Village Car Lane.png",
+  "cast": {
+   "naveen": [
+    "Naveen",
+    "raccoon",
+    "पेट्रोल बचाऊ नवीन",
+    "#ea580c",
+    "orange shirt, helmet"
+   ],
+   "bhola": [
+    "Bhola",
+    "scholar",
+    "पीछे बैठा भोला",
+    "#2563eb",
+    "blue shirt"
+   ],
+   "daroga": [
+    "Daroga",
+    "elder",
+    "दरोगा जी",
+    "#854d0e",
+    "khaki uniform, cap"
+   ]
+  },
+  "captions": [
+   [
+    0.4,
+    1.9,
+    "daroga",
+    "रोक ले भाई, रोक ले! ✋"
+   ],
+   [
+    1.9,
+    3.3,
+    "naveen",
+    "हां जी, क्या दिक्कत है? 🤔"
+   ],
+   [
+    3.3,
+    6.6,
+    "daroga",
+    "चार जने एक बाइक पे बैठे हो — चालान कटेगा! 📝"
+   ],
+   [
+    6.72,
+    10.8,
+    "naveen",
+    "सरकार ने ही तो कहा है, पेट्रोल कम फूंको! इसी मारे एक बाइक पे चल रहे! ⛽"
+   ],
+   [
+    10.96,
+    12.8,
+    "naveen",
+    "दो बाइक पे चलते तो पेट्रोल ज़्यादा ना फुकता? 😇"
+   ],
+   [
+    12.88,
+    18.2,
+    "daroga",
+    "बैठाओ रे इसे! पकड़ के ले चलो बड़े साहब के पास! 🚓"
+   ],
+   [
+    18.34,
+    20.71,
+    "outro",
+    "हाहाहा!! पेट्रोल बचाओ, चालान कटवाओ!! 😂🏍️"
+   ]
+  ],
+  "stickers": [
+   [
+    "stk_4",
+    "4 जने, 1 बाइक 🏍️",
+    "#ea580c",
+    "#ffffff"
+   ],
+   [
+    "stk_challan",
+    "चालान! 📝",
+    "#dc2626",
+    "#ffffff"
+   ],
+   [
+    "stk_bachat",
+    "पेट्रोल बचत ⛽",
+    "#16a34a",
+    "#ffffff"
+   ]
+  ],
+  "acts": [
+   {
+    "t": [
+     0.0,
+     6.72
+    ],
+    "who": [
+     [
+      "naveen",
+      "happy",
+      "surprised",
+      "wave",
+      "shrug"
+     ],
+     [
+      "bhola",
+      "happy",
+      "happy",
+      "nod",
+      "nod"
+     ],
+     [
+      "daroga",
+      "angry",
+      "angry",
+      "hands-on-hips",
+      "point"
+     ]
+    ],
+    "stk": [
+     [
+      "stk_4",
+      0.5,
+      3.2
+     ],
+     [
+      "stk_challan",
+      3.6,
+      6.5
+     ]
+    ]
+   },
+   {
+    "t": [
+     6.72,
+     12.88
+    ],
+    "who": [
+     [
+      "naveen",
+      "happy",
+      "happy",
+      "explain",
+      "explain"
+     ],
+     [
+      "bhola",
+      "happy",
+      "happy",
+      "nod",
+      "nod"
+     ],
+     [
+      "daroga",
+      "surprised",
+      "surprised",
+      "think",
+      "think"
+     ]
+    ],
+    "z": [
+     1.03,
+     1.1
+    ],
+    "stk": [
+     [
+      "stk_bachat",
+      7.0,
+      12.7
+     ]
+    ]
+   },
+   {
+    "t": [
+     12.88,
+     18.34
+    ],
+    "who": [
+     [
+      "naveen",
+      "shock",
+      "shock",
+      "cower",
+      "cower"
+     ],
+     [
+      "daroga",
+      "angry",
+      "angry",
+      "point",
+      "point"
+     ]
+    ],
+    "z": [
+     1.05,
+     1.13
+    ],
+    "shake": [
+     13.0,
+     13.6
+    ]
+   },
+   {
+    "t": [
+     18.34,
+     20.759
+    ],
+    "who": [
+     [
+      "naveen",
+      "sad",
+      "sad",
+      "plead",
+      "plead"
+     ],
+     [
+      "daroga",
+      "laugh",
+      "laugh",
+      "hands-on-hips",
+      "hands-on-hips"
+     ]
+    ],
+    "speedlines": true
+   }
+  ],
+  "thumb": {
+   "lines": [
+    "चार जने",
+    "एक बाइक पे!",
+    "पेट्रोल बचत ⛽"
+   ],
+   "badge": "चालान तो कटेगा 😂",
+   "actors": [
+    [
+     "naveen",
+     "happy",
+     "explain"
+    ],
+    [
+     "daroga",
+     "angry",
+     "point"
+    ]
+   ]
+  },
+  "title": "4 Jane Ek Bike Pe, Petrol Bachao! 😂🏍️ | Viral 2D Comedy EP-228 #shorts #funny",
+  "desc": "दरोगा जी ने रोका — चार जने एक बाइक पे?! 🏍️\nनवीन का लॉजिक: पेट्रोल बचा रहे हैं! दरोगा जी: पकड़ के ले चलो 😂\n\n⏱️ Comedy Beats:\n0:00 रोक ले 🏍️\n0:03 चालान 📝\n0:06 पेट्रोल बचत ⛽\n0:12 पकड़ लो 🚓\n\n🎨 Viral Squad 2D Comedy Series ({TAG}) — Subscribe for Daily Viral Comedy Shorts!\n\n#shorts #funny #comedy #2danimation #desicomedy #naveencomedy #police #bike #indiananimation #hindicomedy #viral",
+  "tags": [
+   "police comedy hindi",
+   "bike comedy",
+   "challan comedy",
+   "desi 2d comedy shorts",
+   "hindi cartoon comedy",
+   "funny hindi animation",
+   "viral comedy animation 2027"
+  ],
+  "base": "Ep228_ViralSquad_Chaar_Ek_Bike_Toon2D"
+ },
+ {
+  "dir": "ep229_parlour_safai__E34cBNFT8U",
+  "n": 229,
+  "slug": "ep229_parlour_safai",
+  "banner": "पार्लर गई थी? साफ़-सफ़ाई ज़रूरी है! 💅😂",
+  "scene": "scenes/expansion/place - Desi Charpai Room.png",
+  "cast": {
+   "naveen": [
+    "Naveen",
+    "raccoon",
+    "शरारती पति नवीन",
+    "#2563eb",
+    "blue kurta"
+   ],
+   "biwi": [
+    "Biwi",
+    "woman",
+    "सजी-धजी बीवी",
+    "#db2777",
+    "pink saree, new hairdo"
+   ]
+  },
+  "captions": [
+   [
+    1.0,
+    5.9,
+    "naveen",
+    "सुबह से गायब है… कहां गई? 🤔"
+   ],
+   [
+    6.08,
+    8.6,
+    "naveen",
+    "कहां गई थी तू सुबह से? 🤨"
+   ],
+   [
+    8.7,
+    12.8,
+    "biwi",
+    "ब्यूटी पार्लर में! 💅✨"
+   ],
+   [
+    12.96,
+    16.4,
+    "naveen",
+    "चलो ठीक है, कोई बात ना… साफ़-सफ़ाई भी ज़रूरी है! 🧹😇"
+   ],
+   [
+    16.5,
+    18.55,
+    "outro",
+    "हाहाहा!! पार्लर = साफ़-सफ़ाई अभियान!! 😂💅"
+   ]
+  ],
+  "stickers": [
+   [
+    "stk_wait",
+    "सुबह से गायब! ⏰",
+    "#2563eb",
+    "#ffffff"
+   ],
+   [
+    "stk_parlour",
+    "ब्यूटी पार्लर 💅",
+    "#db2777",
+    "#ffffff"
+   ],
+   [
+    "stk_safai",
+    "साफ़-सफ़ाई अभियान 🧹",
+    "#16a34a",
+    "#ffffff"
+   ]
+  ],
+  "acts": [
+   {
+    "t": [
+     0.0,
+     6.08
+    ],
+    "who": [
+     [
+      "naveen",
+      "neutral",
+      "surprised",
+      "think",
+      "think"
+     ]
+    ],
+    "stk": [
+     [
+      "stk_wait",
+      1.2,
+      5.8
+     ]
+    ]
+   },
+   {
+    "t": [
+     6.08,
+     12.96
+    ],
+    "who": [
+     [
+      "naveen",
+      "surprised",
+      "angry",
+      "hands-on-hips",
+      "point"
+     ],
+     [
+      "biwi",
+      "happy",
+      "happy",
+      "wave",
+      "explain"
+     ]
+    ],
+    "z": [
+     1.03,
+     1.1
+    ],
+    "hearts": true,
+    "stk": [
+     [
+      "stk_parlour",
+      8.9,
+      12.7
+     ]
+    ]
+   },
+   {
+    "t": [
+     12.96,
+     16.5
+    ],
+    "who": [
+     [
+      "naveen",
+      "happy",
+      "happy",
+      "nod",
+      "explain"
+     ],
+     [
+      "biwi",
+      "shock",
+      "shock",
+      "facepalm",
+      "facepalm"
+     ]
+    ],
+    "z": [
+     1.05,
+     1.14
+    ],
+    "stk": [
+     [
+      "stk_safai",
+      13.3,
+      16.3
+     ]
+    ]
+   },
+   {
+    "t": [
+     16.5,
+     18.599
+    ],
+    "who": [
+     [
+      "naveen",
+      "laugh",
+      "laugh",
+      "laugh",
+      "laugh"
+     ],
+     [
+      "biwi",
+      "angry",
+      "angry",
+      "hands-on-hips",
+      "hands-on-hips"
+     ]
+    ],
+    "speedlines": true
+   }
+  ],
+  "thumb": {
+   "lines": [
+    "सुबह से कहां?",
+    "पार्लर में!",
+    "साफ़-सफ़ाई 🧹"
+   ],
+   "badge": "पति का तंज़ 😂",
+   "actors": [
+    [
+     "naveen",
+     "happy",
+     "explain"
+    ],
+    [
+     "biwi",
+     "shock",
+     "facepalm"
+    ]
+   ]
+  },
+  "title": "Parlour Gayi Thi? Safai Bhi Zaroori Hai! 😂💅 | Viral 2D Comedy EP-229 #shorts #funny",
+  "desc": "बीवी सुबह से गायब… लौटी तो बोली — ब्यूटी पार्लर गई थी! 💅\nपति: कोई बात ना, साफ़-सफ़ाई भी ज़रूरी है! 🧹😂\n\n⏱️ Comedy Beats:\n0:00 सुबह से गायब ⏰\n0:06 कहां गई थी 🤨\n0:08 पार्लर 💅\n0:12 साफ़-सफ़ाई 🧹\n\n🎨 Viral Squad 2D Comedy Series ({TAG}) — Subscribe for Daily Viral Comedy Shorts!\n\n#shorts #funny #comedy #2danimation #desicomedy #naveencomedy #husbandwife #parlour #indiananimation #hindicomedy #viral",
+  "tags": [
+   "husband wife comedy hindi",
+   "beauty parlour comedy",
+   "pati patni jokes",
+   "desi 2d comedy shorts",
+   "hindi cartoon comedy",
+   "funny hindi animation",
+   "viral comedy animation 2027"
+  ],
+  "base": "Ep229_ViralSquad_Parlour_Safai_Toon2D"
+ },
+ {
+  "dir": "ep230_bhikhari_pehle_khao_fjBpmhXx9E8",
+  "n": 230,
+  "slug": "ep230_bhikhari_pehle_khao",
+  "banner": "4 दिन से भूखा? पहले खाना खा के आओ! 🍽️😂",
+  "scene": "scenes/expansion/place - Village Bus Stand.png",
+  "cast": {
+   "naveen": [
+    "Naveen",
+    "raccoon",
+    "ज्ञानी नवीन",
+    "#16a34a",
+    "green shirt, sunglasses"
+   ],
+   "baba": [
+    "Baba",
+    "elder",
+    "भूखा बाबा",
+    "#78716c",
+    "torn grey kurta, bowl"
+   ]
+  },
+  "captions": [
+   [
+    0.8,
+    6.3,
+    "naveen",
+    "बस आ जाए तो चलूं… 🚌"
+   ],
+   [
+    6.48,
+    11.9,
+    "baba",
+    "भैया, चार दिन से कुछ भी ना खाया… कुछ दे दो! 🥺🍽️"
+   ],
+   [
+    12.08,
+    15.5,
+    "naveen",
+    "चलो, पहले एक काम करो — कुछ खा के आओ तुम! 😌"
+   ],
+   [
+    15.6,
+    18.04,
+    "outro",
+    "हाहाहा!! भूख का इलाज — पहले खाना खा के आओ!! 😂🍽️"
+   ]
+  ],
+  "stickers": [
+   [
+    "stk_bus",
+    "बस का इंतज़ार 🚌",
+    "#f59e0b",
+    "#111827"
+   ],
+   [
+    "stk_4din",
+    "4 दिन से भूखा 🥺",
+    "#78716c",
+    "#ffffff"
+   ],
+   [
+    "stk_khao",
+    "पहले खा के आओ! 🍽️",
+    "#16a34a",
+    "#ffffff"
+   ]
+  ],
+  "acts": [
+   {
+    "t": [
+     0.0,
+     6.48
+    ],
+    "who": [
+     [
+      "naveen",
+      "neutral",
+      "neutral",
+      "think",
+      "explain"
+     ]
+    ],
+    "stk": [
+     [
+      "stk_bus",
+      0.8,
+      6.2
+     ]
+    ]
+   },
+   {
+    "t": [
+     6.48,
+     12.08
+    ],
+    "who": [
+     [
+      "naveen",
+      "surprised",
+      "surprised",
+      "think",
+      "think"
+     ],
+     [
+      "baba",
+      "sad",
+      "sad",
+      "plead",
+      "plead"
+     ]
+    ],
+    "z": [
+     1.03,
+     1.1
+    ],
+    "stk": [
+     [
+      "stk_4din",
+      7.0,
+      11.8
+     ]
+    ]
+   },
+   {
+    "t": [
+     12.08,
+     15.6
+    ],
+    "who": [
+     [
+      "naveen",
+      "happy",
+      "happy",
+      "explain",
+      "explain"
+     ],
+     [
+      "baba",
+      "shock",
+      "shock",
+      "facepalm",
+      "facepalm"
+     ]
+    ],
+    "z": [
+     1.05,
+     1.14
+    ],
+    "stk": [
+     [
+      "stk_khao",
+      12.4,
+      15.4
+     ]
+    ]
+   },
+   {
+    "t": [
+     15.6,
+     18.088
+    ],
+    "who": [
+     [
+      "naveen",
+      "happy",
+      "happy",
+      "nod",
+      "nod"
+     ],
+     [
+      "baba",
+      "angry",
+      "angry",
+      "hands-on-hips",
+      "hands-on-hips"
+     ]
+    ],
+    "speedlines": true
+   }
+  ],
+  "sfx": [
+   [
+    "trombone",
+    12.9,
+    1.8,
+    -17
+   ]
+  ],
+  "thumb": {
+   "lines": [
+    "4 दिन से",
+    "भूखा हूं!",
+    "पहले खा के आओ 🍽️"
+   ],
+   "badge": "नवीन का ज्ञान 😂",
+   "actors": [
+    [
+     "naveen",
+     "happy",
+     "explain"
+    ],
+    [
+     "baba",
+     "shock",
+     "facepalm"
+    ]
+   ]
+  },
+  "title": "4 Din Se Bhookha? Pehle Kha Ke Aao! 😂🍽️ | Viral 2D Comedy EP-230 #shorts #funny",
+  "desc": "बाबा: भैया, चार दिन से कुछ ना खाया, कुछ दे दो! 🥺\nनवीन का ज्ञान: पहले एक काम करो — कुछ खा के आओ! 😂\n\n⏱️ Comedy Beats:\n0:00 बस का इंतज़ार 🚌\n0:06 4 दिन से भूखा 🥺\n0:12 पहले खा के आओ 🍽️\n0:15 हाहाहा 😂\n\n🎨 Viral Squad 2D Comedy Series ({TAG}) — Subscribe for Daily Viral Comedy Shorts!\n\n#shorts #funny #comedy #2danimation #desicomedy #naveencomedy #bhikhari #gyan #indiananimation #hindicomedy #viral",
+  "tags": [
+   "bhikhari comedy hindi",
+   "funny advice comedy",
+   "desi logic comedy",
+   "desi 2d comedy shorts",
+   "hindi cartoon comedy",
+   "funny hindi animation",
+   "viral comedy animation 2027"
+  ],
+  "base": "Ep230_ViralSquad_Bhikhari_Pehle_Khao_Toon2D"
+ },
+ {
+  "dir": "ep231_jahan_tak_jaoge_gX0zyiUtmOM",
+  "n": 231,
+  "slug": "ep231_jahan_tak_jaoge",
+  "banner": "जहां तक जा रहे हो, वहीं तक छोड़ दो! 🛵😂",
+  "scene": "scenes/ep01_jijaji/place - Village Gali.png",
+  "cast": {
+   "naveen": [
+    "Naveen",
+    "raccoon",
+    "स्कूटी वाला नवीन",
+    "#dc2626",
+    "red jacket, helmet"
+   ],
+   "bhola": [
+    "Bhola",
+    "scholar",
+    "लिफ़्ट वाला भोला",
+    "#2563eb",
+    "blue shirt, bag"
+   ]
+  },
+  "captions": [
+   [
+    1.28,
+    2.9,
+    "bhola",
+    "भैया, मुझे आगे तक छोड़ दियो! 🙏"
+   ],
+   [
+    2.96,
+    4.7,
+    "naveen",
+    "अरे भैया, मैं थोड़ा सा आगे तक ही जा रहा हूं! 🛵"
+   ],
+   [
+    4.8,
+    6.2,
+    "bhola",
+    "जहां तक जा रहे हो, वहीं तक छोड़ दो! 😊"
+   ],
+   [
+    6.32,
+    7.6,
+    "naveen",
+    "बैठो, चलो! 👍"
+   ],
+   [
+    7.7,
+    11.7,
+    "naveen",
+    "लो, आ गया मेरा घर! उतरो! 🏠"
+   ],
+   [
+    11.84,
+    15.0,
+    "bhola",
+    "ये क्या बात हुई?! ये क्या बात हुई यार?! 😩"
+   ],
+   [
+    15.1,
+    18.66,
+    "outro",
+    "हाहाहा!! लिफ़्ट मिली — पूरे दस कदम की!! 😂🛵"
+   ]
+  ],
+  "stickers": [
+   [
+    "stk_lift",
+    "लिफ़्ट प्लीज़ 🙏",
+    "#2563eb",
+    "#ffffff"
+   ],
+   [
+    "stk_ghar",
+    "बस 10 कदम 🏠",
+    "#f59e0b",
+    "#111827"
+   ],
+   [
+    "stk_kya",
+    "ये क्या बात हुई?! 😩",
+    "#dc2626",
+    "#ffffff"
+   ]
+  ],
+  "acts": [
+   {
+    "t": [
+     0.0,
+     7.7
+    ],
+    "who": [
+     [
+      "naveen",
+      "neutral",
+      "happy",
+      "nod",
+      "explain"
+     ],
+     [
+      "bhola",
+      "happy",
+      "happy",
+      "plead",
+      "plead"
+     ]
+    ],
+    "stk": [
+     [
+      "stk_lift",
+      1.4,
+      4.6
+     ]
+    ]
+   },
+   {
+    "t": [
+     7.7,
+     11.84
+    ],
+    "who": [
+     [
+      "bhola",
+      "surprised",
+      "surprised",
+      "think",
+      "think"
+     ],
+     [
+      "naveen",
+      "happy",
+      "happy",
+      "point",
+      "point"
+     ]
+    ],
+    "bg": "scenes/ep01_jijaji/place - Village Gali Mid.png",
+    "z": [
+     1.03,
+     1.1
+    ],
+    "stk": [
+     [
+      "stk_ghar",
+      8.0,
+      11.6
+     ]
+    ]
+   },
+   {
+    "t": [
+     11.84,
+     15.1
+    ],
+    "who": [
+     [
+      "bhola",
+      "angry",
+      "angry",
+      "facepalm",
+      "plead"
+     ],
+     [
+      "naveen",
+      "happy",
+      "happy",
+      "wave",
+      "wave"
+     ]
+    ],
+    "bg": "scenes/ep01_jijaji/place - Village Gali Mid.png",
+    "z": [
+     1.05,
+     1.14
+    ],
+    "shake": [
+     11.9,
+     12.5
+    ],
+    "stk": [
+     [
+      "stk_kya",
+      12.2,
+      14.9
+     ]
+    ]
+   },
+   {
+    "t": [
+     15.1,
+     18.715
+    ],
+    "who": [
+     [
+      "bhola",
+      "sad",
+      "sad",
+      "facepalm",
+      "facepalm"
+     ],
+     [
+      "naveen",
+      "laugh",
+      "laugh",
+      "laugh",
+      "laugh"
+     ]
+    ],
+    "bg": "scenes/ep01_jijaji/place - Village Gali Mid.png",
+    "speedlines": true
+   }
+  ],
+  "thumb": {
+   "lines": [
+    "जहां तक जा रहे,",
+    "वहीं तक छोड़ दो!",
+    "घर आ गया 🏠"
+   ],
+   "badge": "10 कदम की लिफ़्ट 😂",
+   "actors": [
+    [
+     "naveen",
+     "happy",
+     "point"
+    ],
+    [
+     "bhola",
+     "angry",
+     "facepalm"
+    ]
+   ]
+  },
+  "title": "Jahan Tak Ja Rahe Ho, Wahin Tak Chhod Do! 😂🛵 | Viral 2D Comedy EP-231 #shorts #funny",
+  "desc": "भोला: जहां तक जा रहे हो, वहीं तक छोड़ दो! 🙏\nनवीन ने बिठाया… और दस कदम पे अपना घर आ गया! 🏠😂\n\n⏱️ Comedy Beats:\n0:00 लिफ़्ट प्लीज़ 🙏\n0:04 वहीं तक छोड़ दो 😊\n0:07 घर आ गया 🏠\n0:11 ये क्या बात हुई 😩\n\n🎨 Viral Squad 2D Comedy Series ({TAG}) — Subscribe for Daily Viral Comedy Shorts!\n\n#shorts #funny #comedy #2danimation #desicomedy #naveencomedy #lift #dost #indiananimation #hindicomedy #viral",
+  "tags": [
+   "lift comedy hindi",
+   "dost comedy",
+   "scooty comedy",
+   "desi 2d comedy shorts",
+   "hindi cartoon comedy",
+   "funny hindi animation",
+   "viral comedy animation 2027"
+  ],
+  "base": "Ep231_ViralSquad_Jahan_Tak_Jaoge_Toon2D"
+ },
+ {
+  "dir": "ep232_tum_doctor_kyu_nahi_jLaCGMJMY2E",
+  "n": 232,
+  "slug": "ep232_tum_doctor_kyu_nahi",
+  "banner": "पढ़ो तो डॉक्टर बनोगे… आप क्यों ना बने? 🩺😂",
+  "scene": "scenes/ep01_jijaji/place - House Aangan Courtyard.png",
+  "cast": {
+   "naveen": [
+    "Naveen",
+    "raccoon",
+    "छोटा नवीन",
+    "#16a34a",
+    "school uniform, bag"
+   ],
+   "chacha": [
+    "Chacha",
+    "elder",
+    "ज्ञानी चाचा",
+    "#b45309",
+    "white kurta, spectacles"
+   ]
+  },
+  "captions": [
+   [
+    0.24,
+    3.2,
+    "chacha",
+    "बेटा, पढ़ोगे-लिखोगे तो डॉक्टर बन जाओगे! 🩺"
+   ],
+   [
+    3.36,
+    5.5,
+    "naveen",
+    "फिर तुम क्यों ना डॉक्टर बने? 🤔"
+   ],
+   [
+    5.68,
+    8.2,
+    "chacha",
+    "श… शाबाश! 😅"
+   ],
+   [
+    8.4,
+    11.7,
+    "naveen",
+    "तुम्हारे टाइम में स्कूल बंद थे क्या? 😏"
+   ],
+   [
+    11.84,
+    13.9,
+    "chacha",
+    "ये क्या है?! 😳"
+   ],
+   [
+    14.08,
+    15.8,
+    "naveen",
+    "बड़े ही ज्ञान देने वाले! 🙄"
+   ],
+   [
+    15.9,
+    18.13,
+    "outro",
+    "हाहाहा!! ज्ञान देने से पहले, ख़ुद डॉक्टर बनो!! 😂🩺"
+   ]
+  ],
+  "stickers": [
+   [
+    "stk_doc",
+    "पढ़ो = डॉक्टर 🩺",
+    "#2563eb",
+    "#ffffff"
+   ],
+   [
+    "stk_q",
+    "आप क्यों ना बने? 🤔",
+    "#dc2626",
+    "#ffffff"
+   ],
+   [
+    "stk_school",
+    "स्कूल बंद थे? 😏",
+    "#f59e0b",
+    "#111827"
+   ]
+  ],
+  "acts": [
+   {
+    "t": [
+     0.0,
+     5.68
+    ],
+    "who": [
+     [
+      "naveen",
+      "neutral",
+      "surprised",
+      "think",
+      "point"
+     ],
+     [
+      "chacha",
+      "happy",
+      "happy",
+      "nod",
+      "explain"
+     ]
+    ],
+    "stk": [
+     [
+      "stk_doc",
+      0.5,
+      3.1
+     ],
+     [
+      "stk_q",
+      3.5,
+      5.5
+     ]
+    ]
+   },
+   {
+    "t": [
+     5.68,
+     11.84
+    ],
+    "who": [
+     [
+      "naveen",
+      "happy",
+      "happy",
+      "gossip-point",
+      "gossip-point"
+     ],
+     [
+      "chacha",
+      "awkward",
+      "awkward",
+      "shrug",
+      "clap"
+     ]
+    ],
+    "z": [
+     1.03,
+     1.11
+    ],
+    "stk": [
+     [
+      "stk_school",
+      8.6,
+      11.6
+     ]
+    ]
+   },
+   {
+    "t": [
+     11.84,
+     15.9
+    ],
+    "who": [
+     [
+      "naveen",
+      "happy",
+      "happy",
+      "hands-on-hips",
+      "shrug"
+     ],
+     [
+      "chacha",
+      "shock",
+      "shock",
+      "facepalm",
+      "facepalm"
+     ]
+    ],
+    "z": [
+     1.05,
+     1.14
+    ],
+    "shake": [
+     11.9,
+     12.5
+    ]
+   },
+   {
+    "t": [
+     15.9,
+     18.181
+    ],
+    "who": [
+     [
+      "naveen",
+      "laugh",
+      "laugh",
+      "laugh",
+      "laugh"
+     ],
+     [
+      "chacha",
+      "awkward",
+      "awkward",
+      "facepalm",
+      "facepalm"
+     ]
+    ],
+    "speedlines": true
+   }
+  ],
+  "thumb": {
+   "lines": [
+    "पढ़ो तो",
+    "डॉक्टर बनोगे!",
+    "आप क्यों ना बने? 🤔"
+   ],
+   "badge": "बच्चे का पलटवार 😂",
+   "actors": [
+    [
+     "naveen",
+     "happy",
+     "gossip-point"
+    ],
+    [
+     "chacha",
+     "shock",
+     "facepalm"
+    ]
+   ]
+  },
+  "title": "Padho Toh Doctor… Aap Kyu Nahi Bane? 😂🩺 | Viral 2D Comedy EP-232 #shorts #funny",
+  "desc": "चाचा का ज्ञान: पढ़ोगे-लिखोगे तो डॉक्टर बनोगे! 🩺\nनवीन: फिर आप क्यों ना बने? आपके टाइम में स्कूल बंद थे क्या? 😏😂\n\n⏱️ Comedy Beats:\n0:00 चाचा का ज्ञान 🩺\n0:03 आप क्यों ना बने 🤔\n0:08 स्कूल बंद थे? 😏\n0:14 ज्ञान देने वाले 🙄\n\n🎨 Viral Squad 2D Comedy Series ({TAG}) — Subscribe for Daily Viral Comedy Shorts!\n\n#shorts #funny #comedy #2danimation #desicomedy #naveencomedy #bachpan #gyan #indiananimation #hindicomedy #viral",
+  "tags": [
+   "kids comedy hindi",
+   "chacha bhatija comedy",
+   "gyan comedy",
+   "desi 2d comedy shorts",
+   "hindi cartoon comedy",
+   "funny hindi animation",
+   "viral comedy animation 2027"
+  ],
+  "base": "Ep232_ViralSquad_Tum_Doctor_Kyu_Nahi_Toon2D"
+ },
+ {
+  "dir": "ep233_kajal_tez_awaaz_tqMSjjRF3N0",
+  "n": 233,
+  "slug": "ep233_kajal_tez_awaaz",
+  "banner": "धीमी काजल, तेज़ आवाज़! 📢😂",
+  "scene": "scenes/expansion/place - Shaadi Tent Pandal.png",
+  "cast": {
+   "naveen": [
+    "Naveen",
+    "raccoon",
+    "दूल्हा नवीन",
+    "#7c3aed",
+    "purple sherwani"
+   ],
+   "kajal": [
+    "Kajal",
+    "woman",
+    "काजल",
+    "#db2777",
+    "pink lehenga"
+   ]
+  },
+  "captions": [
+   [
+    0.4,
+    2.2,
+    "naveen",
+    "आपका नाम क्या है? 😊"
+   ],
+   [
+    2.24,
+    3.4,
+    "kajal",
+    "(धीरे से) काजल… 🤫"
+   ],
+   [
+    3.52,
+    4.4,
+    "naveen",
+    "हम्म? 🤔"
+   ],
+   [
+    4.48,
+    5.5,
+    "kajal",
+    "(धीरे से) काजल! 🤫"
+   ],
+   [
+    5.68,
+    7.8,
+    "naveen",
+    "तुम सच में इतनी धीरे बोलती हो? 🥰"
+   ],
+   [
+    7.92,
+    12.6,
+    "kajal",
+    "नहीं बोल सकती मैं धीरे! मेरी आवाज़ ही ऐसी है — हमेशा तेज़ ही बोलूंगी! 📢"
+   ],
+   [
+    12.72,
+    13.4,
+    "kajal",
+    "हो गई बात! 😤"
+   ],
+   [
+    13.52,
+    15.2,
+    "kajal",
+    "सुनना है तो सुनो, नहीं तो भाड़ में जाओ! 😠"
+   ],
+   [
+    15.3,
+    16.81,
+    "outro",
+    "हाहाहा!! धीमी काजल, लाउडस्पीकर आवाज़!! 😂📢"
+   ]
+  ],
+  "stickers": [
+   [
+    "stk_naam",
+    "नाम? 😊",
+    "#7c3aed",
+    "#ffffff"
+   ],
+   [
+    "stk_tez",
+    "आवाज़ तेज़! 📢",
+    "#dc2626",
+    "#ffffff"
+   ]
+  ],
+  "acts": [
+   {
+    "t": [
+     0.0,
+     7.92
+    ],
+    "who": [
+     [
+      "naveen",
+      "happy",
+      "happy",
+      "nod",
+      "explain"
+     ],
+     [
+      "kajal",
+      "awkward",
+      "awkward",
+      "shrug",
+      "shrug"
+     ]
+    ],
+    "hearts": true,
+    "stk": [
+     [
+      "stk_naam",
+      0.5,
+      2.2
+     ]
+    ]
+   },
+   {
+    "t": [
+     7.92,
+     15.3
+    ],
+    "who": [
+     [
+      "naveen",
+      "shock",
+      "shock",
+      "cower",
+      "cower"
+     ],
+     [
+      "kajal",
+      "angry",
+      "angry",
+      "point",
+      "point"
+     ]
+    ],
+    "z": [
+     1.05,
+     1.14
+    ],
+    "shake": [
+     8.0,
+     8.7
+    ],
+    "stk": [
+     [
+      "stk_tez",
+      8.3,
+      12.5
+     ]
+    ]
+   },
+   {
+    "t": [
+     15.3,
+     16.858
+    ],
+    "who": [
+     [
+      "naveen",
+      "shock",
+      "shock",
+      "facepalm",
+      "facepalm"
+     ],
+     [
+      "kajal",
+      "angry",
+      "angry",
+      "hands-on-hips",
+      "hands-on-hips"
+     ]
+    ],
+    "speedlines": true
+   }
+  ],
+  "thumb": {
+   "lines": [
+    "धीरे बोलती",
+    "हो क्या?",
+    "आवाज़ तेज़! 📢"
+   ],
+   "badge": "लाउडस्पीकर काजल 😂",
+   "actors": [
+    [
+     "kajal",
+     "angry",
+     "point"
+    ],
+    [
+     "naveen",
+     "shock",
+     "cower"
+    ]
+   ]
+  },
+  "title": "Dheemi Kajal, Tez Awaaz! 😂📢 | Viral 2D Comedy EP-233 #shorts #funny",
+  "desc": "रिश्ते की बात — काजल ने धीरे से नाम बताया 🤫\nनवीन खुश… फिर काजल बोली — मेरी आवाज़ ही तेज़ है! 📢😂\n\n⏱️ Comedy Beats:\n0:00 नाम क्या है 😊\n0:02 धीरे से काजल 🤫\n0:07 आवाज़ तेज़ 📢\n0:13 भाड़ में जाओ 😠\n\n🎨 Viral Squad 2D Comedy Series ({TAG}) — Subscribe for Daily Viral Comedy Shorts!\n\n#shorts #funny #comedy #2danimation #desicomedy #naveencomedy #rishta #shaadi #indiananimation #hindicomedy #viral",
+  "tags": [
+   "rishta comedy hindi",
+   "shaadi comedy",
+   "loud voice comedy",
+   "desi 2d comedy shorts",
+   "hindi cartoon comedy",
+   "funny hindi animation",
+   "viral comedy animation 2027"
+  ],
+  "base": "Ep233_ViralSquad_Kajal_Tez_Awaaz_Toon2D"
+ },
+ {
+  "dir": "ep234_garib_pati_zybsueIBdw4",
+  "n": 234,
+  "slug": "ep234_garib_pati",
+  "banner": "तेरे सिवा कुछ भी ना है… सच में! 💔😂",
+  "scene": "scenes/expansion/place - Desi Charpai Room.png",
+  "cast": {
+   "naveen": [
+    "Naveen",
+    "raccoon",
+    "ग़रीब पति नवीन",
+    "#64748b",
+    "old vest, patched pants"
+   ],
+   "biwi": [
+    "Biwi",
+    "woman",
+    "हैरान बीवी",
+    "#dc2626",
+    "red saree"
+   ]
+  },
+  "captions": [
+   [
+    0.4,
+    3.9,
+    "biwi",
+    "तुमने शादी से पहले क्यों ना बताया कि तुम इतने ग़रीब हो?! 😠"
+   ],
+   [
+    4.08,
+    9.5,
+    "naveen",
+    "अजी, मैंने तुझे कितनी बार तो बताई — मेरी ज़िंदगी में तेरे अलावा कुछ भी ना है! 🥺❤️"
+   ],
+   [
+    9.68,
+    13.9,
+    "naveen",
+    "🎵 ओए राजू, प्यार ना करियो… 🎵😭"
+   ],
+   [
+    14.0,
+    17.9,
+    "biwi",
+    "रो के दिखा रहा है? इतने बर्तन पड़े हैं — चुपचाप बर्तन मांज दे! 🍽️"
+   ],
+   [
+    18.0,
+    19.34,
+    "outro",
+    "हाहाहा!! 'तेरे सिवा कुछ ना' — सच में कुछ ना था!! 😂💔"
+   ]
+  ],
+  "stickers": [
+   [
+    "stk_garib",
+    "इतने ग़रीब?! 😠",
+    "#dc2626",
+    "#ffffff"
+   ],
+   [
+    "stk_sach",
+    "तेरे सिवा कुछ ना ❤️",
+    "#db2777",
+    "#ffffff"
+   ],
+   [
+    "stk_bartan",
+    "बर्तन मांज! 🍽️",
+    "#2563eb",
+    "#ffffff"
+   ]
+  ],
+  "acts": [
+   {
+    "t": [
+     0.0,
+     4.08
+    ],
+    "who": [
+     [
+      "naveen",
+      "awkward",
+      "awkward",
+      "shrug",
+      "shrug"
+     ],
+     [
+      "biwi",
+      "angry",
+      "angry",
+      "hands-on-hips",
+      "point"
+     ]
+    ],
+    "stk": [
+     [
+      "stk_garib",
+      0.6,
+      3.8
+     ]
+    ]
+   },
+   {
+    "t": [
+     4.08,
+     9.68
+    ],
+    "who": [
+     [
+      "naveen",
+      "happy",
+      "happy",
+      "explain",
+      "plead"
+     ],
+     [
+      "biwi",
+      "shock",
+      "shock",
+      "facepalm",
+      "facepalm"
+     ]
+    ],
+    "z": [
+     1.03,
+     1.11
+    ],
+    "hearts": true,
+    "stk": [
+     [
+      "stk_sach",
+      5.0,
+      9.4
+     ]
+    ]
+   },
+   {
+    "t": [
+     9.68,
+     14.0
+    ],
+    "who": [
+     [
+      "naveen",
+      "sad",
+      "sad",
+      "facepalm",
+      "facepalm"
+     ],
+     [
+      "biwi",
+      "awkward",
+      "awkward",
+      "shrug",
+      "shrug"
+     ]
+    ],
+    "z": [
+     1.04,
+     1.1
+    ]
+   },
+   {
+    "t": [
+     14.0,
+     18.0
+    ],
+    "who": [
+     [
+      "naveen",
+      "shock",
+      "shock",
+      "cower",
+      "cower"
+     ],
+     [
+      "biwi",
+      "angry",
+      "angry",
+      "point",
+      "point"
+     ]
+    ],
+    "z": [
+     1.05,
+     1.13
+    ],
+    "stk": [
+     [
+      "stk_bartan",
+      14.3,
+      17.8
+     ]
+    ]
+   },
+   {
+    "t": [
+     18.0,
+     19.389
+    ],
+    "who": [
+     [
+      "naveen",
+      "sad",
+      "sad",
+      "plead",
+      "plead"
+     ],
+     [
+      "biwi",
+      "laugh",
+      "laugh",
+      "hands-on-hips",
+      "hands-on-hips"
+     ]
+    ],
+    "speedlines": true
+   }
+  ],
+  "thumb": {
+   "lines": [
+    "इतने ग़रीब",
+    "क्यों ना बताया?",
+    "तेरे सिवा कुछ ना! ❤️"
+   ],
+   "badge": "सच ही तो कहा था 😂",
+   "actors": [
+    [
+     "biwi",
+     "angry",
+     "point"
+    ],
+    [
+     "naveen",
+     "happy",
+     "explain"
+    ]
+   ]
+  },
+  "title": "Tere Siva Kuch Bhi Na Hai… Sach Mein! 😂💔 | Viral 2D Comedy EP-234 #shorts #funny",
+  "desc": "बीवी: शादी से पहले क्यों ना बताया कि इतने ग़रीब हो?! 😠\nपति: मैंने तो कितनी बार कहा — मेरी ज़िंदगी में तेरे अलावा कुछ भी ना है! 🥺😂\n\n⏱️ Comedy Beats:\n0:00 इतने ग़रीब 😠\n0:04 तेरे सिवा कुछ ना ❤️\n0:09 राजू का गाना 🎵\n0:14 बर्तन मांज 🍽️\n\n🎨 Viral Squad 2D Comedy Series ({TAG}) — Subscribe for Daily Viral Comedy Shorts!\n\n#shorts #funny #comedy #2danimation #desicomedy #naveencomedy #husbandwife #garib #indiananimation #hindicomedy #viral",
+  "tags": [
+   "husband wife comedy hindi",
+   "garib pati comedy",
+   "pati patni jokes",
+   "desi 2d comedy shorts",
+   "hindi cartoon comedy",
+   "funny hindi animation",
+   "viral comedy animation 2027"
+  ],
+  "base": "Ep234_ViralSquad_Garib_Pati_Toon2D"
+ }
+]

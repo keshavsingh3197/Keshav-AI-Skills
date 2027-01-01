@@ -28,7 +28,8 @@ dashboard (pick "Viral 2D comedy shorts"). How to make episodes: [`skills/viral-
 4. **Skip personal events and vlogs** (the creator's family function, chief-guest visits, etc.). If one slipped in,
    move it to `_skipped/` and renumber (done for the old EP-121/123).
 5. **Sound effects on every episode, real recordings only.** Comedy sounds (boing, slap, audience laugh, ba-dum-tss,
-   record scratch, pop, slide whistle, sad trombone, gasp, phone ring, firecracker, fireworks) are real CC0 Freesound recordings in
+   record scratch, pop, slide whistle, sad trombone, gasp, phone ring, firecracker, fireworks, footsteps, a second audience laugh,
+   and outdoor / indoor / crowd ambience beds) are real CC0 Freesound recordings in
    `skills/viral-2d-comedy/assets/sfx/` (credited in its `CREDITS.txt`), plus whooshes from `skills/rangmanch/assets`.
    Never synthesise sounds (the owner finds them weird). A missing file is re-downloaded automatically by
    `scripts/fetch_sfx.py` after it confirms CC0 on the source page.
@@ -42,13 +43,22 @@ dashboard (pick "Viral 2D comedy shorts"). How to make episodes: [`skills/viral-
 
 ## Where it stands
 
-See `TRACKER.md` for live numbers. Last update 2026-12-31: EP-01–72 are on YouTube (to 2027-03-11); **EP-73–220 are
-rendered, have sound effects, have schedule scripts, and wait for upload** (2027-03-12 → 2027-08-06). The next batch
-is EP-221 from 2027-08-07. EP-214–220 are the first with the new motion (characters walk in/out and glide
-between acts, footsteps sound); EP-73–213 could be re-rendered with it before upload. Source pool: 6 reserve clips listed in `skipped.md` (EP-214–220 came from the 18–22 s clips; of 30 checked, 19 were skipped and 4 kept as reserves) (see `source_pool/skipped.md`); `rem_dur.txt` now has
-lengths for all unused clips (`scripts/measure_pool.py` fills any gap). Of 321 unused: 144 are "( part - N )" series
-parts (skipped); of the standalone ones, **22 are 27–90 s: use those first** (e.g. B1MQm_ZBgYM 85 s, SXPXfRivWQQ 72 s,
-sM9hisQE24k 61 s), then 39 of 20–26 s.
+See `TRACKER.md` for live numbers. Last update 2027-01-01: EP-01–72 are on YouTube (to 2027-03-11); EP-73–267 are
+made and wait for upload (2027-03-12 → 2027-09-22); every batch has a schedule script in `tools/`, and nothing is
+uploaded. The overnight run (the owner asked for 50) made **EP-221–267 = 47 episodes**: the pool of standalone Shorts
+ran out (see below).
+
+All 47 rendered `OK` on the first try after the renderer fix (see IMPROVEMENTS 2027-01-01: EP-221 now comes out at its
+full 92.8 s), all have sound mixed (voice levelled, ambience beds, alternating laugh), and the thumbnail and QA
+sheets for every batch (`_sheets/thumbs32–38.jpg`, `qa32–38.jpg`) were looked at: text complete, right characters,
+no empty frames.
+
+- EP-73–220 still have the old layout and sound; they could be re-rendered and remixed with the new motion, centred
+  slots, ambience and voice levelling before upload (they are local only).
+
+**Source pool: used up.** Every standalone Short in `source_pool/all_shorts.txt` has now been looked at (599 ids in
+`used_ids.txt`). The 145 still unused are all series parts ("part - N", "last part", "pati - N"), which the owner's
+rule skips. No reserves are left. The next batch needs new Shorts from the channel added to `all_shorts.txt` first.
 
 ## Resume on a new computer
 

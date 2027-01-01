@@ -22,5 +22,9 @@ gasp_crowd.ogg       crowd gasp on a shock line                 "Crowd Gasping I
 cracker_bang.ogg     Diwali cracker bang / rocket               "firecracker"                              grobbd          https://freesound.org/people/grobbd/sounds/263536/
 fireworks_bed.ogg    festival background (Diwali, New Year)     "New Years Eve in Peru: fireworks, ..."    felix.blume     https://freesound.org/people/felix.blume/sounds/140350/
 footsteps.ogg        characters walking on/off or across      "Walking on pavement.wav"                 JohnsonBrandEditing https://freesound.org/people/JohnsonBrandEditing/sounds/244310/
+amb_outdoor.ogg      quiet outdoor bed (gali, lane, chowk)      "Village pond with bird sounds and natural background" Garuda1982 https://freesound.org/people/Garuda1982/sounds/759738/
+amb_indoor.ogg       quiet indoor bed (room, office, clinic)    "Empty Office Room Tone"                  richwise        https://freesound.org/people/richwise/sounds/456207/
+amb_crowd.ogg        busy-place bed (bus stand, chowk, shaadi)  "India outdoor crowd.WAV"                 Martin.Sadoux   https://freesound.org/people/Martin.Sadoux/sounds/423510/
+laugh_crowd2.ogg     outro laugh, even episodes (6.3 s from 0:04.8)"G29-42-Radio Show Audience Laughter Mic.wav" craigsmith https://freesound.org/people/craigsmith/sounds/438402/
 
 Note: fetch_sfx.py re-downloads a missing file but does not redo the trims above; re-trim by hand if one is re-fetched.

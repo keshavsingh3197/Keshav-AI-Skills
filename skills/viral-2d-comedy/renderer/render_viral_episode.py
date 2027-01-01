@@ -199,6 +199,7 @@ run();
 """
     html = html.replace("__BUNDLE__", bundle_js).replace("__PLAN__", json.dumps(plan, ensure_ascii=False)).replace("__BG__", bg_b64)
     done = threading.Event()
+    activity = [time.time()]  # last time the page asked for or saved anything
 
     class H(http.server.BaseHTTPRequestHandler):
         protocol_version = "HTTP/1.1"
@@ -209,6 +210,7 @@ run();
         def do_POST(self):
             n = int(self.headers.get("Content-Length", "0"))
             body = self.rfile.read(n).decode("utf-8") if n else ""
+            activity[0] = time.time()
             if self.path == "/done": done.set()
             elif self.path.startswith("/save/"):
                 name = urllib.parse.unquote(self.path[6:])
@@ -222,8 +224,14 @@ run();
     threading.Thread(target=httpd.serve_forever, daemon=True).start()
     prof = os.path.join(work_tmp, "_prof_ov"); os.makedirs(prof, exist_ok=True)
     p = subprocess.Popen([CHROME, "--headless=new", "--disable-gpu", "--no-sandbox", f"--user-data-dir={prof}", f"http://127.0.0.1:{port}/"], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
-    done.wait(timeout=45)
+    # Under heavy CPU load headless Chrome can take minutes to draw every caption card. Keep waiting while it is
+    # still saving cards; give up after 180 s with no activity (a fixed 45 s, then 240 s, cap failed under load).
+    while not done.wait(timeout=2):
+        if time.time() - activity[0] > 180:
+            break
     p.terminate(); httpd.shutdown()
+    if not done.is_set() or not os.path.exists(out_thumb):
+        raise RuntimeError("overlay page stopped for 180 s without finishing (machine overloaded?) - re-run this episode")
     print(f"  Generated {len(plan['captions'])} captions + {len(plan['stickers'])} stickers + Thumbnail ({os.path.getsize(out_thumb)//1024} KB)", flush=True)
 
 
@@ -618,9 +626,28 @@ def main():
             f"--user-data-dir={prof}", f"http://127.0.0.1:{port}/?worker={i}&start={f0}&end={f1}",
         ], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL))
 
-    for i in range(n_workers): done_evts[i].wait(timeout=360)
+    # Wait while frames keep arriving; give up only after STALL_S without a new frame. A fixed 360 s cap cut long
+    # episodes short on a loaded machine (EP-221: 69.6 of 92.8 s on every try) because unfinished chunks were concatenated.
+    STALL_S = 180
+    last_tot, last_change = -1, time.time()
+    while not all(e.is_set() for e in done_evts.values()):
+        time.sleep(2)
+        tot = sum(counts.values())
+        if tot != last_tot:
+            last_tot, last_change = tot, time.time()
+        elif time.time() - last_change > STALL_S:
+            break
     for p in chrome_procs: p.terminate()
     httpd.shutdown()
+    stalled = [i for i in range(n_workers) if not done_evts[i].is_set()]
+    if stalled:
+        for i in stalled:
+            try:
+                ff_procs[i].stdin.close(); ff_procs[i].wait(timeout=30)
+            except Exception as ex:
+                print(f"  could not close encoder {i}: {ex}", flush=True)
+        raise RuntimeError(f"render workers {stalled} stopped sending frames for {STALL_S} s "
+                           f"({sum(counts.values())}/{n_frames} frames) - re-run this episode")
 
     concat_txt = os.path.join(tmp_dir, "concat.txt")
     with open(concat_txt, "w", encoding="utf-8") as f:
