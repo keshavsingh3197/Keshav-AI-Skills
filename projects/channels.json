@@ -21,6 +21,17 @@
       "slots": [
         { "time": "07:00", "series": "Bhakti Katha", "format": "16:9 (9:16 when under 2 min)", "project": "omkar-shiv-bhakti", "series_key": "bhakti_katha" }
       ]
+    },
+    {
+      "name": "KeshavSinghWorld",
+      "handle": "@keshavsinghworld",
+      "id": "UCVP_DbP7xIOc_LFQTqaLbyg",
+      "content": "International audience only: Bodo no-words silent comedy (long 16:9), no-voice Race Shorts, weekly English explainers. Never Hindi-only, devotional, safety or talking-comedy videos here; no animal chase/fight content.",
+      "slots": [
+        { "time": "Sat 19:30", "series": "Bodo (silent comedy)", "format": "16:9 long", "project": "keshavsinghworld", "series_key": "silent_comedy" },
+        { "time": "22:30", "series": "Race Shorts", "format": "9:16 short", "project": "keshavsinghworld", "series_key": "race_shorts" },
+        { "time": "weekly", "series": "How Does It Work?", "format": "16:9 explainer", "project": "keshavsinghworld", "series_key": "explainers" }
+      ]
     }
   ]
 }
