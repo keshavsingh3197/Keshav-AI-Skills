@@ -1,9 +1,11 @@
 """
-Generic Data-Driven Viral Squad Smooth-2D Episode Renderer (₹0 API Cost!)
+Generic Data-Driven Viral Squad Smooth-2.5D Episode Renderer (₹0 API Cost!)
 Reads an episode_plan.json and builds:
   1. Crisp Chrome Canvas Nirmala UI top banner, speaker-badged captions, & comic stickers
-  2. High-CTR 1280x720 Viral Squad 16:9 YouTube Thumbnail
+  2. High-CTR 1280x720 Viral Squad 2.5D 16:9 YouTube Thumbnail (DoF background + character relief)
   3. Full 1080x1920 24fps HD Master MP4 + <50 MiB UploadReady MP4 (4 parallel Chrome workers + HTTP/1.1 keep-alive)
+     with 2.5D multi-plane parallax, pre-cached background DoF blur, grounded radial contact + cast shadows,
+     speaker foreground depth focus & Z-ordering, RMS squash-and-stretch + walk bob, and scene-aware lighting
   4. 4x4 16-frame Visual QA contact sheet
   5. Ready-to-upload schedule_meta.json for backend/AnimStudio.YouTubeCli
 
@@ -122,13 +124,17 @@ async function run() {
     await sendImg(`${id}.png`, c);
   }
 
-  // 16:9 High-CTR Viral Squad Thumbnail
+  // 16:9 High-CTR Viral Squad 2.5D Thumbnail
   const bg = await new Promise((res) => { const im = new Image(); im.onload = () => res(im); im.src = 'data:image/png;base64,__BG__'; });
   {
     const th = PLAN.thumbnail;
     const c = makeCanvas(1280, 720), ctx = c.getContext('2d');
-    const s = Math.max(1280 / bg.width, 720 / bg.height) * 1.06;
+    const s = Math.max(1280 / bg.width, 720 / bg.height) * 1.08;
+    // Soft 2.5D background depth-of-field so foreground cartoon actors pop sharply
+    ctx.save();
+    ctx.filter = 'blur(3px) saturate(1.08)';
     ctx.drawImage(bg, (1280 - bg.width * s) / 2, (720 - bg.height * s) / 2 - 20, bg.width * s, bg.height * s);
+    ctx.restore();
     ctx.save();
     for (let i = 0; i < 36; i++) {
       const a = (i / 36) * Math.PI * 2;
@@ -140,15 +146,22 @@ async function run() {
       ctx.fill();
     }
     ctx.restore();
+    // Warm 2.5D rim-glow behind actors to separate foreground cast from background
+    const rim = ctx.createRadialGradient(960, 390, 40, 960, 390, 420);
+    rim.addColorStop(0, 'rgba(254,240,138,0.36)'); rim.addColorStop(0.6, 'rgba(251,146,60,0.14)'); rim.addColorStop(1, 'rgba(0,0,0,0)');
+    ctx.fillStyle = rim; ctx.fillRect(480, 0, 800, 720);
+
     const lg = ctx.createLinearGradient(0, 0, 760, 0);
-    lg.addColorStop(0, 'rgba(10,12,24,0.90)'); lg.addColorStop(0.65, 'rgba(10,12,24,0.60)'); lg.addColorStop(1, 'rgba(10,12,24,0)');
+    lg.addColorStop(0, 'rgba(10,12,24,0.92)'); lg.addColorStop(0.65, 'rgba(10,12,24,0.62)'); lg.addColorStop(1, 'rgba(10,12,24,0)');
     ctx.fillStyle = lg; ctx.fillRect(0, 0, 760, 720);
 
     for (const a of th.actors) {
       const def = PLAN.cast[a.id];
       const spec = toonSpec(def.name, def.role, def.look);
       const sc = a.h / TOON_H;
-      ctx.save(); ctx.translate(a.x, a.y); ctx.scale(sc, sc); ctx.translate(-TOON_W / 2, -TOON_H);
+      ctx.save();
+      ctx.shadowColor = 'rgba(0,0,0,0.52)'; ctx.shadowBlur = 24; ctx.shadowOffsetX = -8; ctx.shadowOffsetY = 10;
+      ctx.translate(a.x, a.y); ctx.scale(sc, sc); ctx.translate(-TOON_W / 2, -TOON_H);
       drawToon(ctx, spec, {
         turn: a.turn ?? 0.8,
         mouthOpen: true,
@@ -270,10 +283,100 @@ const clamp = (v, lo, hi) => Math.max(lo, Math.min(hi, v));
 const lerp = (a, b, u) => a + (b - a) * clamp(u, 0, 1);
 const smooth = (u) => { u = clamp(u, 0, 1); return u * u * (3 - 2 * u); };
 
-function drawBg(ctx, img, zoom = 1.0, panX = 0, panY = 0, shX = 0, shY = 0) {
-  const s = Math.max(W / img.width, H / img.height) * (1.03 * zoom);
-  const dw = img.width * s, dh = img.height * s;
-  ctx.drawImage(img, (W - dw) / 2 + panX * (dw - W) * 0.45 + shX, (H - dh) / 2 + panY * (dh - H) * 0.45 + shY, dw, dh);
+// ---- 2.5D depth, lighting & parallax helpers ----
+function makeBlurredBg(img) {
+  // Pre-render a half-res soft-blurred copy once per scene for zero-overhead per-frame Depth-of-Field
+  const oc = document.createElement('canvas');
+  oc.width = 540; oc.height = 960;
+  const octx = oc.getContext('2d');
+  octx.filter = 'blur(4.5px)';
+  octx.drawImage(img, -12, -12, oc.width + 24, oc.height + 24);
+  return oc;
+}
+function sceneLightingKind(relPath) {
+  const s = String(relPath || '').toLowerCase();
+  if (/(shaadi|pandal|tent|festival)/.test(s)) return 'festive';
+  if (/(room|office|cabin|thana|clinic|hospital|shop|class|kitchen)/.test(s)) return 'indoor';
+  return 'outdoor';
+}
+function drawBg25D(ctx, sharpImg, blurImg, zoom = 1.0, panX = 0, panY = 0, shX = 0, shY = 0, dofAlpha = 0.22) {
+  // Background plane moves at 0.72x camera parallax relative to the foreground stage
+  const bgZoom = 1.035 + (zoom - 1.0) * 0.72;
+  const s = Math.max(W / sharpImg.width, H / sharpImg.height) * bgZoom;
+  const dw = sharpImg.width * s, dh = sharpImg.height * s;
+  const dx = (W - dw) / 2 + panX * (dw - W) * 0.36 + shX * 0.72;
+  const dy = (H - dh) / 2 + panY * (dh - H) * 0.36 + shY * 0.72;
+  ctx.drawImage(sharpImg, dx, dy, dw, dh);
+  if (blurImg && dofAlpha > 0.02) {
+    ctx.save();
+    ctx.globalAlpha = clamp(dofAlpha, 0, 0.82);
+    ctx.drawImage(blurImg, dx, dy, dw, dh);
+    ctx.restore();
+  }
+}
+function drawSceneAtmosphere(ctx, kind, dramatic = 0) {
+  ctx.save();
+  // Ground depth anchor gradient (soft floor shading behind caption band so foreground cast & captions pop)
+  const floorG = ctx.createLinearGradient(0, H * 0.64, 0, H);
+  floorG.addColorStop(0, 'rgba(0,0,0,0)');
+  floorG.addColorStop(0.55, 'rgba(10,12,24,0.12)');
+  floorG.addColorStop(1, 'rgba(8,10,20,0.34)');
+  ctx.fillStyle = floorG; ctx.fillRect(0, H * 0.64, W, H * 0.36);
+
+  // Scene-matched directional light wash
+  if (kind === 'indoor') {
+    const lamp = ctx.createRadialGradient(W * 0.50, H * 0.26, 40, W * 0.50, H * 0.44, 860);
+    lamp.addColorStop(0, 'rgba(255,224,158,0.16)');
+    lamp.addColorStop(0.55, 'rgba(255,200,120,0.05)');
+    lamp.addColorStop(1, 'rgba(12,10,26,0.22)');
+    ctx.fillStyle = lamp; ctx.fillRect(0, 0, W, H);
+  } else if (kind === 'festive') {
+    const fest = ctx.createRadialGradient(W * 0.50, H * 0.30, 50, W * 0.50, H * 0.46, 900);
+    fest.addColorStop(0, 'rgba(253,224,71,0.16)');
+    fest.addColorStop(0.55, 'rgba(244,114,182,0.08)');
+    fest.addColorStop(1, 'rgba(18,8,28,0.22)');
+    ctx.fillStyle = fest; ctx.fillRect(0, 0, W, H);
+  } else {
+    // Outdoor golden key-light from upper-left
+    const sun = ctx.createRadialGradient(W * 0.16, H * 0.12, 30, W * 0.24, H * 0.24, 980);
+    sun.addColorStop(0, 'rgba(255,238,178,0.19)');
+    sun.addColorStop(0.55, 'rgba(255,220,145,0.05)');
+    sun.addColorStop(1, 'rgba(0,0,0,0)');
+    ctx.fillStyle = sun; ctx.fillRect(0, 0, W, H);
+  }
+
+  // Subtle cinematic edge vignette (tightens during dramatic shake / speedlines / close-ups)
+  const vigA = 0.16 + dramatic * 0.22;
+  const vig = ctx.createRadialGradient(W * 0.5, H * 0.48, 340, W * 0.5, H * 0.50, 1080);
+  vig.addColorStop(0, 'rgba(0,0,0,0)');
+  vig.addColorStop(0.70, `rgba(10,12,24,${(vigA * 0.35).toFixed(3)})`);
+  vig.addColorStop(1, `rgba(8,10,20,${vigA.toFixed(3)})`);
+  ctx.fillStyle = vig; ctx.fillRect(0, 0, W, H);
+  ctx.restore();
+}
+// Deterministic foreground depth bokeh / floating air motes (moves at 1.35x camera parallax)
+const FG_MOTES = Array.from({ length: 16 }, (_, i) => ({
+  x: ((i * 197 + 73) % 1080),
+  y: 260 + ((i * 251 + 119) % 1160),
+  r: 3.5 + (i % 4) * 2.2,
+  vx: ((i % 2 === 0 ? 1 : -1) * (6 + (i % 5) * 2.5)),
+  vy: -(5 + (i % 4) * 2.8),
+  ph: i * 1.13,
+}));
+function drawForegroundDepth(ctx, t, panX, kind) {
+  ctx.save();
+  const col = kind === 'festive' ? '254,240,138' : kind === 'indoor' ? '255,228,175' : '255,248,215';
+  for (const m of FG_MOTES) {
+    const mx = ((m.x + t * m.vx + panX * 260) % (W + 80) + (W + 80)) % (W + 80) - 40;
+    const my = 240 + (((m.y + t * m.vy - 240) % 1200) + 1200) % 1200;
+    const a = 0.08 + 0.09 * (0.5 + 0.5 * Math.sin(t * 1.8 + m.ph));
+    const g = ctx.createRadialGradient(mx, my, 0, mx, my, m.r * 2.4);
+    g.addColorStop(0, `rgba(${col},${a.toFixed(3)})`);
+    g.addColorStop(1, `rgba(${col},0)`);
+    ctx.fillStyle = g;
+    ctx.beginPath(); ctx.arc(mx, my, m.r * 2.4, 0, Math.PI * 2); ctx.fill();
+  }
+  ctx.restore();
 }
 function drawSpeedlines(ctx, fi) {
   ctx.save(); const cx = W / 2, cy = H * 0.46, rot = (fi % 6) * 0.045;
@@ -297,8 +400,49 @@ function drawHearts(ctx, t, cx, cy) {
 }
 function drawActor(ctx, id, x, floorY, heightPx, t, seed, opts) {
   const spec = CAST[id];
-  const { turn = 0, gesture = 'none', mood = 'neutral', speaking = false, mouth = 'X', stride = null, blendFrom = null } = opts;
-  ctx.save(); ctx.fillStyle = 'rgba(0,0,0,0.28)'; ctx.beginPath(); ctx.ellipse(x, floorY + 4, heightPx * 0.21, heightPx * 0.036, 0, 0, Math.PI * 2); ctx.fill(); ctx.restore();
+  const {
+    turn = 0, gesture = 'none', mood = 'neutral', speaking = false, mouth = 'X',
+    stride = null, blendFrom = null, energy = 0, focus = 0, lightKind = 'outdoor',
+  } = opts;
+
+  // 2.5D walk step bounce + RMS speech squash-and-stretch (keeps cartoon feel lively & grounded)
+  const walkLift = stride !== null ? Math.abs(Math.sin(stride)) * 11 : 0;
+  const speakBounce = speaking ? energy * 7.5 : 0;
+  const laughBounce = mood === 'laugh' ? Math.abs(Math.sin(t * 9.5 + seed)) * 6 : 0;
+  const liftY = walkLift + speakBounce + laughBounce;
+  const shadowScale = clamp(1 - liftY * 0.008, 0.80, 1.0);
+  const castDx = lightKind === 'indoor' ? -10 : 18;
+
+  // Multi-layer grounded 2.5D shadow: wide directional cast shadow + tight dark contact AO under shoes
+  ctx.save();
+  const castRx = heightPx * 0.26 * shadowScale, castRy = heightPx * 0.048 * shadowScale;
+  const castG = ctx.createRadialGradient(x + castDx, floorY + 8, castRx * 0.08, x + castDx, floorY + 8, castRx);
+  castG.addColorStop(0, 'rgba(8,10,18,0.28)');
+  castG.addColorStop(0.65, 'rgba(8,10,18,0.12)');
+  castG.addColorStop(1, 'rgba(8,10,18,0)');
+  ctx.save(); ctx.translate(x + castDx, floorY + 8); ctx.scale(1, castRy / castRx);
+  ctx.fillStyle = castG; ctx.beginPath(); ctx.arc(0, 0, castRx, 0, Math.PI * 2); ctx.fill();
+  ctx.restore();
+
+  const aoRx = heightPx * 0.165 * shadowScale, aoRy = heightPx * 0.028 * shadowScale;
+  const aoG = ctx.createRadialGradient(x, floorY + 3, aoRx * 0.10, x, floorY + 3, aoRx);
+  aoG.addColorStop(0, 'rgba(0,0,0,0.44)');
+  aoG.addColorStop(0.65, 'rgba(0,0,0,0.18)');
+  aoG.addColorStop(1, 'rgba(0,0,0,0)');
+  ctx.save(); ctx.translate(x, floorY + 3); ctx.scale(1, aoRy / aoRx);
+  ctx.fillStyle = aoG; ctx.beginPath(); ctx.arc(0, 0, aoRx, 0, Math.PI * 2); ctx.fill();
+  ctx.restore();
+
+  // Subtle warm foreground rim-aura behind the active speaker so they read cleanly in 2.5D depth
+  if (focus > 0.08) {
+    const aura = ctx.createRadialGradient(x, floorY - heightPx * 0.56, heightPx * 0.08, x, floorY - heightPx * 0.56, heightPx * 0.42);
+    aura.addColorStop(0, `rgba(255,244,196,${(0.14 * focus).toFixed(3)})`);
+    aura.addColorStop(1, 'rgba(255,244,196,0)');
+    ctx.fillStyle = aura;
+    ctx.beginPath(); ctx.arc(x, floorY - heightPx * 0.56, heightPx * 0.42, 0, Math.PI * 2); ctx.fill();
+  }
+  ctx.restore();
+
   let g = gestureArms(gesture, t, seed);
   if (blendFrom && blendFrom.w < 1) {
     // ease the arms from the previous gesture instead of snapping (talk <-> listen, act changes)
@@ -318,10 +462,19 @@ function drawActor(ctx, id, x, floorY, heightPx, t, seed, opts) {
     shut: autoBlink(t, seed), lead, back, head, mood, hop: 0, forward: 0, stride, gesture,
   };
   const scale = heightPx / TOON_H;
-  // idle breathing: a slight vertical squash from the feet, so standing characters are never frozen
+  // Idle breathing + expressive squash-and-stretch on speech peaks / laughs / shock
   const breathe = stride === null ? 1 + 0.009 * Math.sin(t * 2.3 + seed * 3.1) : 1;
-  ctx.save(); ctx.translate(x, floorY); ctx.scale(scale, scale * breathe); ctx.translate(-TOON_W / 2, -TOON_H);
-  drawToon(ctx, spec, pose); ctx.restore();
+  const sq = (speaking ? energy * 0.032 : 0) + (mood === 'laugh' ? Math.sin(t * 14 + seed) * 0.015 : 0);
+  const sx = scale * (1 - sq * 0.65);
+  const sy = scale * breathe * (1 + sq);
+  const lean = stride !== null ? (turn >= 0 ? 0.028 : -0.028) : (mood === 'shock' ? Math.sin(t * 36) * 0.018 : 0);
+  ctx.save();
+  ctx.translate(x, floorY - liftY);
+  if (lean) ctx.rotate(lean);
+  ctx.scale(sx, sy);
+  ctx.translate(-TOON_W / 2, -TOON_H);
+  drawToon(ctx, spec, pose);
+  ctx.restore();
 }
 function popSticker(ctx, img, t, t0, t1, cx = 540, cy = 345, tiltDeg = -3) {
   if (!img || t < t0 || t > t1) return;
@@ -393,9 +546,23 @@ function smoothTurn(a, act, ai, t) {
   return n ? sum / n : (a.turn ?? 0.8);
 }
 
+function smoothSpeakFocus(id, t) {
+  // Smooth 0..1 foreground depth weight when this actor is speaking (no abrupt scale pops)
+  let sum = 0;
+  for (let k = 0; k < 6; k++) {
+    const s = speechAt(t - k * 0.042, 0.1);
+    if (s.speaker === id) sum += 1;
+  }
+  return smooth(sum / 6);
+}
+
 async function run() {
-  const bgs = {};
-  for (const [k, rel] of Object.entries(PLAN.scenes)) bgs[k] = await loadImg('/asset/' + rel);
+  const bgs = {}, bgsBlur = {}, bgKinds = {};
+  for (const [k, rel] of Object.entries(PLAN.scenes)) {
+    bgs[k] = await loadImg('/asset/' + rel);
+    bgsBlur[k] = makeBlurredBg(bgs[k]);
+    bgKinds[k] = sceneLightingKind(rel);
+  }
   const topBanner = await loadImg('/ov/top_banner.png');
   const capImgs = [];
   for (let i = 0; i < PLAN.captions.length; i++) capImgs.push(await loadImg(`/ov/cap_${String(i).padStart(3, '0')}.png`));
@@ -411,24 +578,39 @@ async function run() {
     const span = Math.max(0.1, act.end - act.start);
     const u = clamp((t - act.start) / span, 0, 1);
 
-    let shX = 0, shY = 0;
+    let shX = 0, shY = 0, shaking = false;
     if (act.shake && (act.shake === true || (t >= act.shake[0] && t <= act.shake[1]))) {
+      shaking = true;
       const amp = act.shakeAmp || 9;
       shX = Math.sin(t * 72) * amp; shY = Math.cos(t * 64) * (amp * 0.75);
     }
-    drawBg(ctx, bgs[act.bg], lerp(act.zoom0 ?? 1.01, act.zoom1 ?? 1.08, smooth(u)), lerp(act.pan0 ?? -0.08, act.pan1 ?? 0.08, u), 0, shX, shY);
+    const speeding = Boolean(act.speedlines && (act.speedlines === true || (t >= act.speedlines[0] && t <= act.speedlines[1])));
+    const camZoom = lerp(act.zoom0 ?? 1.01, act.zoom1 ?? 1.08, smooth(u));
+    const camPanX = lerp(act.pan0 ?? -0.08, act.pan1 ?? 0.08, u);
+    const lightKind = bgKinds[act.bg] || 'outdoor';
+    const dramatic = clamp((shaking ? 0.65 : 0) + (speeding ? 0.55 : 0) + clamp((camZoom - 1.08) * 3, 0, 0.35), 0, 1);
+    const dofAlpha = clamp(0.24 + (camZoom - 1.0) * 1.6 + dramatic * 0.38, 0.22, 0.74);
+
+    drawBg25D(ctx, bgs[act.bg], bgsBlur[act.bg], camZoom, camPanX, 0, shX, shY, dofAlpha);
+    drawSceneAtmosphere(ctx, lightKind, dramatic);
     if (act.nightTint) { ctx.fillStyle = 'rgba(10,18,45,0.26)'; ctx.fillRect(0, 0, W, H); }
-    if (act.speedlines && (act.speedlines === true || (t >= act.speedlines[0] && t <= act.speedlines[1]))) drawSpeedlines(ctx, fi);
+    if (speeding) drawSpeedlines(ctx, fi);
     if (act.hearts) drawHearts(ctx, t, 540, 840);
 
+    // Collect all actors (leaving + active) and draw back-to-front by floorY (true 2.5D painter Z-order)
     const ix = actIndexAt(t), prevAct = linked(ix), dt = t - act.start;
-    // actors leaving at this act change walk out to the nearest edge instead of vanishing
+    const energy = clamp((rms - 0.05) * 4.2, 0, 1);
+    const drawList = [];
+
     if (prevAct && dt < WALK_T) {
       (prevAct.actors || []).forEach((p, pi) => {
         if ((act.actors || []).some((c) => c.id === p.id)) return;
         const from = placed(p, prevAct, pi, prevAct.end - 0.001), edge = from.x < 540 ? -300 : W + 300, w = smooth(dt / WALK_T);
-        drawActor(ctx, p.id, lerp(from.x, edge, w), from.y, from.h, t, (p.seed ?? (pi + 1) * 1.7),
-          { turn: edge < from.x ? -0.85 : 0.85, mood: p.mood || 'neutral', gesture: 'none', speaking: false, mouth: 'X', stride: t * 11 + pi });
+        drawList.push({
+          id: p.id, x: lerp(from.x, edge, w), y: from.y - 8, h: from.h * 0.985,
+          seed: (p.seed ?? (pi + 1) * 1.7),
+          opts: { turn: edge < from.x ? -0.85 : 0.85, mood: p.mood || 'neutral', gesture: 'none', speaking: false, mouth: 'X', stride: t * 11 + pi, energy: 0, focus: 0, lightKind },
+        });
       });
     }
     for (let ai = 0; ai < (act.actors || []).length; ai++) {
@@ -453,6 +635,14 @@ async function run() {
         }
       }
       const speaking = sp.speaker === a.id;
+      const focus = smoothSpeakFocus(a.id, t);
+      // 2.5D depth staging: active speaker subtly steps forward (+12 px floorY, +4% scale) while listeners sit slightly back
+      const multi = (act.actors || []).length > 1;
+      const depthShiftY = multi ? lerp(-5, 12, focus) : 0;
+      const depthScale = multi ? lerp(0.985, 1.042, focus) : 1.0;
+      y = Math.min(1482, y + depthShiftY);
+      h = h * depthScale;
+
       const mood = speaking && a.speakMood ? a.speakMood : (a.mood || 'neutral');
       const gesture = speaking && a.speakGesture ? a.speakGesture : (a.gesture || 'none');
       let stride = null;
@@ -462,8 +652,27 @@ async function run() {
       }
       if (walking && stride === null) stride = t * 11 + ai;
       const blendFrom = stride === null ? gestureBlend(a.id, t, gesture) : null;
-      drawActor(ctx, a.id, x, y, h, t, (a.seed ?? (ai + 1) * 1.7), { turn, mood, gesture, speaking, mouth: sp.shape, stride, blendFrom });
+      drawList.push({
+        id: a.id, x, y, h, seed: (a.seed ?? (ai + 1) * 1.7),
+        opts: { turn, mood, gesture, speaking, mouth: sp.shape, stride, blendFrom, energy: speaking ? energy : 0, focus, lightKind },
+      });
     }
+
+    // 2.5D stage plane parallax transform (pivoted at floor center so feet stay cleanly above captions)
+    drawList.sort((a, b) => a.y - b.y);
+    const stageZoom = 1.0 + (camZoom - 1.0) * 0.42;
+    const stagePanX = camPanX * 175;
+    ctx.save();
+    ctx.translate(W / 2 + stagePanX + shX, 1468 + shY);
+    ctx.scale(stageZoom, stageZoom);
+    ctx.translate(-W / 2, -1468);
+    for (const item of drawList) {
+      drawActor(ctx, item.id, item.x, item.y, item.h, t, item.seed, item.opts);
+    }
+    ctx.restore();
+
+    // Foreground depth motes (1.35x parallax layer in front of characters, behind UI chrome)
+    drawForegroundDepth(ctx, t, camPanX, lightKind);
 
     for (const s of (act.stickers || [])) {
       popSticker(ctx, stks[s.id], t, s.t0, s.t1, s.cx ?? 540, s.cy ?? 345, s.tilt ?? -3);

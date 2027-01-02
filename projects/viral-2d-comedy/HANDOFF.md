@@ -50,10 +50,11 @@ episodes) are rendered and waiting for upload** (2027-03-22 → 2027-09-23); eve
 
 All 186 queued episodes (EP-83–268) have the upgraded real CC0 comedy audio mix (EP-73–220 were remixed cleanly from
 `verify/nosfx/` on 2027-01-01: voice levelling toward −16 dB, outdoor/indoor/crowd ambience beds, clean punchline, and
-alternating audience laughs — no old devotional gongs left). EP-83–220 still use the earlier video layout
-(pre-smooth-motion / pre-centred slots) and could optionally be re-rendered before upload. EP-221–268 have the full
-new smooth-motion + centred-slot video layout and upgraded audio, all QA-checked (`_sheets/thumbs32–39.jpg`,
-`qa32–39.jpg`).
+alternating audience laughs — no old devotional gongs left). On **2027-01-02**, `renderer/render_viral_episode.py` was
+upgraded to **Smooth-2.5D** (pre-cached background DoF blur, multi-plane parallax, speaker foreground depth + Z-order,
+feathered cast+contact floor shadows, RMS squash-and-stretch + walk bob, scene-aware lighting, and 2.5D thumbnails).
+**EP-83** was re-rendered and verified in 2.5D (with CC0 SFX remixed); EP-84–268 can optionally be re-rendered in 2.5D
+before upload, and all future episodes (EP-269+) automatically render in 2.5D.
 
 **Source pool: used up again.** All 750 Shorts in `source_pool/all_shorts.txt` have been checked (603 ids in
 `used_ids.txt`). Of the 4 newly uploaded Shorts added on 2027-01-01, `knM3mEleplA` became **EP-268** (*Rapper Boyfriend

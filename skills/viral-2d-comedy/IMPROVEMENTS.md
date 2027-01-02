@@ -3,6 +3,30 @@
 Owner's rule: every batch must improve something in how the videos are made. Read this before a batch; add a dated
 line after it (newest first). Say what changed, where, and why.
 
+## 2027-01-02 (Smooth-2.5D renderer & thumbnail upgrade)
+
+Video (2.5D depth, lighting & motion)
+- **Upgraded `renderer/render_viral_episode.py` from flat 2D to Smooth-2.5D** (100% backwards-compatible with every
+  existing `episode_plan.json` and spec, zero extra assets, ₹0 API cost):
+  - **Pre-cached background Depth-of-Field (DoF):** each scene blurs once at startup into an offscreen half-res canvas
+    (`blur(4.5px)`), blended smoothly per frame (stronger on close-up zooms, shakes, and speedlines) for zero-overhead
+    foreground/background separation.
+  - **Multi-plane 2.5D camera parallax:** background plane pans/zooms at `0.72×`, stage plane moves in the same
+    direction at `1.0×` (pivoted on the floor line so feet never touch the caption box), and 16 soft foreground air
+    motes drift at `1.35×`.
+  - **Speaker foreground depth focus & Z-ordering:** all visible actors sort back-to-front by `floorY`; the active
+    speaker smoothly eases forward (`+12 px` depth, `+4.2%` scale, subtle warm rim-aura) while listeners recede slightly.
+  - **Two-layer feathered floor shadows:** replaced the single flat dark oval with a wide directional cast shadow +
+    tight ambient-occlusion shoe contact shadow that narrows as characters bounce or walk.
+  - **Lively cartoon physics:** RMS speech squash-and-stretch + bounce, laugh bounce, shock quiver, and walking step
+    bob + subtle forward lean so walks don't skate horizontally.
+  - **Scene-aware atmospheric lighting:** outdoor golden upper-left sunlight wash, indoor warm overhead lamp glow,
+    festive shaadi tint, subtle bottom floor gradient for caption contrast, and dynamic dramatic edge vignette.
+  - **2.5D 16:9 Thumbnails:** blurred DoF background (`blur(3px)`), warm rim-glow behind actors, and character drop
+    shadows so foreground cast pops cleanly off the backdrop.
+- **Verified on `EP-83`** (`ep83_kisse_byah_8YlHt21pJc0`, 69.4 s, try 1 OK + CC0 SFX remix) with side-by-side
+  before/after inspection of thumbnail and 16-frame QA sheet: cleaner depth pop, zero clipping or overlap.
+
 ## 2027-01-01 (EP-268 + EP-73 to EP-82 YouTube schedule)
 
 Generation
@@ -198,8 +222,8 @@ Sound
 
 ## Ideas not done yet
 
-- Optional video re-render of still-local EP-83–220 with the newer smooth character motion and centred 2/3-person
-  slots (their audio is already upgraded to the latest CC0 comedy mix + ambience + voice levelling).
+- Optional video re-render of still-local EP-84–268 with the new Smooth-2.5D renderer (EP-83 is already upgraded and
+  verified in 2.5D; all queued episodes already have the upgraded CC0 comedy audio mix).
 - A classroom background scene for teacher/student clips (now the courtyard or chowk stands in), and a shop/market scene.
 - A colour-covered look for a character after Holi (the cast look can't change mid-episode yet).
 - A phone-call look: an off-screen caller's voice could get a light telephone EQ (needs a per-act flag in the spec).
