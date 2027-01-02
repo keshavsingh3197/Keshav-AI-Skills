@@ -1,0 +1,1749 @@
+[
+ {
+  "dir": "ep235_report_tv_ac_96PUH2bNMyU",
+  "n": 235,
+  "slug": "ep235_report_tv_ac",
+  "banner": "रिपोर्ट में TV आई? AC क्यों ना लाया! 📺😂",
+  "scene": "scenes/ep01_jijaji/place - House Aangan Courtyard.png",
+  "cast": {
+   "naveen": [
+    "Naveen",
+    "raccoon",
+    "गर्मी से परेशान पापा",
+    "#2563eb",
+    "blue vest, towel on shoulder"
+   ],
+   "chintu": [
+    "Chintu",
+    "tree-kid",
+    "रिपोर्ट वाला चिंटू",
+    "#16a34a",
+    "school uniform, bag"
+   ]
+  },
+  "captions": [
+   [
+    0.3,
+    3.7,
+    "chintu",
+    "पापा! पापा! 🏃"
+   ],
+   [
+    3.84,
+    5.5,
+    "chintu",
+    "पापा, मेरी रिपोर्ट आ गई! 📄"
+   ],
+   [
+    5.6,
+    7.25,
+    "naveen",
+    "क्या आया रिपोर्ट में? 🤔"
+   ],
+   [
+    7.36,
+    8.3,
+    "chintu",
+    "टीवी आई है! 📺"
+   ],
+   [
+    8.4,
+    11.9,
+    "naveen",
+    "अरे नालायक! एसी ना ला सका? गर्मी बहुत पड़ रही है! 🥵"
+   ],
+   [
+    12.0,
+    16.57,
+    "outro",
+    "हाहाहा!! रिपोर्ट में TV… पापा को चाहिए AC!! 😂❄️"
+   ]
+  ],
+  "stickers": [
+   [
+    "stk_report",
+    "रिपोर्ट कार्ड 📄",
+    "#16a34a",
+    "#ffffff"
+   ],
+   [
+    "stk_tv",
+    "TV आई! 📺",
+    "#2563eb",
+    "#ffffff"
+   ],
+   [
+    "stk_ac",
+    "AC कहां है?! ❄️",
+    "#dc2626",
+    "#ffffff"
+   ]
+  ],
+  "acts": [
+   {
+    "t": [
+     0.0,
+     5.6
+    ],
+    "who": [
+     [
+      "naveen",
+      "neutral",
+      "neutral",
+      "think",
+      "think"
+     ],
+     [
+      "chintu",
+      "happy",
+      "happy",
+      "wave",
+      "wave"
+     ]
+    ],
+    "stk": [
+     [
+      "stk_report",
+      3.9,
+      5.5
+     ]
+    ]
+   },
+   {
+    "t": [
+     5.6,
+     8.4
+    ],
+    "who": [
+     [
+      "naveen",
+      "surprised",
+      "surprised",
+      "think",
+      "explain"
+     ],
+     [
+      "chintu",
+      "happy",
+      "happy",
+      "nod",
+      "explain"
+     ]
+    ],
+    "z": [
+     1.03,
+     1.1
+    ],
+    "stk": [
+     [
+      "stk_tv",
+      7.4,
+      8.3
+     ]
+    ]
+   },
+   {
+    "t": [
+     8.4,
+     12.0
+    ],
+    "who": [
+     [
+      "naveen",
+      "angry",
+      "angry",
+      "point",
+      "slap-swing"
+     ],
+     [
+      "chintu",
+      "shock",
+      "shock",
+      "cower",
+      "cower"
+     ]
+    ],
+    "z": [
+     1.05,
+     1.14
+    ],
+    "shake": [
+     8.5,
+     9.1
+    ],
+    "stk": [
+     [
+      "stk_ac",
+      8.7,
+      11.8
+     ]
+    ]
+   },
+   {
+    "t": [
+     12.0,
+     16.625
+    ],
+    "who": [
+     [
+      "naveen",
+      "angry",
+      "angry",
+      "hands-on-hips",
+      "hands-on-hips"
+     ],
+     [
+      "chintu",
+      "sad",
+      "sad",
+      "facepalm",
+      "facepalm"
+     ]
+    ],
+    "speedlines": true
+   }
+  ],
+  "sfx": [
+   [
+    "trombone",
+    8.5,
+    1.8,
+    -17
+   ]
+  ],
+  "thumb": {
+   "lines": [
+    "रिपोर्ट में",
+    "TV आई!",
+    "AC कहां है? ❄️"
+   ],
+   "badge": "पापा की गर्मी 😂",
+   "actors": [
+    [
+     "naveen",
+     "angry",
+     "point"
+    ],
+    [
+     "chintu",
+     "shock",
+     "cower"
+    ]
+   ]
+  },
+  "title": "Report Mein TV Aayi, AC Kyun Nahi? 😂📺 | Viral 2D Comedy EP-235 #shorts #funny",
+  "desc": "चिंटू: पापा, मेरी रिपोर्ट में टीवी आई है! 📺\nगर्मी से परेशान पापा: एसी ना ला सका?! 🥵😂\n\n⏱️ Comedy Beats:\n0:00 पापा पापा 🏃\n0:03 रिपोर्ट आ गई 📄\n0:07 TV आई 📺\n0:08 AC कहां ❄️\n\n🎨 Viral Squad 2D Comedy Series ({TAG}) — Subscribe for Daily Viral Comedy Shorts!\n\n#shorts #funny #comedy #2danimation #desicomedy #naveencomedy #report #papa #indiananimation #hindicomedy #viral",
+  "tags": [
+   "report card comedy hindi",
+   "papa beta comedy",
+   "school comedy",
+   "desi 2d comedy shorts",
+   "hindi cartoon comedy",
+   "funny hindi animation",
+   "viral comedy animation 2027"
+  ],
+  "base": "Ep235_ViralSquad_Report_Tv_Ac_Toon2D"
+ },
+ {
+  "dir": "ep236_gf_do_bacche_ATBu0MKEiaY",
+  "n": 236,
+  "slug": "ep236_gf_do_bacche",
+  "banner": "बेबी, एक मिनट… दो बच्चे बुला रहे! 📞😂",
+  "scene": "scenes/expansion/place - Desi Charpai Room.png",
+  "cast": {
+   "priya": [
+    "Priya",
+    "woman",
+    "फ़ोन वाली प्रिया",
+    "#db2777",
+    "pink suit, phone"
+   ],
+   "pati": [
+    "Pati",
+    "elder",
+    "घर वाला पति",
+    "#854d0e",
+    "brown kurta, moustache"
+   ],
+   "naveen": [
+    "Naveen",
+    "raccoon",
+    "भोला बॉयफ्रेंड नवीन",
+    "#ea580c",
+    "orange shirt, phone"
+   ]
+  },
+  "captions": [
+   [
+    0.08,
+    2.4,
+    "priya",
+    "हेलो बेबी! आज तुमने खाना नहीं खाया? 📞"
+   ],
+   [
+    2.48,
+    5.2,
+    "priya",
+    "तो मैं भी नहीं खाऊंगी! 🥺"
+   ],
+   [
+    6.56,
+    8.9,
+    "pati",
+    "ओए! इधर को सुन! 😠"
+   ],
+   [
+    9.04,
+    12.6,
+    "priya",
+    "बाबू एक मिनट रुको… दो बच्चे बुला रहे हैं! 👶👶"
+   ],
+   [
+    13.36,
+    15.0,
+    "naveen",
+    "बाप रे! नहीं… नहीं… नहीं! 😱"
+   ],
+   [
+    15.1,
+    16.51,
+    "outro",
+    "हाहाहा!! बेबी के तो पहले से दो बच्चे हैं!! 😂📞"
+   ]
+  ],
+  "stickers": [
+   [
+    "stk_call",
+    "बेबी कॉलिंग 📞",
+    "#db2777",
+    "#ffffff"
+   ],
+   [
+    "stk_oye",
+    "ओए! 😠",
+    "#854d0e",
+    "#ffffff"
+   ],
+   [
+    "stk_2",
+    "2 बच्चे 👶👶",
+    "#f59e0b",
+    "#111827"
+   ]
+  ],
+  "acts": [
+   {
+    "t": [
+     0.0,
+     6.56
+    ],
+    "who": [
+     [
+      "priya",
+      "happy",
+      "happy",
+      "nod",
+      "explain"
+     ]
+    ],
+    "hearts": true,
+    "stk": [
+     [
+      "stk_call",
+      0.3,
+      5.0
+     ]
+    ]
+   },
+   {
+    "t": [
+     6.56,
+     13.36
+    ],
+    "who": [
+     [
+      "priya",
+      "awkward",
+      "awkward",
+      "shrug",
+      "explain"
+     ],
+     [
+      "pati",
+      "angry",
+      "angry",
+      "hands-on-hips",
+      "point"
+     ]
+    ],
+    "z": [
+     1.03,
+     1.1
+    ],
+    "stk": [
+     [
+      "stk_oye",
+      6.7,
+      8.8
+     ],
+     [
+      "stk_2",
+      9.4,
+      12.5
+     ]
+    ]
+   },
+   {
+    "t": [
+     13.36,
+     15.1
+    ],
+    "who": [
+     [
+      "naveen",
+      "shock",
+      "shock",
+      "cower",
+      "cower"
+     ]
+    ],
+    "bg": "scenes/ep01_jijaji/place - Village Gali.png",
+    "z": [
+     1.06,
+     1.16
+    ],
+    "shake": [
+     13.4,
+     14.0
+    ]
+   },
+   {
+    "t": [
+     15.1,
+     16.556
+    ],
+    "who": [
+     [
+      "naveen",
+      "sad",
+      "sad",
+      "facepalm",
+      "facepalm"
+     ]
+    ],
+    "bg": "scenes/ep01_jijaji/place - Village Gali.png",
+    "speedlines": true
+   }
+  ],
+  "sfx": [
+   [
+    "phone",
+    0.0,
+    1.2,
+    -18
+   ],
+   [
+    "gasp",
+    13.36,
+    1.0,
+    -14
+   ]
+  ],
+  "thumb": {
+   "lines": [
+    "बेबी, एक मिनट…",
+    "दो बच्चे",
+    "बुला रहे! 👶👶"
+   ],
+   "badge": "बॉयफ्रेंड हैरान 😂",
+   "actors": [
+    [
+     "priya",
+     "awkward",
+     "shrug"
+    ],
+    [
+     "naveen",
+     "shock",
+     "cower"
+    ]
+   ]
+  },
+  "title": "Baby Ek Minute, Do Bacche Bula Rahe! 😂📞 | Viral 2D Comedy EP-236 #shorts #funny",
+  "desc": "प्रिया: बेबी, तुमने खाना ना खाया तो मैं भी ना खाऊंगी! 🥺\nफिर: बाबू एक मिनट… दो बच्चे बुला रहे हैं! 👶👶😂\n\n⏱️ Comedy Beats:\n0:00 बेबी कॉलिंग 📞\n0:06 ओए 😠\n0:09 दो बच्चे 👶\n0:13 बाप रे 😱\n\n🎨 Viral Squad 2D Comedy Series ({TAG}) — Subscribe for Daily Viral Comedy Shorts!\n\n#shorts #funny #comedy #2danimation #desicomedy #naveencomedy #girlfriend #phone #indiananimation #hindicomedy #viral",
+  "tags": [
+   "girlfriend comedy hindi",
+   "phone call comedy",
+   "boyfriend girlfriend jokes",
+   "desi 2d comedy shorts",
+   "hindi cartoon comedy",
+   "funny hindi animation",
+   "viral comedy animation 2027"
+  ],
+  "base": "Ep236_ViralSquad_Gf_Do_Bacche_Toon2D"
+ },
+ {
+  "dir": "ep237_hawa_kam_saas__SVIq81bsAM",
+  "n": 237,
+  "slug": "ep237_hawa_kam_saas",
+  "banner": "बाइक में हवा कम? तेरी सांस तो आ रही है! 🏍️😂",
+  "scene": "scenes/ep01_jijaji/place - House Aangan Courtyard.png",
+  "cast": {
+   "naveen": [
+    "Naveen",
+    "raccoon",
+    "बहानेबाज़ पति नवीन",
+    "#2563eb",
+    "blue kurta"
+   ],
+   "biwi": [
+    "Biwi",
+    "woman",
+    "मायके वाली बीवी",
+    "#db2777",
+    "pink saree"
+   ]
+  },
+  "captions": [
+   [
+    0.32,
+    1.6,
+    "biwi",
+    "अजी सुनो जी! 👋"
+   ],
+   [
+    1.68,
+    3.5,
+    "biwi",
+    "रिश्तेदार आ रहे हैं, उन्हें ले आइयो जाके! 🚶"
+   ],
+   [
+    3.6,
+    6.4,
+    "naveen",
+    "मैं ना जा रहा! मोटरसाइकिल में हवा कम हो रही है! 🏍️"
+   ],
+   [
+    6.56,
+    8.9,
+    "biwi",
+    "जी, अब कैसे आएगी मेरी मम्मी? 😟"
+   ],
+   [
+    9.04,
+    10.7,
+    "naveen",
+    "अरे, तेरी सांस आ रही है ना? 😏"
+   ],
+   [
+    10.8,
+    12.4,
+    "biwi",
+    "हां… 🤔"
+   ],
+   [
+    12.5,
+    17.2,
+    "outro",
+    "हाहाहा!! हवा कम है? तो फूंक मार के भर दे!! 😂🏍️"
+   ]
+  ],
+  "stickers": [
+   [
+    "stk_rishte",
+    "रिश्तेदार आ रहे 🚶",
+    "#f59e0b",
+    "#111827"
+   ],
+   [
+    "stk_hawa",
+    "हवा कम 🛞",
+    "#2563eb",
+    "#ffffff"
+   ],
+   [
+    "stk_saans",
+    "सांस से भर! 💨",
+    "#16a34a",
+    "#ffffff"
+   ]
+  ],
+  "acts": [
+   {
+    "t": [
+     0.0,
+     3.6
+    ],
+    "who": [
+     [
+      "naveen",
+      "neutral",
+      "neutral",
+      "think",
+      "think"
+     ],
+     [
+      "biwi",
+      "happy",
+      "happy",
+      "wave",
+      "explain"
+     ]
+    ],
+    "stk": [
+     [
+      "stk_rishte",
+      1.8,
+      3.5
+     ]
+    ]
+   },
+   {
+    "t": [
+     3.6,
+     9.04
+    ],
+    "who": [
+     [
+      "naveen",
+      "awkward",
+      "happy",
+      "shrug",
+      "explain"
+     ],
+     [
+      "biwi",
+      "sad",
+      "sad",
+      "plead",
+      "plead"
+     ]
+    ],
+    "z": [
+     1.03,
+     1.1
+    ],
+    "stk": [
+     [
+      "stk_hawa",
+      3.9,
+      6.3
+     ]
+    ]
+   },
+   {
+    "t": [
+     9.04,
+     12.5
+    ],
+    "who": [
+     [
+      "naveen",
+      "happy",
+      "happy",
+      "point",
+      "point"
+     ],
+     [
+      "biwi",
+      "surprised",
+      "surprised",
+      "think",
+      "think"
+     ]
+    ],
+    "z": [
+     1.05,
+     1.14
+    ],
+    "stk": [
+     [
+      "stk_saans",
+      9.3,
+      12.3
+     ]
+    ]
+   },
+   {
+    "t": [
+     12.5,
+     17.252
+    ],
+    "who": [
+     [
+      "naveen",
+      "laugh",
+      "laugh",
+      "laugh",
+      "laugh"
+     ],
+     [
+      "biwi",
+      "angry",
+      "angry",
+      "hands-on-hips",
+      "hands-on-hips"
+     ]
+    ],
+    "speedlines": true
+   }
+  ],
+  "sfx": [
+   [
+    "boing",
+    9.1,
+    0.8,
+    -18
+   ]
+  ],
+  "thumb": {
+   "lines": [
+    "बाइक में",
+    "हवा कम!",
+    "तेरी सांस है ना? 💨"
+   ],
+   "badge": "पति का बहाना 😂",
+   "actors": [
+    [
+     "naveen",
+     "happy",
+     "point"
+    ],
+    [
+     "biwi",
+     "surprised",
+     "think"
+    ]
+   ]
+  },
+  "title": "Bike Mein Hawa Kam? Teri Saans To Aa Rahi! 😂🏍️ | Viral 2D Comedy EP-237 #shorts #funny",
+  "desc": "बीवी: रिश्तेदार आ रहे हैं, ले आओ! 🚶\nपति: बाइक में हवा कम है… पर तेरी सांस तो आ रही है ना? 💨😂\n\n⏱️ Comedy Beats:\n0:00 रिश्तेदार 🚶\n0:03 हवा कम 🛞\n0:06 मम्मी कैसे आएगी 😟\n0:09 सांस आ रही 💨\n\n🎨 Viral Squad 2D Comedy Series ({TAG}) — Subscribe for Daily Viral Comedy Shorts!\n\n#shorts #funny #comedy #2danimation #desicomedy #naveencomedy #husbandwife #bike #indiananimation #hindicomedy #viral",
+  "tags": [
+   "husband wife comedy hindi",
+   "bike comedy",
+   "sasural comedy",
+   "desi 2d comedy shorts",
+   "hindi cartoon comedy",
+   "funny hindi animation",
+   "viral comedy animation 2027"
+  ],
+  "base": "Ep237_ViralSquad_Hawa_Kam_Saas_Toon2D"
+ },
+ {
+  "dir": "ep238_bhains_ka_daam__nH192g7iWc",
+  "n": 238,
+  "slug": "ep238_bhains_ka_daam",
+  "banner": "इस घर का मर्द मैं हूं… पर दाम बीवी बताएगी! 🐃😂",
+  "scene": "scenes/ep01_jijaji/place - Village Gali.png",
+  "cast": {
+   "naveen": [
+    "Naveen",
+    "raccoon",
+    "ख़रीदार नवीन",
+    "#16a34a",
+    "green shirt, cap"
+   ],
+   "amma": [
+    "Amma",
+    "woman",
+    "भैंस वाली अम्मा",
+    "#9333ea",
+    "purple saree, dupatta"
+   ],
+   "tau": [
+    "Tau",
+    "elder",
+    "घर का मर्द ताऊ",
+    "#854d0e",
+    "white dhoti, turban"
+   ]
+  },
+  "captions": [
+   [
+    0.56,
+    1.6,
+    "naveen",
+    "राम राम अम्मा! 🙏"
+   ],
+   [
+    1.68,
+    2.7,
+    "amma",
+    "राम राम भैया! 🙏"
+   ],
+   [
+    2.8,
+    3.9,
+    "naveen",
+    "भैंस बेच रही हो? 🐃"
+   ],
+   [
+    4.0,
+    5.2,
+    "amma",
+    "हां भैया, बेच रहे हैं! 👍"
+   ],
+   [
+    5.28,
+    6.2,
+    "naveen",
+    "कितने की? 💰"
+   ],
+   [
+    6.32,
+    7.3,
+    "tau",
+    "ओए! ✋"
+   ],
+   [
+    7.44,
+    10.0,
+    "tau",
+    "इस घर का मर्द मैं हूं! मुझसे बात कर! 💪"
+   ],
+   [
+    10.08,
+    11.5,
+    "tau",
+    "…तुम ही बता दो, कितने की? 😅"
+   ],
+   [
+    11.6,
+    14.3,
+    "amma",
+    "बता रही, बता! कितने की देवे? 😏"
+   ],
+   [
+    14.4,
+    17.18,
+    "outro",
+    "हाहाहा!! घर का मर्द… दाम बीवी से पूछे!! 😂🐃"
+   ]
+  ],
+  "stickers": [
+   [
+    "stk_bhains",
+    "भैंस बिकाऊ 🐃",
+    "#9333ea",
+    "#ffffff"
+   ],
+   [
+    "stk_mard",
+    "घर का मर्द 💪",
+    "#854d0e",
+    "#ffffff"
+   ],
+   [
+    "stk_daam",
+    "दाम? बीवी से पूछो 😅",
+    "#f59e0b",
+    "#111827"
+   ]
+  ],
+  "acts": [
+   {
+    "t": [
+     0.0,
+     6.32
+    ],
+    "who": [
+     [
+      "naveen",
+      "happy",
+      "happy",
+      "wave",
+      "explain"
+     ],
+     [
+      "amma",
+      "happy",
+      "happy",
+      "nod",
+      "explain"
+     ]
+    ],
+    "stk": [
+     [
+      "stk_bhains",
+      2.9,
+      6.1
+     ]
+    ]
+   },
+   {
+    "t": [
+     6.32,
+     10.08
+    ],
+    "who": [
+     [
+      "naveen",
+      "surprised",
+      "surprised",
+      "think",
+      "think"
+     ],
+     [
+      "amma",
+      "neutral",
+      "neutral",
+      "nod",
+      "nod"
+     ],
+     [
+      "tau",
+      "angry",
+      "angry",
+      "hands-on-hips",
+      "point"
+     ]
+    ],
+    "z": [
+     1.03,
+     1.1
+    ],
+    "shake": [
+     6.4,
+     7.0
+    ],
+    "stk": [
+     [
+      "stk_mard",
+      7.6,
+      9.9
+     ]
+    ]
+   },
+   {
+    "t": [
+     10.08,
+     14.4
+    ],
+    "who": [
+     [
+      "naveen",
+      "awkward",
+      "awkward",
+      "shrug",
+      "shrug"
+     ],
+     [
+      "amma",
+      "happy",
+      "happy",
+      "hands-on-hips",
+      "point"
+     ],
+     [
+      "tau",
+      "awkward",
+      "awkward",
+      "plead",
+      "plead"
+     ]
+    ],
+    "z": [
+     1.05,
+     1.13
+    ],
+    "stk": [
+     [
+      "stk_daam",
+      10.3,
+      14.2
+     ]
+    ]
+   },
+   {
+    "t": [
+     14.4,
+     17.229
+    ],
+    "who": [
+     [
+      "naveen",
+      "laugh",
+      "laugh",
+      "laugh",
+      "laugh"
+     ],
+     [
+      "tau",
+      "awkward",
+      "awkward",
+      "facepalm",
+      "facepalm"
+     ]
+    ],
+    "speedlines": true
+   }
+  ],
+  "sfx": [
+   [
+    "trombone",
+    10.1,
+    1.8,
+    -17
+   ]
+  ],
+  "thumb": {
+   "lines": [
+    "इस घर का",
+    "मर्द मैं हूं!",
+    "दाम? बीवी से 😅"
+   ],
+   "badge": "ताऊ की मर्दानगी 😂",
+   "actors": [
+    [
+     "tau",
+     "awkward",
+     "plead"
+    ],
+    [
+     "amma",
+     "happy",
+     "hands-on-hips"
+    ]
+   ]
+  },
+  "title": "Is Ghar Ka Mard Main Hoon… Daam Biwi Batayegi! 😂🐃 | Viral 2D Comedy EP-238 #shorts #funny",
+  "desc": "नवीन भैंस का दाम पूछे तो ताऊ बोले — इस घर का मर्द मैं हूं, मुझसे बात कर! 💪\nफिर ताऊ ही अम्मा से पूछें: कितने की? 😅😂\n\n⏱️ Comedy Beats:\n0:00 राम राम 🙏\n0:02 भैंस बिकाऊ 🐃\n0:06 घर का मर्द 💪\n0:10 दाम पूछो बीवी से 😅\n\n🎨 Viral Squad 2D Comedy Series ({TAG}) — Subscribe for Daily Viral Comedy Shorts!\n\n#shorts #funny #comedy #2danimation #desicomedy #naveencomedy #tau #bhains #indiananimation #hindicomedy #viral",
+  "tags": [
+   "tau comedy hindi",
+   "village comedy",
+   "husband wife comedy",
+   "desi 2d comedy shorts",
+   "hindi cartoon comedy",
+   "funny hindi animation",
+   "viral comedy animation 2027"
+  ],
+  "base": "Ep238_ViralSquad_Bhains_Ka_Daam_Toon2D"
+ },
+ {
+  "dir": "ep239_bimari_khadi_hai_9C36SHNy8gg",
+  "n": 239,
+  "slug": "ep239_bimari_khadi_hai",
+  "banner": "धीरे बोलो डॉक्टर साहब… बीमारी यहीं खड़ी है! 🩺😂",
+  "scene": "scenes/expansion/place - Desi Charpai Room.png",
+  "cast": {
+   "tau": [
+    "Tau",
+    "elder",
+    "बीमार ताऊ",
+    "#854d0e",
+    "white kurta, shawl"
+   ],
+   "naveen": [
+    "Naveen",
+    "raccoon",
+    "डॉक्टर नवीन",
+    "#0ea5e9",
+    "white coat, stethoscope"
+   ],
+   "tai": [
+    "Tai",
+    "woman",
+    "ताई जी",
+    "#9333ea",
+    "purple saree"
+   ]
+  },
+  "captions": [
+   [
+    3.12,
+    5.0,
+    "tau",
+    "आ जाओ डॉक्टर साहब! 🙏"
+   ],
+   [
+    5.12,
+    9.8,
+    "naveen",
+    "अरे ताऊ, तुम्हें तो ऐसी बीमारी लगी है जो शरीर को धीरे-धीरे खाए जा रही है! 🩺"
+   ],
+   [
+    9.92,
+    12.6,
+    "tau",
+    "धीरे बोलो जी… यहीं खड़ी है! 🤫"
+   ],
+   [
+    12.7,
+    14.3,
+    "outro",
+    "हाहाहा!! असली बीमारी तो घर में खड़ी है!! 😂🩺"
+   ]
+  ],
+  "stickers": [
+   [
+    "stk_doc",
+    "डॉक्टर आए 🩺",
+    "#0ea5e9",
+    "#ffffff"
+   ],
+   [
+    "stk_bimari",
+    "धीरे-धीरे खा रही 😨",
+    "#dc2626",
+    "#ffffff"
+   ],
+   [
+    "stk_dheere",
+    "धीरे बोलो! 🤫",
+    "#f59e0b",
+    "#111827"
+   ]
+  ],
+  "acts": [
+   {
+    "t": [
+     0.0,
+     5.12
+    ],
+    "who": [
+     [
+      "tau",
+      "sad",
+      "happy",
+      "plead",
+      "wave"
+     ],
+     [
+      "naveen",
+      "neutral",
+      "neutral",
+      "nod",
+      "nod"
+     ]
+    ],
+    "stk": [
+     [
+      "stk_doc",
+      3.3,
+      5.0
+     ]
+    ]
+   },
+   {
+    "t": [
+     5.12,
+     9.92
+    ],
+    "who": [
+     [
+      "tau",
+      "shock",
+      "shock",
+      "cower",
+      "cower"
+     ],
+     [
+      "naveen",
+      "neutral",
+      "surprised",
+      "explain",
+      "explain"
+     ],
+     [
+      "tai",
+      "neutral",
+      "neutral",
+      "hands-on-hips",
+      "hands-on-hips"
+     ]
+    ],
+    "z": [
+     1.03,
+     1.1
+    ],
+    "stk": [
+     [
+      "stk_bimari",
+      6.0,
+      9.7
+     ]
+    ]
+   },
+   {
+    "t": [
+     9.92,
+     12.7
+    ],
+    "who": [
+     [
+      "tau",
+      "awkward",
+      "awkward",
+      "gossip-point",
+      "gossip-point"
+     ],
+     [
+      "naveen",
+      "surprised",
+      "surprised",
+      "think",
+      "think"
+     ],
+     [
+      "tai",
+      "angry",
+      "angry",
+      "hands-on-hips",
+      "point"
+     ]
+    ],
+    "z": [
+     1.05,
+     1.14
+    ],
+    "stk": [
+     [
+      "stk_dheere",
+      10.1,
+      12.5
+     ]
+    ]
+   },
+   {
+    "t": [
+     12.7,
+     14.35
+    ],
+    "who": [
+     [
+      "tau",
+      "shock",
+      "shock",
+      "cower",
+      "cower"
+     ],
+     [
+      "tai",
+      "angry",
+      "angry",
+      "slap-swing",
+      "slap-swing"
+     ]
+    ],
+    "speedlines": true,
+    "shake": [
+     12.8,
+     13.3
+    ]
+   }
+  ],
+  "sfx": [
+   [
+    "badum",
+    11.9,
+    1.2,
+    -16
+   ]
+  ],
+  "thumb": {
+   "lines": [
+    "धीरे बोलो",
+    "डॉक्टर साहब!",
+    "यहीं खड़ी है 🤫"
+   ],
+   "badge": "ताऊ की बीमारी 😂",
+   "actors": [
+    [
+     "tau",
+     "awkward",
+     "gossip-point"
+    ],
+    [
+     "tai",
+     "angry",
+     "hands-on-hips"
+    ]
+   ]
+  },
+  "title": "Dheere Bolo Doctor Sahab, Bimari Yahin Khadi Hai! 😂🩺 | Viral 2D Comedy EP-239 #shorts #funny",
+  "desc": "डॉक्टर: ताऊ, ये बीमारी तुम्हें धीरे-धीरे खाए जा रही है! 🩺\nताऊ: धीरे बोलो जी… यहीं खड़ी है! 🤫😂\n\n⏱️ Comedy Beats:\n0:03 डॉक्टर आए 🩺\n0:05 बीमारी 😨\n0:09 धीरे बोलो 🤫\n0:12 हाहाहा 😂\n\n🎨 Viral Squad 2D Comedy Series ({TAG}) — Subscribe for Daily Viral Comedy Shorts!\n\n#shorts #funny #comedy #2danimation #desicomedy #naveencomedy #doctor #tau #indiananimation #hindicomedy #viral",
+  "tags": [
+   "doctor comedy hindi",
+   "tau tai comedy",
+   "husband wife jokes",
+   "desi 2d comedy shorts",
+   "hindi cartoon comedy",
+   "funny hindi animation",
+   "viral comedy animation 2027"
+  ],
+  "base": "Ep239_ViralSquad_Bimari_Khadi_Hai_Toon2D"
+ },
+ {
+  "dir": "ep240_doosri_ki_sui_RN7kJK9ozy8",
+  "n": 240,
+  "slug": "ep240_doosri_ki_sui",
+  "banner": "दूसरी के हाथ की सुई भी ना चुभे! 💉😂",
+  "scene": "scenes/expansion/place - Desi Charpai Room.png",
+  "cast": {
+   "biwi": [
+    "Biwi",
+    "woman",
+    "जलन वाली बीवी",
+    "#db2777",
+    "pink saree, phone"
+   ],
+   "naveen": [
+    "Naveen",
+    "raccoon",
+    "सुई वाला पति नवीन",
+    "#2563eb",
+    "blue shirt, bandage on arm"
+   ]
+  },
+  "captions": [
+   [
+    0.32,
+    1.0,
+    "biwi",
+    "हेलो! 📞"
+   ],
+   [
+    1.12,
+    1.6,
+    "naveen",
+    "हां! 👋"
+   ],
+   [
+    1.68,
+    2.9,
+    "biwi",
+    "लगवा ली सुई? 💉"
+   ],
+   [
+    2.96,
+    3.8,
+    "naveen",
+    "हां, लगवा ली! 👍"
+   ],
+   [
+    3.92,
+    5.3,
+    "biwi",
+    "दर्द तो ना हो रहा ज़्यादा? 🤔"
+   ],
+   [
+    5.36,
+    7.0,
+    "naveen",
+    "ना, बिल्कुल दर्द ना हो रहा! 😌"
+   ],
+   [
+    7.12,
+    9.3,
+    "biwi",
+    "हां! दूसरी औरत के हाथ से तो सुई भी खा लोगे… 😤"
+   ],
+   [
+    9.36,
+    13.0,
+    "biwi",
+    "…और मेरी तो बातें ही चुभ जाती हैं! 😠"
+   ],
+   [
+    13.2,
+    15.95,
+    "outro",
+    "हाहाहा!! नर्स की सुई मीठी, बीवी की बातें कड़वी!! 😂💉"
+   ]
+  ],
+  "stickers": [
+   [
+    "stk_sui",
+    "सुई लगी 💉",
+    "#0ea5e9",
+    "#ffffff"
+   ],
+   [
+    "stk_dard",
+    "दर्द? ना जी 😌",
+    "#16a34a",
+    "#ffffff"
+   ],
+   [
+    "stk_chubhe",
+    "बातें चुभती हैं! 😠",
+    "#dc2626",
+    "#ffffff"
+   ]
+  ],
+  "acts": [
+   {
+    "t": [
+     0.0,
+     5.36
+    ],
+    "who": [
+     [
+      "biwi",
+      "neutral",
+      "surprised",
+      "nod",
+      "explain"
+     ]
+    ],
+    "stk": [
+     [
+      "stk_sui",
+      1.8,
+      3.8
+     ]
+    ]
+   },
+   {
+    "t": [
+     5.36,
+     7.12
+    ],
+    "who": [
+     [
+      "naveen",
+      "happy",
+      "happy",
+      "nod",
+      "explain"
+     ]
+    ],
+    "bg": "scenes/expansion/place - Village Chowk Tea Stall.png",
+    "z": [
+     1.03,
+     1.1
+    ],
+    "stk": [
+     [
+      "stk_dard",
+      5.5,
+      7.0
+     ]
+    ]
+   },
+   {
+    "t": [
+     7.12,
+     13.2
+    ],
+    "who": [
+     [
+      "biwi",
+      "angry",
+      "angry",
+      "hands-on-hips",
+      "point"
+     ]
+    ],
+    "bg": "scenes/expansion/place - Desi Charpai Room.png",
+    "z": [
+     1.05,
+     1.14
+    ],
+    "shake": [
+     7.2,
+     7.8
+    ],
+    "stk": [
+     [
+      "stk_chubhe",
+      9.5,
+      12.9
+     ]
+    ]
+   },
+   {
+    "t": [
+     13.2,
+     15.999
+    ],
+    "who": [
+     [
+      "naveen",
+      "shock",
+      "shock",
+      "facepalm",
+      "facepalm"
+     ]
+    ],
+    "bg": "scenes/expansion/place - Village Chowk Tea Stall.png",
+    "speedlines": true
+   }
+  ],
+  "sfx": [
+   [
+    "phone",
+    0.0,
+    1.2,
+    -18
+   ],
+   [
+    "scratch",
+    7.12,
+    0.8,
+    -16
+   ]
+  ],
+  "thumb": {
+   "lines": [
+    "दूसरी के हाथ",
+    "की सुई भी",
+    "मीठी लगे! 💉"
+   ],
+   "badge": "बीवी का ताना 😂",
+   "actors": [
+    [
+     "biwi",
+     "angry",
+     "point"
+    ],
+    [
+     "naveen",
+     "happy",
+     "nod"
+    ]
+   ]
+  },
+  "title": "Doosri Ke Haath Ki Sui Bhi Na Chubhe! 😂💉 | Viral 2D Comedy EP-240 #shorts #funny",
+  "desc": "बीवी: सुई लगवा ली? दर्द तो ना हुआ? 💉\nपति: बिल्कुल ना! बीवी: दूसरी के हाथ से तो सुई भी खा लोगे, मेरी बातें ही चुभें! 😠😂\n\n⏱️ Comedy Beats:\n0:00 हेलो 📞\n0:01 सुई लगवा ली 💉\n0:05 दर्द ना 😌\n0:07 बातें चुभें 😠\n\n🎨 Viral Squad 2D Comedy Series ({TAG}) — Subscribe for Daily Viral Comedy Shorts!\n\n#shorts #funny #comedy #2danimation #desicomedy #naveencomedy #husbandwife #nurse #indiananimation #hindicomedy #viral",
+  "tags": [
+   "husband wife comedy hindi",
+   "pati patni jokes",
+   "injection comedy",
+   "desi 2d comedy shorts",
+   "hindi cartoon comedy",
+   "funny hindi animation",
+   "viral comedy animation 2027"
+  ],
+  "base": "Ep240_ViralSquad_Doosri_Ki_Sui_Toon2D"
+ },
+ {
+  "dir": "ep241_duniya_khatam_recharge_WFi76OZNGS0",
+  "n": 241,
+  "slug": "ep241_duniya_khatam_recharge",
+  "banner": "10 दिन में दुनिया ख़त्म… और रिचार्ज 28 दिन का! 📱😂",
+  "scene": "scenes/expansion/place - Village Chowk Tea Stall.png",
+  "cast": {
+   "naveen": [
+    "Naveen",
+    "raccoon",
+    "उदास नवीन",
+    "#ea580c",
+    "orange shirt, phone"
+   ],
+   "tau": [
+    "Tau",
+    "elder",
+    "ताऊ",
+    "#854d0e",
+    "white kurta, turban"
+   ]
+  },
+  "captions": [
+   [
+    2.4,
+    5.0,
+    "tau",
+    "अरे, इतना उदास क्यों बैठा है? 🤔"
+   ],
+   [
+    5.12,
+    7.4,
+    "naveen",
+    "क्या बताऊं ताऊ… 10 दिन बचे हैं दुनिया ख़त्म होने में… 🌍"
+   ],
+   [
+    7.52,
+    10.8,
+    "naveen",
+    "…और मैंने 28 दिन का रिचार्ज करवा लिया! 📱😭"
+   ],
+   [
+    10.9,
+    15.9,
+    "outro",
+    "हाहाहा!! दुनिया जाए तो जाए, 18 दिन का डेटा बच गया!! 😂📱"
+   ]
+  ],
+  "stickers": [
+   [
+    "stk_udas",
+    "उदास 😔",
+    "#64748b",
+    "#ffffff"
+   ],
+   [
+    "stk_10",
+    "दुनिया ख़त्म: 10 दिन 🌍",
+    "#dc2626",
+    "#ffffff"
+   ],
+   [
+    "stk_28",
+    "रिचार्ज: 28 दिन 📱",
+    "#2563eb",
+    "#ffffff"
+   ]
+  ],
+  "acts": [
+   {
+    "t": [
+     0.0,
+     5.12
+    ],
+    "who": [
+     [
+      "naveen",
+      "sad",
+      "sad",
+      "think",
+      "think"
+     ],
+     [
+      "tau",
+      "surprised",
+      "surprised",
+      "wave",
+      "explain"
+     ]
+    ],
+    "stk": [
+     [
+      "stk_udas",
+      0.5,
+      4.9
+     ]
+    ]
+   },
+   {
+    "t": [
+     5.12,
+     7.52
+    ],
+    "who": [
+     [
+      "naveen",
+      "sad",
+      "sad",
+      "explain",
+      "explain"
+     ],
+     [
+      "tau",
+      "shock",
+      "shock",
+      "think",
+      "think"
+     ]
+    ],
+    "z": [
+     1.03,
+     1.1
+    ],
+    "stk": [
+     [
+      "stk_10",
+      5.3,
+      7.4
+     ]
+    ]
+   },
+   {
+    "t": [
+     7.52,
+     10.9
+    ],
+    "who": [
+     [
+      "naveen",
+      "sad",
+      "sad",
+      "plead",
+      "plead"
+     ],
+     [
+      "tau",
+      "surprised",
+      "surprised",
+      "facepalm",
+      "facepalm"
+     ]
+    ],
+    "z": [
+     1.05,
+     1.14
+    ],
+    "stk": [
+     [
+      "stk_28",
+      7.7,
+      10.7
+     ]
+    ]
+   },
+   {
+    "t": [
+     10.9,
+     15.952
+    ],
+    "who": [
+     [
+      "naveen",
+      "sad",
+      "sad",
+      "facepalm",
+      "facepalm"
+     ],
+     [
+      "tau",
+      "laugh",
+      "laugh",
+      "laugh",
+      "laugh"
+     ]
+    ],
+    "speedlines": true
+   }
+  ],
+  "sfx": [
+   [
+    "trombone",
+    7.6,
+    1.8,
+    -17
+   ]
+  ],
+  "thumb": {
+   "lines": [
+    "दुनिया ख़त्म",
+    "10 दिन में!",
+    "रिचार्ज 28 का 📱"
+   ],
+   "badge": "नवीन का दुख 😂",
+   "actors": [
+    [
+     "naveen",
+     "sad",
+     "plead"
+    ],
+    [
+     "tau",
+     "surprised",
+     "facepalm"
+    ]
+   ]
+  },
+  "title": "Duniya 10 Din Mein Khatam, Recharge 28 Din Ka! 😂📱 | Viral 2D Comedy EP-241 #shorts #funny",
+  "desc": "ताऊ: इतना उदास क्यों? 🤔\nनवीन: 10 दिन में दुनिया ख़त्म होनी है… और मैंने 28 दिन का रिचार्ज करवा लिया! 📱😭😂\n\n⏱️ Comedy Beats:\n0:02 उदास क्यों 🤔\n0:05 दुनिया ख़त्म 🌍\n0:07 28 दिन का रिचार्ज 📱\n0:10 हाहाहा 😂\n\n🎨 Viral Squad 2D Comedy Series ({TAG}) — Subscribe for Daily Viral Comedy Shorts!\n\n#shorts #funny #comedy #2danimation #desicomedy #naveencomedy #recharge #tau #indiananimation #hindicomedy #viral",
+  "tags": [
+   "recharge comedy hindi",
+   "mobile comedy",
+   "tau comedy",
+   "desi 2d comedy shorts",
+   "hindi cartoon comedy",
+   "funny hindi animation",
+   "viral comedy animation 2027"
+  ],
+  "base": "Ep241_ViralSquad_Duniya_Khatam_Recharge_Toon2D"
+ }
+]

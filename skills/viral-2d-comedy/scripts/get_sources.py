@@ -112,4 +112,6 @@ if __name__ == "__main__":
     if len(sys.argv) < 4 or sys.argv[1] not in ("captions", "audio"):
         print(__doc__)
         sys.exit(2)
-    (captions if sys.argv[1] == "captions" else audio)(sys.argv[2], sys.argv[3:])
+    # strip stray "\r" (an id list saved with Windows line endings once failed every id as "bad id")
+    args = [a.strip() for a in sys.argv[3:] if a.strip()]
+    (captions if sys.argv[1] == "captions" else audio)(sys.argv[2], args)

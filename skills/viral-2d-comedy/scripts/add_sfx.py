@@ -17,7 +17,7 @@ The voice track is kept at its own level; effects sit under it and a limiter sto
 Originals are kept in verify/nosfx/ the first time, and every run mixes from those clean copies,
 so running it twice never stacks effects.
 """
-import json, os, shutil, subprocess, sys, glob
+import json, os, re, shutil, subprocess, sys, glob
 
 import os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -42,6 +42,7 @@ FILES = {
     "boing": os.path.join(COM, "boing.ogg"),
     "slap": os.path.join(COM, "slap.ogg"),
     "laugh": os.path.join(COM, "laugh_crowd.ogg"),
+    "laugh2": os.path.join(COM, "laugh_crowd2.ogg"),  # second real audience, used on even episodes
     "phone": os.path.join(COM, "phone_ring.ogg"),
     "pop": os.path.join(COM, "pop.ogg"),
     "slide_down": os.path.join(COM, "slide_down.ogg"),
@@ -53,7 +54,18 @@ FILES = {
     "cracker": os.path.join(COM, "cracker_bang.ogg"),
     "fireworks": os.path.join(COM, "fireworks_bed.ogg"),
     "steps": os.path.join(COM, "footsteps.ogg"),
+    "amb_outdoor": os.path.join(COM, "amb_outdoor.ogg"),
+    "amb_indoor": os.path.join(COM, "amb_indoor.ogg"),
+    "amb_crowd": os.path.join(COM, "amb_crowd.ogg"),
 }
+# scene file names that mean "indoors" (quiet room tone); everything else gets the outdoor birds bed
+INDOOR = ("room", "office", "cabin", "thana", "clinic", "hospital", "shop", "class", "kitchen")
+# gains put each bed's mean ~26 dB under the dialogue (VOICE_TARGET -16): there, not noticed
+# busy public places get a soft crowd murmur instead of the quiet village bed
+CROWD = ("bus stand", "tea stall", "chowk", "shaadi", "pandal", "thana", "market", "bazaar", "station")
+# beds sit about 42-44 dB mean below full scale (~26 dB under the levelled voice); the crowd is speech-like, so 1.5 dB lower
+AMB_GAIN = {"amb_outdoor": -19, "amb_indoor": -24, "amb_crowd": -24}
+LOOPED = ("amb_outdoor", "amb_indoor", "amb_crowd", "fireworks")  # 30 s beds, looped under longer episodes
 
 
 def cues_for(plan, ep):
@@ -73,7 +85,10 @@ def cues_for(plan, ep):
         if a.get("bg") == "outro":
             # punchline sting, then a short real audience laugh under the last line
             cues.append(("badum", s, 2.4, -9))
-            cues.append(("laugh", s + 0.5, 4.0, -15))
+            # alternate two real audiences by episode number so back-to-back Shorts don't end on the same laugh
+            m = re.match(r"ep(\d+)_", os.path.basename(os.path.normpath(ep)))
+            laugh = "laugh2" if m and int(m.group(1)) % 2 == 0 and os.path.isfile(FILES["laugh2"]) else "laugh"
+            cues.append((laugh, s + 0.5, 4.0, -15))
             continue
         if a.get("speedlines"):
             cues.append(("boing", max(0.0, s + 0.1), 1.2, -13))
@@ -107,25 +122,63 @@ def cues_for(plan, ep):
                 t1 = min(t1, outro_t - 0.05)  # story sounds stop before the punchline sting
             if t1 - t0 >= 0.2:
                 cues.append((e["kind"], t0, round(t1 - t0, 3), float(e.get("gain", -24))))
+    # Quiet place ambience under each run of acts on one background, so scenes don't sit in dead silence between
+    # lines. Skipped when the story already has a bed (fireworks).
+    if not any(c[0] == "fireworks" for c in cues) and all(os.path.isfile(FILES[k]) for k in ("amb_outdoor", "amb_indoor")):
+        runs = []
+        for a in acts:
+            if a.get("bg") == "outro":
+                continue
+            s0, s1 = float(a["start"]), float(a["end"])
+            if runs and runs[-1][0] == a.get("bg") and s0 - runs[-1][2] < 0.05:
+                runs[-1][2] = max(runs[-1][2], s1)
+            else:
+                runs.append([a.get("bg"), s0, s1])
+        for bg, s0, s1 in runs:
+            scene = str(plan.get("scenes", {}).get(bg, "")).lower()
+            kind = ("amb_crowd" if any(w in scene for w in CROWD) and os.path.isfile(FILES["amb_crowd"])
+                    else "amb_indoor" if any(w in scene for w in INDOOR) else "amb_outdoor")
+            cues.append((kind, s0, round(s1 - s0, 3), AMB_GAIN[kind]))
     return sorted(cues, key=lambda c: c[1])
 
 
+VOICE_TARGET = -16.0  # mean dB the dialogue is moved to before mixing
+
+
+def voice_gain(src):
+    """Gain (dB) that moves the dialogue's mean level to VOICE_TARGET, without pushing peaks past -1 dB.
+    Sources differ by ~10 dB: loud ones were squashed by the limiter, quiet ones made the stickers' pops too loud."""
+    r = subprocess.run(["ffmpeg", "-hide_banner", "-nostats", "-i", src, "-vn", "-af", "volumedetect", "-f", "null", "-"],
+                       capture_output=True, text=True, encoding="utf-8", errors="replace")
+    m = re.search(r"mean_volume: (-?[\d.]+) dB", r.stderr); x = re.search(r"max_volume: (-?[\d.]+) dB", r.stderr)
+    if not m or not x:
+        return 0.0
+    g = VOICE_TARGET - float(m.group(1))
+    g = min(g, -1.0 - float(x.group(1)), 6.0)
+    g = max(g, -8.0)
+    return round(g, 1) if abs(g) >= 1.0 else 0.0
+
+
 def mix(src, dst, cues):
+    vg = voice_gain(src)
     args = ["ffmpeg", "-v", "error", "-y", "-i", src]
     for k, *_ in cues:
         args += ["-i", FILES[k]]
-    parts, labels = [], ["[0:a]"]
+    parts, labels = [f"[0:a]volume={vg}dB[v0]"], ["[v0]"]
     for n, (k, t, trim, g) in enumerate(cues, start=1):
         ms = int(round(t * 1000))
         fade = min(0.15, trim / 3)
         parts.append(
-            f"[{n}:a]aformat=sample_rates=44100:channel_layouts=stereo,atrim=0:{trim:.3f},"
+            f"[{n}:a]aformat=sample_rates=44100:channel_layouts=stereo,"
+            + ("aloop=loop=-1:size=1323000," if k in LOOPED else "") + f"atrim=0:{trim:.3f},"
+            + ("afade=t=in:d=0.4," if k.startswith("amb") else "") +
             f"afade=t=out:st={max(0.0, trim - fade):.3f}:d={fade:.3f},volume={g}dB,adelay={ms}|{ms}[s{n}]")
         labels.append(f"[s{n}]")
     parts.append("".join(labels) + f"amix=inputs={len(labels)}:normalize=0:duration=first,alimiter=limit=0.95[aout]")
     args += ["-filter_complex", ";".join(parts), "-map", "0:v", "-map", "[aout]",
              "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", dst]
     subprocess.run(args, check=True)
+    return vg
 
 
 def main():
@@ -144,6 +197,7 @@ def main():
         sys.exit(1)
     failed = 0
     for ep in sys.argv[1:]:
+        vg = None
         name = os.path.basename(os.path.normpath(ep))
         videos = glob.glob(os.path.join(ep, "render", "*.mp4"))
         if not videos:
@@ -163,13 +217,13 @@ def main():
             if not os.path.exists(clean) or os.path.getmtime(f) > last_mix + 1:
                 shutil.copy2(f, clean)
             tmp = f + ".sfx.mp4"
-            mix(clean, tmp, cues)
+            vg = mix(clean, tmp, cues)
             os.replace(tmp, f)
         kinds = {}
         for c in cues:
             kinds[c[0]] = kinds.get(c[0], 0) + 1
         json.dump({"cues": [list(c) for c in cues]}, open(os.path.join(ep, "verify", "sfx_cues.json"), "w"), indent=1)
-        print(f"SFX {name}: {len(cues)} cues {kinds}")
+        print(f"SFX {name}: {len(cues)} cues {kinds}" + (f" voice {vg:+.1f} dB" if vg is not None else ""))
     if failed:
         sys.exit(1)
 

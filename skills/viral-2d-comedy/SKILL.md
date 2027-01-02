@@ -16,12 +16,22 @@ where things are) and [`TRACKER.md`](../../projects/viral-2d-comedy/TRACKER.md) 
 
 The renderer is versioned here in **`renderer/`** (`render_viral_episode.py`, `prep_episode_audio.py`); it was an
 untracked folder in Keshav-AnimStudio-AI (`.agent/skills/viral-2d-comedy-factory/`, original runbook in
-`references/animstudio_factory_SKILL.md`). It still draws characters with AnimStudio's toon engine
-(`frontend/src/app/features/video-cartoon/`, bundled with esbuild from `frontend/node_modules`). Character motion it
-adds on top of the plan, automatically: between acts on the same background a character who stays glides (or walks)
-to the new spot, a new one walks in from the nearer edge, one who leaves walks out; arms ease over 0.25 s when a
-gesture changes; standing characters breathe. A change of background is a hard cut (new place). Footsteps (real CC0)
-are added by `add_sfx.py` at those walks. This skill also holds the batch scripts, every spec
+`references/animstudio_factory_SKILL.md`). It still draws expressive 2D characters with AnimStudio's toon engine
+(`frontend/src/app/features/video-cartoon/`, bundled with esbuild from `frontend/node_modules`) inside a **Smooth-2.5D
+camera & lighting rig**, automatically on top of every plan (100% compatible with existing specs):
+- **2.5D depth & parallax:** pre-cached background Depth-of-Field blur (deepens on close-ups, shakes, and speedlines),
+  multi-plane parallax (background `0.72×`, stage `1.0×`, floating depth motes `1.35×`), painter Z-ordering by floor
+  depth, and active speaker foreground focus (+12 px floor depth, +4% scale, subtle warm rim-aura).
+- **Grounded shadows & lighting:** two-layer feathered radial cast + contact floor shadows that react to walk bob and
+  speech bounce, plus scene-aware lighting (outdoor golden sunlight, indoor warm overhead lamp, festive shaadi glow) and
+  cinematic edge vignette.
+- **Smooth cartoon motion:** between acts on the same background a character who stays glides (or walks with step bob
+  and lean) to the new spot, a new one walks in from the nearer edge, one who leaves walks out; arms ease over 0.25 s
+  when a gesture changes; standing characters breathe; active speech/laughs add subtle RMS squash-and-stretch. A change
+  of background is a hard cut (new place). Footsteps (real CC0) are added by `add_sfx.py` at those walks.
+- **2.5D thumbnails:** soft DoF background, warm rim-glow behind the cast, and drop-shadow character relief.
+
+This skill also holds the batch scripts, every spec
 ever written (`specs/`), and the list of source Shorts already used (`source_pool/`). All paths come from
 `scripts/paths.py` (side-by-side checkout by default; override with `COMEDY_PACK` / `COMEDY_ANIMSTUDIO` or an
 uncommitted `scripts/comedy.local.json`).
@@ -56,12 +66,20 @@ Run everything with `PYTHONIOENCODING=utf-8` (Hindi text). `S=skills/viral-2d-co
    don't sit on one background. `validate.py` checks the scene files exist. Festival sounds: `fireworks` (bed, keep it
    around −27 dB), `cracker` (single bang). No flag emojis (🇮🇳) in on-screen text: the renderer draws them as letters ("IN"); they are fine in title/desc. Moods/gestures allowed: see `scripts/validate.py`.
 5. `python $S/validate.py batch<K>_specs.json` must print OK for all 7, then `python $S/build_plan.py specs/batch<K>_specs.json`.
+   Besides cast/moods/gaps it checks that the outro caption starts exactly where the last act starts (the sting fires
+   there) and that each sticker stays inside its act.
 6. **Render** (background, ~1 min each): `powershell -File $S/render_checked.ps1 -Dirs <dir1>,<dir2>,...`. It re-renders
    up to 3× if a video comes out shorter than the audio. Every line must say `OK`.
+   On a busy machine it waits as long as frames keep coming and stops only after 180 s with no progress, with
+   "stopped sending frames" / "overlay page stopped": re-run just those episodes (ideally when fewer renders run).
 7. **Sound effects:** `python $S/add_sfx.py $EP/<dir> ...` (real CC0 comedy recordings in `assets/sfx/` plus whooshes from `skills/rangmanch/assets`; never synthesised; clean copies kept in
    `verify/nosfx/`, so reruns never stack). A missing sound file is downloaded again automatically (`scripts/fetch_sfx.py`: opens the source page in
    the `CREDITS.txt` beside it, refuses it unless the page still shows CC0, converts to OGG). `python $S/fetch_sfx.py --check`
    lists missing files without downloading. New sounds: add a CC0 file plus its `CREDITS.txt` row and a key in `add_sfx.py` `FILES`.
+   Automatic on top of the cues: the voice is levelled toward a −16 dB mean (prints `voice ±x dB`); a quiet place bed
+   runs under each stretch of acts on one background — `amb_indoor` (room, office, clinic…), `amb_crowd` (bus stand,
+   chowk/tea stall, shaadi, thana, market) or `amb_outdoor` (everything else), looped, ~26 dB under the voice; the
+   outro laugh alternates `laugh_crowd2` (even episode numbers) and `laugh_crowd` (odd).
 8. **Look at it:** `python $S/sheets.py 28 --n 193-199` (or explicit folders) → open `_sheets/thumbs28.jpg` and `_sheets/qa28.jpg`. Fix
    anything wrong (cut-off text, wrong character, empty frame) before going on.
 9. **Schedule script:** `python $S/sched.py batch<K>_specs.json <first date>` (date = tracker's "Next batch starts").

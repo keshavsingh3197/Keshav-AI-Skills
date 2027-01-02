@@ -2,6 +2,31 @@
 
 Each batch of films leaves the engine better (SKILL.md, "Improve the engine every time"). Newest first.
 
+## 2027-01-02 (pack 7: 2.5D depth, lighting, shadows & multi-plane parallax)
+- **Full 2.5D visual upgrade (`engine/lib/bhakti7_depth25d.js`), backward-compatible with every existing plan.**
+  Every film now renders as a layered 2.5D miniature / shadow-theatre stage automatically (disable or scale per plan
+  with `plan.look.depth25d = false` or `0..1.5`, default `1.0`):
+  - **Multi-plane stereo parallax** (stage-safe on painted floors: back `0.90` on stages / `0.80` on open skies,
+    hang `0.92`, back cast `0.95`, hero cast `1.00`, foreground `1.18`, out-of-focus foreground bokeh `1.35`) plus a
+    gentle horizontal breathing drift so depth planes glide smoothly on every shot.
+  - **Grounded two-layer floor contact shadows** beneath every standing, seated, kneeling, mounted, and flying actor
+    (wide directional projected shadow + tight contact AO core under feet; fades smoothly when airborne or rising from
+    a trapdoor).
+  - **Inter-plane atmospheric depth & lighting:** peripheral backdrop recession (`multiply`) + warm/cool horizon mist
+    between Layer 0 and the cast, soft floor-plane light pool, slanted volumetric light shafts (sunbeams/moonlight),
+    animated golden/silver specular water shimmer on Ganga/Yamuna/ocean/Kshir Sagar scenes, dynamic flickering warm
+    firelight on yajna/fire/diya scenes (projected onto both the floor and nearby figures), and serene radial divine
+    `tejas` aura + slow-breathing rays behind darshan deities.
+  - **Sculpted 2.5D figure shading:** per-actor directional key-to-shadow gradient + bottom foot ambient occlusion
+    clipped inside `castPass` before the rim edge, plus theatrical side-wing depth framing and 1.35x-parallax
+    out-of-focus foreground bokeh motes/embers.
+- **Clean kplan metadata handling.** Added `places`, `estimated_timing` (`KNOWN.plan`) and `place`, `lines`, `upto`,
+  `from` (`KNOWN.shot`) in `engine/js/stage.js`, eliminating harmless unknown-key warnings on every kplan render;
+  also preserved `plan.look` in `normalizePlan()`.
+- **Verified visually & by metrics** across 16:9 and 9:16 stills (`kevat`, `vaman_bali`, `ajamil`, `ganga_avataran`,
+  `sanjeevani`) and a 4 s video benchmark (~22.9 ms/frame draw, 62.4 ms/frame effective with 3 workers; luma and
+  corner vignette ratios stay cleanly inside QA bounds).
+
 ## 2027-01-01 (re-plan of films 10-61, people of the katha, bhakti naming)
 - **All 52 draft films re-planned scene by scene.** Every shot now names a place from a per-film places table, each
   place with its own look and time of day. Sweep after: 0 FAIL, 0 look-alike pairs (from 4), and the "nowhere"

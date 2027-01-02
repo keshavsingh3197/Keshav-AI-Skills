@@ -251,9 +251,9 @@ def _render(view, s, t, colour, lights, moving, hazard):
     return p.done(), (-p.x0 * s, -p.y0 * s)
 
 
-def car(d, cx, by, s, t, view="side", lights=True, moving=False, colour="#c33d3d", hazard=False, flip=False):
+def car(d, cx, by, s, t, view="side", lights=True, moving=False, colour="#c33d3d", hazard=False, flip=False, high_beam=False):
     """Draw the car on the scene behind d (an ImageDraw of the frame). by = ground line (side/front/rear) or the car's
-    centre (top)."""
+    centre (top). high_beam=True draws a wide bright glare beam (e.g. bouncing off dense fog)."""
     im = d._image
     bob = 3 * s * math.sin(t * 9) if moving else 0
     layer, (ax, ay) = _render(view, s, t, colour, lights, moving, hazard)
@@ -264,7 +264,14 @@ def car(d, cx, by, s, t, view="side", lights=True, moving=False, colour="#c33d3d
     if lights and view == "side":  # headlight beam, drawn straight on the frame (soft, wide)
         dirx = -1 if flip else 1
         hx = cx + dirx * 300 * s
-        d.polygon([(hx, by - 64 * s), (hx + dirx * 900 * s, by - 170 * s), (hx + dirx * 900 * s, by + 70 * s)], fill=(255, 246, 200, 38))
+        if high_beam:  # blinding wide white beam raised into the fog/eyes
+            d.polygon([(hx, by - 68 * s), (hx + dirx * 1100 * s, by - 360 * s), (hx + dirx * 1100 * s, by + 110 * s)],
+                      fill=(255, 255, 245, 105))
+            d.polygon([(hx, by - 64 * s), (hx + dirx * 820 * s, by - 220 * s), (hx + dirx * 820 * s, by + 50 * s)],
+                      fill=(255, 255, 255, 130))
+        else:
+            d.polygon([(hx, by - 64 * s), (hx + dirx * 900 * s, by - 140 * s), (hx + dirx * 900 * s, by + 70 * s)],
+                      fill=(255, 246, 200, 52))
     if lights and view == "front":
         for sx in (-1, 1):
             gx, gy = cx + sx * 168 * s, by - 66 * s

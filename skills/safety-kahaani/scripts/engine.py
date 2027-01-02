@@ -748,6 +748,9 @@ def person(d, style, cx, cy, s, t, talk=False, look=(1.0, 0.0), mood="worried", 
         d.line([P(235, 430), P(250, FOOT_Y - 5)], fill="#6b4423", width=max(4, int(16 * s)))
         d.arc(B(185, 395, 265, 470), 180, 360, fill="#6b4423", width=max(4, int(16 * s)))
     d.rectangle(B(-38, 110, 38, 185), fill=skin, outline=O, width=lw)
+    if opts.get("bandage") == "neck":  # white gauze dressing on the neck (e.g. after manjha cut)
+        d.rounded_rectangle(B(-44, 128, 44, 168), radius=max(2, int(8 * s)), fill="#f7f7f5", outline=O, width=max(2, lw // 2))
+        d.line([P(-32, 148), P(32, 148)], fill="#cfd5dc", width=max(1, lw // 2))
     if st.get("coat"):  # doctor's coat: lapels and a pocket pen, reads as "doctor" even at thumbnail size
         for sx in (-1, 1):
             d.polygon([P(sx * 40, 175), P(sx * 120, 190), P(sx * 60, 420)], fill="#ffffff", outline=O, width=lw)
@@ -863,17 +866,32 @@ def person(d, style, cx, cy, s, t, talk=False, look=(1.0, 0.0), mood="worried", 
         d.ellipse(B(16, 34, 30, 48), fill=YEL, outline=O, width=max(1, lw // 3))
     blink = (t % 3.3) < 0.13
     lx, ly = look
+    eye_shape = st.get("eyes", "round")
     for ex in (-55, 55):
+        if opts.get("sleep"):  # sleeping / unconscious: gentle downward closed eyelids
+            d.arc(B(ex - 38, -14, ex + 38, 28), 20, 160, fill=O, width=lw + 2)
+            continue
         if mood == "relief":  # eyes closed in happy arcs
             d.arc(B(ex - 38, -20, ex + 38, 30), 200, 340, fill=O, width=lw + 2)
             continue
         if blink:
             d.line([P(ex - 40, 0), P(ex + 40, 0)], fill=O, width=lw)
             continue
-        er = 52 if mood == "shock" else 46
-        d.ellipse(B(ex - 40, -er, ex + 40, er), fill="white", outline=O, width=lw)
-        pr = 13 if mood == "shock" else 18
-        px, py = ex + lx * 14, ly * 14
+        if mood == "shock":
+            ew, eh = 42, 54
+        elif eye_shape == "big":
+            ew, eh = 44, 52
+        elif eye_shape == "almond":
+            ew, eh = 44, 38
+        elif eye_shape == "narrow":
+            ew, eh = 40, 34
+        else:
+            ew, eh = 40, 46
+        d.ellipse(B(ex - ew, -eh, ex + ew, eh), fill="white", outline=O, width=lw)
+        if eye_shape == "almond" and mood != "shock":
+            d.arc(B(ex - ew - 2, -eh - 2, ex + ew + 2, eh), 195, 345, fill=O, width=lw + 2)
+        pr = 13 if mood == "shock" else (20 if eye_shape == "big" else 17)
+        px, py = ex + lx * 14, ly * (10 if eye_shape in ("narrow", "almond") else 14)
         d.ellipse(B(px - pr, py - pr, px + pr, py + pr), fill="#111")
         d.ellipse(B(px - pr * 0.2, py - pr * 0.75, px + pr * 0.35, py - pr * 0.2), fill="white")
     if st.get("glasses"):
@@ -934,12 +952,16 @@ def arm_targets(t, talk, mood, opts):
     pose = opts.get("pose")
     if pose is None:
         pose = {"shock": "cheeks", "worried": "clasp", "sad": "clasp", "pain": "clutch"}.get(mood, "rest")
-        if talk and pose in ("rest", "clasp"):
+        if opts.get("walk") and pose in ("rest", "clasp"):
+            pose = "walk"
+        elif talk and pose in ("rest", "clasp"):
             pose = "gesture"
     rest_l, rest_r = (-190, 470), (190, 470)
     w = math.sin(t * 2.6)
+    sw = 85 * math.sin(t * 9)  # synced to legs() walk stride
     return {
         "rest": (rest_l, rest_r),
+        "walk": ((-185 + sw, 450 - abs(sw) * 0.25), (185 - sw, 450 - abs(sw) * 0.25)),
         "clasp": ((-28, 360), (28, 360)),
         "cheeks": ((-165 - 6 * w, 70), (165 + 6 * w, 70)),
         "clutch": ((-40, 300), rest_r),
@@ -951,7 +973,7 @@ def arm_targets(t, talk, mood, opts):
         "stop": (rest_l, (190, -40 + 10 * w)),
         "pray": ((-14, 300), (14, 300)),
         "reach": ((-120, -150 - 20 * w), (120, -150 + 20 * w)),
-        "cover": ((-70, -165), (70, -165)),  # hands over the head: drop, cover, hold on
+        "cover": ((-95, -185), (95, -185)),  # hands protecting the crown while keeping the face visible
     }[pose]
 
 

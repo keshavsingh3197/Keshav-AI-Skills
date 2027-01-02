@@ -28,7 +28,8 @@ dashboard (pick "Viral 2D comedy shorts"). How to make episodes: [`skills/viral-
 4. **Skip personal events and vlogs** (the creator's family function, chief-guest visits, etc.). If one slipped in,
    move it to `_skipped/` and renumber (done for the old EP-121/123).
 5. **Sound effects on every episode, real recordings only.** Comedy sounds (boing, slap, audience laugh, ba-dum-tss,
-   record scratch, pop, slide whistle, sad trombone, gasp, phone ring, firecracker, fireworks) are real CC0 Freesound recordings in
+   record scratch, pop, slide whistle, sad trombone, gasp, phone ring, firecracker, fireworks, footsteps, a second audience laugh,
+   and outdoor / indoor / crowd ambience beds) are real CC0 Freesound recordings in
    `skills/viral-2d-comedy/assets/sfx/` (credited in its `CREDITS.txt`), plus whooshes from `skills/rangmanch/assets`.
    Never synthesise sounds (the owner finds them weird). A missing file is re-downloaded automatically by
    `scripts/fetch_sfx.py` after it confirms CC0 on the source page.
@@ -42,13 +43,25 @@ dashboard (pick "Viral 2D comedy shorts"). How to make episodes: [`skills/viral-
 
 ## Where it stands
 
-See `TRACKER.md` for live numbers. Last update 2026-12-31: EP-01–72 are on YouTube (to 2027-03-11); **EP-73–220 are
-rendered, have sound effects, have schedule scripts, and wait for upload** (2027-03-12 → 2027-08-06). The next batch
-is EP-221 from 2027-08-07. EP-214–220 are the first with the new motion (characters walk in/out and glide
-between acts, footsteps sound); EP-73–213 could be re-rendered with it before upload. Source pool: 6 reserve clips listed in `skipped.md` (EP-214–220 came from the 18–22 s clips; of 30 checked, 19 were skipped and 4 kept as reserves) (see `source_pool/skipped.md`); `rem_dur.txt` now has
-lengths for all unused clips (`scripts/measure_pool.py` fills any gap). Of 321 unused: 144 are "( part - N )" series
-parts (skipped); of the standalone ones, **22 are 27–90 s: use those first** (e.g. B1MQm_ZBgYM 85 s, SXPXfRivWQQ 72 s,
-sM9hisQE24k 61 s), then 39 of 20–26 s.
+See `TRACKER.md` for live numbers. Last update 2027-01-01: **EP-01–82 are on YouTube** (scheduled daily at 19:00 IST
+through 2027-03-21, including EP-73–82 uploaded on 2027-01-01 with upgraded CC0 comedy audio); **EP-83–268 (186
+episodes) are rendered and waiting for upload** (2027-03-22 → 2027-09-23); every batch has a ready schedule script in
+`tools/`.
+
+All 186 queued episodes (EP-83–268) have the upgraded real CC0 comedy audio mix (EP-73–220 were remixed cleanly from
+`verify/nosfx/` on 2027-01-01: voice levelling toward −16 dB, outdoor/indoor/crowd ambience beds, clean punchline, and
+alternating audience laughs — no old devotional gongs left). On **2027-01-02**, `renderer/render_viral_episode.py` was
+upgraded to **Smooth-2.5D** (pre-cached background DoF blur, multi-plane parallax, speaker foreground depth + Z-order,
+feathered cast+contact floor shadows, RMS squash-and-stretch + walk bob, scene-aware lighting, and 2.5D thumbnails).
+**EP-83** was re-rendered and verified in 2.5D (with CC0 SFX remixed); EP-84–268 can optionally be re-rendered in 2.5D
+before upload, and all future episodes (EP-269+) automatically render in 2.5D.
+
+**Source pool: used up again.** All 750 Shorts in `source_pool/all_shorts.txt` have been checked (603 ids in
+`used_ids.txt`). Of the 4 newly uploaded Shorts added on 2027-01-01, `knM3mEleplA` became **EP-268** (*Rapper Boyfriend
+Mila Desi Papa Se!*, 72.5 s), while `0E3NfB5nAFs`, `1Dx0nk3qF1w`, and `n4CRf-7LERM` were skipped (gun threats / slurs /
+hanging in the raw audio itself; logged in `source_pool/skipped.md`). The 145 remaining unused ids are multi-part
+series clips ("part - N", "last part", "pati - N"), which the owner's rule skips. The next batch (EP-269+) needs newly
+uploaded Shorts from `@MrNaveenComedian` added to `all_shorts.txt` first.
 
 ## Resume on a new computer
 

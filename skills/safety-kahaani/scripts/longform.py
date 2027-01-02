@@ -76,23 +76,23 @@ E.STYLES.setdefault("driver", dict(hair="short", outfit="tshirt", c1="#6d6f73", 
                                    earrings=False, skin="#94603a", voice="driver", moustache=True))
 
 LOOKS = {
-    "beta":    dict(hair="side", face="oval"),                                        # Rahul: side parting, long face
-    "papa":    dict(face="square"),                                                   # thin hair, glasses, moustache
-    "mummy":   dict(face="oval", nosepin=True),                                       # bun, bindi, studs, nose pin
-    "beti":    dict(face="chubby"),                                                   # pigtails, round cheeks
-    "dost":    dict(hair="curly", face="chubby"),                                     # curly mop
-    "sunny":   dict(hair="short", face="square", cap="#d7263d"),                      # red cap
-    "ajnabi":  dict(hair="short", face="square", stubble="#5b3b2c", cap="#2a2a2a"),   # stranger: dark cap, stubble
-    "nakli":   dict(hair="side", face="oval", stubble="#5b3b2c"),                     # scammer: slick hair, stubble
+    "beta":    dict(hair="side", face="oval", eyes="round"),                          # Rahul: side parting, long face
+    "papa":    dict(face="square", eyes="narrow"),                                    # thin hair, glasses, moustache
+    "mummy":   dict(face="oval", nosepin=True, eyes="almond"),                        # bun, bindi, studs, nose pin
+    "beti":    dict(face="chubby", eyes="big"),                                       # pigtails, round cheeks, big eyes
+    "dost":    dict(hair="curly", face="chubby", eyes="round"),                       # curly mop
+    "sunny":   dict(hair="short", face="square", cap="#d7263d", eyes="round"),        # red cap
+    "ajnabi":  dict(hair="short", face="square", stubble="#5b3b2c", cap="#2a2a2a", eyes="narrow"),   # stranger: dark cap, stubble
+    "nakli":   dict(hair="side", face="oval", stubble="#5b3b2c", eyes="narrow"),      # scammer: slick hair, stubble
     "kaka":    dict(hair="bald", hair_col="#e8e6e0", beard="#efedea", shawl="#7a4b2a", stick=True, face="oval",
-                    moustache=False),                                                 # elder: bald, white beard, shawl, stick
-    "aurat":   dict(hair="braid", face="chubby", earrings="hoop"),                    # neighbour: braid, hoops
-    "doctor":  dict(hair="bob", face="oval", bindi=False, glasses=True),              # doctor: bob cut, glasses, coat
-    "police":  dict(face="square", cap="#8c7640", badge=True),                        # khaki peaked cap + badge
-    "fireman": dict(face="round", helmet="#f2c230"),                                  # yellow helmet
-    "dadi":    dict(face="chubby", hair_col="#dcd8d0", glasses=True),                    # grandmother: white bun, glasses
-    "teacher": dict(hair="bob", face="square", glasses=False, earrings="hoop"),          # teacher: bob, hoops
-    "driver":  dict(face="square", cap="#3a4a6a", stubble="#4a3020"),                    # driver: navy cap, stubble
+                    moustache=False, eyes="narrow"),                                  # elder: bald, white beard, shawl, stick
+    "aurat":   dict(hair="braid", face="chubby", earrings="hoop", eyes="almond"),     # neighbour: braid, hoops
+    "doctor":  dict(hair="bob", face="oval", bindi=False, glasses=True, eyes="almond"),  # doctor: bob cut, glasses, coat
+    "police":  dict(face="square", cap="#8c7640", badge=True, eyes="narrow"),         # khaki peaked cap + badge
+    "fireman": dict(face="round", helmet="#f2c230", eyes="round"),                    # yellow helmet
+    "dadi":    dict(face="chubby", hair_col="#dcd8d0", glasses=True, eyes="almond"),  # grandmother: white bun, glasses
+    "teacher": dict(hair="bob", face="square", glasses=False, earrings="hoop", eyes="almond"),  # teacher: bob, hoops
+    "driver":  dict(face="square", cap="#3a4a6a", stubble="#4a3020", eyes="narrow"),  # driver: navy cap, stubble
 }
 for _k, _v in LOOKS.items():
     if _k in E.STYLES:
@@ -1369,6 +1369,11 @@ def get_bg(name):
     return _antialiased(_BG[name])
 
 
+@lru_cache(32)
+def get_bg_dof(name):
+    return get_bg(name).filter(ImageFilter.BoxBlur(2.5))
+
+
 @lru_cache(None)
 def get_fg(name):
     return _antialiased(_FG[name])
@@ -1711,8 +1716,73 @@ def kite(d, cx, cy, s, t, x1=None, y1=None, colour="#e04848"):
         d.line([(tx, ty + 24 * s), (tx + (k - 1) * 14 * s + 6 * s * math.sin(t * 6 + k), ty + 60 * s)], fill=_mix(colour, "#ffffff", 0.3), width=max(1, int(3 * s)))
 
 
-def iron_rod(d, cx, cy, s, t):
-    d.line([(cx, cy), (cx + 60 * s, cy - 380 * s)], fill="#8a8f96", width=int(12 * s))
+def iron_rod(d, cx, cy, s, t, sparks=False):
+    """Metal iron rod with dark outline, metallic sheen, red grip wrap and curved hook tip (for kite-on-wire danger)."""
+    x0, y0 = cx, cy
+    x1, y1 = cx + 75 * s, cy - 410 * s
+    dx, dy = x1 - x0, y1 - y0
+    ln = math.hypot(dx, dy) or 1
+    ux, uy = dx / ln, dy / ln
+    nx, ny = -uy, ux  # perpendicular for metallic edge highlight
+    w = max(5, int(18 * s))
+    d.line([(x0, y0), (x1, y1)], fill="#14161a", width=w + max(4, int(6 * s)))  # outline
+    d.line([(x0, y0), (x1, y1)], fill="#7b8390", width=w)  # steel body
+    d.line([(x0 + nx * 3 * s, y0 + ny * 3 * s), (x1 + nx * 3 * s, y1 + ny * 3 * s)],
+           fill="#dce3ee", width=max(2, int(4 * s)))  # specular edge
+    # curved steel hook at top tip
+    hx, hy = x1, y1
+    hook = [(hx, hy), (hx + 22 * s, hy - 26 * s), (hx + 46 * s, hy - 14 * s), (hx + 42 * s, hy + 14 * s)]
+    d.line(hook, fill="#14161a", width=max(4, int(14 * s)), joint="curve")
+    d.line(hook, fill="#8e96a4", width=max(3, int(9 * s)), joint="curve")
+    # red grip tape near the hand
+    gx0, gy0 = x0 + ux * 15 * s, y0 + uy * 15 * s
+    gx1, gy1 = x0 + ux * 115 * s, y0 + uy * 115 * s
+    d.line([(gx0, gy0), (gx1, gy1)], fill="#b82924", width=w + max(2, int(4 * s)))
+    for k in range(4):
+        p = 0.2 + k * 0.2
+        px, py = gx0 + (gx1 - gx0) * p, gy0 + (gy1 - gy0) * p
+        d.line([(px - nx * 8 * s, py - ny * 8 * s), (px + nx * 8 * s, py + ny * 8 * s)],
+               fill="#6e1612", width=max(1, int(3 * s)))
+    if sparks and int(t * 9) % 2 == 0:
+        rnd = random.Random(int(t * 9))
+        for _ in range(6):
+            a = rnd.uniform(0, 2 * math.pi)
+            r = rnd.uniform(18, 58) * s
+            d.line([(hx + 24 * s, hy - 16 * s), (hx + 24 * s + r * math.cos(a), hy - 16 * s + r * math.sin(a))],
+                   fill=(210, 238, 255, 240), width=max(2, int(4 * s)))
+        d.ellipse((hx - 12 * s, hy - 50 * s, hx + 60 * s, hy + 20 * s), fill=(160, 215, 255, 90))
+
+
+def tap_water(d, cx, cy, s, t):
+    """Animated running tap water stream + soap bubbles (for 15-min hand/wound wash scenes)."""
+    h = 280 * s
+    pts = [(cx + math.sin(t * 14 + k * 0.7) * 5 * s, cy + h * k / 12) for k in range(13)]
+    d.line(pts, fill=(115, 200, 245, 195), width=max(4, int(18 * s)), joint="curve")
+    d.line(pts, fill=(225, 248, 255, 210), width=max(2, int(7 * s)), joint="curve")
+    for k in range(8):  # splashing droplets + soap foam bubbles
+        ph = (t * 1.4 + k * 0.21) % 1.0
+        bx = cx + math.sin(k * 2.3 + t * 2) * (24 + ph * 46) * s
+        by = cy + 160 * s - ph * 95 * s
+        r = (8 + (k % 3) * 5) * s * (1 - 0.3 * ph)
+        a = int(200 * (1 - ph))
+        d.ellipse((bx - r, by - r, bx + r, by + r), fill=(240, 250, 255, a), outline=(140, 210, 245, a), width=max(1, int(2 * s)))
+
+
+def manjha_line(d, cx, cy, s, t, cut=True):
+    """Glinting taut glass-coated kite string (manjha) across the frame at (cx, cy)."""
+    x0, y0 = cx - 640 * s, cy - 115 * s
+    x1, y1 = cx + 640 * s, cy + 85 * s
+    d.line([(x0, y0), (x1, y1)], fill=(235, 242, 255, 190), width=max(2, int(4 * s)))
+    d.line([(x0, y0 + 2 * s), (x1, y1 + 2 * s)], fill=(40, 45, 60, 120), width=max(1, int(2 * s)))
+    for k in range(7):  # glass-coating glints sparkling along the thread
+        u = ((k / 7.0) + t * 0.15) % 1.0
+        gx, gy = x0 + (x1 - x0) * u, y0 + (y1 - y0) * u
+        r = (5 + 4 * abs(math.sin(t * 9 + k))) * s
+        d.line([(gx - r, gy), (gx + r, gy)], fill=(255, 255, 255, 230), width=max(1, int(2 * s)))
+        d.line([(gx, gy - r), (gx, gy + r)], fill=(255, 255, 255, 230), width=max(1, int(2 * s)))
+    if cut:  # subtle crimson flash right at the neck contact point
+        p = 0.7 + 0.3 * math.sin(t * 10)
+        d.ellipse((cx - 16 * s, cy - 10 * s, cx + 16 * s, cy + 12 * s), fill=(220, 28, 28, int(210 * p)))
 
 
 def stool(d, cx, by, s, t, colour="#2f7cf6"):
@@ -2050,7 +2120,8 @@ LPROPS = {"car": V.car, "car_old": car_side, "torch": torch, "gps": gps_phone, "
           "towels": lambda d, x, y, s, t, **o: towels(d, x, y, s, t, o["x1"]),
           "glare": glare, "barrier": barrier, "stick": stick, "bottle": bottle, "peephole": peephole_ring, "balloons": balloons, "angithi": angithi, "lorry": V.lorry, "bucket": bucket_rod, "puppy": puppy, "kite": kite, "iron_rod": iron_rod,
           "stool": stool, "shuttle": shuttle, "pills": pills, "earbuds": earbuds, "heater": heater, "gas_smell": gas_smell, "snake": snake, "balti": balti, "auto": V.auto, "dinner_table": dinner_table, "khamba": khamba,
-          "table_open": table_open, "lamp_swing": lamp_swing, "cracks": cracks, "debris": debris, "pillow": pillow}
+          "table_open": table_open, "lamp_swing": lamp_swing, "cracks": cracks, "debris": debris, "pillow": pillow,
+          "tap_water": tap_water, "manjha_line": manjha_line}
 
 
 # =========================================================================== overlays
@@ -2194,48 +2265,114 @@ def add_glow(im, x, y, r, colour, k):
     return Image.fromarray(arr.clip(0, 255).astype(np.uint8))
 
 
+_OUTDOOR_PARALLAX = ("road", "street", "highway", "expressway", "village", "river", "mela", "rooftop",
+                     "balcony", "underpass", "building", "chowki", "khet", "a-gali", "a-maidan",
+                     "b-diwali", "c-crossing", "c-lane", "d-chauraha", "d-khet", "d-school",
+                     "e-picnic", "e-sports", "f-junction", "f-temple", "f-waterfall", "g-chhat",
+                     "g-shaadi", "g-station", "h-aangan", "h-colony", "h-market", "h-school",
+                     "j-goa", "j-highway", "j-platform", "j-ramgarh")
+_PARALLAX_FG = {"rail-near", "balcony-rail", "bushes"}
+
+
+def _rim_light_25d(small, rim_rgb):
+    """Add a subtle 2.5D top-left directional rim highlight on an RGBA actor layer."""
+    arr = np.asarray(small, np.uint8).copy()
+    a = arr[:, :, 3].astype(np.int16)
+    shifted = np.zeros_like(a)
+    shifted[3:, 3:] = a[:-3, :-3]
+    edge = np.clip(a - shifted, 0, 255).astype(np.float32) * (0.28 / 255.0)
+    for c in range(3):
+        arr[:, :, c] = np.clip(arr[:, :, c].astype(np.float32) * (1.0 - edge) + rim_rgb[c] * edge, 0, 255).astype(np.uint8)
+    return Image.fromarray(arr, "RGBA")
+
+
+def _paste_actor_25d(im, small, ix, iy, x, y, s, opts, rim_rgb):
+    """Composite an actor with 2.5D ground contact shadow, soft separation drop shadow, and subtle rim highlight."""
+    if not opts.get("rot") and opts.get("sit") is not True:
+        gy = y + (E.SIT_DROP + 800 if opts.get("sit") == "floor" else E.FOOT_Y) * s
+        if gy <= LH + 40:  # feet/base are inside (or right at) the frame: plant a ground contact shadow
+            sd = ImageDraw.Draw(im, "RGBA")
+            w1, h1 = 190 * s, 28 * s
+            w2, h2 = 125 * s, 16 * s
+            sd.ellipse((x - w1, gy - h1 * 0.55, x + w1, gy + h1 * 0.65), fill=(8, 10, 18, 46))
+            sd.ellipse((x - w2, gy - h2 * 0.55, x + w2, gy + h2 * 0.65), fill=(8, 10, 18, 72))
+    # soft depth drop-shadow behind the actor so characters pop off backgrounds in 2.5D
+    if not opts.get("back"):
+        dx, dy = max(4, int(10 * s)), max(3, int(6 * s))
+        a_sh = small.getchannel("A").filter(ImageFilter.BoxBlur(max(2, int(4 * s)))).point(lambda v: (v * 52) >> 8)
+        sh_im = Image.new("RGBA", small.size, (8, 12, 22, 255))
+        sh_im.putalpha(a_sh)
+        im.paste(sh_im, (ix + dx, iy + dy), sh_im)
+        small = _rim_light_25d(small, rim_rgb)
+    im.paste(small, (ix, iy), small)
+
+
+def _draw_actor_item(im, item, sc, t, seated, rim_rgb):
+    _, style, x, y, s, mood, look, *rest = item
+    opts = rest[0] if rest else {}
+    if seated and "sit" not in opts:
+        opts = dict(opts, sit=True)
+    mx, my = moved(opts, sc, t)
+    x, y = x + mx, y + my
+    if opts.get("jerk"):  # seizure / shiver: fast jolts of the whole body, amplitude in frame pixels (as in engine.py)
+        k = 6.0 if opts["jerk"] is True else float(opts["jerk"])
+        x += k * math.sin(t * 43) * (0.6 + 0.4 * math.sin(t * 7))
+        y += k * math.cos(t * 37)
+        if opts.get("rot"):
+            opts = dict(opts, rot=opts["rot"] + k * 0.4 * math.sin(t * 31))
+    # subtle forward walk tilt when moving horizontally with walk=True
+    walk_lean = 0.0
+    if opts.get("walk") and not opts.get("rot") and opts.get("move"):
+        mv = opts["move"]
+        if abs(mv[0]) > 20:
+            walk_lean = (-3.5 if mv[0] > 0 else 3.5) * (0.65 + 0.35 * math.sin(t * 9))
+    talk = E.talking(sc, t, E.STYLES[style]["voice"])
+    # drawn at AA x on a layer fitted to the body and shrunk with a box filter: smooth outlines, low cost
+    if opts.get("rot"):  # lying / tilted: a square around the face centre big enough for the feet at FOOT_Y
+        w_ = h_ = int(2 * (E.FOOT_Y + 80) * s)
+        ox, oy = w_ / 2, h_ / 2
+    else:
+        drop = E.SIT_DROP if opts.get("sit") == "floor" else 0  # floor-sitters are drawn lower
+        w_, h_ = int(780 * s), int((1180 + drop) * s)
+        ox, oy = 390 * s, 250 * s
+    ix, iy = int(x - ox), int(y - oy)
+    layer = Image.new("RGBA", (w_ * AA, h_ * AA), (0, 0, 0, 0))
+    E.person(ImageDraw.Draw(layer), style, (x - ix) * AA, (y - iy) * AA, s * AA, t, talk, look, mood, opts)
+    rot_deg = opts.get("rot") or walk_lean
+    if rot_deg:
+        layer = layer.rotate(rot_deg, resample=Image.BICUBIC, center=((x - ix) * AA, (y - iy) * AA))
+    small = layer.reduce(AA)
+    _paste_actor_25d(im, small, ix, iy, x, y, s, opts, rim_rgb)
+
+
+def _rim_for_scene(sc, bg_name):
+    """Pick a subtle 2.5D rim light colour that matches the scene's lighting mood."""
+    if sc.get("red") or (bg_name and any(w in bg_name for w in ("fire", "aag", "balcony"))):
+        return (255, 195, 140)
+    if sc.get("tint") and sc["tint"][2] > sc["tint"][0] + 20:
+        return (180, 215, 255)
+    if bg_name and any(w in bg_name for w in ("night", "dark", "midnight", "quake", "winter", "raat")):
+        return (195, 220, 255)
+    return (255, 248, 225)
+
+
 def draw_world(sc, t):
     im = None
     seated = False
+    bg_name = ""
     fogged = not sc.get("fog")
     for item in sc["layers"]:
         kind = item[0]
-        if not fogged and (kind in ("fg", "actor") or (sc["fog"] == "windows" and kind != "bg")):
+        if not fogged and (kind in ("fg", "actor", "glow") or (sc["fog"] == "windows" and kind != "bg")):
             im, fogged = apply_fog(im, sc["fog"]), True
         if kind == "bg":
-            im = get_bg(item[1]).copy()
-            seated = item[1].startswith("cabin")  # inside a car everyone sits: no legs
+            bg_name = item[1]
+            im = get_bg(bg_name).copy()
+            seated = bg_name.startswith("cabin")  # inside a car everyone sits: no legs
         elif kind == "fg":
             im.paste(get_fg(item[1]), (0, 0), get_fg(item[1]))
         elif kind == "actor":
-            _, style, x, y, s, mood, look, *rest = item
-            opts = rest[0] if rest else {}
-            if seated and "sit" not in opts:
-                opts = dict(opts, sit=True)
-            mx, my = moved(opts, sc, t)
-            x, y = x + mx, y + my
-            if opts.get("jerk"):  # seizure / shiver: fast jolts of the whole body, amplitude in frame pixels (as in engine.py)
-                k = 6.0 if opts["jerk"] is True else float(opts["jerk"])
-                x += k * math.sin(t * 43) * (0.6 + 0.4 * math.sin(t * 7))
-                y += k * math.cos(t * 37)
-                if opts.get("rot"):
-                    opts = dict(opts, rot=opts["rot"] + k * 0.4 * math.sin(t * 31))
-            talk = E.talking(sc, t, E.STYLES[style]["voice"])
-            # drawn at AA x on a layer fitted to the body and shrunk with a box filter: smooth outlines, low cost
-            if opts.get("rot"):  # lying / tilted: a square around the face centre big enough for the feet at FOOT_Y
-                w_ = h_ = int(2 * (E.FOOT_Y + 80) * s)
-                ox, oy = w_ / 2, h_ / 2
-            else:
-                drop = E.SIT_DROP if opts.get("sit") == "floor" else 0  # floor-sitters are drawn lower
-                w_, h_ = int(780 * s), int((1180 + drop) * s)
-                ox, oy = 390 * s, 250 * s
-            ix, iy = int(x - ox), int(y - oy)
-            layer = Image.new("RGBA", (w_ * AA, h_ * AA), (0, 0, 0, 0))
-            E.person(ImageDraw.Draw(layer), style, (x - ix) * AA, (y - iy) * AA, s * AA, t, talk, look, mood, opts)
-            if opts.get("rot"):
-                layer = layer.rotate(opts["rot"], resample=Image.BICUBIC, center=((x - ix) * AA, (y - iy) * AA))
-            small = layer.reduce(AA)
-            im.paste(small, (ix, iy), small)
+            _draw_actor_item(im, item, sc, t, seated, _rim_for_scene(sc, bg_name))
         elif kind == "prop":
             _, name, x, y, s, opts = item
             mx, my = moved(opts, sc, t)
@@ -2260,6 +2397,86 @@ def draw_world(sc, t):
             water(ImageDraw.Draw(im, "RGBA"), level, t, *(item[3] if len(item) > 3 else (0, LW)), *(item[4:5]))
     if not fogged:
         im = apply_fog(im, sc["fog"])
+    if sc.get("rain"):
+        r = sc["rain"]
+        rain(ImageDraw.Draw(im, "RGBA"), t, WINDOWS if r == "windows" else None)
+    return im
+
+
+def draw_world_25d(sc, t, z, fx, fy, sx, sy):
+    """2.5D multi-plane camera compositor: far background zooms slower (parallax) with subtle DoF on close-ups,
+    midground actors/props move at 1x, and foreground rails/bushes/OTS move faster (1.28x)."""
+    layers = sc["layers"]
+    bg_item = next((l for l in layers if l[0] == "bg"), None)
+    bg_name = bg_item[1] if bg_item else ""
+    # Cabin interiors & fogged scenes stay on the unified plane so seats/belts and fog z-order never drift
+    if not bg_item or bg_name.startswith("cabin") or sc.get("fog") or any(l[0] == "water" for l in layers):
+        world = draw_world(sc, t)
+        im = camera(world, z, fx, fy, sx, sy)
+        if sc.get("ots"):
+            ots_im = Image.new("RGBA", (LW, LH), (0, 0, 0, 0))
+            ots_layer(ots_im, sc["ots"][0], sc["ots"][1], t, *(sc["ots"][2:3] or ["worried"]))
+            zf = 1.0 + (z - 1.0) * 1.28
+            ots_cam = camera(ots_im, zf, fx, fy, sx * 1.25, sy * 1.25)
+            im.paste(ots_cam, (0, 0), ots_cam)
+        return im
+    outdoor = bg_name.split(":")[0].startswith(_OUTDOOR_PARALLAX)
+    z_bg = 1.0 + (z - 1.0) * (0.62 if outdoor else 0.85)
+    max_s = max((l[4] for l in layers if l[0] == "actor"), default=0.0)
+    bg_im = (get_bg_dof(bg_name) if (max_s >= 0.85 and not bg_name.endswith(":blur")) else get_bg(bg_name)).copy()
+    im = camera(bg_im, z_bg, fx, fy, sx * 0.65, sy * 0.65)
+    mid = Image.new("RGBA", (LW, LH), (0, 0, 0, 0))
+    near = None
+    rim_rgb = _rim_for_scene(sc, bg_name)
+    glows = []
+    for item in layers:
+        kind = item[0]
+        if kind == "bg":
+            continue
+        elif kind == "fg":
+            fg_im = get_fg(item[1])
+            if item[1] in _PARALLAX_FG:
+                if near is None:
+                    near = Image.new("RGBA", (LW, LH), (0, 0, 0, 0))
+                near.paste(fg_im, (0, 0), fg_im)
+            else:
+                mid.paste(fg_im, (0, 0), fg_im)
+        elif kind == "actor":
+            _draw_actor_item(mid, item, sc, t, False, rim_rgb)
+        elif kind == "prop":
+            _, name, x, y, s, opts = item
+            mx, my = moved(opts, sc, t)
+            opts = {k: v for k, v in opts.items() if k not in ("move", "walk")}
+            if isinstance(opts.get("up"), tuple):
+                a0, a1 = opts["up"]
+                opts["up"] = a0 + (a1 - a0) * min(1.0, t / max(0.1, sc["dur"] * 0.5))
+            if isinstance(opts.get("ext"), tuple):
+                a0, a1 = opts["ext"]
+                opts["ext"] = a0 + (a1 - a0) * min(1.0, t / max(0.1, sc["dur"] * 0.8))
+            draw_prop(mid, name, x + mx, y + my, s, t, opts)
+        elif kind == "glow":
+            glows.append(item)
+        elif kind == "smoke":
+            smoke_layer(ImageDraw.Draw(mid, "RGBA"), t, item[1], item[2], item[3], item[4] if len(item) > 4 else False)
+    mid_cam = camera(mid, z, fx, fy, sx, sy)
+    im.paste(mid_cam, (0, 0), mid_cam)
+    if glows:
+        cw, chh = LW / z, LH / z
+        cx0 = min(max(fx * LW + sx, cw / 2), LW - cw / 2) - cw / 2
+        cy0 = min(max(fy * LH + sy, chh / 2), LH - chh / 2) - chh / 2
+        for item in glows:
+            _, gx, gy, gr, gcol, gk, *gf = item
+            if gf and gf[0]:
+                gk *= 0.85 + 0.15 * math.sin(t * 13) * math.sin(t * 7.3 + 1)
+            im = add_glow(im, (gx - cx0) * z, (gy - cy0) * z, gr * z, gcol, gk)
+    if near is not None or sc.get("ots"):
+        if near is None:
+            near = Image.new("RGBA", (LW, LH), (0, 0, 0, 0))
+        if sc.get("ots"):
+            ots_layer(near, sc["ots"][0], sc["ots"][1], t, *(sc["ots"][2:3] or ["worried"]))
+        zf = 1.0 + (z - 1.0) * 1.28
+        near_cam = camera(near, zf, fx, fy, sx * 1.25, sy * 1.25)
+        im.paste(near_cam, (0, 0), near_cam)
     if sc.get("rain"):
         r = sc["rain"]
         rain(ImageDraw.Draw(im, "RGBA"), t, WINDOWS if r == "windows" else None)
@@ -2317,11 +2534,8 @@ def render_frame(sc, t):
         z0, z1, fx, fy = sc.get("cam", (1.0, 1.04, 0.5, 0.5))
         amp, decay = sc.get("shake", (0, None))
         a = amp * (max(0.0, 1 - t / decay) if decay else 1)
-        world = draw_world(sc, t)
-        if sc.get("ots"):  # ("style", "left"|"right"[, mood])
-            ots_layer(world, sc["ots"][0], sc["ots"][1], t, *(sc["ots"][2:3] or ["worried"]))
-        im = camera(world, (z0 + (z1 - z0) * t / dur) * punch, fx, fy,
-                    a * math.sin(t * 61) * math.cos(t * 23), a * math.sin(t * 47 + 1))
+        im = draw_world_25d(sc, t, (z0 + (z1 - z0) * t / dur) * punch, fx, fy,
+                            a * math.sin(t * 61) * math.cos(t * 23), a * math.sin(t * 47 + 1))
         if sc.get("angle"):  # "low" | "high"
             im = shot_angle(im, sc["angle"])
         if sc.get("tilt"):  # degrees, or (from, to) animated across the scene
@@ -2336,7 +2550,7 @@ def render_frame(sc, t):
         if sc.get("title"):
             big_title(im, sc["title"], 120, E.ease_back(t / 0.5), plate=True)
         if kind == "outro":
-            big_title(im, sc.get("outro_title", [("AAP KYA KARTE?", "white", 110), ("COMMENT KARO", YEL, 120)]), 160,
+            big_title(im, sc.get("outro_title", [("AAP KYA KARTE?", "white", 110), ("COMMENT KARO", YEL, 120)]), 65,
                       E.ease_back(t / 0.5), plate=True)
     elif kind == "choice":
         im = sc["backdrop"].copy() if sc.get("backdrop") is not None else Image.new("RGB", (LW, LH), "#14161c")
@@ -2378,7 +2592,8 @@ def render_frame(sc, t):
             col, row = i % 2, i // 2
             # 7-8 steps: tighter rows so the 4th row ends above the narrator's caption (bottom ~180 px)
             pitch, ch_ = (150, 130) if n > 6 else (190, 160)
-            x0, y0 = 70 + col * 900, (270 if n > 6 else 300) + row * pitch
+            x0 = (LW - 880) // 2 if (n % 2 == 1 and i == n - 1) else 70 + col * 900
+            y0 = (270 if n > 6 else 300) + row * pitch
             off = (1 - k) * LW
             d.rounded_rectangle((x0 + off, y0, x0 + 880 + off, y0 + ch_), 26, fill="white", outline="#111", width=6)
             d.ellipse((x0 + 25 + off, y0 + ch_ / 2 - 50, x0 + 125 + off, y0 + ch_ / 2 + 50), fill="#2f9a4f", outline="#111", width=5)
@@ -2437,10 +2652,17 @@ def thumbnail(ep, path):
     sc = dict(ep["scenes"][th["scene"]], dur=1.0, voice=[])
     im = Image.fromarray(render_frame(dict(sc, title=None, chips=[]), 0.6)).convert("RGB")
     im = camera(im, th.get("zoom", 1.0), *th.get("focus", (0.5, 0.5)))
+    # left-side dark contrast scrim so thumbnail headlines pop cleanly at small mobile sizes
+    arr = np.asarray(im, np.float32)
+    gx = np.clip(1.0 - np.linspace(0.0, 1.0, LW, dtype=np.float32) / 0.62, 0.0, 1.0) ** 1.4 * 0.52
+    arr *= (1.0 - gx[None, :, None])
+    im = Image.fromarray(arr.clip(0, 255).astype(np.uint8))
     d = ImageDraw.Draw(im)
-    if th.get("face"):  # a big reaction face sells the thumbnail
+    if th.get("face"):  # a big reaction face sells the thumbnail, framed with a crisp 2.5D badge ring
         style, mood, x, y0, s = th["face"]
-        d.ellipse((x - 430 * s, y0 - 380 * s, x + 430 * s, y0 + 480 * s), fill=(255, 210, 63))
+        box = (x - 430 * s, y0 - 380 * s, x + 430 * s, y0 + 480 * s)
+        d.ellipse((box[0] - 12, box[1] - 12, box[2] + 12, box[3] + 12), fill="#111111")
+        d.ellipse(box, fill=(255, 210, 63), outline="#ffffff", width=max(8, int(14 * s)))
         E.person(d, style, x, y0, s, 1.3, talk=True, look=(-1, 0.2), mood=mood, opts={"sweat": True})
     y = 60
     for txt, col, size in th["text"]:

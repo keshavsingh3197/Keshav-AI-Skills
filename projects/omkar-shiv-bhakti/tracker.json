@@ -1,6 +1,6 @@
 {
  "schema": "keshav-tracker/1",
- "updated": "2027-01-01 10:56 IST",
+ "updated": "2027-01-01 21:16 IST",
  "project": {
   "name": "Bhakti Katha films",
   "skill": "rangmanch",
@@ -130,44 +130,44 @@
    "slug": "kevat",
    "title": "Kevat",
    "planned": "2027-01-10T07:00:00+05:30",
-   "status": "needs voices",
+   "status": "scheduled",
    "video_id": null,
-   "next": "voice (then final render + schedule, automatic)",
-   "length": "-",
-   "qa": "-"
+   "next": "nothing",
+   "length": "124.0 s",
+   "qa": "100"
   },
   {
    "n": "BK-11",
    "slug": "gita_kurukshetra",
    "title": "Gita Kurukshetra",
    "planned": "2027-01-11T07:00:00+05:30",
-   "status": "needs voices",
+   "status": "scheduled",
    "video_id": null,
-   "next": "voice (then final render + schedule, automatic)",
-   "length": "-",
-   "qa": "-"
+   "next": "nothing",
+   "length": "139.1 s",
+   "qa": "100"
   },
   {
    "n": "BK-12",
    "slug": "vaman_bali",
    "title": "Vaman Bali",
    "planned": "2027-01-12T07:00:00+05:30",
-   "status": "needs voices",
+   "status": "scheduled",
    "video_id": null,
-   "next": "voice (then final render + schedule, automatic)",
-   "length": "-",
-   "qa": "-"
+   "next": "nothing",
+   "length": "120.9 s",
+   "qa": "100"
   },
   {
    "n": "BK-13",
    "slug": "kaliya_daman",
    "title": "Kaliya Daman",
    "planned": "2027-01-13T07:00:00+05:30",
-   "status": "needs voices",
+   "status": "scheduled",
    "video_id": null,
-   "next": "voice (then final render + schedule, automatic)",
-   "length": "-",
-   "qa": "-"
+   "next": "nothing",
+   "length": "131.2 s",
+   "qa": "97"
   },
   {
    "n": "BK-14",

@@ -1,6 +1,9 @@
-import json,sys,os
+import json, sys, os
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import paths
 for d in sys.argv[1:]:
-    c=json.load(open(os.path.join(d,'storyboard','raw_vtt_cues.json'),encoding='utf-8'))
+    ep = d if os.path.isdir(d) else os.path.join(paths.EPISODES, d)
+    c=json.load(open(os.path.join(ep,'storyboard','raw_vtt_cues.json'),encoding='utf-8'))
     if isinstance(c,dict): c=c.get('cues',c)
     prev='';print('=====',d)
     for x in c:

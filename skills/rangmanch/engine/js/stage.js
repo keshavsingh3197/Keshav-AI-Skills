@@ -11,8 +11,8 @@ const LOOK = {
   haze: .07, vignetteCorner: .42,
 };
 const KNOWN = {
-  plan: ['title', 'format', 'fps', 'duration', 'captions', 'shots', 'end', 'seed', 'look', 'notes', 'voice', 'audio', 'music', 'sfx', '$schema', 'version'],
-  shot: ['id', 'start', 'end', 'sky', 'set', 'cast', 'camera', 'transition_in', 'title', 'notes', 'line', 'text', 'caption_pos', 'grade', 'label', 'silhouette', 'board', 'sfx', 'bake'],
+  plan: ['title', 'format', 'fps', 'duration', 'captions', 'shots', 'end', 'seed', 'look', 'notes', 'voice', 'audio', 'music', 'sfx', '$schema', 'version', 'estimated_timing', 'places'],
+  shot: ['id', 'start', 'end', 'sky', 'set', 'cast', 'camera', 'transition_in', 'title', 'notes', 'line', 'text', 'caption_pos', 'grade', 'label', 'silhouette', 'board', 'sfx', 'bake', 'place', 'lines', 'upto', 'from'],
   cast: ['id', 'type', 'opts', 'rides', 'mount_opts', 'x', 'y', 'scale', 'facing', 'actions', 'layer', 'rods', 'z', 'name'],
   action: ['t', 'do', 'side', 'to', 'y', 'dur', 'amount', 'times', 'notes', 'cut', 'back', 'with', 'item', 'from'],
 };
@@ -74,7 +74,7 @@ function normalizePlan(plan, sizeOverride) {
     return { start: +c.start >= 0 ? +c.start : words[0].start, end: +c.end > 0 ? +c.end : words[words.length - 1].end, words, pos: c.pos };
   });
   for (const k in CHAR) delete CHAR[k];
-  return { title: plan.title || '', fmt: STAGE.fmt, fps, duration, frames: Math.round(duration * fps), shots, end, captions: { mode, cards, font: caps.font, size: caps.size }, seed: plan.seed || 7 };
+  return { title: plan.title || '', fmt: STAGE.fmt, fps, duration, frames: Math.round(duration * fps), shots, end, captions: { mode, cards, font: caps.font, size: caps.size }, seed: plan.seed || 7, look: plan.look && typeof plan.look === 'object' ? { ...plan.look } : {} };
 }
 
 // ---------- actors ----------
@@ -408,9 +408,11 @@ function camAt(s, tau) {
     default: c.z = 1 + zoomT * pr; c.px = 16 * U * d * (pr - .5) * (hashStr(s.id) % 2 ? 1 : -1);
   }
   c.py += 7 * U * Math.sin(2 * Math.PI * (s.start + tau) / 6.5 + ph); // gentle rise / sink, never still
+  if (HOOKS.camera) HOOKS.camera(s, tau, c, PLAN);
   const f = Array.isArray(cam.focus) ? cam.focus : [.5, .55]; c.ax = f[0] * W; c.ay = f[1] * H;
   return c;
 }
+function parallaxFor(s, lk) { const base = LOOK.parallax[lk] ?? 1; return HOOKS.parallax ? HOOKS.parallax(s, lk, base, PLAN) : base; }
 function layerM(c, k) { const Z = 1 + k * (c.z - 1); return [Z, 0, 0, Z, c.ax - Z * (c.ax + k * c.px), c.ay - Z * (c.ay + k * c.py)]; }
 
 // ---------- world render ----------
@@ -449,8 +451,9 @@ function drawActors(ctx, b, lk, lm, tau, rec) {
 }
 // cast pass: draw the layer's actors into L, then (inside their bbox only) a soft cast shadow (quarter res),
 // the body, a warm-cream rim on light-facing edges (half res, upscaled = soft) and a rim bloom (quarter res)
-function castPass(ctx, b, lk, lm, tau, rec) {
+function castPass(ctx, s, b, lk, lm, tau, rec) {
   if (!b.actors.some(a => a.layer === lk)) return;
+  if (HOOKS.beforeCast) HOOKS.beforeCast(ctx, s, b, lk, lm, tau, PLAN);
   const L = BUF.L, lx = L.getContext('2d');
   lx.setTransform(1, 0, 0, 1, 0, 0); lx.globalAlpha = 1; lx.globalCompositeOperation = 'source-over';
   if (BUF.Ldirty) lx.clearRect(...BUF.Ldirty);
@@ -485,6 +488,8 @@ function castPass(ctx, b, lk, lm, tau, rec) {
   ex.drawImage(L, x0, y0, w, h, hx, hy, hw, hh);
   ex.globalCompositeOperation = 'destination-out'; ex.drawImage(L, x0, y0, w, h, hx + Rm.dx * u / 2, hy + Rm.dy * u / 2, hw, hh);
   ex.globalCompositeOperation = 'source-in'; ex.fillStyle = b.sky.cool ? '#f1ead8' : Rm.c1; ex.fillRect(hx - 2, hy - 2, hw + 6, hh + 6); ex.globalCompositeOperation = 'source-over';
+  // 2.5) sculpted 2.5D form shading + fire bounce light clipped to the actor silhouettes (before rim)
+  if (HOOKS.shadeCast) HOOKS.shadeCast(lx, s, b, lk, lm, x0, y0, w, h, tau, PLAN);
   // 3) rim onto the body (clipped to the silhouette), then body onto the stage
   lx.globalCompositeOperation = 'source-atop'; lx.globalAlpha = Rm.a1; lx.drawImage(E, hx, hy, hw, hh, x0, y0, w, h); lx.globalAlpha = 1; lx.globalCompositeOperation = 'source-over';
   ctx.drawImage(L, x0, y0, w, h, x0, y0, w, h);
@@ -521,12 +526,14 @@ function renderWorld(ctx, s, tau, rec, noFront) {
   const b = s._built; const c = camAt(s, tau);
   ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.globalAlpha = 1; ctx.globalCompositeOperation = 'source-over'; ctx.filter = 'none';
   ctx.fillStyle = '#0b0907'; ctx.fillRect(0, 0, W, H);
-  const m0 = layerM(c, LOOK.parallax[0]);
+  const m0 = layerM(c, parallaxFor(s, 0));
   ctx.setTransform(m0[0], m0[1], m0[2], m0[3], m0[4] + m0[0] * b.box[0], m0[5] + m0[3] * b.box[1]); ctx.drawImage(b.back, 0, 0);
   drawPieces(ctx, b, 0, m0, tau);
-  const mh = layerM(c, LOOK.parallax.hang); drawPieces(ctx, b, 'hang', mh, tau);
-  for (const lk of [1, 2]) { const m = layerM(c, LOOK.parallax[lk]); drawPieces(ctx, b, lk, m, tau); castPass(ctx, b, lk, m, tau, rec); drawDrops(ctx, b, lk, m, tau); }
-  const m3 = layerM(c, LOOK.parallax[3]); castPass(ctx, b, 3, m3, tau, rec); drawPieces(ctx, b, 3, m3, tau); drawPieces(ctx, b, 'plate', [1, 0, 0, 1, 0, 0], tau); if (!noFront) drawPieces(ctx, b, 'front', [1, 0, 0, 1, 0, 0], tau); // 'front' = the stage front, it never moves with the camera
+  if (HOOKS.afterBack) HOOKS.afterBack(ctx, s, b, c, tau, PLAN);
+  const mh = layerM(c, parallaxFor(s, 'hang')); drawPieces(ctx, b, 'hang', mh, tau);
+  for (const lk of [1, 2]) { const m = layerM(c, parallaxFor(s, lk)); drawPieces(ctx, b, lk, m, tau); castPass(ctx, s, b, lk, m, tau, rec); drawDrops(ctx, b, lk, m, tau); }
+  const m3 = layerM(c, parallaxFor(s, 3)); castPass(ctx, s, b, 3, m3, tau, rec); drawPieces(ctx, b, 3, m3, tau); drawPieces(ctx, b, 'plate', [1, 0, 0, 1, 0, 0], tau); if (!noFront) drawPieces(ctx, b, 'front', [1, 0, 0, 1, 0, 0], tau); // 'front' = the stage front, it never moves with the camera
+  if (HOOKS.afterWorld) HOOKS.afterWorld(ctx, s, b, c, tau, PLAN);
   // lightning flash
   let fl = 0; for (const p of b.flashers) fl = Math.max(fl, p.flash(tau));
   if (fl > 0) { ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.globalCompositeOperation = 'screen'; ctx.globalAlpha = .32 * fl; ctx.fillStyle = '#cfd8ee'; ctx.fillRect(0, 0, W, H); ctx.globalCompositeOperation = 'source-over'; ctx.globalAlpha = 1; }
@@ -607,9 +614,9 @@ function castParts(s, tau) { // puppet parts plus everything hung from the flies
   PARTS = [];
   try {
     renderWorldDry(s, tau, {});
-    const mh = layerM(camAt(s, tau), LOOK.parallax.hang);
+    const mh = layerM(camAt(s, tau), parallaxFor(s, 'hang'));
     for (const pc of s._built.pieces) if (pc.lk === 'hang' && pc.tree) { const pose = { _t: tau }; if (pc.anim) pc.anim(tau, pose); try { drawTree(DRY, pc.tree, mh, pose, 1, null); } catch (e) { } }
-    for (const pc of s._built.pieces) if (pc.avoid && pc.lk !== 'hang') { const m = layerM(camAt(s, tau), LOOK.parallax[pc.lk]), p = mapp(m, pc.avoid[0], pc.avoid[1]), q = mapp(m, pc.avoid[2], pc.avoid[3]); PARTS.push([p[0], p[1], q[0], q[1]]); }
+    for (const pc of s._built.pieces) if (pc.avoid && pc.lk !== 'hang') { const m = layerM(camAt(s, tau), parallaxFor(s, pc.lk)), p = mapp(m, pc.avoid[0], pc.avoid[1]), q = mapp(m, pc.avoid[2], pc.avoid[3]); PARTS.push([p[0], p[1], q[0], q[1]]); }
   } finally { var parts = PARTS; PARTS = null; }
   return parts;
 }
@@ -673,7 +680,7 @@ function cardPos(card, idx) {
 const DRY = { setTransform() { }, drawImage() { }, save() { }, restore() { }, translate() { }, rotate() { }, scale() { }, closePath() { }, ellipse() { }, setLineDash() { }, strokeRect() { }, clearRect() { }, beginPath() { }, rect() { }, clip() { }, moveTo() { }, lineTo() { }, stroke() { }, fillRect() { }, fill() { }, createRadialGradient() { return { addColorStop() { } }; }, createLinearGradient() { return { addColorStop() { } }; }, fillText() { }, strokeText() { }, measureText() { return { width: 0 }; }, quadraticCurveTo() { }, bezierCurveTo() { }, arc() { } };
 function renderWorldDry(s, tau, rec) {
   const b = s._built, c = camAt(s, tau);
-  for (const lk of [1, 2, 3]) drawActors(DRY, b, lk, layerM(c, LOOK.parallax[lk]), tau, rec);
+  for (const lk of [1, 2, 3]) drawActors(DRY, b, lk, layerM(c, parallaxFor(s, lk)), tau, rec);
 }
 // Hindi cards: Devanagari (Deva font), 2-4 words, one gold ACCENT word (card.words[i].accent), the word being said
 // a touch brighter and larger, words still to come dimmed. No danda (the card maker drops it).

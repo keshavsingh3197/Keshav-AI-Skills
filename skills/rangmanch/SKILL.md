@@ -1,9 +1,10 @@
 ---
 name: rangmanch
 description: >-
-  Rangmanch (रंगमंच, "the stage") makes short DEVOTIONAL katha films (bhakti) in a hand-made paper-theatre look:
-  flat jointed cut-out figures with brass pins, props hung on strings, a warm backlit stage, painted temple-art
-  backgrounds and a curtain that opens and closes, all drawn in code (no video-model credits). Every film tells a
+  Rangmanch (रंगमंच, "the stage") makes short DEVOTIONAL katha films (bhakti) in a rich 2.5D hand-made paper-theatre
+  look: layered multi-plane parallax, grounded floor shadows, volumetric light shafts, warm fire bounce, divine darshan
+  aura, jointed cut-out figures with brass pins, props hung on strings, painted temple-art backgrounds and a curtain
+  that opens and closes, all drawn in code (no video-model credits). Every film tells a
   sacred katha as the scriptures tell it: Shri Ram and the Ramayana, Hanuman ji, Shri Krishna and the Bhagavata,
   the Mahabharata and the Gita, Mahadev and Mata Parvati, Ganesh ji, Durga Maa, Narasimha and Prahlad, Vishnu and
   Lakshmi, with darshan poses and CC0 temple sounds (tanpura, bansuri, conch, bells). Hindi first: voice in Hindi or

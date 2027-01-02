@@ -47,6 +47,13 @@ Skies: `amber` (day, the default warm stage), `dusk` (arrival, endings), `night`
 - Warm backlight glow behind the action, a little below the middle of the frame.
 - No black stretch over 0.5 s inside the film (curtains excepted).
 
+## 2.5D Depth & Lighting (Pack 7 — `engine/lib/bhakti7_depth25d.js`)
+Enabled by default on every render (`plan.look.depth25d`, default `1.0`; set `false` or `0` for flat 2D, or `0..1.5` to tune):
+- **Multi-plane parallax:** backcloth `0.80` (open sky) / `0.90` (painted stage floor, preventing foot slide), hanging pieces `0.92`, back cast `0.95`, hero cast `1.00`, foreground lip/props `1.18`, out-of-focus foreground bokeh `1.35`, with subtle horizontal breathing drift.
+- **Grounded shadows:** two-layer floor shadow under every non-silhouette actor (projected directional floor shadow + tight contact AO beneath feet; softens when seated/airborne/rising from trapdoor).
+- **Inter-plane atmosphere & lighting:** subtle peripheral backdrop recession + horizon depth mist behind Layer 2, slanted volumetric sun/moon light shafts, animated water specular glints on river/ocean stages, flickering warm firelight on yajna/fire/diya stages, and serene radial divine aura + slow rays behind darshan deities.
+- **Sculpted cast & foreground depth:** directional key-to-shadow form shading + foot AO clipped to actor silhouettes before the cream rim, plus soft side-wing depth shadows and 1.35x-parallax foreground bokeh motes/embers.
+
 ## Motion
 - Camera: one move per shot. push 0.03-0.05, pans 0.04-0.06, rise / sink 0.04-0.05. Slow and steady, never a whip.
 - Puppets move like puppets: limbs swing on pins with a little overshoot, bodies bob on walks, nothing slides without a step.

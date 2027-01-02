@@ -19,7 +19,7 @@ import urllib.request
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from paths import FILMS, SKILL
-MODEL = "gemini-3.8-flash-lite-tts"
+MODEL = os.environ.get("KATHA_TTS_MODEL", "gemini-3.8-flash-lite-tts")
 MUSIC = f"{FILMS}/govardhan/music/mixkit-indian-meditations-21.mp3"
 MUSIC_SRC = "Indian Meditations, Ahjay Stelino, https://mixkit.co/free-stock-music/tag/indian/"
 MUSIC_LIC = "Mixkit Stock Music Free License (YouTube allowed)"
@@ -38,38 +38,19 @@ def run(cmd, cwd=None, log=None, check=True):
     return p.returncode, out
 
 
-def quota_wait():
-    """Seconds to wait: per-day limit -> its retryDelay (capped 10 min), else a minute."""
-    key = os.environ.get("GEMINI_API_KEY")
-    if not key:
-        return 60
-    body = {"contents": [{"parts": [{"text": "ॐ"}]}], "generationConfig": {"responseModalities": ["AUDIO"],
-            "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": "Orus"}}}}}
-    r = urllib.request.Request(f"https://generativelanguage.googleapis.com/v1beta/models/{MODEL}:generateContent",
-                               data=json.dumps(body).encode(), headers={"Content-Type": "application/json", "x-goog-api-key": key})
-    try:
-        urllib.request.urlopen(r, timeout=60)
-        return 5
-    except urllib.error.HTTPError as e:
-        try:
-            d = json.loads(e.read())
-        except ValueError:
-            return 60
-        perday, delay = False, 60
-        for det in d.get("error", {}).get("details", []):
-            for v in det.get("violations", []):
-                if "PerDay" in (v.get("quotaId") or ""):
-                    perday = True
-            if "retryDelay" in det:
-                delay = int(float(det["retryDelay"].rstrip("s")))
-        return min(max(delay, 60), 600) if perday else max(delay, 60)
-    except Exception:
-        return 120
+def quota_wait(made_progress, zero_streak, out):
+    """Seconds to wait without sending a dummy probe request (probes steal RPM/RPD quota)."""
+    if made_progress > 0:
+        return 65  # clear the 60 s sliding RPM window cleanly
+    if "HTTP 429" in out:
+        return 65 if zero_streak <= 1 else 600  # 1st miss: wait out minute; 2nd+: per-day limit
+    return 60 if zero_streak <= 2 else 120
 
 
 def voice(slug):
     d = f"{FILMS}/{slug}"
     log = f"{d}/voice_log.txt"
+    zero_streak = 0
     for attempt in range(200):
         code, out = run(PY + [f"{SKILL}/scripts/voice_gemini.py", f"{d}/script.txt", "--out", f"{d}/voice", "--lang", "hi",
                               "--via", "api", "--model", MODEL], log=log, check=False)
@@ -77,8 +58,15 @@ def voice(slug):
             print(out.strip().splitlines()[-1])
             print("RESULT: OK voice")
             return
-        w = quota_wait()
-        print(f"  voice attempt {attempt + 1}: not finished; waiting {w} s", flush=True)
+        made_progress = out.count("  api: OK ")
+        zero_streak = 0 if made_progress > 0 else zero_streak + 1
+        if zero_streak >= 2 and "HTTP 429" in out and os.environ.get("KATHA_FAIL_ON_PERDAY") == "1":
+            raise SystemExit("RESULT: FAIL voice (daily quota)")
+        w = quota_wait(made_progress, zero_streak, out)
+        note = f"+{made_progress} cached" if made_progress > 0 else (
+            [l.strip() for l in out.splitlines() if l.strip()][-1][:120] if out.strip() else f"exit {code}"
+        )
+        print(f"  voice attempt {attempt + 1}: {note}; waiting {w} s", flush=True)
         time.sleep(w)
     raise SystemExit("RESULT: FAIL voice (gave up)")
 

@@ -44,6 +44,8 @@ BUILTIN = {
     "river": ["water_flow_burghrecords.ogg"],
     "wind": ["wind_crashoverride6.ogg"],
     "phone_ring": [os.path.join("..", "..", "..", "viral-2d-comedy", "assets", "sfx", "phone_ring.ogg")],  # CC0, comedy skill
+    "crowd": [os.path.join("..", "..", "..", "viral-2d-comedy", "assets", "sfx", "amb_crowd.ogg")],       # CC0, India outdoor crowd
+    "office": [os.path.join("..", "..", "..", "viral-2d-comedy", "assets", "sfx", "amb_indoor.ogg")],     # CC0, empty office room tone
 }
 # how a kind is played: bed level (RMS while someone speaks / between lines) or one-shot level and repeat pattern
 BEDS = {"rain": (0.020, 0.042), "storm": (0.020, 0.045), "crowd": (0.015, 0.032), "traffic": (0.014, 0.028),
@@ -52,12 +54,42 @@ BEDS = {"rain": (0.020, 0.042), "storm": (0.020, 0.045), "crowd": (0.015, 0.032)
 ONESHOT = {"knock": (0.20, (0.0, 0.28, 0.56)), "thunder": (0.18, (0.0,)), "thud": (0.15, (0.0,)),
            "siren": (0.08, (0.0,)), "horn": (0.10, (0.0,)), "brakes": (0.14, (0.0,)), "crash": (0.18, (0.0,)),
            "phone_ring": (0.08, (0.0,)), "door_open": (0.12, (0.0,)), "lift_ding": (0.10, (0.0,)),
-           "alarm_bell": (0.07, (0.0,)), "splash": (0.16, (0.0,)), "glass": (0.12, (0.0,)), "cough": (0.10, (0.0,))}
+           "alarm_bell": (0.07, (0.0,)), "splash": (0.16, (0.0,)), "glass": (0.12, (0.0,)), "cough": (0.10, (0.0,)),
+           "dog_bark": (0.13, (0.0,))}
 # background bed picked from the scene's background when a scene names none
 BG_AMB = {"highway-dark": "night", "road-night": "night", "village-night": "night", "chowki": "night", "chowki-dawn": "night",
-          "mela": "crowd", "mela-desk": "crowd", "river-dusk": "river", "river-evening": "river", "expressway": "traffic",
+          "khet-night": "night", "khet-dusk": "night", "road-top-night": "night",
+          "mela": "crowd", "mela-desk": "crowd", "river-dusk": "river", "river-evening": "river",
+          "expressway": "traffic", "road-top": "traffic", "street-day": "traffic", "street-dawn": "traffic",
+          "room-winter": "wind", "rooftop": "wind",
           "office-night": "office", "hospital": "hospital", "lift-dark": "lift_hum", "lift-lit": "lift_hum",
           "street-fire": "fire", "balcony": "fire", "building-ext": "fire"}
+# keyword defaults for assets_more/* backgrounds that aren't explicitly listed in BG_AMB
+BG_KEYWORDS = (
+    (("aag", "fire"), "fire"),
+    (("storm",), "storm"),
+    (("waterfall", "river", "flood"), "river"),
+    (("shaadi", "wedding", "market", "temple", "station", "platform", "school", "sports", "mela"), "crowd"),
+    (("highway", "chauraha", "junction", "crossing", "road", "gali"), "traffic"),
+    (("chhat", "roof"), "wind"),
+    (("bank", "office", "class", "study"), "office"),
+    (("raat", "night", "ramgarh"), "night"),
+)
+
+
+def bg_amb(bg):
+    if not bg:
+        return None
+    if bg in BG_AMB:
+        return BG_AMB[bg]
+    low = bg.lower()
+    # night-specific streets/lanes get night crickets unless they are clearly highway/traffic
+    if any(w in low for w in ("raat", "night")) and not any(w in low for w in ("highway", "platform", "station")):
+        return "night"
+    for words, kind in BG_KEYWORDS:
+        if any(w in low for w in words):
+            return kind
+    return None
 EXT = ("*.ogg", "*.wav", "*.mp3", "*.flac", "*.m4a")
 missing = set()
 
@@ -91,7 +123,7 @@ def real_track(scenes, n, sr, duck):
     for k, sc in enumerate(scenes):
         t0, dur = sc["t0"], sc["dur"]
         bg = next((l[1].split(":")[0] for l in sc.get("layers", []) if l[0] == "bg"), None)
-        amb = sc.get("amb") or ("rain" if sc.get("rain") else BG_AMB.get(bg))
+        amb = sc.get("amb") or ("rain" if sc.get("rain") else bg_amb(bg))
         if amb:
             fs = files_for(amb)
             if not fs:

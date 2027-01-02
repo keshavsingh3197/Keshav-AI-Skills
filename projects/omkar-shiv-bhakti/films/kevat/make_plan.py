@@ -44,7 +44,7 @@ f.shot(16, place=PAAR, add=[{"piece": "flowers", "count": 12}], cast=[RAM(0.4), 
 f.shot(17, place=PAAR, cast=[RAM(0.4), KE(0.64, [{"t": 0.3, "do": "speak", "dur": 2}, {"t": 2.6, "do": "bow"}], opts={"pose": "kneel"})], camera=cam(0.55))
 f.shot(18, place=PAAR, add=[{"piece": "flowers", "count": 24}],
        cast=[RAM(0.46, [{"t": 0.6, "do": "bless"}]), KE(0.72, [{"t": 1.4, "do": "pranam"}])], transition="dissolve", sfx=[{"t": 0.6, "kind": "bell"}], camera=cam(0.5))
-f.shot(19, place=SANJH, cast=[KE(0.62, [{"t": 2.0, "do": "raise_arm"}], "left")], transition="dissolve", camera=cam(0.55))
+f.shot(19, place=SANJH, cast=[KE(0.62, [{"t": 2.0, "do": "raise_arm"}, {"t": 5.8, "do": "bow"}], "left")], transition="dissolve", camera=cam(0.55))
 f.shot(20, place=SANJH, cast=[LAK(-0.3, [{"t": 0.6, "do": "walk", "to": 0.16, "dur": 2.6}]), RAM(0.05, [{"t": 0.2, "do": "walk", "to": 0.46, "dur": 2.6}]),
                               SITA(-0.12, [{"t": 0.4, "do": "walk", "to": 0.31, "dur": 2.6}])], camera=cam(0.45))
 f.shot(21, place=SANJH, cast=[KE(0.5, [{"t": 0.4, "do": "pranam"}], "right")], transition="dissolve", sfx=[{"t": 0.4, "kind": "bell"}], camera=cam(0.5))
