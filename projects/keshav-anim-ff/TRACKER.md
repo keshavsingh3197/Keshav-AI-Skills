@@ -1,10 +1,10 @@
 # KESHAV ANIM FF — production tracker
 
-_Updated 2027-01-02 13:53 IST by `tracker.py`. Source of truth for what is made, what is left and what is scheduled._
+_Updated 2027-01-02 13:54 IST by `tracker.py`. Source of truth for what is made, what is left and what is scheduled._
 
 ## At a glance
 
-- **21:00 Raat Ki Kahaani:** 9 scheduled (up to 2027-01-12), 77 still to finish.
+- **21:00 Raat Ki Kahaani:** 11 scheduled (up to 2027-01-12), 75 still to finish.
 - **12:30 POV Safety shorts:** 17 scheduled (up to 2027-01-17).
 - **19:00 Viral 2D Comedy:** made in AnimStudio, scheduled up to 2027-02-20 (EP-53).
 - **Sound folders still empty:** none (see `sfx/NEEDED.md`).
@@ -13,8 +13,6 @@ _Updated 2027-01-02 13:53 IST by `tracker.py`. Source of truth for what is made,
 
 | # | Story | Status | Next step | Planned slot |
 |---|---|---|---|---|
-| RK-08 | Band Kamre Mein Angithi: Subah Uthoge? 😨🔥 | rendered | frames check + schedule (last try: failed) | 2027-01-09 21:00 |
-| RK-09 | Subah 5:50, Kohre Mein Expressway: Overtake Karoge? 😱🌫️ | rendered | frames check + schedule (last try: failed) | 2027-01-10 21:00 |
 | RK-12 | Gali Ke Pille Ne Kaata: Haldi Lagaoge Ya Teeka? 😢🐶 | rendered | frames check + schedule | 2027-01-14 21:00 |
 | RK-13 | Sankranti Pe Patang Taar Mein Atki: Lohe Ki Rod Se Nikaaloge? 😱🪁 | rendered | frames check + schedule | 2027-01-13 21:00 |
 | RK-14 | Dadaji Ko Video Call Pe 'Digital Arrest' 😨📱 Paise Bhejoge? | storyboard + scenes | voices + render | 2027-01-15 21:00 |
@@ -102,8 +100,8 @@ _Updated 2027-01-02 13:53 IST by `tracker.py`. Source of truth for what is made,
 | RK-05 | `rk05_nadi_mein_dost` | Shaam 6 Baje, Dost Nadi Mein Doob Raha Hai: Kood Ke Bachaoge? 😢🌊 | 27 | gemini-3.8-flash-lite-tts | scheduled | 4V4HDs2Xbqw | 2027-01-06 21:00 |
 | RK-06 | `rk06_lift_mein_band` | Raat 10:40, Lift Beech Mein Atak Gayi: Darwaza Kholke Koodoge? 😰🛗 | 21 | gemini-3.8-flash-lite-tts | scheduled | fTNCHzKKDwc | 2027-01-07 21:00 |
 | RK-07 | `rk07_mele_mein_gudiya` | Mele Mein Gudiya Kho Gayi: Anjaan Uncle Ke Saath Jaayegi? 😢🎡 | 23 | gemini-3.8-flash-lite-tts | scheduled | p8lfJ6PLHiE | 2027-01-08 21:00 |
-| RK-08 | `rk08_angithi_wali_raat` | Band Kamre Mein Angithi: Subah Uthoge? 😨🔥 | 24 | gemini-3.8-flash-lite-tts | rendered |  | 2027-01-09 21:00 |
-| RK-09 | `rk09_kohre_mein_expressway` | Subah 5:50, Kohre Mein Expressway: Overtake Karoge? 😱🌫️ | 20 | gemini-3.8-flash-lite-tts | rendered |  | 2027-01-10 21:00 |
+| RK-08 | `rk08_angithi_wali_raat` | Band Kamre Mein Angithi: Subah Uthoge? 😨🔥 | 24 | gemini-3.8-flash-lite-tts | scheduled | 7TAZLVCNag4 | 2027-01-09 21:00 |
+| RK-09 | `rk09_kohre_mein_expressway` | Subah 5:50, Kohre Mein Expressway: Overtake Karoge? 😱🌫️ | 20 | gemini-3.8-flash-lite-tts | scheduled | -iTGC4_7MNw | 2027-01-10 21:00 |
 | RK-10 | `rk10_loan_app_ka_jaal` | 5,000 Ka Loan, 12,000 Ki Dhamki: Rahul Chhupayega Ya Batayega? 😰📱 | 23 | gemini-3.8-flash-lite-tts | scheduled | a75wfXZJ31k | 2027-01-11 21:00 |
 | RK-11 | `rk11_bucket_mein_rod` | Subah 6:30, Bucket Mein Rod: Gudiya Ko Current! Pakdoge Ya Switch? 😱⚡ | 18 | gemini-3.8-flash-lite-tts | scheduled | xlemOVyZSck | 2027-01-12 21:00 |
 | RK-12 | `rk12_gali_ka_pilla` | Gali Ke Pille Ne Kaata: Haldi Lagaoge Ya Teeka? 😢🐶 | 21 | gemini-3.8-flash-lite-tts | rendered |  | 2027-01-14 21:00 |
