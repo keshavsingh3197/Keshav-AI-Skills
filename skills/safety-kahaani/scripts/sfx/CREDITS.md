@@ -1,4 +1,4 @@
-# Sound credits
+﻿# Sound credits
 
 Files fetched by fetch_sfx.py from Wikimedia Commons. Keep this file with the sounds;
 CC BY / CC BY-SA files need this credit (also add it to the video description when used).
@@ -29,3 +29,4 @@ CC BY / CC BY-SA files need this credit (also add it to the video description wh
 | night | AMBIENCE_NIGHT_FIELD_CRICKET_01_wav_sengjinn.ogg | sengjinn | CC0 1.0 | https://freesound.org/people/sengjinn/sounds/175020/ |
 | lift_hum | Ambience_Machine_Hum_Stereo_Sheyvan.ogg | Sheyvan | CC0 1.0 | https://freesound.org/people/Sheyvan/sounds/519001/ |
 | lift_hum | Elevator_Ride_8_Sheyvan.ogg | Sheyvan | CC0 1.0 | https://freesound.org/people/Sheyvan/sounds/524235/ |
+| dog_bark | San_Bernard_dog_bark_Primitv094.ogg | Primitv094 | CC0 1.0 | https://freesound.org/people/Primitv094/sounds/784914/ |

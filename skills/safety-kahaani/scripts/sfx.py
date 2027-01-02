@@ -54,7 +54,8 @@ BEDS = {"rain": (0.020, 0.042), "storm": (0.020, 0.045), "crowd": (0.015, 0.032)
 ONESHOT = {"knock": (0.20, (0.0, 0.28, 0.56)), "thunder": (0.18, (0.0,)), "thud": (0.15, (0.0,)),
            "siren": (0.08, (0.0,)), "horn": (0.10, (0.0,)), "brakes": (0.14, (0.0,)), "crash": (0.18, (0.0,)),
            "phone_ring": (0.08, (0.0,)), "door_open": (0.12, (0.0,)), "lift_ding": (0.10, (0.0,)),
-           "alarm_bell": (0.07, (0.0,)), "splash": (0.16, (0.0,)), "glass": (0.12, (0.0,)), "cough": (0.10, (0.0,))}
+           "alarm_bell": (0.07, (0.0,)), "splash": (0.16, (0.0,)), "glass": (0.12, (0.0,)), "cough": (0.10, (0.0,)),
+           "dog_bark": (0.13, (0.0,))}
 # background bed picked from the scene's background when a scene names none
 BG_AMB = {"highway-dark": "night", "road-night": "night", "village-night": "night", "chowki": "night", "chowki-dawn": "night",
           "khet-night": "night", "khet-dusk": "night", "road-top-night": "night",

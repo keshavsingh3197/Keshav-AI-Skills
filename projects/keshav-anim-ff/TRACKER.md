@@ -1,6 +1,6 @@
 # KESHAV ANIM FF — production tracker
 
-_Updated 2027-01-02 12:16 IST by `tracker.py`. Source of truth for what is made, what is left and what is scheduled._
+_Updated 2027-01-02 13:53 IST by `tracker.py`. Source of truth for what is made, what is left and what is scheduled._
 
 ## At a glance
 
@@ -13,10 +13,10 @@ _Updated 2027-01-02 12:16 IST by `tracker.py`. Source of truth for what is made,
 
 | # | Story | Status | Next step | Planned slot |
 |---|---|---|---|---|
-| RK-08 | Band Kamre Mein Angithi: Subah Uthoge? 😨🔥 | rendered | frames check + schedule | 2027-01-09 21:00 |
-| RK-09 | Subah 5:50, Kohre Mein Expressway: Overtake Karoge? 😱🌫️ | rendered | frames check + schedule | 2027-01-10 21:00 |
-| RK-12 | Gali Ke Pille Ne Kaata: Haldi Lagaoge Ya Teeka? 😢🐶 | needs voices | 19 voice lines failed (quota); re-run render after 13:30 IST | 2027-01-14 21:00 |
-| RK-13 | Sankranti Pe Patang Taar Mein Atki: Lohe Ki Rod Se Nikaaloge? 😱🪁 | storyboard + scenes | voices + render | 2027-01-13 21:00 |
+| RK-08 | Band Kamre Mein Angithi: Subah Uthoge? 😨🔥 | rendered | frames check + schedule (last try: failed) | 2027-01-09 21:00 |
+| RK-09 | Subah 5:50, Kohre Mein Expressway: Overtake Karoge? 😱🌫️ | rendered | frames check + schedule (last try: failed) | 2027-01-10 21:00 |
+| RK-12 | Gali Ke Pille Ne Kaata: Haldi Lagaoge Ya Teeka? 😢🐶 | rendered | frames check + schedule | 2027-01-14 21:00 |
+| RK-13 | Sankranti Pe Patang Taar Mein Atki: Lohe Ki Rod Se Nikaaloge? 😱🪁 | rendered | frames check + schedule | 2027-01-13 21:00 |
 | RK-14 | Dadaji Ko Video Call Pe 'Digital Arrest' 😨📱 Paise Bhejoge? | storyboard + scenes | voices + render | 2027-01-15 21:00 |
 | RK-15 | Gudiya Ne Sikka Nigal Liya 😱 Paani Pilaoge Ya Peeth Pe Thapki? | storyboard + scenes | voices + render | 2027-01-16 21:00 |
 | RK-16 | Garam Kadhai Ka Tel Gira 😭🔥 Toothpaste Lagaoge Ya Paani? | storyboard + scenes | voices + render | 2027-01-17 21:00 |
@@ -106,8 +106,8 @@ _Updated 2027-01-02 12:16 IST by `tracker.py`. Source of truth for what is made,
 | RK-09 | `rk09_kohre_mein_expressway` | Subah 5:50, Kohre Mein Expressway: Overtake Karoge? 😱🌫️ | 20 | gemini-3.8-flash-lite-tts | rendered |  | 2027-01-10 21:00 |
 | RK-10 | `rk10_loan_app_ka_jaal` | 5,000 Ka Loan, 12,000 Ki Dhamki: Rahul Chhupayega Ya Batayega? 😰📱 | 23 | gemini-3.8-flash-lite-tts | scheduled | a75wfXZJ31k | 2027-01-11 21:00 |
 | RK-11 | `rk11_bucket_mein_rod` | Subah 6:30, Bucket Mein Rod: Gudiya Ko Current! Pakdoge Ya Switch? 😱⚡ | 18 | gemini-3.8-flash-lite-tts | scheduled | xlemOVyZSck | 2027-01-12 21:00 |
-| RK-12 | `rk12_gali_ka_pilla` | Gali Ke Pille Ne Kaata: Haldi Lagaoge Ya Teeka? 😢🐶 | 21 | gemini-3.8-flash-lite-tts | needs voices |  | 2027-01-14 21:00 |
-| RK-13 | `rk13_patang_aur_taar` | Sankranti Pe Patang Taar Mein Atki: Lohe Ki Rod Se Nikaaloge? 😱🪁 | 23 | gemini-3.8-flash-lite-tts | storyboard + scenes |  | 2027-01-13 21:00 |
+| RK-12 | `rk12_gali_ka_pilla` | Gali Ke Pille Ne Kaata: Haldi Lagaoge Ya Teeka? 😢🐶 | 21 | gemini-3.8-flash-lite-tts | rendered |  | 2027-01-14 21:00 |
+| RK-13 | `rk13_patang_aur_taar` | Sankranti Pe Patang Taar Mein Atki: Lohe Ki Rod Se Nikaaloge? 😱🪁 | 23 | gemini-3.8-flash-lite-tts | rendered |  | 2027-01-13 21:00 |
 | RK-14 | `rk14_digital_arrest` | Dadaji Ko Video Call Pe 'Digital Arrest' 😨📱 Paise Bhejoge? | 17 | gemini-3.8-flash-lite-tts | storyboard + scenes |  | 2027-01-15 21:00 |
 | RK-15 | `rk15_sikka_gale_mein` | Gudiya Ne Sikka Nigal Liya 😱 Paani Pilaoge Ya Peeth Pe Thapki? | 17 | gemini-3.8-flash-lite-tts | storyboard + scenes |  | 2027-01-16 21:00 |
 | RK-16 | `rk16_garam_kadhai` | Garam Kadhai Ka Tel Gira 😭🔥 Toothpaste Lagaoge Ya Paani? | 17 | gemini-3.8-flash-lite-tts | storyboard + scenes |  | 2027-01-17 21:00 |
@@ -213,6 +213,7 @@ _Updated 2027-01-02 12:16 IST by `tracker.py`. Source of truth for what is made,
 | cough | 2 |
 | crash | 2 |
 | crowd | 1 |
+| dog_bark | 1 |
 | door_open | 2 |
 | fire | 1 |
 | glass | 2 |

@@ -37,8 +37,8 @@ New story? Check `python storyboard.py --topics` first (every story must be a ne
 | Day | Check + schedule | Render |
 |---|---|---|
 | 1 Jan | DONE: RK-05, RK-06, RK-07 (6–8 Jan), EP-11 (11 Jan 12:30), RK-10 (fixed 1930 + night scenes, 11 Jan), RK-11 (12 Jan) all QA-checked and scheduled | DONE: RK-08 & RK-09 rendered (2 Jan, 0 missing SFX, all 25/25 SFX filled) |
-| 2 Jan | RK-08, RK-09 → 9, 10 Jan (rendered & QA-checked; ready to schedule after 13:30 IST on owner OK) | RK-13 (13 Jan), RK-12 (resume, 14 Jan) |
-| 3 Jan | RK-13, RK-12 → 13, 14 Jan | RK-14, RK-15 |
+| 2 Jan | DONE: RK-08 (`7TAZLVCNag4`, 9 Jan) & RK-09 (`-iTGC4_7MNw`, 10 Jan) scheduled! RK-13 (13 Jan) & RK-12 (14 Jan) rendered in 2.5D & QA-checked (ready for owner OK) | DONE: RK-12 & RK-13 rendered in 2.5D (26/26 SFX filled) |
+| 3 Jan | RK-13, RK-12 → 13, 14 Jan (waiting on owner OK; can schedule today too) | RK-14 (15 Jan), RK-15 (16 Jan) |
 | 4 Jan | RK-14, RK-15 → 15, 16 Jan | RK-16, RK-17 |
 | 5 Jan | RK-14, RK-15 → 15, 16 Jan | RK-16, RK-17 |
 | 6 Jan | RK-16, RK-17 → 17, 18 Jan | RK-18, RK-19 |

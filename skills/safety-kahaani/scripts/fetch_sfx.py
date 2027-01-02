@@ -43,6 +43,7 @@ KINDS = {
     "glass": dict(q=["glass breaking", "glass shatter"], must=["glass", "shatter"]),
     "splash": dict(q=["water splash", "splash sound"], must=["splash"]),
     "cough": dict(q=["cough sound", "man coughing"], must=["cough"]),
+    "dog_bark": dict(q=["dog bark", "puppy bark growl"], must=["bark", "dog", "puppy", "growl"]),
     "phone_ring": dict(q=["telephone ringing", "phone ring"], must=["ring", "phone", "telephone"]),
     "door_open": dict(q=["door opening", "door creak"], must=["door"], avoid=["knock", "knocking"]),
     "lift_ding": dict(q=["elevator ding", "lift bell ding"], must=["ding", "chime", "bell", "elevator"], avoid=["truck", "forklift", "hydraulic", "music"],

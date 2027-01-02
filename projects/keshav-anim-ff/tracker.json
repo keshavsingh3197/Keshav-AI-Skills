@@ -1,6 +1,6 @@
 {
  "schema": "keshav-tracker/1",
- "updated": "2027-01-02 12:16 IST",
+ "updated": "2027-01-02 13:53 IST",
  "project": {
   "name": "Safety stories",
   "skill": "safety-kahaani",
@@ -117,7 +117,7 @@
    "voice_model": "gemini-3.8-flash-lite-tts",
    "status": "rendered",
    "video_id": null,
-   "next": "frames check + schedule"
+   "next": "frames check + schedule (last try: failed)"
   },
   {
    "n": "RK-09",
@@ -128,7 +128,7 @@
    "voice_model": "gemini-3.8-flash-lite-tts",
    "status": "rendered",
    "video_id": null,
-   "next": "frames check + schedule"
+   "next": "frames check + schedule (last try: failed)"
   },
   {
    "n": "RK-10",
@@ -159,9 +159,9 @@
    "lines": 21,
    "planned": "2027-01-14T21:00:00+05:30",
    "voice_model": "gemini-3.8-flash-lite-tts",
-   "status": "needs voices",
+   "status": "rendered",
    "video_id": null,
-   "next": "19 voice lines failed (quota); re-run render after 13:30 IST"
+   "next": "frames check + schedule"
   },
   {
    "n": "RK-13",
@@ -170,9 +170,9 @@
    "lines": 23,
    "planned": "2027-01-13T21:00:00+05:30",
    "voice_model": "gemini-3.8-flash-lite-tts",
-   "status": "storyboard + scenes",
+   "status": "rendered",
    "video_id": null,
-   "next": "voices + render"
+   "next": "frames check + schedule"
   },
   {
    "n": "RK-14",
@@ -1122,6 +1122,7 @@
   "cough": 2,
   "crash": 2,
   "crowd": 1,
+  "dog_bark": 1,
   "door_open": 2,
   "fire": 1,
   "glass": 2,

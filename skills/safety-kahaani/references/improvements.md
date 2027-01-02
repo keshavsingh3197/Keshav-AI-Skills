@@ -5,6 +5,11 @@ and screens/packaging. Each improvement gets a line here (newest first). Look at
 
 | Date | Area | What changed | Why |
 |---|---|---|---|
+| 2027-01-02 | Visual style | 2.5D renderer upgrade (`longform.py`): ground contact shadows under standing/seated actors in frame, soft depth drop-shadow + scene-matched directional rim lighting on actors (`_paste_actor_25d`), 3-plane camera parallax (`draw_world_25d`: far bg slower, mid 1x, fg rails/bushes/OTS 1.28x), and subtle optical DoF blur on non-blurred close-ups; redrew `iron_rod` (steel highlight, red grip, hook, sparks) and added `tap_water` + `manjha_line` props | Owner asked to move from flat 2D to richer 2.5D depth across all stories without changing storyboards; `iron_rod` was a 1-line grey stick |
+| 2027-01-02 | Characters | Added walking arm-swing pose (`walk`) synced to stride + subtle forward walk tilt in `longform.py`, plus `bandage="neck"` dressing option in `engine.py` | Walking actors slid flatly with still arms; Papa needed a neck bandage in RK-13 hospital scenes after 3 stitches |
+| 2027-01-02 | Sound | Added verified CC0 1.0 solo `dog_bark` sound kind (`sfx.py` + `fetch_sfx.py` + `CREDITS.md`, 26/26 kinds filled), added `dog_bark` cue to RK-12 Scene 2 and running-water ambience (`amb="river"`) to RK-12 Scene 6 hand-wash | Puppy bite and 15-minute tap wash in RK-12 had no bite/water audio cues |
+| 2027-01-02 | Story | RK-12 Scene 6: moved Gudiya/Mummy/Rahul next to the bathroom tap with animated `tap_water`; RK-13: moved upgraded `iron_rod` in front of Monu's hand (was hidden behind him), added glistening `manjha_line` in Scene 6 and neck bandage on Papa in Scenes 9–10 | Stills QA showed Gudiya far from the tap in RK-12, `iron_rod` barely visible behind Monu, and no visual manjha/bandage in RK-13 |
+| 2027-01-02 | Screens | Added dark left-side contrast gradient scrim behind thumbnail headlines and crisp black+white double ring around the yellow reaction-face badge (`thumbnail` in `longform.py`) | Headlines over bright daylight backgrounds needed stronger contrast at small mobile sizes |
 | 2027-01-01 | Characters | Distinct eye shapes per character (`eyes`: `big` for kids, `almond` with upper lash for women, `narrow` for men/elders/officials, `round` for youth), `sleep=True` closed eyelids for sleeping/unconscious actors, and raised `cover` pose hands to the crown | All eyes looked identical; unconscious Dadaji in RK-08 was wide-eyed; `cover` hid the face |
 | 2027-01-01 | Visual style | Added `high_beam=True` wide blinding glare cone in `vehicles.py` and let `glow` layers render over fog (`draw_world`), plus flickering warm fire glow on lit `angithi` scenes in RK-08 | RK-09's "HIGH BEAM = SAFED DEEWAAR" had no visible beam glare in fog; RK-08 winter room looked flatly lit |
 | 2027-01-01 | Sound | Added Freesound CC0 1.0 fallback in `fetch_sfx.py`, mapped `crowd` and `office` to bundled CC0 comedy SFX, added `room-winter`→`wind` and keyword bed defaults (`bg_amb`) for `assets_more` backgrounds, and downloaded + audited CC0 files for all 6 remaining empty kinds (`brakes`, `crash`, `traffic`, `night`, `lift_ding`, `lift_hum`) | 8 sound kinds were still empty (including `brakes`, `crash`, `traffic` needed by RK-09 and `night` by RK-08); now 25/25 kinds have real recordings (0 empty) |
@@ -50,9 +55,9 @@ and screens/packaging. Each improvement gets a line here (newest first). Look at
 | 2026-12-31 | Story | Push-in camera framing on 12 older stories' repeated same-place scenes | `--check` pacing warnings; now 0 across 86 stories |
 
 ## Ideas waiting for a run
-- Graphics: still plain: khamba box, peephole, pillow, pills, iron rod, dupatta, earbuds, shuttle.
+- Graphics: still plain: khamba box, peephole, pillow, pills, dupatta, earbuds, shuttle.
 - Graphics: auto, lorry and fire engine have only a side view; add front/rear views like the car.
-- Characters: a side/profile view (walking across the frame looks flat with a front-facing body).
+- Characters: a true side/profile view (3/4 walk lean is live; full profile head/torso next).
 - Graphics: a real flower-pot prop falling (RK-36 uses debris chips); a lit "LIFT BAND" display.
 - Thumbnail: try a two-face split (worried face vs. the danger) and check click-through against the single face.
 - Lying-down poses still look stiff (rot 70-80 on a standing figure); a proper lying pose would read better. Batch e has an `e-fits` lying-actor prop worth folding into the engine.

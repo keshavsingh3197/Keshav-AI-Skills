@@ -748,6 +748,9 @@ def person(d, style, cx, cy, s, t, talk=False, look=(1.0, 0.0), mood="worried", 
         d.line([P(235, 430), P(250, FOOT_Y - 5)], fill="#6b4423", width=max(4, int(16 * s)))
         d.arc(B(185, 395, 265, 470), 180, 360, fill="#6b4423", width=max(4, int(16 * s)))
     d.rectangle(B(-38, 110, 38, 185), fill=skin, outline=O, width=lw)
+    if opts.get("bandage") == "neck":  # white gauze dressing on the neck (e.g. after manjha cut)
+        d.rounded_rectangle(B(-44, 128, 44, 168), radius=max(2, int(8 * s)), fill="#f7f7f5", outline=O, width=max(2, lw // 2))
+        d.line([P(-32, 148), P(32, 148)], fill="#cfd5dc", width=max(1, lw // 2))
     if st.get("coat"):  # doctor's coat: lapels and a pocket pen, reads as "doctor" even at thumbnail size
         for sx in (-1, 1):
             d.polygon([P(sx * 40, 175), P(sx * 120, 190), P(sx * 60, 420)], fill="#ffffff", outline=O, width=lw)
@@ -949,12 +952,16 @@ def arm_targets(t, talk, mood, opts):
     pose = opts.get("pose")
     if pose is None:
         pose = {"shock": "cheeks", "worried": "clasp", "sad": "clasp", "pain": "clutch"}.get(mood, "rest")
-        if talk and pose in ("rest", "clasp"):
+        if opts.get("walk") and pose in ("rest", "clasp"):
+            pose = "walk"
+        elif talk and pose in ("rest", "clasp"):
             pose = "gesture"
     rest_l, rest_r = (-190, 470), (190, 470)
     w = math.sin(t * 2.6)
+    sw = 85 * math.sin(t * 9)  # synced to legs() walk stride
     return {
         "rest": (rest_l, rest_r),
+        "walk": ((-185 + sw, 450 - abs(sw) * 0.25), (185 - sw, 450 - abs(sw) * 0.25)),
         "clasp": ((-28, 360), (28, 360)),
         "cheeks": ((-165 - 6 * w, 70), (165 + 6 * w, 70)),
         "clutch": ((-40, 300), rest_r),
