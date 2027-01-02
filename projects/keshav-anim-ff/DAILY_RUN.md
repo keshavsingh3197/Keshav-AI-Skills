@@ -36,10 +36,10 @@ New story? Check `python storyboard.py --topics` first (every story must be a ne
 
 | Day | Check + schedule | Render |
 |---|---|---|
-| 1 Jan | RK-05, RK-06, RK-07 → publish 6, 7, 8 Jan (re-rendered 31 Dec; check the new videos). RK-10, RK-11 also rendered: check | RK-12 (resume), RK-08, RK-09 |
-| 2 Jan | RK-08, RK-09 → 9, 10 Jan | RK-10, RK-11 |
-| 3 Jan | RK-10, RK-11 → 11, 12 Jan | RK-12, RK-13 |
-| 4 Jan | RK-12, RK-13 → 13, 14 Jan | RK-14, RK-15 |
+| 1 Jan | DONE: RK-05, RK-06, RK-07 (6–8 Jan), EP-11 (11 Jan 12:30), RK-10 (fixed 1930 + night scenes, 11 Jan), RK-11 (12 Jan) all QA-checked and scheduled | DONE: RK-08 & RK-09 rendered (2 Jan, 0 missing SFX, all 25/25 SFX filled) |
+| 2 Jan | RK-08, RK-09 → 9, 10 Jan (rendered & QA-checked; ready to schedule after 13:30 IST on owner OK) | RK-13 (13 Jan), RK-12 (resume, 14 Jan) |
+| 3 Jan | RK-13, RK-12 → 13, 14 Jan | RK-14, RK-15 |
+| 4 Jan | RK-14, RK-15 → 15, 16 Jan | RK-16, RK-17 |
 | 5 Jan | RK-14, RK-15 → 15, 16 Jan | RK-16, RK-17 |
 | 6 Jan | RK-16, RK-17 → 17, 18 Jan | RK-18, RK-19 |
 | 7 Jan | RK-18, RK-19 → 19, 20 Jan | RK-20, RK-21 |
@@ -55,5 +55,4 @@ New story? Check `python storyboard.py --topics` first (every story must be a ne
 Each story is scheduled at least a day before it publishes. If a day is missed, do two days' checks
 together; the publish dates stay the same.
 
-The 12:30 POV shorts (EP-01..17) are already scheduled through 17 Jan. EP-11 is rendered and waiting
-for the owner's check.
+The 12:30 POV shorts (EP-01..17) are all scheduled through 17 Jan (including EP-11 on 11 Jan).

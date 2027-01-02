@@ -863,17 +863,32 @@ def person(d, style, cx, cy, s, t, talk=False, look=(1.0, 0.0), mood="worried", 
         d.ellipse(B(16, 34, 30, 48), fill=YEL, outline=O, width=max(1, lw // 3))
     blink = (t % 3.3) < 0.13
     lx, ly = look
+    eye_shape = st.get("eyes", "round")
     for ex in (-55, 55):
+        if opts.get("sleep"):  # sleeping / unconscious: gentle downward closed eyelids
+            d.arc(B(ex - 38, -14, ex + 38, 28), 20, 160, fill=O, width=lw + 2)
+            continue
         if mood == "relief":  # eyes closed in happy arcs
             d.arc(B(ex - 38, -20, ex + 38, 30), 200, 340, fill=O, width=lw + 2)
             continue
         if blink:
             d.line([P(ex - 40, 0), P(ex + 40, 0)], fill=O, width=lw)
             continue
-        er = 52 if mood == "shock" else 46
-        d.ellipse(B(ex - 40, -er, ex + 40, er), fill="white", outline=O, width=lw)
-        pr = 13 if mood == "shock" else 18
-        px, py = ex + lx * 14, ly * 14
+        if mood == "shock":
+            ew, eh = 42, 54
+        elif eye_shape == "big":
+            ew, eh = 44, 52
+        elif eye_shape == "almond":
+            ew, eh = 44, 38
+        elif eye_shape == "narrow":
+            ew, eh = 40, 34
+        else:
+            ew, eh = 40, 46
+        d.ellipse(B(ex - ew, -eh, ex + ew, eh), fill="white", outline=O, width=lw)
+        if eye_shape == "almond" and mood != "shock":
+            d.arc(B(ex - ew - 2, -eh - 2, ex + ew + 2, eh), 195, 345, fill=O, width=lw + 2)
+        pr = 13 if mood == "shock" else (20 if eye_shape == "big" else 17)
+        px, py = ex + lx * 14, ly * (10 if eye_shape in ("narrow", "almond") else 14)
         d.ellipse(B(px - pr, py - pr, px + pr, py + pr), fill="#111")
         d.ellipse(B(px - pr * 0.2, py - pr * 0.75, px + pr * 0.35, py - pr * 0.2), fill="white")
     if st.get("glasses"):
@@ -951,7 +966,7 @@ def arm_targets(t, talk, mood, opts):
         "stop": (rest_l, (190, -40 + 10 * w)),
         "pray": ((-14, 300), (14, 300)),
         "reach": ((-120, -150 - 20 * w), (120, -150 + 20 * w)),
-        "cover": ((-70, -165), (70, -165)),  # hands over the head: drop, cover, hold on
+        "cover": ((-95, -185), (95, -185)),  # hands protecting the crown while keeping the face visible
     }[pose]
 
 

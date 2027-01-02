@@ -15,8 +15,8 @@
 - **choice:** `a=(title, sub)`, `b=(title, sub)`, `hold=2.8`; last line is the narrator question.
 - **steps:** `steps=[6 short lines]`, `steps_title`; one narrator line read over it.
 - **outro:** `outro_title=[...]`; the narrator asks for comments.
-- **actor opts:** `pose` (rest, clasp, cheeks, clutch, gesture, point + `dir`, wheel, phone, open, stop, pray, reach),
-  `move=(dx, dy[, a, b])` + `walk=True`, `rot` (lying/tilted, whole body fits), `jerk` (seizure jolts, pixels), `still`, `tear`, `sweat`, `back` (seen from behind), cover pose.
+- **actor opts:** `pose` (rest, clasp, cheeks, clutch, gesture, point + `dir`, wheel, phone, open, stop, pray, reach, cover),
+  `move=(dx, dy[, a, b])` + `walk=True`, `rot` (lying/tilted, whole body fits), `jerk` (seizure jolts, pixels), `still`, `sleep` (closed eyelids for sleeping/unconscious actors), `tear`, `sweat`, `back` (seen from behind). Styles also support `eyes`: `"round"` | `"almond"` | `"narrow"` | `"big"`.
   Sitting: `sit: "chair"` (sofa/bench/stool: knees + shins + feet, place y as if standing), `sit: "floor"` (cross-legged,
   body lowered 250 units: raise y by 250*scale), `sit: True` (no legs: car seats, bike riders, behind counters).
   Moods: happy, worried, sad, shock, pain, angry, relief.
@@ -29,7 +29,7 @@
 `front-seats`, `belts` (seatbelts over Papa + Mummy in the `car()` layout), `dash`, `balcony-rail`, `bushes`, `rail-near`
 
 ## Props
-`car` (opts `view`=side/front/rear/top/three_quarter, `lights`, `moving`, `colour`, `hazard`, `flip`; top view: y is the car's centre), `car_old`, `torch` (opt `aim`), `gps`, `rope`, `flames`, `truck`, `dupatta`, `phonelight`, `towels`, `glare`, `barrier`, `stick`, `bottle`, `peephole`, `balloons`, `angithi`, `lorry` (opts `tail`, `flip`), `bucket` (opt `on`), `puppy`, `kite`, `iron_rod`, `stool`, `shuttle`, `pills`, `earbuds` (opts `ear`, `music`), `heater` (opt `on`), `gas_smell` (opt `k`), `snake` (opt `gone`), `balti` (opts `splash`, `colour`), `auto` (opts `moving`, `flip`), `dinner_table` (opt `w`; list after the actors), `khamba` (opt `sparks`), `table_open`, `lamp_swing` (opt `amp`), `cracks` (opt `ext`), `debris`, `pillow`, `truck` (opts `ext`, `ladder_to`), `barrier` (opt `up`, animated tuple ok)
+`car` (opts `view`=side/front/rear/top/three_quarter, `lights`, `high_beam`, `moving`, `colour`, `hazard`, `flip`; top view: y is the car's centre), `car_old`, `torch` (opt `aim`), `gps`, `rope`, `flames`, `truck`, `dupatta`, `phonelight`, `towels`, `glare`, `barrier`, `stick`, `bottle`, `peephole`, `balloons`, `angithi`, `lorry` (opts `tail`, `flip`), `bucket` (opt `on`), `puppy`, `kite`, `iron_rod`, `stool`, `shuttle`, `pills`, `earbuds` (opts `ear`, `music`), `heater` (opt `on`), `gas_smell` (opt `k`), `snake` (opt `gone`), `balti` (opts `splash`, `colour`), `auto` (opts `moving`, `flip`), `dinner_table` (opt `w`; list after the actors), `khamba` (opt `sparks`), `table_open`, `lamp_swing` (opt `amp`), `cracks` (opt `ext`), `debris`, `pillow`, `truck` (opts `ext`, `ladder_to`), `barrier` (opt `up`, animated tuple ok)
 
 Backgrounds also: `flat-quake`, `stairwell4`, `road-top`, `road-top-night` (overhead). Check any of them with
 `python gallery.py bgs props car cast` (sheets in `out/_gallery/`).

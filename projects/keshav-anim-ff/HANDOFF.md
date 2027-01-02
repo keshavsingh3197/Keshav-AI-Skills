@@ -88,15 +88,29 @@ After every render or upload: run `tracker.py`, copy any changed `stories.py` / 
    `DAILY_RUN.md`, run `tracker.py`, copy changed files into the skill, commit and push.
 5. If the story uses a sound kind with no file, run `python fetch_sfx.py --kind <kind>`.
 
-## Where things stand (1 Jan 2027)
+## Where things stand (2 Jan 2027)
 
-- RK-01..04 scheduled (2–5 Jan). RK-05..07, 10, 11 rendered in the newest look (1 Jan); need the owner's check
-  before scheduling (RK-05..07 planned 6–8 Jan).
-- Next, in order: RK-12 (resume), RK-08, RK-09, RK-13..36, then RK-37..86, one voice-quota day at a time.
-- RK-12: voice limit ran out partway (finished lines cached); re-run `python longform.py rk12_gali_ka_pilla` first.
-- RK-08 (cough) and RK-09 (horn, siren; brakes + crash still empty) render next, then RK-13 onward.
-- Sound folders still empty: brakes, crash, crowd, lift_ding, lift_hum, night, office, traffic (Commons search was
-  busy; re-run `python fetch_sfx.py` when it is back). Audio is gitignored; `sfx/CREDITS.md` lists every source.
+- RK-01..07, RK-10, RK-11 scheduled (2–8 Jan, 11–12 Jan 2027) and all 17 POV Safety shorts EP-01..17 scheduled
+  (1–17 Jan 2027, including EP-11 `dx7pahrJN60` on 11 Jan).
+- 1 Jan (evening): QA-checked and scheduled RK-05 (`4V4HDs2Xbqw`), RK-06 (`fTNCHzKKDwc`), RK-07 (`p8lfJ6PLHiE`),
+  EP-11 (`dx7pahrJN60`), RK-10 (`a75wfXZJ31k`), and RK-11 (`xlemOVyZSck`) — full 6-upload daily YouTube quota used.
+  Before scheduling RK-10, fixed two bugs in `stories.py` (spoken helpline "एक सौ उन्नीस तीस" → "उन्नीस तीस" for 1930
+  in 3 lines, and `bg="flat-day"` → `flat-midnight` + `tint=NIGHT` on the `RAAT 9:00` scenes), re-rendered, and
+  verified audio + QA sheet.
+- 2 Jan: Filled all 8 remaining empty sound folders (`brakes`, `crash`, `traffic`, `night`, `lift_ding`, `lift_hum`
+  via Freesound CC0 1.0 fallback added to `fetch_sfx.py`, plus `crowd` and `office` mapped to bundled CC0 comedy SFX)
+  and ear-checked every new file — **all 25/25 sound kinds now have real recordings (0 empty)**; added `bg_amb()`
+  keyword ambient defaults for `assets_more` backgrounds and `room-winter` → `wind`.
+- 2 Jan (5-area improvements + renders): added distinct eye shapes (`eyes`), closed sleeping eyelids (`sleep=True`),
+  raised `cover` pose hands, `high_beam=True` fog glare in `vehicles.py` + `glow` over fog, flickering angithi glow,
+  higher outro titles (`y=65`), centered odd lesson cards, and fixed RK-08 Dadaji unconscious pose/continuity. Full
+  regression passed (1,327 scenes across 86 stories, 0 failures, 169 ms/frame). Rendered **RK-08** (`149.2 s`, 24 lines)
+  and **RK-09** (`118.7 s`, 20 lines) with 0 missing SFX and inspected QA sheets, thumbnails, and audio — both ready
+  for the owner's "schedule" OK (publish slots 9 & 10 Jan; YouTube upload quota resets 13:30 IST).
+- Next renders, in order (after 13:30 IST voice quota reset): RK-13 (13 Jan, 23 lines), RK-12 (resume; 19 voice lines
+  left, 14 Jan), RK-14..36, then RK-37..86, one voice-quota day at a time.
+- Audio files in `sfx/` are gitignored; `skills/safety-kahaani/scripts/sfx/CREDITS.md` lists every Wikimedia/Freesound
+  source and licence.
 - RK-08..35 written (storyboards + scenes, stills checked), queued 9 Jan – 5 Feb.
 - 31 Dec: characters got legs/feet and distinct looks.
 - RK-36 "Raat 3:12, Bhookamp!" (earthquake, ~3.5-4 min, 18 scenes, 3 choices) written, stills checked, queued 6 Feb.
@@ -107,13 +121,10 @@ After every render or upload: run `tracker.py`, copy any changed `stories.py` / 
   with 0 failures.
 - 31 Dec (night): snake redrawn; rooms dressed (flat, winter room, hospital, bathroom, office, corridor, kitchen);
   new cast `dadi`, `teacher`, `driver`; seated poses `sit: "chair"` / `"floor"`; lying actors no longer cut off; `jerk`
-  works in long-form. RK-05, 06, 07, 10, 11 re-rendered in the new look 1 Jan (all exit 0, voices cached; videos in
-  `out/<slug>/video.mp4`, QA sheets `out/<slug>/qa_sheet.png`). All still need the owner's check before scheduling.
-- Regression 1 Jan: all 1,327 scenes of 86 stories render a frame, 0 failures. Steady frame ~0.3-0.45 s alone (a
-  lying `rot` actor adds ~0.25 s); timings run alongside a render or site build read 10-25 s, so time things alone.
+  works in long-form. RK-05, 06, 07, 10, 11 were re-rendered in the new look 1 Jan and scheduled that evening.
 - RK-37..86 (50 new stories) written by 10 parallel writers into `stories_more/` with assets in `assets_more/`; each
   passed `--check`, storyboard uniqueness and a stills review. Queued one a day 7 Feb – 28 Mar 2027, 21:00 IST.
   Not rendered (voice quota resets 13:30 IST daily). Facts to double-check before they go out: RK-78 Jeevan Pramaan
   (November window; a stopped pension resumes once submitted), RK-55 StopNCII is adults-only / Take It Down for
   under-18s, RK-72 MV Act s.194B child restraint.
-- The skill's work is on branch `feat/safety-kahaani-skill`, open PR #3 (PR #2 is merged).
+- The skill's work continues on branch `feat/safety-kahaani-skill` (PRs #2–#6 merged into `main`).

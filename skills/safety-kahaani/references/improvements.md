@@ -5,6 +5,11 @@ and screens/packaging. Each improvement gets a line here (newest first). Look at
 
 | Date | Area | What changed | Why |
 |---|---|---|---|
+| 2027-01-01 | Characters | Distinct eye shapes per character (`eyes`: `big` for kids, `almond` with upper lash for women, `narrow` for men/elders/officials, `round` for youth), `sleep=True` closed eyelids for sleeping/unconscious actors, and raised `cover` pose hands to the crown | All eyes looked identical; unconscious Dadaji in RK-08 was wide-eyed; `cover` hid the face |
+| 2027-01-01 | Visual style | Added `high_beam=True` wide blinding glare cone in `vehicles.py` and let `glow` layers render over fog (`draw_world`), plus flickering warm fire glow on lit `angithi` scenes in RK-08 | RK-09's "HIGH BEAM = SAFED DEEWAAR" had no visible beam glare in fog; RK-08 winter room looked flatly lit |
+| 2027-01-01 | Sound | Added Freesound CC0 1.0 fallback in `fetch_sfx.py`, mapped `crowd` and `office` to bundled CC0 comedy SFX, added `room-winter`→`wind` and keyword bed defaults (`bg_amb`) for `assets_more` backgrounds, and downloaded + audited CC0 files for all 6 remaining empty kinds (`brakes`, `crash`, `traffic`, `night`, `lift_ding`, `lift_hum`) | 8 sound kinds were still empty (including `brakes`, `crash`, `traffic` needed by RK-09 and `night` by RK-08); now 25/25 kinds have real recordings (0 empty) |
+| 2027-01-01 | Story | Fixed RK-08 Dadaji defaulting to `happy` while unconscious in Scenes 2–3 (now `sad` + `sleep=True`, `rot=88`), added Dadaji to hospital Scene 10 for continuity and centred him on the pillow in Scenes 10/11/13; added high-beam fog-bounce glare to RK-09 Scene 2 | Stills check caught Dadaji smiling wide-eyed during CO poisoning and missing in Scene 10 |
+| 2027-01-01 | Screens | Moved outro title up (`y=160`→`65`) to stay clear of cast heads, and centred the last card on odd-count lesson (`steps`) screens | Outro titles touched/crowded heads (RK-08/10/11); 5-step lesson cards left an awkward empty right half |
 | 2026-12-31 | Graphics | New `vehicles.py`: detailed car (wheel arches, 5-spoke rims, door/handle lines, wing mirrors, lights, plate) in five views: side, front, rear, top, three-quarter; night beams and hazards; 3x supersampled | Owner: the car did not look good, "from any type of angles they should be looking good" |
 | 2026-12-31 | Graphics | Auto-rickshaw redrawn (rounded yellow fabric hood, narrow nose with one headlight, small front wheel, handlebar, bench, mirror); detailed lorry and fire engine with a split-out ladder | Old auto read as a van; trucks were boxes |
 | 2026-12-31 | Graphics | Flipped vehicles keep plates and "HORN OK PLEASE" readable (labels drawn after the mirror) | Text came out mirrored when a vehicle faced left |
@@ -49,13 +54,8 @@ and screens/packaging. Each improvement gets a line here (newest first). Look at
 - Graphics: auto, lorry and fire engine have only a side view; add front/rear views like the car.
 - Characters: a side/profile view (walking across the frame looks flat with a front-facing body).
 - Graphics: a real flower-pot prop falling (RK-36 uses debris chips); a lit "LIFT BAND" display.
-- Characters: the `cover` pose hides the face; raise the hands to the crown.
-- Characters: all eyes are identical; try eye shapes per character (narrow, almond, big) next.
-- Sound: lift_ding, lift_hum, crowd, traffic, night, office, brakes, crash still empty; try again when Commons search is back.
 - Thumbnail: try a two-face split (worried face vs. the danger) and check click-through against the single face.
 - Lying-down poses still look stiff (rot 70-80 on a standing figure); a proper lying pose would read better. Batch e has an `e-fits` lying-actor prop worth folding into the engine.
-- Outro titles touch heads in a few outros (batch f); move the title band up or shrink the cast row automatically.
-- New backgrounds from assets_more have no ambient sound bed (map lives in sfx.py); add per-prefix defaults.
 - Impact font draws the rupee sign as a box; ship a font with it or keep using "Rs".
 - Choice screen could show a small icon for each option (e.g. phone, water) for viewers who skim.
 - A short "previously" hook at the start of a story that follows on from another one.

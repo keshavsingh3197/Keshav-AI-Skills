@@ -76,23 +76,23 @@ E.STYLES.setdefault("driver", dict(hair="short", outfit="tshirt", c1="#6d6f73", 
                                    earrings=False, skin="#94603a", voice="driver", moustache=True))
 
 LOOKS = {
-    "beta":    dict(hair="side", face="oval"),                                        # Rahul: side parting, long face
-    "papa":    dict(face="square"),                                                   # thin hair, glasses, moustache
-    "mummy":   dict(face="oval", nosepin=True),                                       # bun, bindi, studs, nose pin
-    "beti":    dict(face="chubby"),                                                   # pigtails, round cheeks
-    "dost":    dict(hair="curly", face="chubby"),                                     # curly mop
-    "sunny":   dict(hair="short", face="square", cap="#d7263d"),                      # red cap
-    "ajnabi":  dict(hair="short", face="square", stubble="#5b3b2c", cap="#2a2a2a"),   # stranger: dark cap, stubble
-    "nakli":   dict(hair="side", face="oval", stubble="#5b3b2c"),                     # scammer: slick hair, stubble
+    "beta":    dict(hair="side", face="oval", eyes="round"),                          # Rahul: side parting, long face
+    "papa":    dict(face="square", eyes="narrow"),                                    # thin hair, glasses, moustache
+    "mummy":   dict(face="oval", nosepin=True, eyes="almond"),                        # bun, bindi, studs, nose pin
+    "beti":    dict(face="chubby", eyes="big"),                                       # pigtails, round cheeks, big eyes
+    "dost":    dict(hair="curly", face="chubby", eyes="round"),                       # curly mop
+    "sunny":   dict(hair="short", face="square", cap="#d7263d", eyes="round"),        # red cap
+    "ajnabi":  dict(hair="short", face="square", stubble="#5b3b2c", cap="#2a2a2a", eyes="narrow"),   # stranger: dark cap, stubble
+    "nakli":   dict(hair="side", face="oval", stubble="#5b3b2c", eyes="narrow"),      # scammer: slick hair, stubble
     "kaka":    dict(hair="bald", hair_col="#e8e6e0", beard="#efedea", shawl="#7a4b2a", stick=True, face="oval",
-                    moustache=False),                                                 # elder: bald, white beard, shawl, stick
-    "aurat":   dict(hair="braid", face="chubby", earrings="hoop"),                    # neighbour: braid, hoops
-    "doctor":  dict(hair="bob", face="oval", bindi=False, glasses=True),              # doctor: bob cut, glasses, coat
-    "police":  dict(face="square", cap="#8c7640", badge=True),                        # khaki peaked cap + badge
-    "fireman": dict(face="round", helmet="#f2c230"),                                  # yellow helmet
-    "dadi":    dict(face="chubby", hair_col="#dcd8d0", glasses=True),                    # grandmother: white bun, glasses
-    "teacher": dict(hair="bob", face="square", glasses=False, earrings="hoop"),          # teacher: bob, hoops
-    "driver":  dict(face="square", cap="#3a4a6a", stubble="#4a3020"),                    # driver: navy cap, stubble
+                    moustache=False, eyes="narrow"),                                  # elder: bald, white beard, shawl, stick
+    "aurat":   dict(hair="braid", face="chubby", earrings="hoop", eyes="almond"),     # neighbour: braid, hoops
+    "doctor":  dict(hair="bob", face="oval", bindi=False, glasses=True, eyes="almond"),  # doctor: bob cut, glasses, coat
+    "police":  dict(face="square", cap="#8c7640", badge=True, eyes="narrow"),         # khaki peaked cap + badge
+    "fireman": dict(face="round", helmet="#f2c230", eyes="round"),                    # yellow helmet
+    "dadi":    dict(face="chubby", hair_col="#dcd8d0", glasses=True, eyes="almond"),  # grandmother: white bun, glasses
+    "teacher": dict(hair="bob", face="square", glasses=False, earrings="hoop", eyes="almond"),  # teacher: bob, hoops
+    "driver":  dict(face="square", cap="#3a4a6a", stubble="#4a3020", eyes="narrow"),  # driver: navy cap, stubble
 }
 for _k, _v in LOOKS.items():
     if _k in E.STYLES:
@@ -2200,7 +2200,7 @@ def draw_world(sc, t):
     fogged = not sc.get("fog")
     for item in sc["layers"]:
         kind = item[0]
-        if not fogged and (kind in ("fg", "actor") or (sc["fog"] == "windows" and kind != "bg")):
+        if not fogged and (kind in ("fg", "actor", "glow") or (sc["fog"] == "windows" and kind != "bg")):
             im, fogged = apply_fog(im, sc["fog"]), True
         if kind == "bg":
             im = get_bg(item[1]).copy()
@@ -2336,7 +2336,7 @@ def render_frame(sc, t):
         if sc.get("title"):
             big_title(im, sc["title"], 120, E.ease_back(t / 0.5), plate=True)
         if kind == "outro":
-            big_title(im, sc.get("outro_title", [("AAP KYA KARTE?", "white", 110), ("COMMENT KARO", YEL, 120)]), 160,
+            big_title(im, sc.get("outro_title", [("AAP KYA KARTE?", "white", 110), ("COMMENT KARO", YEL, 120)]), 65,
                       E.ease_back(t / 0.5), plate=True)
     elif kind == "choice":
         im = sc["backdrop"].copy() if sc.get("backdrop") is not None else Image.new("RGB", (LW, LH), "#14161c")
@@ -2378,7 +2378,8 @@ def render_frame(sc, t):
             col, row = i % 2, i // 2
             # 7-8 steps: tighter rows so the 4th row ends above the narrator's caption (bottom ~180 px)
             pitch, ch_ = (150, 130) if n > 6 else (190, 160)
-            x0, y0 = 70 + col * 900, (270 if n > 6 else 300) + row * pitch
+            x0 = (LW - 880) // 2 if (n % 2 == 1 and i == n - 1) else 70 + col * 900
+            y0 = (270 if n > 6 else 300) + row * pitch
             off = (1 - k) * LW
             d.rounded_rectangle((x0 + off, y0, x0 + 880 + off, y0 + ch_), 26, fill="white", outline="#111", width=6)
             d.ellipse((x0 + 25 + off, y0 + ch_ / 2 - 50, x0 + 125 + off, y0 + ch_ / 2 + 50), fill="#2f9a4f", outline="#111", width=5)
