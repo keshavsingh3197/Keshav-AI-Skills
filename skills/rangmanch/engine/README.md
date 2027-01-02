@@ -350,14 +350,30 @@ timeline is built (an actor may set `_actions` and `needs`), `window.PS_PETAL` f
 `lib/bhakti6_cast.manifest.json`; how to use them: `references/plan_rules.md` ("Pack 6 cast"). Test sheet:
 `examples/pack6_cast.plan.json` (render with `--size 9x16` and `--size 16x9`).
 
+### Pack 7 — 2.5D depth, lighting & parallax (`lib/bhakti7_depth25d.js`, loaded right before `js/stage.js`)
+Upgrades every existing and new plan automatically from flat 2D cutouts into a layered 2.5D miniature / shadow-theatre
+stage with no changes to `make_plan.py`. Hooks added in `js/stage.js`: `PS_HOOKS.parallax`, `PS_HOOKS.camera`,
+`PS_HOOKS.afterBack`, `PS_HOOKS.beforeCast`, `PS_HOOKS.shadeCast`, `PS_HOOKS.afterWorld`. Features:
+- Stage-safe multi-plane stereo parallax (back `0.80` on open skies / `0.90` on painted stage floors, hang `0.92`,
+  back cast `0.95`, hero cast `1.00`, foreground `1.18`, out-of-focus foreground bokeh `1.35`) + gentle horizontal drift.
+- Grounded two-layer floor contact shadows beneath every non-silhouette actor (projected directional floor shadow +
+  tight contact AO core; adapts to mounts, seated/kneeling poses, airborne figures, and trapdoor rises).
+- Inter-plane atmospheric backdrop recession & horizon mist, soft floor light pool, slanted volumetric sun/moon shafts,
+  animated water specular glints on river/ocean stages, dynamic flickering firelight on yajna/fire/diya stages, and
+  serene radial divine aura + slow-breathing rays behind darshan deities.
+- Sculpted per-actor directional form shading + foot AO clipped inside `castPass` before the cream rim, plus soft
+  side-wing depth framing and 1.35x-parallax foreground bokeh motes/embers.
+- Control per plan with `plan.look.depth25d`: default `1.0` (enabled), `false` or `0` for classic flat 2D, or `0..1.5`
+  to tune strength.
+
 ## Look constants
 
-The look constants are in `LOOK` in `js/stage.js`:
+The look constants are in `LOOK` in `js/stage.js` (extended by Pack 7 `lib/bhakti7_depth25d.js` when enabled):
 
-- parallax: back -8%, front +12%
-- shadow: about 30% opacity, down-right
-- rim: two cream passes
-- haze: 10%
-- vignette: corner about 0.2
+- parallax: back -20% open sky / -10% painted stage, front +18%, foreground bokeh +35%
+- shadow: paper cutout shadow (~30% opacity) + grounded two-layer floor contact shadow
+- rim: two cream passes over sculpted directional character shading
+- haze: inter-plane horizon mist + 10% post haze veil
+- vignette: corner about 0.2 (plus soft side-wing depth framing)
 
 The palette lives in `C`, `CLOTH` and `SKIN` in `js/core.js`.

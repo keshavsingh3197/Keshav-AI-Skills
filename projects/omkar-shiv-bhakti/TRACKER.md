@@ -1,6 +1,6 @@
 # Bhakti Katha tracker — OMKAR SHIV Bhakti (@omkarshivbhakti)
 
-Updated 2027-01-01 10:56 IST by _tools/track.py. Voice 'estimate' = planned on estimated
+Updated 2027-01-01 21:16 IST by _tools/track.py. Voice 'estimate' = planned on estimated
 timing; the film is re-boarded on the real voice before rendering.
 
 | # | Film | Publish (07:00 IST) | Video | Audio | Voice timing | Board | File | Length | QA | Meta | YouTube | Next |
@@ -14,10 +14,10 @@ timing; the film is re-boarded on the real voice before rendering.
 | 07 | dhruv | 2027-01-07 | final | voice + music + sfx | real | yes | dhruv_16x9.mp4 | 124.4 s | 94 | yes | scheduled | done |
 | 08 | shabari | 2027-01-08 | final | voice + music + sfx | real | yes | shabari_16x9.mp4 | 121.6 s | 97 | yes | scheduled | done |
 | 09 | samudra_manthan | 2027-01-09 | final | voice + music + sfx | real | yes | samudra_manthan_16x9.mp4 | 132.3 s | 97 | yes | scheduled n5tqyxHl2K0 | done |
-| 10 | kevat | 2027-01-10 | draft (picture only) | PENDING: voice, music, sfx | estimate | yes (estimated) | - | - | - | - | - | voice (then final render + schedule, automatic) |
-| 11 | gita_kurukshetra | 2027-01-11 | draft (picture only) | PENDING: voice, music, sfx | estimate | yes (estimated) | - | - | - | - | - | voice (then final render + schedule, automatic) |
-| 12 | vaman_bali | 2027-01-12 | draft (picture only) | PENDING: voice, music, sfx | estimate | yes (estimated) | - | - | - | - | - | voice (then final render + schedule, automatic) |
-| 13 | kaliya_daman | 2027-01-13 | draft (picture only) | PENDING: voice, music, sfx | estimate | yes (estimated) | - | - | - | - | - | voice (then final render + schedule, automatic) |
+| 10 | kevat | 2027-01-10 | final | voice + music + sfx | real | yes | kevat_16x9.mp4 | 124.0 s | 100 | yes | scheduled | done |
+| 11 | gita_kurukshetra | 2027-01-11 | final | voice + music + sfx | real | yes | gita_kurukshetra_16x9.mp4 | 139.1 s | 100 | yes | scheduled | done |
+| 12 | vaman_bali | 2027-01-12 | final | voice + music + sfx | real | yes | vaman_bali_16x9.mp4 | 120.9 s | 100 | yes | scheduled | done |
+| 13 | kaliya_daman | 2027-01-13 | final | voice + music + sfx | real | yes | kaliya_daman_16x9.mp4 | 131.2 s | 97 | yes | scheduled | done |
 | 14 | ajamil | 2027-01-14 | draft (picture only) | PENDING: voice, music, sfx | estimate | yes (estimated) | - | - | - | - | - | voice (then final render + schedule, automatic) |
 | 15 | ganga_avataran | 2027-01-15 | draft (picture only) | PENDING: voice, music, sfx | estimate | yes (estimated) | - | - | - | - | - | voice (then final render + schedule, automatic) |
 | 16 | ram_setu | 2027-01-16 | draft (picture only) | PENDING: voice, music, sfx | estimate | yes (estimated) | - | - | - | - | - | voice (then final render + schedule, automatic) |
@@ -67,7 +67,7 @@ timing; the film is re-boarded on the real voice before rendering.
 | 60 | dadhichi | 2027-03-01 | - | PENDING | estimate | yes (estimated) | - | - | - | - | - | voice |
 | 61 | prithu | 2027-03-02 | - | PENDING | estimate | yes (estimated) | - | - | - | - | - | voice |
 
-9 of 61 scheduled.
+13 of 61 scheduled.
 
 ## How it runs
 - Voices: `_tools/voice_queue.py` (Gemini lite, Orus), log `_voice_queue.log`; retries every 10 min while Google limits.

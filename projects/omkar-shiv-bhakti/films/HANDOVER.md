@@ -141,6 +141,15 @@ python -I -X utf8 _tools/auto.py > _auto.out 2>&1                     # finishes
   re-voice and re-upload (owner's call).
 - **Accent words per film.** A new film may carry `<slug>/accent.txt` (one line: the caption accent words); the
   autopilot reads it when the slug is not in its ACCENT table, so new batches need no edit to auto.py.
+- **2.5D Engine Upgrade (Pack 7), 2027-01-02.** `skills/rangmanch/engine/lib/bhakti7_depth25d.js` upgrades every
+  existing and future film automatically from flat 2D into layered 2.5D (stage-safe multi-plane parallax, grounded
+  two-layer floor shadows, inter-plane atmospheric mist & backdrop recession, volumetric light shafts, animated water
+  shimmer, dynamic yajna/firelight bounce, divine darshan aura + rays, sculpted figure shading, and 1.35x foreground
+  bokeh). Films 14 onward (`ajamil`+) inherit 2.5D automatically with zero `make_plan.py` changes (`plan.look.depth25d`
+  defaults to `1.0`, set `false` for flat 2D). Also fixed `_tools/katha.py` `quota_wait()` so it never sends dummy
+  `"ॐ"` API probes (which previously stole RPM/RPD quota) and added `KATHA_TTS_MODEL` / `KATHA_FAIL_ON_PERDAY` env
+  overrides; films 10–13 (`kevat`, `gita_kurukshetra`, `vaman_bali`, `kaliya_daman`) are now scheduled through
+  2027-01-13 (13 of 61 scheduled).
 - **Batch 7 (films 62-111) in progress, 2027-01-01.** 50 new katha stories were started by helpers that stopped at
   the spend limit. Status of every slug (21 with a draft, 19 planned, 4 needing a pacing fix, 2 with script only,
   4 not started) is in `_next_batch7.txt`. None is in `series.json` or `_voice_queue.txt`: that needs the owner's OK.
