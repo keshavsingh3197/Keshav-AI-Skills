@@ -1,0 +1,703 @@
+{
+ "schema": "keshav-tracker/1",
+ "updated": "2027-01-01 11:03 IST",
+ "project": {
+  "name": "KeshavSinghWorld (international)",
+  "channel": {
+   "name": "KeshavSinghWorld",
+   "handle": "@keshavsinghworld",
+   "id": "UCVP_DbP7xIOc_LFQTqaLbyg"
+  },
+  "skill": "world-studio",
+  "handoff": "projects/keshavsinghworld/HANDOFF.md",
+  "series": {
+   "silent_comedy": {
+    "name": "Bodo: silent comedy (no words)",
+    "slot": "Saturday 19:30 IST",
+    "format": "16:9 long video, 3-8 min"
+   },
+   "race_shorts": {
+    "name": "Race Shorts (no voice)",
+    "slot": "22:30 IST",
+    "format": "9:16 short, 30-45 s"
+   },
+   "battle_shorts": {
+    "name": "Animal Battle Shorts (no voice)",
+    "slot": "22:30 IST (alternate days)",
+    "format": "9:16 short"
+   },
+   "explainers": {
+    "name": "How Does It Work? (English voice)",
+    "slot": "weekly",
+    "format": "16:9, 4-6 min"
+   }
+  },
+  "statuses": [
+   "idea",
+   "written",
+   "rendered",
+   "scheduled"
+  ]
+ },
+ "silent_comedy": [
+  {
+   "n": "S-001",
+   "slug": "s001_birthday_cake",
+   "title": "The Birthday Cake",
+   "set": "kitchen",
+   "gags": 13,
+   "planned": "2027-01-02 19:30 IST",
+   "status": "scheduled",
+   "video_id": "kkOC2H85xo8",
+   "next": "nothing"
+  },
+  {
+   "n": "S-002",
+   "slug": "s002_the_fence",
+   "title": "The Fence",
+   "set": "garden",
+   "gags": 11,
+   "planned": "2027-01-09 19:30 IST",
+   "status": "scheduled",
+   "video_id": "ZXiPECHZEI8",
+   "next": "nothing"
+  },
+  {
+   "n": "S-003",
+   "slug": "s003_flat_pack_wardrobe",
+   "title": "The Flat-Pack Wardrobe",
+   "set": "living",
+   "gags": 10,
+   "planned": "2027-01-16 19:30 IST",
+   "status": "scheduled",
+   "video_id": "n1AHRizayx0",
+   "next": "nothing"
+  },
+  {
+   "n": "S-004",
+   "slug": "s004_the_haircut",
+   "title": "The Haircut",
+   "set": "barber",
+   "gags": 9,
+   "planned": "2027-01-23 19:30 IST",
+   "status": "scheduled",
+   "video_id": "MQW3Z3ZyX2s",
+   "next": "nothing"
+  },
+  {
+   "n": "S-005",
+   "slug": "s005_supermarket_sweep",
+   "title": "Supermarket Sweep",
+   "set": "supermarket",
+   "gags": 10,
+   "planned": "2027-01-30 19:30 IST",
+   "status": "scheduled",
+   "video_id": "mtNaXO0Ax54",
+   "next": "nothing"
+  },
+  {
+   "n": "S-006",
+   "slug": "s006_snowman_showdown",
+   "title": "Snowman Showdown",
+   "set": "snow",
+   "gags": 9,
+   "planned": "2027-02-06 19:30 IST",
+   "status": "scheduled",
+   "video_id": "ke12vU_HhTY",
+   "next": "nothing"
+  },
+  {
+   "n": "S-007",
+   "slug": "s007_the_picnic",
+   "title": "The Picnic",
+   "set": "park",
+   "gags": 8,
+   "planned": "2027-02-13 19:30 IST",
+   "status": "scheduled",
+   "video_id": "l2LUK-l-jfE",
+   "next": "nothing"
+  },
+  {
+   "n": "S-008",
+   "slug": "s008_laundry_day",
+   "title": "Laundry Day",
+   "set": "laundromat",
+   "gags": 9,
+   "planned": "2027-02-20 19:30 IST",
+   "status": "scheduled",
+   "video_id": "GNoBfuMDbsc",
+   "next": "nothing"
+  },
+  {
+   "n": "S-009",
+   "slug": "s009_the_bus",
+   "title": "The Bus",
+   "set": "street",
+   "gags": 8,
+   "planned": "2027-02-27 19:30 IST",
+   "status": "scheduled",
+   "video_id": "I6G8r6M0jpo",
+   "next": "nothing"
+  },
+  {
+   "n": "S-010",
+   "slug": "s010_first_day_at_the_gym",
+   "title": "First Day at the Gym",
+   "set": "gym",
+   "gags": 8,
+   "planned": "2027-03-06 19:30 IST",
+   "status": "scheduled",
+   "video_id": "kJNUDttKOJQ",
+   "next": "nothing"
+  },
+  {
+   "n": "S-011",
+   "slug": "s011_the_beach_day",
+   "title": "The Beach Day",
+   "set": "beach",
+   "gags": 8,
+   "planned": "2027-03-13 19:30 IST",
+   "status": "scheduled",
+   "video_id": "K7i_52N9sMg",
+   "next": "nothing"
+  },
+  {
+   "n": "S-012",
+   "slug": "s012_the_baby_sitter",
+   "title": "The Baby Sitter",
+   "set": "living",
+   "gags": 8,
+   "planned": "2027-03-20 19:30 IST",
+   "status": "scheduled",
+   "video_id": "cpCr_qfmiJw",
+   "next": "nothing"
+  },
+  {
+   "n": "S-013 (plan)",
+   "slug": "silent_idea_1",
+   "title": "Baby Sitter (living room)",
+   "set": "",
+   "gags": 0,
+   "planned": "",
+   "status": "idea",
+   "video_id": null,
+   "next": "build set if new, write episodes/<slug>.json (season_plan.md)"
+  },
+  {
+   "n": "S-014 (plan)",
+   "slug": "silent_idea_2",
+   "title": "The Cinema (cinema)",
+   "set": "",
+   "gags": 0,
+   "planned": "",
+   "status": "idea",
+   "video_id": null,
+   "next": "build set if new, write episodes/<slug>.json (season_plan.md)"
+  },
+  {
+   "n": "S-015 (plan)",
+   "slug": "silent_idea_3",
+   "title": "Camping Night (campsite)",
+   "set": "",
+   "gags": 0,
+   "planned": "",
+   "status": "idea",
+   "video_id": null,
+   "next": "build set if new, write episodes/<slug>.json (season_plan.md)"
+  },
+  {
+   "n": "S-016 (plan)",
+   "slug": "silent_idea_4",
+   "title": "The Train Seat (train carriage)",
+   "set": "",
+   "gags": 0,
+   "planned": "",
+   "status": "idea",
+   "video_id": null,
+   "next": "build set if new, write episodes/<slug>.json (season_plan.md)"
+  },
+  {
+   "n": "S-017 (plan)",
+   "slug": "silent_idea_5",
+   "title": "The Bathroom Leak (bathroom)",
+   "set": "",
+   "gags": 0,
+   "planned": "",
+   "status": "idea",
+   "video_id": null,
+   "next": "build set if new, write episodes/<slug>.json (season_plan.md)"
+  },
+  {
+   "n": "S-018 (plan)",
+   "slug": "silent_idea_6",
+   "title": "Swimming Lesson (swimming pool)",
+   "set": "",
+   "gags": 0,
+   "planned": "",
+   "status": "idea",
+   "video_id": null,
+   "next": "build set if new, write episodes/<slug>.json (season_plan.md)"
+  },
+  {
+   "n": "S-019 (plan)",
+   "slug": "silent_idea_7",
+   "title": "The Museum (museum)",
+   "set": "",
+   "gags": 0,
+   "planned": "",
+   "status": "idea",
+   "video_id": null,
+   "next": "build set if new, write episodes/<slug>.json (season_plan.md)"
+  },
+  {
+   "n": "S-020 (plan)",
+   "slug": "silent_idea_8",
+   "title": "Fancy Restaurant (restaurant)",
+   "set": "",
+   "gags": 0,
+   "planned": "",
+   "status": "idea",
+   "video_id": null,
+   "next": "build set if new, write episodes/<slug>.json (season_plan.md)"
+  },
+  {
+   "n": "S-021 (plan)",
+   "slug": "silent_idea_9",
+   "title": "Job Interview (office)",
+   "set": "",
+   "gags": 0,
+   "planned": "",
+   "status": "idea",
+   "video_id": null,
+   "next": "build set if new, write episodes/<slug>.json (season_plan.md)"
+  },
+  {
+   "n": "S-022 (plan)",
+   "slug": "silent_idea_10",
+   "title": "The Waiting Room (hospital waiting room)",
+   "set": "",
+   "gags": 0,
+   "planned": "",
+   "status": "idea",
+   "video_id": null,
+   "next": "build set if new, write episodes/<slug>.json (season_plan.md)"
+  },
+  {
+   "n": "S-023 (plan)",
+   "slug": "silent_idea_11",
+   "title": "The Airport (airport)",
+   "set": "",
+   "gags": 0,
+   "planned": "",
+   "status": "idea",
+   "video_id": null,
+   "next": "build set if new, write episodes/<slug>.json (season_plan.md)"
+  },
+  {
+   "n": "S-024 (plan)",
+   "slug": "silent_idea_12",
+   "title": "The Fair (fairground)",
+   "set": "",
+   "gags": 0,
+   "planned": "",
+   "status": "idea",
+   "video_id": null,
+   "next": "build set if new, write episodes/<slug>.json (season_plan.md)"
+  },
+  {
+   "n": "S-025 (plan)",
+   "slug": "silent_idea_13",
+   "title": "Spring Cleaning (living room)",
+   "set": "",
+   "gags": 0,
+   "planned": "",
+   "status": "idea",
+   "video_id": null,
+   "next": "build set if new, write episodes/<slug>.json (season_plan.md)"
+  },
+  {
+   "n": "S-026 (plan)",
+   "slug": "silent_idea_14",
+   "title": "The Lost Key (street + bus stop)",
+   "set": "",
+   "gags": 0,
+   "planned": "",
+   "status": "idea",
+   "video_id": null,
+   "next": "build set if new, write episodes/<slug>.json (season_plan.md)"
+  },
+  {
+   "n": "S-027 (plan)",
+   "slug": "silent_idea_15",
+   "title": "The Barbecue (garden)",
+   "set": "",
+   "gags": 0,
+   "planned": "",
+   "status": "idea",
+   "video_id": null,
+   "next": "build set if new, write episodes/<slug>.json (season_plan.md)"
+  },
+  {
+   "n": "S-028 (plan)",
+   "slug": "silent_idea_16",
+   "title": "Ice Skating (snowy street)",
+   "set": "",
+   "gags": 0,
+   "planned": "",
+   "status": "idea",
+   "video_id": null,
+   "next": "build set if new, write episodes/<slug>.json (season_plan.md)"
+  },
+  {
+   "n": "S-029 (plan)",
+   "slug": "silent_idea_17",
+   "title": "Talent Show (cinema (stage))",
+   "set": "",
+   "gags": 0,
+   "planned": "",
+   "status": "idea",
+   "video_id": null,
+   "next": "build set if new, write episodes/<slug>.json (season_plan.md)"
+  },
+  {
+   "n": "S-030 (plan)",
+   "slug": "silent_idea_18",
+   "title": "Moving House (street + bus stop)",
+   "set": "",
+   "gags": 0,
+   "planned": "",
+   "status": "idea",
+   "video_id": null,
+   "next": "build set if new, write episodes/<slug>.json (season_plan.md)"
+  },
+  {
+   "n": "S-031 (plan)",
+   "slug": "silent_idea_19",
+   "title": "Bake Sale (kitchen)",
+   "set": "",
+   "gags": 0,
+   "planned": "",
+   "status": "idea",
+   "video_id": null,
+   "next": "build set if new, write episodes/<slug>.json (season_plan.md)"
+  },
+  {
+   "n": "S-032 (plan)",
+   "slug": "silent_idea_20",
+   "title": "The Kite Contest (park)",
+   "set": "",
+   "gags": 0,
+   "planned": "",
+   "status": "idea",
+   "video_id": null,
+   "next": "build set if new, write episodes/<slug>.json (season_plan.md)"
+  },
+  {
+   "n": "S-033 (plan)",
+   "slug": "silent_idea_21",
+   "title": "Car Wash (street + bus stop)",
+   "set": "",
+   "gags": 0,
+   "planned": "",
+   "status": "idea",
+   "video_id": null,
+   "next": "build set if new, write episodes/<slug>.json (season_plan.md)"
+  },
+  {
+   "n": "S-034 (plan)",
+   "slug": "silent_idea_22",
+   "title": "Dentist Day (hospital waiting room)",
+   "set": "",
+   "gags": 0,
+   "planned": "",
+   "status": "idea",
+   "video_id": null,
+   "next": "build set if new, write episodes/<slug>.json (season_plan.md)"
+  },
+  {
+   "n": "S-035 (plan)",
+   "slug": "silent_idea_23",
+   "title": "The Library (museum (library))",
+   "set": "",
+   "gags": 0,
+   "planned": "",
+   "status": "idea",
+   "video_id": null,
+   "next": "build set if new, write episodes/<slug>.json (season_plan.md)"
+  },
+  {
+   "n": "S-036 (plan)",
+   "slug": "silent_idea_24",
+   "title": "Rainy Day (living room)",
+   "set": "",
+   "gags": 0,
+   "planned": "",
+   "status": "idea",
+   "video_id": null,
+   "next": "build set if new, write episodes/<slug>.json (season_plan.md)"
+  },
+  {
+   "n": "S-037 (plan)",
+   "slug": "silent_idea_25",
+   "title": "Pet Sitter (garden)",
+   "set": "",
+   "gags": 0,
+   "planned": "",
+   "status": "idea",
+   "video_id": null,
+   "next": "build set if new, write episodes/<slug>.json (season_plan.md)"
+  },
+  {
+   "n": "S-038 (plan)",
+   "slug": "silent_idea_26",
+   "title": "The Wedding (restaurant)",
+   "set": "",
+   "gags": 0,
+   "planned": "",
+   "status": "idea",
+   "video_id": null,
+   "next": "build set if new, write episodes/<slug>.json (season_plan.md)"
+  },
+  {
+   "n": "S-039 (plan)",
+   "slug": "silent_idea_27",
+   "title": "Self-Checkout (supermarket)",
+   "set": "",
+   "gags": 0,
+   "planned": "",
+   "status": "idea",
+   "video_id": null,
+   "next": "build set if new, write episodes/<slug>.json (season_plan.md)"
+  },
+  {
+   "n": "S-040 (plan)",
+   "slug": "silent_idea_28",
+   "title": "Beach Volleyball (beach)",
+   "set": "",
+   "gags": 0,
+   "planned": "",
+   "status": "idea",
+   "video_id": null,
+   "next": "build set if new, write episodes/<slug>.json (season_plan.md)"
+  },
+  {
+   "n": "S-041 (plan)",
+   "slug": "silent_idea_29",
+   "title": "The Photo (park)",
+   "set": "",
+   "gags": 0,
+   "planned": "",
+   "status": "idea",
+   "video_id": null,
+   "next": "build set if new, write episodes/<slug>.json (season_plan.md)"
+  },
+  {
+   "n": "S-042 (plan)",
+   "slug": "silent_idea_30",
+   "title": "Night Noise (living room)",
+   "set": "",
+   "gags": 0,
+   "planned": "",
+   "status": "idea",
+   "video_id": null,
+   "next": "build set if new, write episodes/<slug>.json (season_plan.md)"
+  },
+  {
+   "n": "S-043 (plan)",
+   "slug": "silent_idea_31",
+   "title": "Gift Wrap (living room)",
+   "set": "",
+   "gags": 0,
+   "planned": "",
+   "status": "idea",
+   "video_id": null,
+   "next": "build set if new, write episodes/<slug>.json (season_plan.md)"
+  },
+  {
+   "n": "S-044 (plan)",
+   "slug": "silent_idea_32",
+   "title": "Sports Day (park)",
+   "set": "",
+   "gags": 0,
+   "planned": "",
+   "status": "idea",
+   "video_id": null,
+   "next": "build set if new, write episodes/<slug>.json (season_plan.md)"
+  },
+  {
+   "n": "S-045 (plan)",
+   "slug": "silent_idea_33",
+   "title": "Window Cleaner (office)",
+   "set": "",
+   "gags": 0,
+   "planned": "",
+   "status": "idea",
+   "video_id": null,
+   "next": "build set if new, write episodes/<slug>.json (season_plan.md)"
+  },
+  {
+   "n": "S-046 (plan)",
+   "slug": "silent_idea_34",
+   "title": "The Diet (kitchen)",
+   "set": "",
+   "gags": 0,
+   "planned": "",
+   "status": "idea",
+   "video_id": null,
+   "next": "build set if new, write episodes/<slug>.json (season_plan.md)"
+  },
+  {
+   "n": "S-047 (plan)",
+   "slug": "silent_idea_35",
+   "title": "Lost in the Mall (supermarket)",
+   "set": "",
+   "gags": 0,
+   "planned": "",
+   "status": "idea",
+   "video_id": null,
+   "next": "build set if new, write episodes/<slug>.json (season_plan.md)"
+  },
+  {
+   "n": "S-048 (plan)",
+   "slug": "silent_idea_36",
+   "title": "The Plant (garden)",
+   "set": "",
+   "gags": 0,
+   "planned": "",
+   "status": "idea",
+   "video_id": null,
+   "next": "build set if new, write episodes/<slug>.json (season_plan.md)"
+  },
+  {
+   "n": "S-049 (plan)",
+   "slug": "silent_idea_37",
+   "title": "Christmas Lights (snowy street)",
+   "set": "",
+   "gags": 0,
+   "planned": "",
+   "status": "idea",
+   "video_id": null,
+   "next": "build set if new, write episodes/<slug>.json (season_plan.md)"
+  },
+  {
+   "n": "S-050 (plan)",
+   "slug": "silent_idea_38",
+   "title": "New Year's Eve (street + bus stop)",
+   "set": "",
+   "gags": 0,
+   "planned": "",
+   "status": "idea",
+   "video_id": null,
+   "next": "build set if new, write episodes/<slug>.json (season_plan.md)"
+  },
+  {
+   "n": "S-051 (plan)",
+   "slug": "silent_idea_39",
+   "title": "Bodo's Big Day (garden)",
+   "set": "",
+   "gags": 0,
+   "planned": "",
+   "status": "idea",
+   "video_id": null,
+   "next": "build set if new, write episodes/<slug>.json (season_plan.md)"
+  }
+ ],
+ "race_shorts": [
+  {
+   "n": "R-001",
+   "slug": "r001_land_animals_100m",
+   "title": "Fastest Land Animals",
+   "theme": "savanna",
+   "racers": 8,
+   "distance_m": 100,
+   "planned": "",
+   "status": "rendered",
+   "video_id": null,
+   "next": "owner watches, then says 'schedule'"
+  },
+  {
+   "n": "R-idea-1",
+   "slug": "race_idea_1",
+   "title": "Fastest Cars by Decade",
+   "theme": "",
+   "racers": 0,
+   "distance_m": null,
+   "planned": "",
+   "status": "idea",
+   "video_id": null,
+   "next": "check_unique.py, sources, then write races/<slug>.json"
+  },
+  {
+   "n": "R-idea-2",
+   "slug": "race_idea_2",
+   "title": "Fastest Trains Ever",
+   "theme": "",
+   "racers": 0,
+   "distance_m": null,
+   "planned": "",
+   "status": "idea",
+   "video_id": null,
+   "next": "check_unique.py, sources, then write races/<slug>.json"
+  },
+  {
+   "n": "R-idea-3",
+   "slug": "race_idea_3",
+   "title": "Fastest Sports Balls (serve, kick, pitch)",
+   "theme": "",
+   "racers": 0,
+   "distance_m": null,
+   "planned": "",
+   "status": "idea",
+   "video_id": null,
+   "next": "check_unique.py, sources, then write races/<slug>.json"
+  },
+  {
+   "n": "R-idea-4",
+   "slug": "race_idea_4",
+   "title": "Planes Through History",
+   "theme": "",
+   "racers": 0,
+   "distance_m": null,
+   "planned": "",
+   "status": "idea",
+   "video_id": null,
+   "next": "check_unique.py, sources, then write races/<slug>.json"
+  },
+  {
+   "n": "R-idea-5",
+   "slug": "race_idea_5",
+   "title": "Planets Orbiting the Sun (time-lapse)",
+   "theme": "",
+   "racers": 0,
+   "distance_m": null,
+   "planned": "",
+   "status": "idea",
+   "video_id": null,
+   "next": "check_unique.py, sources, then write races/<slug>.json"
+  }
+ ],
+ "battle_shorts": [],
+ "explainers": [
+  {
+   "n": "E-001",
+   "slug": "e001",
+   "title": "How GPS Finds You in 3 Seconds",
+   "status": "idea",
+   "next": "build the explainer format (formats.md)"
+  },
+  {
+   "n": "E-002",
+   "slug": "e002",
+   "title": "Why a 400-Tonne Plane Stays in the Air",
+   "status": "idea",
+   "next": "build the explainer format (formats.md)"
+  },
+  {
+   "n": "E-003",
+   "slug": "e003",
+   "title": "How a Lock Knows Your Key",
+   "status": "idea",
+   "next": "build the explainer format (formats.md)"
+  }
+ ]
+}
